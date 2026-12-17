@@ -1,6 +1,6 @@
 {
  "app": "https://surety-seven.vercel.app",
- "at": "2026-12-17T20:50:26.572Z",
+ "at": "2026-12-17T22:13:07.457Z",
  "results": [
   {
    "env": "desktop-light",
@@ -30,20 +30,19 @@
    "env": "desktop-light",
    "task": "5 live run",
    "ok": true,
-   "detail": "\"Enough evidence to stop\" after 82 s; Live on SubQ Savant · 5 documents · 20261217-204631-a2d53edc8ea24e9fa8"
+   "detail": "\"Enough evidence to stop\" after 174 s; Live on SubQ Savant · 5 documents · 20261217-220722-3ed19613fef94f60a5"
   },
   {
    "env": "desktop-light",
    "task": "6 review + export",
    "ok": true,
-   "detail": "surety-report-20261217-204631-a2d53edc8ea24e9fa82a7d1c5a24e9a4.md 3869 bytes, contains the decision and an accepted review"
+   "detail": "surety-report-20261217-220722-3ed19613fef94f60a52cd19c20ce6274.md 3989 bytes, contains the decision and an accepted review"
   },
   {
    "env": "desktop-light",
    "task": "7 verify receipt",
    "ok": true,
-   "detail": "6 integrity checks PASS (API re-derivation); signature checked in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-17T20:47:54Z, covering all 23 events.",
-   "note": "The first pass expected a seventh PASS row; the Report shows the signature as a sentence, so it was re-checked on the same runs"
+   "detail": "6/6 integrity checks PASS (API); signature in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-17T22:10:16Z, covering all 23 events. (rgb(24, 134, 90))"
   },
   {
    "env": "desktop-light",
@@ -247,20 +246,19 @@
    "env": "mobile-dark",
    "task": "5 live run",
    "ok": true,
-   "detail": "\"Enough evidence to stop\" after 60 s; Live on SubQ Savant · 5 documents · 20261217-204909-63e25b2143c04b73b1"
+   "detail": "\"Enough evidence to stop\" after 85 s; Live on SubQ Savant · 5 documents · 20261217-221128-7eb1d144ded747fda1"
   },
   {
    "env": "mobile-dark",
    "task": "6 review + export",
    "ok": true,
-   "detail": "surety-report-20261217-204909-63e25b2143c04b73b15093721818b87c.md 3673 bytes, contains the decision and an accepted review"
+   "detail": "surety-report-20261217-221128-7eb1d144ded747fda110b1363377f005.md 3830 bytes, contains the decision and an accepted review"
   },
   {
    "env": "mobile-dark",
    "task": "7 verify receipt",
    "ok": true,
-   "detail": "6 integrity checks PASS (API re-derivation); signature checked in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-17T20:50:09Z, covering all 23 events.",
-   "note": "The first pass expected a seventh PASS row; the Report shows the signature as a sentence, so it was re-checked on the same runs"
+   "detail": "6/6 integrity checks PASS (API); signature in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-17T22:12:53Z, covering all 23 events. (rgb(76, 195, 138))"
   },
   {
    "env": "mobile-dark",
@@ -306,11 +304,15 @@
   }
  ],
  "browser": "Chrome for Testing 152, fresh context per environment (no cookies or storage)",
+ "builds": {
+  "api": "307daded1319d421",
+  "web": "4c1caf923d23b82a"
+ },
  "environments": {
   "desktop-light": "1440×900, light, tasks 1–8 including a live run",
   "desktop-dark": "1440×900, dark, tasks 1–4, 7b, 8",
   "mobile-light": "390×844 touch, light, tasks 1–4, 7b, 8",
   "mobile-dark": "390×844 touch, dark, tasks 1–8 including a live run"
  },
- "quickstart": "docs/examples/quickstart.sh against production: certified, 2 supported conflicts, $0.0052; its receipt re-derived offline with `surety verify --signature`: 7 PASS"
+ "history": "An earlier pass on web build 17ac5665e1004e46 had one live sample refuse: its judge rightly rejected an arrival-notice pair that was not a strict conflict. The demo record was corrected (docs/evaluation.md) before this pass."
 }

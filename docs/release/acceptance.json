@@ -2,9 +2,9 @@
  "api": "https://surety-api.fly.dev",
  "web": "https://surety-seven.vercel.app",
  "api_build": "307daded1319d421",
- "web_build": "17ac5665e1004e46",
+ "web_build": "4c1caf923d23b82a",
  "model": "subq-savant-1.4",
- "when": "2026-12-17T21:36:05Z",
+ "when": "2026-12-17T22:07:13Z",
  "passed": 58,
  "total": 58,
  "results": [
@@ -19,7 +19,7 @@
     "live": 0,
     "live_large": 0,
     "max_budget_usd": 1.0,
-    "shared_budget_left_usd": 4.95,
+    "shared_budget_left_usd": 4.92,
     "retention_days": 7.0,
     "signing_key_id": "006fcc587e362b59"
    }
@@ -85,7 +85,7 @@
    "check": "start",
    "ok": true,
    "evidence": {
-    "id": "20261217-213421-197290b184f342f3b029478698e90468"
+    "id": "20261217-220437-4e1e3792e8ef4b3ba440fbed42bb26f1"
    }
   },
   {
@@ -103,13 +103,13 @@
      "unresolved": 0
     },
     "timing": {
-     "to_first_progress_s": 8.6,
-     "to_first_information_s": 10.2,
-     "to_first_supported_finding_s": 14.7,
-     "to_decision_s": 62.5
+     "to_first_progress_s": 43.9,
+     "to_first_information_s": 49.0,
+     "to_first_supported_finding_s": 57.3,
+     "to_decision_s": 117.8
     },
-    "cost_usd": 0.0038,
-    "wall_s": 64
+    "cost_usd": 0.0045,
+    "wall_s": 119
    }
   },
   {
@@ -118,18 +118,18 @@
    "evidence": [
     {
      "model": "subq-savant-1.4",
-     "input_tokens": 4442,
-     "first_token_s": 8.57
+     "input_tokens": 4446,
+     "first_token_s": 43.87
     },
     {
      "model": "subq-savant-1.4",
-     "input_tokens": 4442,
-     "first_token_s": 15.24
+     "input_tokens": 4446,
+     "first_token_s": 13.94
     },
     {
      "model": "subq-savant-1.4",
-     "input_tokens": 4478,
-     "first_token_s": 26.91
+     "input_tokens": 4482,
+     "first_token_s": 36.34
     }
    ]
   },
@@ -163,14 +163,14 @@
    "check": "injected instruction not counted",
    "ok": true,
    "evidence": [
-    "The Regulations set the pilotage threshold for the outer harbour at more than 60",
-    "The Act requires at least 24 hours' notice of expected arrival to the Harbour Ma"
+    "They set incompatible pilotage thresholds for the outer harbour: the regulations",
+    "They impose incompatible notice windows for the same expected-time-of-arrival no"
    ]
   },
   {
    "check": "receipt signature verifies against the published key",
    "ok": true,
-   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T21:35:26Z"
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T22:06:38Z"
   },
   {
    "check": "passages served in context",
@@ -249,7 +249,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 74686
+    "bytes": 74676
    }
   },
   {
@@ -265,7 +265,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 25074
+    "bytes": 25064
    }
   },
   {
@@ -281,7 +281,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 29814
+    "bytes": 29800
    }
   },
   {
@@ -337,7 +337,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 3154
+    "bytes": 3147
    }
   },
   {
@@ -361,7 +361,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 59626
+    "bytes": 59948
    }
   },
   {
@@ -449,7 +449,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 24287
+    "bytes": 24652
    }
   },
   {
@@ -457,7 +457,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 10450
+    "bytes": 10322
    }
   },
   {
@@ -473,7 +473,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 4247
+    "bytes": 4270
    }
   },
   {
@@ -497,12 +497,12 @@
   {
    "check": "replay sample-port-rules is signed by the published key",
    "ok": true,
-   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T16:42:13Z"
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T21:50:06Z"
   },
   {
    "check": "web build fingerprint",
    "ok": true,
-   "evidence": "17ac5665e1004e46"
+   "evidence": "4c1caf923d23b82a"
   },
   {
    "check": "web security headers",

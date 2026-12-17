@@ -6,8 +6,8 @@ The submitted build must be the build that passed acceptance. Two fingerprints i
 
 | | API build | Web build | Source | Result |
 |---|---|---|---|---|
-| **Production, final** | **`307daded1319d421`** | **`362057bbfd82c98d`** | commit `ee7f4b7` · `https://surety-api.fly.dev`, `https://surety-seven.vercel.app` | **58 of 58** on 17 December 2026 at 20:45 UTC ([`acceptance.json`](acceptance.json)). First-time-judge walkthrough **50 of 50**, desktop and mobile, light and dark ([`judge-walkthrough.json`](judge-walkthrough.json)) |
-| Clean checkout, same commit | `307daded1319d421` | `362057bbfd82c98d` | `git clone` → `uv sync`, `make test`, `make corpora`, `make verify`, `pnpm build` | Both fingerprints equal production's. CI green on `ee7f4b7` |
+| **Production, final** | **`307daded1319d421`** | **`4c1caf923d23b82a`** | commit `7d95cc0` · `https://surety-api.fly.dev`, `https://surety-seven.vercel.app` | **58 of 58** on 17 December 2026 at 22:07 UTC ([`acceptance.json`](acceptance.json)). First-time-judge walkthrough **50 of 50**, desktop and mobile, light and dark ([`judge-walkthrough.json`](judge-walkthrough.json)) |
+| Clean checkout, same commit | `307daded1319d421` | `4c1caf923d23b82a` | `git clone` → `uv sync`, `make test`, `make corpora`, `make verify`, `pnpm build` | Both fingerprints equal production's. CI green on `7d95cc0` |
 
 Earlier acceptance runs, on earlier builds, are kept in [`history/`](history/).
 
@@ -25,7 +25,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
   - The acceptance run uploads a record, starts investigations on the hosted API, and follows them over Server-Sent Events to their decisions.
   - Every call reports `subq-savant-1.4` and its real token counts.
 - **A first-time judge can run one end to end.** In fresh browsers, two live sample investigations ran on Savant (desktop light and mobile dark):
-  - both ended "Enough evidence to stop", in 82 s and 60 s;
+  - both ended "Enough evidence to stop", in 174 s and 85 s;
   - each was reviewed (a finding accepted) and exported as Markdown;
   - each receipt re-derived on the API (6 PASS) and its signature verified in the browser.
 - **The documented quickstart works against production.**
@@ -69,7 +69,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
 
 - **What each run shows:** the model id, context tokens per call, SubQ prompt-cache tokens, output tokens, time to first token and cost. This appears in live runs and in every replay (Activity → Model calls).
 - **Re-checking without a model:**
-  - `make verify`, also run in CI, re-derives 12 receipts: the 3 signed replays, the 8 kept live investigations (including the refused and the discarded runs) and the injection probe. Every one passes.
+  - `make verify`, also run in CI, re-derives 13 receipts: the 3 signed replays, the 9 kept live investigations (including the refused and the discarded runs) and the injection probe. Every one passes. Receipts made on the demo record before its correction re-derive against the preserved copy in `eval/data/sample-record-v1/`.
   - The Verify page re-runs the checks live, and lets anyone tamper with a signed receipt.
 - **Savant does the long-context work:**
   - Every Nightshift reading sent the whole record, 2.89M tokens, in one request; so did the support judge.
@@ -90,7 +90,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
 
 | Scenario | Production evidence |
 |---|---|
-| Genuine investigation to a decision | Live sample runs certified with 2 supported findings each ([`acceptance.json`](acceptance.json), [`judge-walkthrough.json`](judge-walkthrough.json)) |
+| Genuine investigation to a decision | Live sample runs certified with 2 supported findings each; after the demo record's correction, 3 of 3 local live runs and both walkthrough runs certified ([`acceptance.json`](acceptance.json), [`judge-walkthrough.json`](judge-walkthrough.json)) |
 | Evidence inspection | Quotes checked word for word, support judged, the planted instruction not counted |
 | Adaptive strategy change | IPPS v2.2 replay: whole-record reads retired when their quotes failed (13 of 21); lenses retired for adding nothing; the section sweep repeated while still adding evidence (39 → 47 supported items) |
 | Refusal | IPPS v2.2 refused with $0.32 of $1.50 left: every method tried or retired, and estimates still put up to 83 items unfound (Chao2: 42), against 6–9 allowed. In acceptance, a budget too small to finish refused at $0 and named its blocker |
@@ -103,7 +103,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
 
 - **Python job:** `uv sync --frozen`, 73 tests, `make corpora` (rebuilds the Nightshift record from its pinned public source), `make verify`.
 - **Web job:** `pnpm install --frozen-lockfile`, lint, typecheck, build.
-- **Green on `ee7f4b7`,** the commit deployed.
+- **Green on `7d95cc0`,** the commit deployed.
 
 ## Unresolved
 
@@ -111,5 +111,6 @@ It starts real investigations and spends about $0.01 of the shared budget.
 - **⚠️ The support judge is weak on change impact.** IPPS v2.2's 38 supported pages include 19 that CMS's notice does not list.
 - **⚠️ No search-agent baseline on Nightshift.** It was not run, to save Codex allowance.
 - **⚠️ Semantic prompt injection is mitigated, not prevented.**
+- **⚠️ Live outcomes can vary.** A live run reads afresh each time. Before the demo record's correction, one sample run in about ten refused (see `docs/evaluation.md`).
 - **⚠️ One stalled call's cost is unrecorded.** IPPS v2.2's fourth reading stalled for about 100 minutes before the deadline fix, and left no usage record.
 - **⚠️ The CLI's `--public-key` takes the base64 key itself.** Given a file path, it stops with a traceback. Omitting it uses the published key.
