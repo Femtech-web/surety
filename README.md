@@ -1,16 +1,29 @@
+<div align="center">
+
+<img src="docs/images/logo.svg" width="72" height="72" alt="Surety logo" />
+
 # Surety
 
-**Find what doesn't agree. Know when to keep looking.**
+**Find what doesn't agree across millions of tokens. Know when to keep looking.**
+
+SubQ Savant reads a whole document collection in one request. Surety turns its readings into an accountable investigation:<br>
+every quote check, estimate and decision to stop or refuse is deterministic, signed, and re-derivable offline with no model.
+
+[Live app](https://surety-seven.vercel.app) · [Two-minute live sample](https://surety-seven.vercel.app/new/?sample=1) · [A 2.89M-token investigation](https://surety-seven.vercel.app/investigations/nightshift-eu/) · [Verify a receipt](https://surety-seven.vercel.app/verify/) · [Docs](https://surety-seven.vercel.app/docs/) · [API reference](https://surety-seven.vercel.app/docs/api/)
+
+[![CI](https://github.com/Femtech-web/surety/actions/workflows/ci.yml/badge.svg)](https://github.com/Femtech-web/surety/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-3d5ccc)](LICENSE)
+[![SubQ Savant](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsurety-api.fly.dev%2Fapi%2Fhealth&query=%24.model&label=SubQ%20Savant&color=3d5ccc)](https://surety-api.fly.dev/api/health)
+![Context](https://img.shields.io/badge/context-2.89M%20tokens%20per%20request-141517)
+[![Receipts](https://img.shields.io/badge/receipts-re--derived%20in%20CI-18865a)](scripts/verify_recordings.py)
+[![Signing key](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsurety-api.fly.dev%2Fapi%2Fhealth&query=%24.signing_key_id&label=receipts%20signed%20by&color=18865a)](docs/release/receipt-signing-key.json)
+[![Live API build](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsurety-api.fly.dev%2Fapi%2Fhealth&query=%24.build&label=live%20API%20build&color=4a4e55)](docs/release/checklist.md)
+
+**Subquadratic Contextmaxxing Competition** · Grand Prize · Best Document Intelligence · Best Agent Workflow · `#BuiltWithSavant`
+
+</div>
 
 Surety investigates large document collections with SubQ Savant. It finds statements that conflict across documents, or every place a change affects, and checks each finding against the source. Then it tells you whether the evidence supports stopping or what is still uncertain. It never claims a search was complete.
-
-- **App:** https://surety-seven.vercel.app. Start an investigation, or explore a recorded one without waiting.
-- **Try it in two minutes:** [the live sample](https://surety-seven.vercel.app/new/?sample=1) runs on Savant, with no key or files needed.
-- **Documentation:** [quickstart](https://surety-seven.vercel.app/docs/quickstart/) · [API reference](https://surety-seven.vercel.app/docs/api/) · [evaluation](https://surety-seven.vercel.app/docs/evaluation/)
-- **API:** https://surety-api.fly.dev/api/health, which reports the build fingerprint of what is running.
-- **Verify:** https://surety-seven.vercel.app/verify/. Check a real investigation's receipt, then try to break one.
-
-`#BuiltWithSavant` · built for the Subquadratic Contextmaxxing Competition
 
 ## The problem
 

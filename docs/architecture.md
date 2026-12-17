@@ -123,7 +123,7 @@ v2.2's changes are new threshold fields. Receipts record their thresholds, and t
 | Methods that only confirm each other count as one, unless every item has been found at least twice | Nightshift v2.1 certified while its lens had found only items the whole-record reads had found and one item rested on a single run. 2 of 30 were missing |
 | Between-method estimates flag dependence when one method's items contain the other's | That run's lens-against-whole estimate was 28.00–28.00: a measure of dependence, not of coverage |
 | A first-order jackknife over all runs joins Chao2 | Chao2's interval on that run (28.00–29.52) missed the truth of 30; the jackknife's upper bound (30.3) covers it |
-| Section sweeps may repeat while they add supported items | On IPPS the sweep was the most productive method and was never repeated; the run refused with $0.58 left |
+| Section sweeps may repeat while they add supported items | On IPPS under v2.1 the sweep was the most productive method and was never repeated; the run refused with $0.58 left. Under v2.2 the repeat sweep raised supported items from 39 to 47, and the run still refused |
 | The stop explanation says it is not a coverage guarantee | Stopping is a policy decision; same-model readings can share a blind spot |
 
 ## Budget accounting

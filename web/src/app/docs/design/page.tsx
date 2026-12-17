@@ -20,7 +20,7 @@ const DECISIONS: D[] = [
     what: "After each reading, a policy chooses the next one: read again, read differently (focused lenses, a follow-up, a section sweep), repeat what still pays, or stop. Methods retire on evidence: diminishing returns, failing quotes, unsupported findings, instability.",
     why: "A fixed number of reads either wastes money or stops too early, and the right way to read depends on the question: our experiments showed whole-record reads win on distant conflicts and section sweeps on change impact.",
     problem: "When to keep looking, and how, without a person deciding each step.",
-    evidence: "On the Medicare record the section sweep raised supported findings from 16 to 39; in v2.2 the policy retired whole-record reads after two when most of their quotes failed (13 of 21). Regression tests reproduce each policy flaw found in live runs.",
+    evidence: "On the Medicare record (v2.2) a section sweep raised supported findings from 8 to 30, and a second sweep, allowed while sweeps still add items, took them from 39 to 47; whole-record reads were retired after two when most of their quotes failed (13 of 21). Regression tests reproduce each policy flaw found in live runs.",
     limits: "At matched cost, merging repeated reads found as much or more. The adaptive policy's value is precision and its decision to stop or refuse, not extra recall.",
   },
   {

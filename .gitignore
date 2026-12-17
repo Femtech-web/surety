@@ -28,3 +28,6 @@ web/out/
 .DS_Store
 .idea/
 .vscode/
+
+# film production (not part of the product)
+marketing/

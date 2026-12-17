@@ -46,7 +46,7 @@ export default function Architecture() {
         ["Methods that only confirm each other count as one unless every item was found twice", "Nightshift v2.1 stopped with a lens that added nothing and an item found once; 2 of 30 were missing"],
         ["Between-method estimates are flagged as dependent when one method found nothing the other missed", "That run's lens-against-whole estimate was 28.00–28.00"],
         ["A jackknife joins Chao2", "Chao2's interval there (28.00–29.52) missed the truth of 30"],
-        ["Section sweeps may repeat while they add items", "IPPS v2.1 refused with $0.58 left, its most productive method never repeated"],
+        ["Section sweeps may repeat while they add items", "IPPS v2.1 refused with $0.58 left, its most productive method never repeated; under v2.2 the repeat sweep raised supported items from 39 to 47"],
         ["The stop explanation says it is not a coverage guarantee", "Readings by one model can share a blind spot"],
       ]} />
       <p>Receipts record their policy version and thresholds; v2.1 receipts still re-derive exactly under v2.1 rules.</p>
