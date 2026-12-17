@@ -6,13 +6,16 @@ import { layoutFromMap } from "@/lib/corpus";
 import { describeEvent, dwellMs } from "@/lib/event-text";
 import { formatOffset } from "@/lib/format";
 import { foldEvents } from "@/lib/investigation";
-import { Workspace } from "./Workspace";
+import { Workspace, type Truth } from "./Workspace";
 
-type Props = { slug: string; title: string; events: JournalEvent[]; corpusMap: CorpusMap; excerpts: Excerpts; assumptions: string[]; signatureKey: string | null };
+type Props = {
+  slug: string; title: string; events: JournalEvent[]; corpusMap: CorpusMap; excerpts: Excerpts; assumptions: string[];
+  signatureKey: string | null; truth: Truth | null;
+};
 const SPEEDS = [1, 2, 4, 8] as const;
 
 /** A recorded investigation, replayed: every view shows the state folded from the journal up to the playback position. */
-export function ReplayWorkspace({ slug, title, events, corpusMap, excerpts, assumptions, signatureKey }: Props) {
+export function ReplayWorkspace({ slug, title, events, corpusMap, excerpts, assumptions, signatureKey, truth }: Props) {
   const last = events.length - 1;
   const [cursor, setCursor] = useState(last);
   const [playing, setPlaying] = useState(false);
@@ -60,7 +63,7 @@ export function ReplayWorkspace({ slug, title, events, corpusMap, excerpts, assu
         </div>
       </div>
       <div className="wrap pt-6">
-        <Workspace state={state} layout={layout} excerpts={excerpts} assumptions={assumptions} title={title} mode="replay"
+        <Workspace state={state} layout={layout} excerpts={excerpts} assumptions={assumptions} title={title} mode="replay" truth={truth}
           downloads={{ receipt: `/recordings/${slug}/events.jsonl`, signature: signatureKey ? `/recordings/${slug}/signature.json` : null, signatureKey }} />
       </div>
     </>

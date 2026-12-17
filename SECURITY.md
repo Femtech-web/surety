@@ -48,6 +48,20 @@ Each fix is pinned by a test in `tests/integration/test_api_security.py`, `tests
 | S16 | Medium | Concluded investigations stayed in memory for ever. | They are dropped when their retention period ends. | `test_s17` |
 | S17 | High (web) | A policy-v2.2 journal's new boolean thresholds failed the web contract. Every live page would have crashed after deployment. | The contract accepts them. The live reducer skips any event before `created` instead of throwing. | found and fixed in the browser before release |
 
+### Third round: release review
+
+This round targeted the final code and deployment.
+
+| Area | Checked | Result |
+|---|---|---|
+| Capability links | What a shared investigation id, upload key or exported report gives | Read access to that investigation, including its quoted passages and context lines, until it expires. An upload key lets its holder start investigations of that record, under the shared caps. Documented in the app's upload notice, the docs and here. |
+| Secrets in logs, receipts, exports | Whether `X-SubQ-Key` or `X-Control-Token` reach the API logs, the journal, the receipt, the signature, the Markdown report or browser storage | Neither does. The control token is kept in the starting tab's `sessionStorage` only. The API's request logs contain investigation ids (operator-only). The web app has no analytics and sets no cookies. |
+| Budget enforcement | Failures, concurrent starts, restarts, cache misses | Failed attempts are charged as estimates. Concurrent starts are serialised under a lock. Daily spend is recomputed from journals after a restart. The cache is priced cold after expiry. A reading's cost is projected with 30K output tokens against a 100K cap, so one reading can exceed its projection by at most about $0.035. |
+| Signature trust | Which key a verification trusts | The CLI and the web app verify against the published key, never the key embedded in a signature file. `POST /api/verify` states that it checks integrity only. |
+| Rate-limit storage | Growth of the SQLite table | Rows from clients who never return were never deleted. They are now pruned on every check (`test_s6d`). |
+| Dependencies | `pip-audit` (locked Python requirements), `pnpm audit` (web) | No known vulnerabilities (17 December 2026, evening). |
+| Browser security | Production response headers | CSP, HSTS, `nosniff`, framing denied, permissions policy. Checked by the acceptance script. |
+
 ## Review by area
 
 ### API key exposure

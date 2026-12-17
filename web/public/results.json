@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-17T12:21:24+00:00",
+ "generated": "2026-12-17T17:13:12+00:00",
  "rows": [
   {
    "measure": "Nightshift EU: planted contradictions found and supported (of 30)",
-   "value": "28 of 30",
+   "value": "29 of 30",
    "source": "web/public/recordings/nightshift-eu/events.jsonl scored by eval/score_investigation.py"
   },
   {
@@ -13,7 +13,7 @@
   },
   {
    "measure": "Nightshift EU: outcome, cost and time to decision",
-   "value": "certified, $0.18, 18 min (its first read hit SubQ's prompt cache from an earlier run; from a cold start add $0.26)",
+   "value": "certified, $0.48, 24 min",
    "source": "web/public/recordings/nightshift-eu/events.jsonl"
   },
   {
@@ -58,7 +58,7 @@
   },
   {
    "measure": "Quotes that exist where cited, across recorded runs",
-   "value": "426 of 463 (92%)",
+   "value": "486 of 531 (92%)",
    "source": "evidence_checked events in the recorded journals"
   },
   {
@@ -71,5 +71,524 @@
   "used": false,
   "statement": "Snap separated correct from wrong findings with AUC 0.37 against Savant's 0.61, so support is judged by Savant; Snap is not used for this step.",
   "source": "docs/research/scores/support-judges-ipps.json"
- }
+ },
+ "cases": {
+  "nightshift-eu": {
+   "key": "the benchmark's planted contradictions, committed by its authors",
+   "unit": "contradictions",
+   "found": 29,
+   "of": 30,
+   "wrong": 0,
+   "missed": [
+    "P29"
+   ]
+  },
+  "ipps-fy2027": {
+   "key": "the pages CMS corrected in notice 2026-19946",
+   "unit": "corrected pages",
+   "found": 18,
+   "of": 33,
+   "wrong": 21,
+   "missed": null
+  },
+  "sample-port-rules": {
+   "key": "the demo record's own answer key",
+   "unit": "genuine conflicts",
+   "found": 2,
+   "of": 2,
+   "wrong": 0,
+   "missed": null
+  }
+ },
+ "diversity": {
+  "record": "nightshift-eu",
+  "items": [
+   "P01",
+   "P02",
+   "P03",
+   "P04",
+   "P05",
+   "P06",
+   "P07",
+   "P08",
+   "P09",
+   "P10",
+   "P11",
+   "P12",
+   "P13",
+   "P14",
+   "P15",
+   "P16",
+   "P17",
+   "P18",
+   "P19",
+   "P20",
+   "P21",
+   "P22",
+   "P23",
+   "P24",
+   "P25",
+   "P26",
+   "P27",
+   "P28",
+   "P29",
+   "P30"
+  ],
+  "rows": [
+   {
+    "label": "Benchmark authors' read",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P26",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Single read 1",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P06",
+     "P07",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P16",
+     "P17",
+     "P18",
+     "P20",
+     "P22",
+     "P24",
+     "P25",
+     "P27",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Single read 2",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P16",
+     "P17",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P27",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Single read 3",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P16",
+     "P17",
+     "P18",
+     "P20",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P27",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Single read 4",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P27",
+     "P28",
+     "P29",
+     "P30"
+    ]
+   },
+   {
+    "label": "Single read 5",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P27",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Single read 6",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P20",
+     "P21",
+     "P24",
+     "P25",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Single read 7",
+    "kind": "read",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P06",
+     "P07",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P17",
+     "P18",
+     "P19",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Investigation, policy v2.0",
+    "kind": "investigation",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P27",
+     "P28",
+     "P30"
+    ]
+   },
+   {
+    "label": "Investigation, policy v2.1",
+    "kind": "investigation",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P27",
+     "P29",
+     "P30"
+    ]
+   },
+   {
+    "label": "Investigation, policy v2.2",
+    "kind": "investigation",
+    "found": [
+     "P01",
+     "P02",
+     "P03",
+     "P04",
+     "P05",
+     "P06",
+     "P07",
+     "P08",
+     "P09",
+     "P10",
+     "P11",
+     "P12",
+     "P13",
+     "P14",
+     "P15",
+     "P16",
+     "P17",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P22",
+     "P23",
+     "P24",
+     "P25",
+     "P26",
+     "P27",
+     "P28",
+     "P30"
+    ]
+   }
+  ]
+ },
+ "merging": [
+  {
+   "run": "ipps-policy-v2.0",
+   "policy": "2.0",
+   "outcome": "refused",
+   "unit": "corrected pages",
+   "of": 33,
+   "adaptive": {
+    "cost_usd": 0.8882,
+    "found": 15,
+    "wrong": 12
+   },
+   "merged": {
+    "reads": 7,
+    "cost_usd": 0.4057,
+    "found": 18,
+    "wrong": 13,
+    "wrong_reports": 13
+   }
+  },
+  {
+   "run": "ipps-policy-v2.1",
+   "policy": "2.1",
+   "outcome": "refused",
+   "unit": "corrected pages",
+   "of": 33,
+   "adaptive": {
+    "cost_usd": 0.921,
+    "found": 18,
+    "wrong": 21
+   },
+   "merged": {
+    "reads": 7,
+    "cost_usd": 0.4057,
+    "found": 18,
+    "wrong": 13,
+    "wrong_reports": 13
+   }
+  },
+  {
+   "run": "nightshift-policy-v2.0",
+   "policy": "2.0",
+   "outcome": "refused",
+   "unit": "contradictions",
+   "of": 30,
+   "adaptive": {
+    "cost_usd": 0.5134,
+    "found": 29,
+    "wrong": 0
+   },
+   "merged": {
+    "reads": 6,
+    "cost_usd": 0.5025,
+    "found": 30,
+    "wrong": null,
+    "wrong_reports": 2
+   }
+  },
+  {
+   "run": "nightshift-policy-v2.1",
+   "policy": "2.1",
+   "outcome": "certified",
+   "unit": "contradictions",
+   "of": 30,
+   "adaptive": {
+    "cost_usd": 0.1808,
+    "found": 28,
+    "wrong": 0
+   },
+   "merged": {
+    "reads": 1,
+    "cost_usd": 0.2973,
+    "found": 27,
+    "wrong": null,
+    "wrong_reports": 0
+   }
+  },
+  {
+   "run": "nightshift-policy-v2.2",
+   "policy": "2.2",
+   "outcome": "certified",
+   "unit": "contradictions",
+   "of": 30,
+   "adaptive": {
+    "cost_usd": 0.4804,
+    "found": 29,
+    "wrong": 0
+   },
+   "merged": {
+    "reads": 5,
+    "cost_usd": 0.462,
+    "found": 30,
+    "wrong": null,
+    "wrong_reports": 2
+   }
+  }
+ ]
 }

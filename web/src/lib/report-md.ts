@@ -2,7 +2,7 @@ import type { Excerpts } from "./contract";
 import { formatDuration, formatInt, formatUsd } from "./format";
 import { countByStatus, itemsOf, type InvestigationState, type Item } from "./investigation";
 import type { Reviews } from "./local";
-import { JUDGE_CHECKS, PHASE, STATUS, TASK, describeEstimator, describeRule, describeStrategy, interval } from "./vocabulary";
+import { JUDGE_CHECKS, PHASE, STATUS, TASK, describeEstimator, describeRule, describeStrategy, interval, plainUnmet } from "./vocabulary";
 
 /** Engine reasons name estimators by id ("chapman:expandxlens"); readers get their names. */
 export function plainReason(reason: string): string {
@@ -20,6 +20,7 @@ export type ReportFacts = {
   rejected: Item[];
   bound: { remaining: number; allowed: number; method: string } | null;
   unmet: string[];
+  unmetTechnical: string[];
   spent: number;
   seconds: number | null;
 };
@@ -34,7 +35,8 @@ export function reportFacts(s: InvestigationState, title?: string): ReportFacts 
     const allowed = Math.max(1, s.policy.thresholds.tolerance * e.estimate);
     if (!bound || e.remaining_upper > bound.remaining) bound = { remaining: e.remaining_upper, allowed, method: describeEstimator(e.method) };
   }
-  const unmet = a ? a.reasons.map(plainReason) : [];
+  const unmet = a ? plainUnmet(a.reasons) : [];
+  const unmetTechnical = a ? a.reasons.map(plainReason) : [];
   const phase = PHASE[s.phase];
   return {
     title: title ?? `${TASK[s.spec.kind].label} in ${s.manifest.name}`,
@@ -47,6 +49,7 @@ export function reportFacts(s: InvestigationState, title?: string): ReportFacts 
     rejected: items.filter((i) => i.status === "unsupported" || i.status === "evidence_failed"),
     bound,
     unmet,
+    unmetTechnical,
     spent: s.usage.cost_usd,
     seconds: s.concludedT !== null ? s.concludedT - s.t0 : null,
   };
@@ -85,7 +88,7 @@ export function reportMarkdown(s: InvestigationState, opts: { title?: string; re
   const decision = s.decisions.at(-1);
   if (decision && f.decided) {
     lines.push("", "## Decision", "", `${describeRule(decision.rule)}.`, "", decision.explanation);
-    if (f.unmet.length) lines.push("", "Unmet conditions:", ...f.unmet.map((u) => `- ${u}`));
+    if (f.unmet.length) lines.push("", "Why it did not stop with confidence:", ...f.unmet.map((u) => `- ${u}`), "", "Technical detail:", ...f.unmetTechnical.map((u) => `- ${u}`));
   }
   const section = (heading: string, items: Item[]) => {
     if (!items.length) return;

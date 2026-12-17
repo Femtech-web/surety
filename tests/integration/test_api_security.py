@@ -97,6 +97,16 @@ def test_s6b_concurrency_cap_is_separate_from_rate_limits(make_client, monkeypat
     assert r.status_code == 429 and "maximum number of live investigations" in r.json()["detail"]
 
 
+def test_s6d_old_rate_limit_rows_are_pruned_for_every_client():
+    clock = [0.0]
+    rl = server.RateLimiter({"start": (5, 60), "upload": (5, 120)}, clock=lambda: clock[0])
+    for c in range(20):
+        rl.check(f"10.0.0.{c}", "start")
+    clock[0] = 121
+    rl.check("10.0.0.99", "upload")
+    assert rl.db.execute("SELECT COUNT(*) FROM hits").fetchone()[0] == 1
+
+
 def test_s6c_rate_limits_persist_across_restarts(tmp_path):
     path = str(tmp_path / "limits.sqlite")
     server.RateLimiter({"start": (1, 3600)}, path=path).check("1.2.3.4", "start")
@@ -116,7 +126,7 @@ def test_s7_hostile_receipts_are_rejected_not_crashing(client):
     ev["payload"]["phase"] = "certified" if ev["payload"].get("phase") != "certified" else "refused"
     tampered = "\n".join(lines[:-1] + [json.dumps(ev)]).encode()
     verdict = client.post("/api/verify?corpus=acts", content=tampered).json()
-    assert verdict["ok"] is False
+    assert verdict["ok"] is False and verdict["authenticity"].startswith("not checked here")
 
 
 def test_s8_api_key_is_never_written(tmp_path, corpus_dir):

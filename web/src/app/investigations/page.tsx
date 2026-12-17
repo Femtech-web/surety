@@ -15,7 +15,7 @@ export default async function InvestigationsPage() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <p className="eyebrow">Investigations</p>
-          <h1 className="title mt-3 text-[32px] sm:text-[40px]">Your investigations</h1>
+          <h1 className="title mt-3 text-[30px] sm:text-[36px]">Your investigations</h1>
         </div>
         <Link href="/new/" className="btn btn-primary">New investigation</Link>
       </div>
@@ -25,8 +25,8 @@ export default async function InvestigationsPage() {
       </section>
       <section className="mt-12" aria-labelledby="recorded">
         <h2 id="recorded" className="text-[15px] font-medium">Recorded investigations</h2>
-        <p className="mt-1 text-[13px] text-fg-3">Full investigations on large records, replayed from their signed receipts. They never expire.</p>
-        <div className="mt-4 grid gap-3 md:grid-cols-2">
+        <p className="mt-1 text-[13px] text-fg-3">Replayed from their signed receipts; open one to explore without waiting.</p>
+        <div className="mt-4 grid gap-3 md:grid-cols-3">
           {cases.map(({ entry, report, recordedAt }) => (
             <Link key={entry.slug} href={`/investigations/${entry.slug}/`} className="card block p-5 transition-colors hover:border-line-strong">
               <div className="flex flex-wrap items-center gap-2">

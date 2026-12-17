@@ -296,9 +296,15 @@ export const CaseIndex = z.array(CaseEntry);
 
 /* public/results.json: every published number, computed by scripts/build_results.py from receipts and scorers. */
 export const ResultRow = z.object({ measure: z.string(), value: z.string(), source: z.string() });
+const Case = z.object({ key: z.string(), unit: z.string(), found: z.number(), of: z.number(), wrong: z.number(), missed: z.array(z.string()).nullable() });
+const Side = z.object({ cost_usd: z.number(), found: z.number(), wrong: z.number().nullable(), reads: z.number().optional(), wrong_reports: z.number().optional() });
+
 export const Results = z.object({
   generated: z.string(),
   rows: z.array(ResultRow),
   snap: z.object({ used: z.boolean(), statement: z.string(), source: z.string() }),
+  cases: z.record(z.string(), Case).default({}),
+  diversity: z.object({ record: z.string(), items: z.array(z.string()), rows: z.array(z.object({ label: z.string(), kind: z.string(), found: z.array(z.string()) })) }).nullable().default(null),
+  merging: z.array(z.object({ run: z.string(), policy: z.string(), outcome: z.string(), unit: z.string(), of: z.number(), adaptive: Side, merged: Side })).default([]),
 });
 export type Results = z.infer<typeof Results>;

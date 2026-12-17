@@ -39,7 +39,11 @@ export function FindingDetail({ item, state, layout, excerpts, onBack }: Props) 
       <header className="card p-5 sm:p-6">
         <div className="flex flex-wrap items-center gap-2">
           <StatusChip status={item.status} />
-          {item.foundBy.length ? <span className="text-[12px] text-fg-3">Found by {item.foundBy.map((f) => describeStrategy(f).toLowerCase()).join(", ")}</span> : null}
+          {item.foundBy.length ? (
+            <span className="text-[12px] text-fg-3" title={item.foundBy.map((f) => describeStrategy(f)).join(", ")}>
+              Found by {item.foundBy.length} {item.foundBy.length === 1 ? "way of reading" : "ways of reading"}
+            </span>
+          ) : null}
         </div>
         <h2 id="finding-claim" className="mt-3 text-[19px] font-medium leading-snug tracking-tight">{item.claim}</h2>
         <p className="mt-2 text-[13px] text-fg-3">{STATUS[item.status].meaning}</p>
@@ -54,14 +58,14 @@ export function FindingDetail({ item, state, layout, excerpts, onBack }: Props) 
         {distance !== null ? (
           <p className="mt-3 flex flex-wrap items-center gap-2 text-[13px] text-fg-2">
             <span aria-hidden="true" className="h-px w-6 bg-fg-3" />
-            These passages are {formatTokens(distance)} tokens apart
-            {distance > CONTEXT_WINDOW ? <span className="chip border-accent/40 text-accent">farther than a 128K window holds</span> : null}
+            These passages are {formatTokens(distance)} tokens apart in the record
+            {distance > CONTEXT_WINDOW ? <span className="chip border-accent/40 text-accent">too far apart for a 128K-token AI window</span> : null}
           </p>
         ) : null}
       </section>
 
       <section className="card p-5" aria-labelledby="judgement">
-        <h3 id="judgement" className="text-[15px] font-medium">Does the evidence establish the claim?</h3>
+        <h3 id="judgement" className="text-[15px] font-medium">Does the evidence support this finding?</h3>
         {v ? (
           <>
             <p className="mt-2 text-[14px] leading-relaxed text-fg-2">{v.reason || "No reason recorded."}</p>

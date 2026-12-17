@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { formatInt, formatRecordedAt, formatTokens } from "@/lib/format";
-import { loadIndex, loadRecording } from "@/lib/recordings";
+import { loadIndex, loadRecording, loadResults } from "@/lib/recordings";
 import { PHASE, TASK } from "@/lib/vocabulary";
 import { PhaseChip } from "@/components/ui/Status";
 import { ReplayWorkspace } from "@/components/workspace/ReplayWorkspace";
@@ -35,19 +35,18 @@ export default async function ReplayPage({ params }: Params) {
   const { report } = rec;
   return (
     <article>
-      <header className="wrap pb-6 pt-8 sm:pt-10">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="chip">Replay · recorded {formatRecordedAt(rec.recordedAt)}</span>
+      <header className="wrap pb-4 pt-6">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+          <h1 className="title text-[24px] sm:text-[28px]">{report.title}</h1>
           <PhaseChip phase={report.phase} />
         </div>
-        <h1 className="title mt-4 text-[30px] sm:text-[40px]">{report.title}</h1>
-        <p className="mt-3 max-w-3xl text-[15px] leading-relaxed text-fg-2">{report.summary}</p>
-        <p className="mt-3 font-mono text-[12px] text-fg-3">
-          {TASK[report.task].label} · {report.corpus.name} · {formatInt(report.corpus.documents)} documents · {formatTokens(rec.corpusMap.tokens)} tokens per whole-record read
+        <p className="mt-1.5 font-mono text-[12px] text-fg-3">
+          Replay, recorded {formatRecordedAt(rec.recordedAt)} · {TASK[report.task].label} · {formatInt(report.corpus.documents)} documents · {formatTokens(rec.corpusMap.tokens)} tokens per reading
         </p>
+        <p className="mt-2 line-clamp-2 max-w-4xl text-[14px] leading-relaxed text-fg-2" title={report.summary}>{report.summary}</p>
       </header>
       <ReplayWorkspace slug={slug} title={report.title} events={rec.events} corpusMap={rec.corpusMap} excerpts={rec.excerpts}
-        assumptions={report.assumptions} signatureKey={await signatureKey(slug)} />
+        assumptions={report.assumptions} signatureKey={await signatureKey(slug)} truth={(await loadResults()).cases[slug] ?? null} />
     </article>
   );
 }

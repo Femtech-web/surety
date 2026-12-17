@@ -56,7 +56,7 @@ This guide follows one investigation from the record to the receipt, then walks 
 
 | Rule | When | Effect |
 |---|---|---|
-| `P1-certify` | Every condition holds (README, "How it decides") | Stop. Shown as "Stopping criteria met" with the explicit caveat that this is not a coverage guarantee |
+| `P1-certify` | Every condition holds (README, "How it decides") | Stop. Shown as "Enough evidence to stop" with the explicit caveat that this is not a coverage guarantee |
 | `P2-replicate` | Fewer than two whole-record readings | Another whole-record reading |
 | `P3-complement` | A method unlike everything tried is available and affordable | That method |
 | `P4-resample` | Whole-record readings, or a section sweep, still add supported items and are under their cap | Repeat that method |

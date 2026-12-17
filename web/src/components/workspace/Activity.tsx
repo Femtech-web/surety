@@ -19,11 +19,11 @@ export function Activity({ state }: WorkspaceProps) {
       <aside className="space-y-4">
         <Estimates state={state} />
         <div className="card p-5 text-[13px]">
-          <h3 className="text-[15px] font-medium">Policy</h3>
+          <h3 className="text-[15px] font-medium">How decisions are made</h3>
           <p className="mt-2 leading-relaxed text-fg-2">
-            Decisions follow named rules (P1–P6) applied to the recorded evidence. Anyone can recompute every one from the receipt.
+            Fixed rules decide each step from the evidence so far. Anyone can recompute every decision from the receipt.
           </p>
-          <Disclosure summary="Thresholds" className="mt-3">
+          <Disclosure summary={`Rules and thresholds (policy v${state.policy.version})`} className="mt-3">
             <dl className="grid grid-cols-[1fr_auto] gap-x-4 gap-y-1 font-mono text-[11px] text-fg-2">
               {Object.entries(state.policy.thresholds).map(([k, v]) => (
                 <div key={k} className="contents"><dt className="text-fg-3">{k}</dt><dd className="text-right">{String(v)}</dd></div>
@@ -90,10 +90,17 @@ function Estimates({ state }: { state: InvestigationState }) {
   const a = state.assessments.at(-1);
   return (
     <div className="card p-5 text-[13px]">
-      <h3 className="text-[15px] font-medium">What may remain unfound</h3>
+      <h3 className="text-[15px] font-medium">What might have been missed</h3>
       {a && a.estimates.length ? (
         <>
-          <ul className="mt-3 space-y-3">
+          <p className="mt-2 text-fg-2">
+            {(() => {
+              const up = Math.max(...a.estimates.map((e) => e.remaining_upper));
+              return up === 0 ? "The readings agree, so no further findings are estimated. They can still share a blind spot." : `Up to ${up.toFixed(1)} more findings may exist.`;
+            })()}
+          </p>
+          <Disclosure summary="Statistical detail" className="mt-3">
+          <ul className="space-y-3">
             {a.estimates.map((e) => (
               <li key={e.method}>
                 <p className="flex items-baseline justify-between gap-3">
@@ -107,6 +114,7 @@ function Estimates({ state }: { state: InvestigationState }) {
               </li>
             ))}
           </ul>
+          </Disclosure>
           <p className="mt-3 leading-relaxed text-fg-3">
             Estimates count only supported items and assume the readings detect items independently. Readings by one model can share a blind
             spot, which no estimate can see. Intervals are shown exactly as recorded.

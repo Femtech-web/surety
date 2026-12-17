@@ -14,11 +14,14 @@ function fingerprint(): string {
   return h.digest("hex").slice(0, 16);
 }
 
+/* The deployment's published receipt-signing key, built into the app so signatures are checked independently of the API. */
+const receiptKey = JSON.parse(readFileSync(join("..", "docs", "release", "receipt-signing-key.json"), "utf8")) as { public_key: string; key_id: string };
+
 const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
   images: { unoptimized: true },
-  env: { NEXT_PUBLIC_WEB_BUILD: fingerprint() },
+  env: { NEXT_PUBLIC_WEB_BUILD: fingerprint(), NEXT_PUBLIC_RECEIPT_KEY: receiptKey.public_key, NEXT_PUBLIC_RECEIPT_KEY_ID: receiptKey.key_id },
 };
 
 export default nextConfig;

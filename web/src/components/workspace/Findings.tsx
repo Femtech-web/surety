@@ -1,11 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo, useState, useSyncExternalStore } from "react";
 import type { FindingStatus } from "@/lib/contract";
 import { formatInt } from "@/lib/format";
 import type { Item } from "@/lib/investigation";
 import { useReviews } from "@/lib/local";
-import { STATUS } from "@/lib/vocabulary";
+import { STATUS, STATUS_ORDER } from "@/lib/vocabulary";
 import { StatusChip } from "@/components/ui/Status";
 import { FindingDetail } from "./FindingDetail";
 import type { WorkspaceProps } from "./Workspace";
@@ -25,6 +25,12 @@ const FILTERS: { id: string; label: string; match: (s: FindingStatus) => boolean
   { id: "open", label: "In progress", match: (s) => s === "proposed" || s === "evidence_verified" },
 ];
 
+function subscribeWide(onChange: () => void) {
+  const m = window.matchMedia("(min-width: 1024px)");
+  m.addEventListener("change", onChange);
+  return () => m.removeEventListener("change", onChange);
+}
+
 const REVIEW_MARK = { accepted: "Accepted", rejected: "Rejected by you", follow_up: "Follow up" } as const;
 
 export function Findings(props: Props) {
@@ -35,9 +41,19 @@ export function Findings(props: Props) {
   const shown = useMemo(() => {
     const f = FILTERS.find((x) => x.id === filter)!;
     const q = query.trim().toLowerCase();
-    return items.filter((i) => f.match(i.status) && (!q || i.claim.toLowerCase().includes(q) || i.anchors.some((a) => a.doc.toLowerCase().includes(q))));
+    return items
+      .filter((i) => f.match(i.status) && (!q || i.claim.toLowerCase().includes(q) || i.anchors.some((a) => a.doc.toLowerCase().includes(q))))
+      .sort((a, b) => STATUS_ORDER.indexOf(a.status) - STATUS_ORDER.indexOf(b.status) || a.firstSeq - b.firstSeq);
   }, [items, filter, query]);
-  const current = items.find((i) => i.key === selected) ?? null;
+  const wide = useSyncExternalStore(subscribeWide, () => window.matchMedia("(min-width: 1024px)").matches, () => false);
+  // on a wide screen the detail pane is visible anyway, so open the first finding worth reading
+  const fallback = wide ? shown.find((i) => i.status === "supported" || i.status === "unresolved") ?? shown[0] ?? null : null;
+  const current = items.find((i) => i.key === selected) ?? fallback;
+  const position = current ? shown.findIndex((i) => i.key === current.key) : -1;
+  const step = (d: number) => {
+    const next = shown[position + d];
+    if (next) onSelect(next.key);
+  };
 
   if (items.length === 0) {
     return <p className="card p-6 text-fg-2">No findings yet. They appear here as soon as a reading reports them and their quotes are checked.</p>;
@@ -45,7 +61,7 @@ export function Findings(props: Props) {
 
   return (
     <div className="grid gap-6 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)]">
-      <div className={current ? "hidden lg:block" : ""}>
+      <div className={selected ? "hidden lg:block" : ""}>
         <div className="flex flex-wrap gap-1.5" role="group" aria-label="Filter findings">
           {FILTERS.map((f) => {
             const n = items.filter((i) => f.match(i.status)).length;
@@ -75,8 +91,8 @@ export function Findings(props: Props) {
                 <button
                   type="button"
                   onClick={() => onSelect(i.key)}
-                  aria-current={i.key === selected}
-                  className={`block w-full px-4 py-3 text-left transition-colors hover:bg-surface-2 ${i.key === selected ? "bg-surface-2" : ""}`}
+                  aria-current={i.key === current?.key}
+                  className={`block w-full px-4 py-3 text-left transition-colors hover:bg-surface-2 ${i.key === current?.key ? "bg-surface-2" : ""}`}
                 >
                   <span className="flex flex-wrap items-center gap-1.5">
                     <StatusChip status={i.status} />
@@ -96,7 +112,14 @@ export function Findings(props: Props) {
       </div>
       <div>
         {current ? (
-          <FindingDetail key={current.key} {...props} item={current} onBack={() => onSelect(null)} />
+          <>
+            <div className="mb-3 flex items-center justify-end gap-2 text-[12px] text-fg-3">
+              {position >= 0 ? <span className="num">{position + 1} of {shown.length}</span> : null}
+              <button type="button" className="btn btn-sm" disabled={position <= 0} onClick={() => step(-1)} aria-label="Previous finding">←</button>
+              <button type="button" className="btn btn-sm" disabled={position < 0 || position >= shown.length - 1} onClick={() => step(1)} aria-label="Next finding">→</button>
+            </div>
+            <FindingDetail key={current.key} {...props} item={current} onBack={() => onSelect(null)} />
+          </>
         ) : (
           <div className="card hidden h-full min-h-60 items-center justify-center p-6 text-center text-fg-3 lg:flex">
             Select a finding to see its passages, the checks and the judgement.

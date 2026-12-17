@@ -77,6 +77,23 @@ def summary(events):
             "seconds": round((concl or events[-1])["t"] - events[0]["t"], 1)}
 
 
+def score_sample(events, key_path):
+    """The demo record: supported conflicts against its key (two genuine, the rest hard negatives)."""
+    key = json.load(open(key_path))
+    loc = lambda s: (s.split(":")[0], int(s.split(":")[1]))
+    near = lambda a, b: a[0] == b[0] and abs(a[1] - b[1]) <= 3
+    items, _ = supported_findings(events)
+    found, wrong = set(), []
+    for item, (x, _runs) in items.items():
+        pts = [(a["doc"], a["line_start"]) for a in x["anchors"]]
+        hit = next((c["id"] for c in key["contradictions"] if all(any(near(p, loc(c[s])) for p in pts) for s in ("a", "b"))), None)
+        if hit:
+            found.add(hit)
+        else:
+            wrong.append(item)
+    return {"genuine": len(key["contradictions"]), "found": len(found), "supported_not_genuine": wrong}
+
+
 if __name__ == "__main__":
     kind, events_path, key = sys.argv[1:4]
     events = load(events_path)

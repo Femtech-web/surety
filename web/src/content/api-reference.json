@@ -1,0 +1,115 @@
+{
+  "base": "https://surety-api.fly.dev",
+  "endpoints": [
+    {
+      "id": "health", "method": "GET", "path": "/api/health", "group": "Service",
+      "summary": "Service status, the build fingerprint, the model, budget caps, retention and the signing key id.",
+      "access": "Public.",
+      "params": [],
+      "response": {"ok": true, "version": "0.1.0", "build": "84a9ee1f61bb9f67", "model": "subq-savant-1.4", "live": 0, "live_large": 0, "max_budget_usd": 1.0, "shared_budget_left_usd": 4.99, "retention_days": 7.0, "signing_key_id": "006fcc587e362b59"},
+      "errors": []
+    },
+    {
+      "id": "corpora-list", "method": "GET", "path": "/api/corpora", "group": "Records",
+      "summary": "Registered records you can investigate. Uploaded records are never listed.",
+      "access": "Public.",
+      "params": [],
+      "response": [{"name": "sample-port-rules", "description": "Five port-authority documents written for this demo…", "task": "contradictions", "question": null, "change": null, "documents": 5, "tokens": 5200, "kind": "sample", "minutes": 3}],
+      "errors": []
+    },
+    {
+      "id": "corpora-upload", "method": "POST", "path": "/api/corpora", "group": "Records",
+      "summary": "Upload your own record as text files. Returns a key that only the uploader receives; use it as the corpus of an investigation.",
+      "access": "Public, rate-limited (20 uploads per hour per client). The key is a capability: anyone holding it can start investigations of the record.",
+      "params": [],
+      "body": {"name": "Supplier contracts 2025", "description": "", "files": [{"path": "contracts/a.txt", "text": "…"}]},
+      "bodyNotes": "files: 1–2000 entries; path must end in .txt or .md, be relative and stay inside the record; about 13M characters (3.5M tokens) in total. Files are sent to Subquadratic's API when investigated and kept 7 days.",
+      "response": {"corpus": "upload-8dcd8809b8d187cd7a4abcdb9a076bff", "sha256": "8dcd8809…", "documents": 4, "estimated_tokens": 11016},
+      "errors": [["400", "a path escapes the record or two files share a path"], ["413", "the record or the request body is too large"], ["422", "a field fails validation, such as a non-text file extension"], ["429", "upload rate limit"], ["507", "the upload store is full"]]
+    },
+    {
+      "id": "start", "method": "POST", "path": "/api/investigations", "group": "Investigations",
+      "summary": "Start an investigation. It runs in the background on SubQ Savant; follow it with the events stream.",
+      "access": "Public, rate-limited (6 starts per hour per client). Runs on the shared budget unless you send your own SubQ key.",
+      "params": [{"name": "X-SubQ-Key", "in": "header", "required": false, "description": "Your own SubQ API key. The run is billed to you and bypasses the shared daily budget. Used for this run only; never written to disk, logs or receipts. A run on your own key cannot be resumed after a restart."}],
+      "body": {"corpus": "sample-port-rules", "task": "contradictions", "question": null, "change": null, "budget_usd": 0.05},
+      "bodyNotes": "task: contradictions or change_impact. question: optional, up to 4,000 characters. change: required for change_impact, up to 8,000. budget_usd: up to the per-run cap in /api/health.",
+      "response": {"id": "20261217-162351-9451c267ae9641e8b33e3d6dd5b4f8fa", "control_token": "Bq6…(32 characters)"},
+      "responseNotes": "id is a 128-bit capability: anyone holding it can read the investigation. control_token is the only way to cancel or resume it; keep it private.",
+      "errors": [["400", "budget over the per-run cap, or change_impact without a change"], ["404", "unknown corpus"], ["422", "validation error"], ["429", "rate limit, today's shared budget used up, or no free live slot"]]
+    },
+    {
+      "id": "events", "method": "GET", "path": "/api/investigations/{inv_id}/events", "group": "Investigations",
+      "summary": "Server-Sent Events: every journal event, in order, as it is written, then `event: end` once the investigation concludes.",
+      "access": "Anyone with the investigation id.",
+      "params": [{"name": "inv_id", "in": "path", "required": true, "description": "The investigation id."}, {"name": "after", "in": "query", "required": false, "description": "Resume after this event sequence number (default -1: from the start). Streams close after 10 minutes; reconnect with the last seq you received."}],
+      "response": "id: 0\nevent: created\ndata: {\"seq\": 0, \"type\": \"created\", \"t\": 1797524631.677, \"payload\": {…}, \"prev\": \"…\", \"hash\": \"…\"}\n\n… \nevent: end\ndata: {}",
+      "errors": [["404", "unknown id"], ["429", "too many open streams"]]
+    },
+    {
+      "id": "report", "method": "GET", "path": "/api/investigations/{inv_id}", "group": "Investigations",
+      "summary": "The report: phase, decision, findings grouped by status with their evidence checks, counts, the latest assessment, assumptions, timing, usage and receipt head.",
+      "access": "Anyone with the investigation id.",
+      "params": [{"name": "inv_id", "in": "path", "required": true, "description": "The investigation id."}],
+      "response": {"id": "20261217-…", "phase": "certified", "decision": {"action": "certify", "rule": "P1-certify", "explanation": "Every stopping condition holds. This is a decision to stop, not a guarantee of coverage…"}, "counts": {"supported": 2}, "findings": {"supported": [{"claim": "…", "anchors": ["…"], "evidence": ["…"], "checks": ["…"], "found_by": ["whole"]}]}, "assessment": {"supported_items": 2, "estimates": ["…"], "reasons": [], "certifiable": true}, "usage": {"cost_usd": 0.004}, "receipt": {"events": 23, "head": "…"}},
+      "errors": [["404", "unknown id, or expired after the retention period"]]
+    },
+    {
+      "id": "excerpts", "method": "GET", "path": "/api/investigations/{inv_id}/excerpts", "group": "Investigations",
+      "summary": "The lines around every cited passage, keyed by document:line, with each passage's token position in the record.",
+      "access": "Anyone with the investigation id.",
+      "params": [{"name": "inv_id", "in": "path", "required": true, "description": "The investigation id."}],
+      "response": {"harbour-regulations.txt:9": {"doc": "harbour-regulations.txt", "start": 5, "lines": ["…"], "token": 1102, "page": null}},
+      "errors": [["404", "unknown id"]]
+    },
+    {
+      "id": "cancel", "method": "POST", "path": "/api/investigations/{inv_id}/cancel", "group": "Control",
+      "summary": "Cancel at once: the model call in flight is aborted and the investigation ends as cancelled.",
+      "access": "Requires the control token.",
+      "params": [{"name": "inv_id", "in": "path", "required": true, "description": "The investigation id."}, {"name": "X-Control-Token", "in": "header", "required": true, "description": "The control_token returned when the investigation started."}],
+      "response": {"cancelling": "20261217-…"},
+      "errors": [["403", "missing or wrong control token"], ["404", "unknown id"]]
+    },
+    {
+      "id": "resume", "method": "POST", "path": "/api/investigations/{inv_id}/resume", "group": "Control",
+      "summary": "Resume an interrupted investigation from its journal. Responses already paid for are replayed, not paid again.",
+      "access": "Requires the control token.",
+      "params": [{"name": "inv_id", "in": "path", "required": true, "description": "The investigation id."}, {"name": "X-Control-Token", "in": "header", "required": true, "description": "The control_token returned when the investigation started."}],
+      "response": {"resuming": "20261217-…"},
+      "errors": [["403", "missing or wrong control token"], ["404", "unknown id"], ["409", "not interrupted, or it ran on its own SubQ key, which is never stored"]]
+    },
+    {
+      "id": "receipt", "method": "GET", "path": "/api/investigations/{inv_id}/receipt", "group": "Receipts",
+      "summary": "The receipt: the full hash-chained journal as JSON Lines.",
+      "access": "Anyone with the investigation id.",
+      "params": [{"name": "inv_id", "in": "path", "required": true, "description": "The investigation id."}],
+      "response": "{\"seq\": 0, \"type\": \"created\", …, \"prev\": \"000…\", \"hash\": \"…\"}\n{\"seq\": 1, \"type\": \"assessed\", …}",
+      "errors": [["404", "unknown id"]]
+    },
+    {
+      "id": "signature", "method": "GET", "path": "/api/investigations/{inv_id}/signature", "group": "Receipts",
+      "summary": "An Ed25519 signature over the receipt's head hash and length, by the deployment's key. Available once the investigation concludes.",
+      "access": "Anyone with the investigation id.",
+      "params": [{"name": "inv_id", "in": "path", "required": true, "description": "The investigation id."}],
+      "response": {"algorithm": "ed25519", "investigation": "20261217-…", "head": "…", "events": 23, "key_id": "006fcc587e362b59", "public_key": "…", "signed_at": "2026-12-17T16:26:00Z", "signature": "…"},
+      "responseNotes": "Check it against the published key (docs/release/receipt-signing-key.json), not the public_key field inside the signature.",
+      "errors": [["404", "unknown id, or this deployment does not sign receipts"], ["409", "the journal is still growing"]]
+    },
+    {
+      "id": "receipt-key", "method": "GET", "path": "/api/receipt-key", "group": "Receipts",
+      "summary": "The deployment's public signing key and its id.",
+      "access": "Public.",
+      "params": [],
+      "response": {"algorithm": "ed25519", "public_key": "…", "key_id": "006fcc587e362b59"},
+      "errors": [["404", "this deployment does not sign receipts"]]
+    },
+    {
+      "id": "verify", "method": "POST", "path": "/api/verify", "group": "Receipts",
+      "summary": "Re-derive a receipt against a record: hash chain, record fingerprint, quote checks, deduplication, assessments and decisions. Integrity only: it does not check the signature, because a server cannot vouch for itself.",
+      "access": "Public, rate-limited (60 per hour per client). The body is the receipt (JSON Lines).",
+      "params": [{"name": "corpus", "in": "query", "required": true, "description": "The record the receipt was made on: a registered name or your upload key."}],
+      "response": {"ok": true, "complete": true, "checks": [{"name": "hash chain", "ok": true, "detail": "23 events, head f5f3…", "skipped": false, "verdict": "PASS"}], "scope": "integrity: …", "authenticity": "not checked here: …"},
+      "errors": [["400", "not a readable receipt"], ["404", "unknown corpus"], ["413", "request body too large"], ["429", "rate limit"]]
+    }
+  ]
+}

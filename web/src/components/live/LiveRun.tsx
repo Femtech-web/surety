@@ -16,7 +16,7 @@ const STREAM: Record<StreamStatus, string> = {
   connecting: "Connecting",
   streaming: "Live",
   reconnecting: "Reconnecting from the last event",
-  ended: "Journal closed",
+  ended: "Finished",
 };
 
 export function LiveRun() {
@@ -137,7 +137,7 @@ function LiveWorkspace({ base, id }: { base: string; id: string }) {
           <p className="flex min-w-0 items-center gap-2 text-[13px]" role="status">
             <span aria-hidden="true" className={`h-2 w-2 rounded-full ${status === "streaming" ? "animate-pulse bg-ok" : status === "ended" ? "bg-fg-3" : "bg-warn"}`} />
             <span>{STREAM[status]}</span>
-            {state && last ? <span className="truncate font-mono text-[11px] text-fg-3">· {formatOffset(last.t - state.t0)} · {state.events} events</span> : null}
+            {state && last ? <span className="truncate font-mono text-[11px] text-fg-3">· {formatOffset(last.t - state.t0)}</span> : null}
           </p>
           <div className="flex gap-2">
             {!concluded && canCancel ? <button type="button" className="btn btn-sm" onClick={cancel} disabled={cancelling}>{cancelling ? "Cancelling" : "Cancel investigation"}</button> : null}
@@ -145,15 +145,14 @@ function LiveWorkspace({ base, id }: { base: string; id: string }) {
           </div>
         </div>
       </div>
-      <header className="wrap pb-6 pt-8">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="chip">Live · SubQ Savant</span>
+      <header className="wrap pb-4 pt-6">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
+          <h1 className="title text-[24px] sm:text-[28px]">{title}</h1>
           {state ? <PhaseChip phase={state.phase} /> : null}
         </div>
-        <h1 className="title mt-4 text-[28px] sm:text-[36px]">{title}</h1>
         {state ? (
-          <p className="mt-2 font-mono text-[12px] text-fg-3">
-            {id} · {state.manifest.documents} documents · {state.spec.kind === "contradictions" ? state.spec.question ?? "every conflicting pair" : "change impact"}
+          <p className="mt-1.5 break-all font-mono text-[12px] text-fg-3">
+            Live on SubQ Savant · {state.manifest.documents} documents · {id}
           </p>
         ) : null}
         {state ? <p className="mt-3 text-[14px] text-fg-2" aria-live="polite">{latest(state)}</p> : null}

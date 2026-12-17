@@ -29,9 +29,15 @@ export function History() {
 
   if (history.length === 0) {
     return (
-      <div className="card p-6">
-        <p className="text-fg-2">Investigations you start appear here, in this browser only.</p>
-        <Link href="/new/?sample=1" className="btn btn-primary mt-4">Run the 3-minute sample</Link>
+      <div className="card flex flex-col gap-4 p-6 sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <p className="text-[15px] font-medium">No investigations yet</p>
+          <p className="mt-1 text-[14px] text-fg-2">Investigations you start are listed here, in this browser, with their current status.</p>
+        </div>
+        <div className="flex shrink-0 flex-wrap gap-2">
+          <Link href="/new/" className="btn btn-primary">Start an investigation</Link>
+          <Link href="/new/?sample=1" className="btn">Run the sample</Link>
+        </div>
       </div>
     );
   }

@@ -4,7 +4,7 @@ import { ThemeToggle } from "./ThemeToggle";
 
 const NAV = [
   { href: "/investigations/", label: "Investigations" },
-  { href: "/method/", label: "How it works" },
+  { href: "/docs/", label: "Docs" },
 ];
 
 export function SiteHeader() {

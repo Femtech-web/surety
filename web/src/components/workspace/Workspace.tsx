@@ -11,6 +11,7 @@ import { Overview } from "./Overview";
 import { ReportView } from "./ReportView";
 
 export type Downloads = { receipt: string | null; signature: string | null; signatureKey: string | null };
+export type Truth = { key: string; unit: string; found: number; of: number; wrong: number; missed: string[] | null };
 
 export type WorkspaceProps = {
   state: InvestigationState;
@@ -20,6 +21,7 @@ export type WorkspaceProps = {
   title: string;
   mode: "replay" | "live";
   downloads: Downloads;
+  truth?: Truth | null;
 };
 
 const VIEWS = [

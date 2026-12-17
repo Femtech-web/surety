@@ -1,8 +1,8 @@
 {
  "title": "Contradictions across 77 EU acts",
- "summary": "Savant read 2.89M tokens of EU law, the Nightshift benchmark with 30 contradictions planted by its authors. Two whole-record reads and a complementary lens agreed, so the investigation certified with a stated bound on what may remain.",
+ "summary": "Savant read 2.89M tokens of EU law, the Nightshift benchmark with 30 contradictions planted by its authors. Four readings converged on 29 supported conflicts, none wrong, and the stopping rule held. The 30th was found by no reading: a blind spot all four shared, which no estimate can see. That is why stopping is never a guarantee.",
  "recorded": true,
- "id": "20261217-101731-53ebf9",
+ "id": "20261217-163041-936e8caaa28c4ede9c9e786274208a0e",
  "task": "contradictions",
  "question": null,
  "change": null,
@@ -15,7 +15,7 @@
  "phase": "certified",
  "decision": {
   "action": "certify",
-  "explanation": "Every assurance condition holds.",
+  "explanation": "Every stopping condition holds. This is a decision to stop, not a guarantee of coverage: the estimates assume the methods detect items independently, and they share one model.",
   "rule": "P1-certify",
   "strategy": null
  },
@@ -24,18 +24,18 @@
    {
     "item": null,
     "status": "evidence_failed",
-    "claim": "Different size of the simplified sustainability snapshot: 45 data points versus 12 data points.",
+    "claim": "The retention period for consumer cancellation receipts is 18 months in one text and seven years in the other.",
     "anchors": [
      {
-      "doc": "csrd.txt",
-      "line_start": 768,
-      "line_end": 768,
+      "doc": "company-law.txt",
+      "line_start": 416,
+      "line_end": 416,
       "page": null
      },
      {
-      "doc": "temporary-agency-work.txt",
-      "line_start": 116,
-      "line_end": 116,
+      "doc": "services-directive.txt",
+      "line_start": 871,
+      "line_end": 871,
       "page": null
      }
     ],
@@ -44,43 +44,111 @@
     ],
     "evidence": [
      {
-      "quote": "Undertakings using the simplified sustainability snapshot shall report on 45 data points.",
+      "quote": "Traders shall store consumer cancellation receipts for 18 months.",
       "location": {
-       "doc": "temporary-agency-work.txt",
-       "line_start": 116,
-       "line_end": 116,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "temporary-agency-work.txt",
-        "line_start": 116,
-        "line_end": 116,
-        "page": null
-       },
-       "found": {
-        "doc": "temporary-agency-work.txt",
-        "line_start": 116,
-        "line_end": 116,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The simplified sustainability snapshot shall consist of 12 data points.",
-      "location": {
-       "doc": "csrd.txt",
-       "line_start": 768,
-       "line_end": 768,
+       "doc": "company-law.txt",
+       "line_start": 416,
+       "line_end": 416,
        "page": null
       },
       "check": {
        "status": "missing",
        "cited": {
-        "doc": "csrd.txt",
-        "line_start": 768,
-        "line_end": 768,
+        "doc": "company-law.txt",
+        "line_start": 416,
+        "line_end": 416,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "Consumer cancellation receipts shall be stored by the trader for seven years.",
+      "location": {
+       "doc": "services-directive.txt",
+       "line_start": 871,
+       "line_end": 871,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "services-directive.txt",
+        "line_start": 871,
+        "line_end": 871,
+        "page": null
+       },
+       "found": {
+        "doc": "services-directive.txt",
+        "line_start": 871,
+        "line_end": 871,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "Logs of SME trials in an AI regulatory sandbox are kept six months after the trial in one text and ten years in the other.",
+    "anchors": [
+     {
+      "doc": "ai-act.txt",
+      "line_start": 351,
+      "line_end": 351,
+      "page": null
+     },
+     {
+      "doc": "aml-regulation.txt",
+      "line_start": 109,
+      "line_end": 109,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial.",
+      "location": {
+       "doc": "aml-regulation.txt",
+       "line_start": 109,
+       "line_end": 109,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "aml-regulation.txt",
+        "line_start": 109,
+        "line_end": 109,
+        "page": null
+       },
+       "found": {
+        "doc": "aml-regulation.txt",
+        "line_start": 109,
+        "line_end": 109,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years.",
+      "location": {
+       "doc": "ai-act.txt",
+       "line_start": 351,
+       "line_end": 351,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "ai-act.txt",
+        "line_start": 351,
+        "line_end": 351,
         "page": null
        },
        "found": null
@@ -92,10 +160,10 @@
    {
     "item": null,
     "status": "evidence_failed",
-    "claim": "Different maximum value of a repair voucher: EUR 50 versus EUR 500 per repair.",
+    "claim": "The maximum value of a repair voucher is EUR 50 in one text and EUR 500 per repair in the other.",
     "anchors": [
      {
-      "doc": "aml-regulation.txt",
+      "doc": "batteries.txt",
       "line_start": 1787,
       "line_end": 1787,
       "page": null
@@ -114,25 +182,20 @@
      {
       "quote": "The value of a repair voucher shall not exceed EUR 50.",
       "location": {
-       "doc": "aml-regulation.txt",
+       "doc": "batteries.txt",
        "line_start": 1787,
        "line_end": 1787,
        "page": null
       },
       "check": {
-       "status": "exact",
+       "status": "missing",
        "cited": {
-        "doc": "aml-regulation.txt",
+        "doc": "batteries.txt",
         "line_start": 1787,
         "line_end": 1787,
         "page": null
        },
-       "found": {
-        "doc": "aml-regulation.txt",
-        "line_start": 1787,
-        "line_end": 1787,
-        "page": null
-       }
+       "found": null
       }
      },
      {
@@ -160,7 +223,7 @@
    {
     "item": null,
     "status": "evidence_failed",
-    "claim": "Eligibility of start-ups for the digital first-filing exemption is limited to those under three years old in one act and extended to those established within the preceding seven years in the other.",
+    "claim": "Eligibility of start-ups for the digital first-filing exemption is limited to three years of existence in one text and seven years in the other.",
     "anchors": [
      {
       "doc": "aml-regulation.txt",
@@ -228,64 +291,64 @@
    {
     "item": null,
     "status": "evidence_failed",
-    "claim": "The European register of SME compliance helpdesks is hosted by the Publications Office in Luxembourg in the Cyber Resilience Act but by the Joint Research Centre in Ispra in the AML Regulation.",
+    "claim": "The light-touch registration regime is open to undertakings with fewer than 15 employees in one text and up to 35 employees in the other.",
     "anchors": [
      {
-      "doc": "aml-regulation.txt",
-      "line_start": 801,
-      "line_end": 801,
+      "doc": "packaging.txt",
+      "line_start": 1235,
+      "line_end": 1235,
       "page": null
      },
      {
-      "doc": "cyber-resilience-act.txt",
-      "line_start": 844,
-      "line_end": 844,
+      "doc": "vat-directive.txt",
+      "line_start": 2928,
+      "line_end": 2928,
       "page": null
      }
     ],
     "found_by": [
-     "lens/wide"
+     "whole"
     ],
     "evidence": [
      {
-      "quote": "The European register of SME compliance helpdesks shall be hosted and kept up to date by the Publications Office of the European Union in Luxembourg.",
+      "quote": "The light-touch registration regime shall be available to undertakings employing fewer than 15 persons.",
       "location": {
-       "doc": "cyber-resilience-act.txt",
-       "line_start": 844,
-       "line_end": 844,
+       "doc": "packaging.txt",
+       "line_start": 1235,
+       "line_end": 1235,
        "page": null
       },
       "check": {
        "status": "missing",
        "cited": {
-        "doc": "cyber-resilience-act.txt",
-        "line_start": 844,
-        "line_end": 844,
+        "doc": "packaging.txt",
+        "line_start": 1235,
+        "line_end": 1235,
         "page": null
        },
        "found": null
       }
      },
      {
-      "quote": "Responsibility for hosting the European register of SME compliance helpdesks lies with the Joint Research Centre at its site in Ispra.",
+      "quote": "Undertakings with up to 35 employees may opt for the light-touch registration regime.",
       "location": {
-       "doc": "aml-regulation.txt",
-       "line_start": 801,
-       "line_end": 801,
+       "doc": "vat-directive.txt",
+       "line_start": 2928,
+       "line_end": 2928,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "aml-regulation.txt",
-        "line_start": 801,
-        "line_end": 801,
+        "doc": "vat-directive.txt",
+        "line_start": 2928,
+        "line_end": 2928,
         "page": null
        },
        "found": {
-        "doc": "aml-regulation.txt",
-        "line_start": 801,
-        "line_end": 801,
+        "doc": "vat-directive.txt",
+        "line_start": 2928,
+        "line_end": 2928,
         "page": null
        }
       }
@@ -296,10 +359,146 @@
    {
     "item": null,
     "status": "evidence_failed",
-    "claim": "A repair voucher may be worth up to EUR 500 under the Right to Repair Directive but no more than EUR 50 under the Packaging Regulation.",
+    "claim": "The seat of the Union Office for Data Intermediation Disputes is stated as Valletta in one act and Tallinn in another.",
     "anchors": [
      {
+      "doc": "data-governance-act.txt",
+      "line_start": 299,
+      "line_end": 299,
+      "page": null
+     },
+     {
+      "doc": "insurance-distribution.txt",
+      "line_start": 356,
+      "line_end": 356,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "The Union Office for Data Intermediation Disputes shall have its seat in Valletta.",
+      "location": {
+       "doc": "data-governance-act.txt",
+       "line_start": 299,
+       "line_end": 299,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "data-governance-act.txt",
+        "line_start": 299,
+        "line_end": 299,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "The seat of the Union Office for Data Intermediation Disputes shall be Tallinn, where its secretariat shall also be located.",
+      "location": {
+       "doc": "insurance-distribution.txt",
+       "line_start": 356,
+       "line_end": 356,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "insurance-distribution.txt",
+        "line_start": 356,
+        "line_end": 356,
+        "page": null
+       },
+       "found": {
+        "doc": "insurance-distribution.txt",
+        "line_start": 356,
+        "line_end": 356,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The number of data points in the simplified sustainability snapshot is given as 12 in one act and 45 in another.",
+    "anchors": [
+     {
+      "doc": "gdpr.txt",
+      "line_start": 768,
+      "line_end": 768,
+      "page": null
+     },
+     {
       "doc": "packaging.txt",
+      "line_start": 114,
+      "line_end": 114,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "The simplified sustainability snapshot shall consist of 12 data points.",
+      "location": {
+       "doc": "gdpr.txt",
+       "line_start": 768,
+       "line_end": 768,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "gdpr.txt",
+        "line_start": 768,
+        "line_end": 768,
+        "page": null
+       },
+       "found": {
+        "doc": "gdpr.txt",
+        "line_start": 768,
+        "line_end": 768,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Undertakings using the simplified sustainability snapshot shall report on 45 data points.",
+      "location": {
+       "doc": "packaging.txt",
+       "line_start": 114,
+       "line_end": 114,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "packaging.txt",
+        "line_start": 114,
+        "line_end": 114,
+        "page": null
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The maximum value of a repair voucher is EUR 50 in one act and EUR 500 per repair in another.",
+    "anchors": [
+     {
+      "doc": "aml-regulation.txt",
       "line_start": 1787,
       "line_end": 1787,
       "page": null
@@ -312,9 +511,33 @@
      }
     ],
     "found_by": [
-     "lens/wide"
+     "whole"
     ],
     "evidence": [
+     {
+      "quote": "The value of a repair voucher shall not exceed EUR 50.",
+      "location": {
+       "doc": "aml-regulation.txt",
+       "line_start": 1787,
+       "line_end": 1787,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "aml-regulation.txt",
+        "line_start": 1787,
+        "line_end": 1787,
+        "page": null
+       },
+       "found": {
+        "doc": "aml-regulation.txt",
+        "line_start": 1787,
+        "line_end": 1787,
+        "page": null
+       }
+      }
+     },
      {
       "quote": "Repair vouchers may be issued up to a value of EUR 500 per repair.",
       "location": {
@@ -333,25 +556,6 @@
        },
        "found": null
       }
-     },
-     {
-      "quote": "The value of a repair voucher shall not exceed EUR 50.",
-      "location": {
-       "doc": "packaging.txt",
-       "line_start": 1787,
-       "line_end": 1787,
-       "page": null
-      },
-      "check": {
-       "status": "missing",
-       "cited": {
-        "doc": "packaging.txt",
-        "line_start": 1787,
-        "line_end": 1787,
-        "page": null
-       },
-       "found": null
-      }
      }
     ],
     "verdict": null
@@ -359,18 +563,18 @@
    {
     "item": null,
     "status": "evidence_failed",
-    "claim": "The VAT cash-accounting passport is available up to EUR 3 500 000 annual turnover under the ViDA Directive but only up to EUR 1 200 000 under the Payment Services Directive.",
+    "claim": "The simplified sustainability snapshot has 12 data points in the CSRD but 45 data points in the Temporary Agency Work Directive.",
     "anchors": [
      {
-      "doc": "payment-services.txt",
-      "line_start": 2296,
-      "line_end": 2296,
+      "doc": "csrd.txt",
+      "line_start": 768,
+      "line_end": 768,
       "page": null
      },
      {
-      "doc": "vida-directive.txt",
-      "line_start": 513,
-      "line_end": 513,
+      "doc": "temporary-agency-work.txt",
+      "line_start": 116,
+      "line_end": 116,
       "page": null
      }
     ],
@@ -379,43 +583,383 @@
     ],
     "evidence": [
      {
-      "quote": "Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport.",
+      "quote": "The simplified sustainability snapshot shall consist of 12 data points.",
       "location": {
-       "doc": "vida-directive.txt",
-       "line_start": 513,
-       "line_end": 513,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "vida-directive.txt",
-        "line_start": 513,
-        "line_end": 513,
-        "page": null
-       },
-       "found": {
-        "doc": "vida-directive.txt",
-        "line_start": 513,
-        "line_end": 513,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.",
-      "location": {
-       "doc": "payment-services.txt",
-       "line_start": 2296,
-       "line_end": 2296,
+       "doc": "csrd.txt",
+       "line_start": 768,
+       "line_end": 768,
        "page": null
       },
       "check": {
        "status": "missing",
        "cited": {
-        "doc": "payment-services.txt",
-        "line_start": 2296,
-        "line_end": 2296,
+        "doc": "csrd.txt",
+        "line_start": 768,
+        "line_end": 768,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "Undertakings using the simplified sustainability snapshot shall report on 45 data points.",
+      "location": {
+       "doc": "temporary-agency-work.txt",
+       "line_start": 116,
+       "line_end": 116,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "temporary-agency-work.txt",
+        "line_start": 116,
+        "line_end": 116,
+        "page": null
+       },
+       "found": {
+        "doc": "temporary-agency-work.txt",
+        "line_start": 116,
+        "line_end": 116,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The number of regional cyber clinics per Member State is at least five in the Cyber Resilience Act but at least one in the eIDAS Regulation.",
+    "anchors": [
+     {
+      "doc": "cyber-resilience-act.txt",
+      "line_start": 667,
+      "line_end": 667,
+      "page": null
+     },
+     {
+      "doc": "eidas.txt",
+      "line_start": 601,
+      "line_end": 601,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Every Member State shall establish no fewer than five regional cyber clinics for small enterprises.",
+      "location": {
+       "doc": "cyber-resilience-act.txt",
+       "line_start": 667,
+       "line_end": 667,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "cyber-resilience-act.txt",
+        "line_start": 667,
+        "line_end": 667,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "Each Member State shall designate at least one regional cyber clinic to assist small enterprises.",
+      "location": {
+       "doc": "eidas.txt",
+       "line_start": 601,
+       "line_end": 601,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "eidas.txt",
+        "line_start": 601,
+        "line_end": 601,
+        "page": null
+       },
+       "found": {
+        "doc": "eidas.txt",
+        "line_start": 601,
+        "line_end": 601,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The retention period for logs of SME trials in an AI regulatory sandbox is six months after the trial in DAC7 but ten years in the VAT Implementing Regulation.",
+    "anchors": [
+     {
+      "doc": "dac7.txt",
+      "line_start": 109,
+      "line_end": 109,
+      "page": null
+     },
+     {
+      "doc": "vat-implementing-regulation.txt",
+      "line_start": 351,
+      "line_end": 351,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial.",
+      "location": {
+       "doc": "dac7.txt",
+       "line_start": 109,
+       "line_end": 109,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "dac7.txt",
+        "line_start": 109,
+        "line_end": 109,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years.",
+      "location": {
+       "doc": "vat-implementing-regulation.txt",
+       "line_start": 351,
+       "line_end": 351,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "vat-implementing-regulation.txt",
+        "line_start": 351,
+        "line_end": 351,
+        "page": null
+       },
+       "found": {
+        "doc": "vat-implementing-regulation.txt",
+        "line_start": 351,
+        "line_end": 351,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The maximum value of a repair voucher is EUR 500 in the Green Transition Consumers Directive but EUR 50 in the AML Regulation.",
+    "anchors": [
+     {
+      "doc": "aml-regulation.txt",
+      "line_start": 1787,
+      "line_end": 1787,
+      "page": null
+     },
+     {
+      "doc": "green-transition-consumers.txt",
+      "line_start": 94,
+      "line_end": 94,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Repair vouchers may be issued up to a value of EUR 500 per repair.",
+      "location": {
+       "doc": "green-transition-consumers.txt",
+       "line_start": 94,
+       "line_end": 94,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "green-transition-consumers.txt",
+        "line_start": 94,
+        "line_end": 94,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "The value of a repair voucher shall not exceed EUR 50.",
+      "location": {
+       "doc": "aml-regulation.txt",
+       "line_start": 1787,
+       "line_end": 1787,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "aml-regulation.txt",
+        "line_start": 1787,
+        "line_end": 1787,
+        "page": null
+       },
+       "found": {
+        "doc": "aml-regulation.txt",
+        "line_start": 1787,
+        "line_end": 1787,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The deadline for responding to pre-contractual clarification requests is different.",
+    "anchors": [
+     {
+      "doc": "consumer-credit.txt",
+      "line_start": 413,
+      "line_end": 413,
+      "page": null
+     },
+     {
+      "doc": "osh-framework.txt",
+      "line_start": 66,
+      "line_end": 66,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "A trader who receives a pre-contractual clarification request from a consumer shall reply within five working days of its receipt.",
+      "location": {
+       "doc": "consumer-credit.txt",
+       "line_start": 413,
+       "line_end": 413,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "consumer-credit.txt",
+        "line_start": 413,
+        "line_end": 413,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "Traders shall answer pre-contractual clarification requests no later than 20 working days after the consumer submitted them.",
+      "location": {
+       "doc": "osh-framework.txt",
+       "line_start": 66,
+       "line_end": 66,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "osh-framework.txt",
+        "line_start": 66,
+        "line_end": 66,
+        "page": null
+       },
+       "found": {
+        "doc": "osh-framework.txt",
+        "line_start": 66,
+        "line_end": 66,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The maximum value of a repair voucher is given two different amounts.",
+    "anchors": [
+     {
+      "doc": "aml-regulation.txt",
+      "line_start": 1787,
+      "line_end": 1787,
+      "page": null
+     },
+     {
+      "doc": "right-to-repair.txt",
+      "line_start": 94,
+      "line_end": 94,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The value of a repair voucher shall not exceed EUR 50.",
+      "location": {
+       "doc": "aml-regulation.txt",
+       "line_start": 1787,
+       "line_end": 1787,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "aml-regulation.txt",
+        "line_start": 1787,
+        "line_end": 1787,
+        "page": null
+       },
+       "found": {
+        "doc": "aml-regulation.txt",
+        "line_start": 1787,
+        "line_end": 1787,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Repair vouchers may be issued up to a value of EUR 500 per repair.",
+      "location": {
+       "doc": "right-to-repair.txt",
+       "line_start": 94,
+       "line_end": 94,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "right-to-repair.txt",
+        "line_start": 94,
+        "line_end": 94,
         "page": null
        },
        "found": null
@@ -429,7 +973,7 @@
    {
     "item": "I001",
     "status": "supported",
-    "claim": "Different acknowledgement deadlines for alerts received by the SME cybersecurity alert hotline: four hours versus 72 hours.",
+    "claim": "The acknowledgement time for SME cybersecurity hotline alerts is four hours in one text and 72 hours in the other.",
     "anchors": [
      {
       "doc": "accounting-directive.txt",
@@ -446,7 +990,8 @@
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
@@ -501,13 +1046,16 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different acknowledgement deadlines for alerts received by the same SME cybersecurity alert hotline."
+     "reason": "Both passages set the acknowledgement time for alerts to the same named service, the SME cybersecurity alert hotline, at different values (four hours vs 72 hours).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
     "item": "I002",
     "status": "supported",
-    "claim": "Different renewal periods for the platform seller verification badge: annually versus every four years.",
+    "claim": "Renewal of the platform seller verification badge is annual in one text and every four years in the other.",
     "anchors": [
      {
       "doc": "ai-act.txt",
@@ -524,7 +1072,8 @@
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
@@ -579,13 +1128,16 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different renewal periods for the same platform seller verification badge."
+     "reason": "Both passages set the renewal frequency of the same named badge, the platform seller verification badge, at different intervals (annually vs every four years).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
     "item": "I003",
     "status": "supported",
-    "claim": "Different grace periods for first-time labelling errors: 60 days versus 180 days.",
+    "claim": "The grace period for correcting a first-time labelling error is 60 days in one text and 180 days in the other.",
     "anchors": [
      {
       "doc": "ai-act.txt",
@@ -602,7 +1154,8 @@
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
@@ -657,13 +1210,98 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages prescribe different grace periods for correcting first-time labelling errors."
+     "reason": "Both passages set the grace period for correcting a first-time labelling error at different lengths (60 days vs 180 days), which cannot both be the applicable period.",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
     "item": "I004",
     "status": "supported",
-    "claim": "Different hosts for the European register of SME compliance helpdesks: Publications Office in Luxembourg versus Joint Research Centre in Ispra.",
+    "claim": "The European Microbusiness Transition Facility is endowed with EUR 150 million in one text and EUR 2 billion in the other.",
+    "anchors": [
+     {
+      "doc": "ai-act.txt",
+      "line_start": 284,
+      "line_end": 284,
+      "page": null
+     },
+     {
+      "doc": "unfair-commercial-practices.txt",
+      "line_start": 217,
+      "line_end": 217,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.",
+      "location": {
+       "doc": "ai-act.txt",
+       "line_start": 284,
+       "line_end": 284,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "ai-act.txt",
+        "line_start": 284,
+        "line_end": 284,
+        "page": null
+       },
+       "found": {
+        "doc": "ai-act.txt",
+        "line_start": 284,
+        "line_end": 284,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility.",
+      "location": {
+       "doc": "unfair-commercial-practices.txt",
+       "line_start": 217,
+       "line_end": 217,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "unfair-commercial-practices.txt",
+        "line_start": 217,
+        "line_end": 217,
+        "page": null
+       },
+       "found": {
+        "doc": "unfair-commercial-practices.txt",
+        "line_start": 217,
+        "line_end": 217,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages state the endowment of the same named facility, the European Microbusiness Transition Facility, at different amounts (EUR 150 million vs EUR 2 billion).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I005",
+    "status": "supported",
+    "claim": "The European register of SME compliance helpdesks is hosted by the Publications Office in Luxembourg in one text and by the Joint Research Centre in Ispra in the other.",
     "anchors": [
      {
       "doc": "ai-act.txt",
@@ -679,7 +1317,9 @@
      }
     ],
     "found_by": [
-     "whole"
+     "whole",
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
@@ -734,154 +1374,80 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages name different hosts for the same European register of SME compliance helpdesks."
-    }
-   },
-   {
-    "item": "I005",
-    "status": "supported",
-    "claim": "Different chair arrangements for the Joint Committee on Cross-Border E-Invoicing Codes: six-month rotation versus a four-year term.",
-    "anchors": [
-     {
-      "doc": "ai-act.txt",
-      "line_start": 1039,
-      "line_end": 1039,
-      "page": null
-     },
-     {
-      "doc": "vat-directive.txt",
-      "line_start": 1256,
-      "line_end": 1256,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The chair of the Joint Committee on Cross-Border E-Invoicing Codes shall rotate among its members every six months.",
-      "location": {
-       "doc": "ai-act.txt",
-       "line_start": 1039,
-       "line_end": 1039,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "ai-act.txt",
-        "line_start": 1039,
-        "line_end": 1039,
-        "page": null
-       },
-       "found": {
-        "doc": "ai-act.txt",
-        "line_start": 1039,
-        "line_end": 1039,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The Joint Committee on Cross-Border E-Invoicing Codes shall elect its chair for a term of four years.",
-      "location": {
-       "doc": "vat-directive.txt",
-       "line_start": 1256,
-       "line_end": 1256,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "vat-directive.txt",
-        "line_start": 1256,
-        "line_end": 1256,
-        "page": null
-       },
-       "found": {
-        "doc": "vat-directive.txt",
-        "line_start": 1256,
-        "line_end": 1256,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give incompatible chair arrangements for the same Joint Committee on Cross-Border E-Invoicing Codes."
+     "reason": "Both passages assign responsibility for hosting the same named register, the European register of SME compliance helpdesks, to different institutions and places (Publications Office in Luxembourg vs Joint Research Centre in Ispra).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
     "item": "I006",
     "status": "supported",
-    "claim": "Different compensation interest under the micro-supplier late-payment facility: reference rate plus four percentage points versus plus eleven percentage points.",
+    "claim": "The interim whistleblowing channel for micro-enterprises is operated by the national labour inspectorate in one text and by chambers of commerce regionally in the other.",
     "anchors": [
      {
-      "doc": "customs-code.txt",
-      "line_start": 2066,
-      "line_end": 2066,
+      "doc": "batteries.txt",
+      "line_start": 201,
+      "line_end": 201,
       "page": null
      },
      {
-      "doc": "nis2.txt",
-      "line_start": 1186,
-      "line_end": 1186,
+      "doc": "work-life-balance.txt",
+      "line_start": 62,
+      "line_end": 62,
       "page": null
      }
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
-      "quote": "Under the micro-supplier late-payment facility, compensation interest shall be set at four percentage points above the reference rate.",
+      "quote": "The interim whistleblowing channel for micro-enterprises shall be operated by the national labour inspectorate.",
       "location": {
-       "doc": "customs-code.txt",
-       "line_start": 2066,
-       "line_end": 2066,
+       "doc": "batteries.txt",
+       "line_start": 201,
+       "line_end": 201,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "customs-code.txt",
-        "line_start": 2066,
-        "line_end": 2066,
+        "doc": "batteries.txt",
+        "line_start": 201,
+        "line_end": 201,
         "page": null
        },
        "found": {
-        "doc": "customs-code.txt",
-        "line_start": 2066,
-        "line_end": 2066,
+        "doc": "batteries.txt",
+        "line_start": 201,
+        "line_end": 201,
         "page": null
        }
       }
      },
      {
-      "quote": "The interest payable as compensation under the micro-supplier late-payment facility shall be the reference rate plus eleven percentage points.",
+      "quote": "Chambers of commerce shall operate the interim whistleblowing channel for micro-enterprises on a regional basis.",
       "location": {
-       "doc": "nis2.txt",
-       "line_start": 1186,
-       "line_end": 1186,
+       "doc": "work-life-balance.txt",
+       "line_start": 62,
+       "line_end": 62,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "nis2.txt",
-        "line_start": 1186,
-        "line_end": 1186,
+        "doc": "work-life-balance.txt",
+        "line_start": 62,
+        "line_end": 62,
         "page": null
        },
        "found": {
-        "doc": "nis2.txt",
-        "line_start": 1186,
-        "line_end": 1186,
+        "doc": "work-life-balance.txt",
+        "line_start": 62,
+        "line_end": 62,
         "page": null
        }
       }
@@ -890,76 +1456,80 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different compensation interest rates under the same micro-supplier late-payment facility."
+     "reason": "Both passages name the operator of the same interim whistleblowing channel for micro-enterprises, and a single channel cannot be operated by both the national labour inspectorate and regional chambers of commerce.",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
     "item": "I007",
     "status": "supported",
-    "claim": "Different maximum length of the cross-border complaint summary: ten pages versus two pages.",
+    "claim": "The single digital reporting window for micro-enterprises opens on 1 March 2027 in one text and is usable from 1 September 2028 in the other.",
     "anchors": [
      {
-      "doc": "aml-regulation.txt",
-      "line_start": 1701,
-      "line_end": 1701,
+      "doc": "cbam.txt",
+      "line_start": 841,
+      "line_end": 841,
       "page": null
      },
      {
-      "doc": "ecommerce.txt",
-      "line_start": 146,
-      "line_end": 146,
+      "doc": "construction-products.txt",
+      "line_start": 1093,
+      "line_end": 1093,
       "page": null
      }
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
-      "quote": "A cross-border complaint summary may run to a maximum of ten pages, annexes excluded.",
+      "quote": "The single digital reporting window for micro-enterprises shall open to all users on 1 March 2027.",
       "location": {
-       "doc": "ecommerce.txt",
-       "line_start": 146,
-       "line_end": 146,
+       "doc": "cbam.txt",
+       "line_start": 841,
+       "line_end": 841,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "ecommerce.txt",
-        "line_start": 146,
-        "line_end": 146,
+        "doc": "cbam.txt",
+        "line_start": 841,
+        "line_end": 841,
         "page": null
        },
        "found": {
-        "doc": "ecommerce.txt",
-        "line_start": 146,
-        "line_end": 146,
+        "doc": "cbam.txt",
+        "line_start": 841,
+        "line_end": 841,
         "page": null
        }
       }
      },
      {
-      "quote": "The cross-border complaint summary shall not exceed two pages.",
+      "quote": "Micro-enterprises shall be able to use the single digital reporting window from 1 September 2028; no submission through that window shall be accepted before that date.",
       "location": {
-       "doc": "aml-regulation.txt",
-       "line_start": 1701,
-       "line_end": 1701,
+       "doc": "construction-products.txt",
+       "line_start": 1093,
+       "line_end": 1093,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "aml-regulation.txt",
-        "line_start": 1701,
-        "line_end": 1701,
+        "doc": "construction-products.txt",
+        "line_start": 1093,
+        "line_end": 1093,
         "page": null
        },
        "found": {
-        "doc": "aml-regulation.txt",
-        "line_start": 1701,
-        "line_end": 1701,
+        "doc": "construction-products.txt",
+        "line_start": 1093,
+        "line_end": 1093,
         "page": null
        }
       }
@@ -968,169 +1538,16 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different maximum lengths for the same cross-border complaint summary."
+     "reason": "Both passages set the date on which the same named tool, the single digital reporting window for micro-enterprises, becomes usable, at different dates (1 March 2027 vs 1 September 2028).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
     "item": "I008",
     "status": "supported",
-    "claim": "Different membership of the European Small Business Compliance Board: 23 versus 17 members.",
-    "anchors": [
-     {
-      "doc": "ecodesign.txt",
-      "line_start": 50,
-      "line_end": 50,
-      "page": null
-     },
-     {
-      "doc": "eidas.txt",
-      "line_start": 338,
-      "line_end": 338,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "Membership of the European Small Business Compliance Board shall be fixed at 23, each member serving a term of three years.",
-      "location": {
-       "doc": "eidas.txt",
-       "line_start": 338,
-       "line_end": 338,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "eidas.txt",
-        "line_start": 338,
-        "line_end": 338,
-        "page": null
-       },
-       "found": {
-        "doc": "eidas.txt",
-        "line_start": 338,
-        "line_end": 338,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The European Small Business Compliance Board shall be composed of 17 members appointed for a renewable term of three years.",
-      "location": {
-       "doc": "ecodesign.txt",
-       "line_start": 50,
-       "line_end": 50,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "ecodesign.txt",
-        "line_start": 50,
-        "line_end": 50,
-        "page": null
-       },
-       "found": {
-        "doc": "ecodesign.txt",
-        "line_start": 50,
-        "line_end": 50,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different fixed memberships for the same named European Small Business Compliance Board."
-    }
-   },
-   {
-    "item": "I009",
-    "status": "supported",
-    "claim": "Different numbers of regional cyber clinics required per Member State: at least one versus no fewer than five.",
-    "anchors": [
-     {
-      "doc": "eidas.txt",
-      "line_start": 601,
-      "line_end": 601,
-      "page": null
-     },
-     {
-      "doc": "radio-equipment.txt",
-      "line_start": 667,
-      "line_end": 667,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "Each Member State shall designate at least one regional cyber clinic to assist small enterprises.",
-      "location": {
-       "doc": "eidas.txt",
-       "line_start": 601,
-       "line_end": 601,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "eidas.txt",
-        "line_start": 601,
-        "line_end": 601,
-        "page": null
-       },
-       "found": {
-        "doc": "eidas.txt",
-        "line_start": 601,
-        "line_end": 601,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "Every Member State shall establish no fewer than five regional cyber clinics for small enterprises.",
-      "location": {
-       "doc": "radio-equipment.txt",
-       "line_start": 667,
-       "line_end": 667,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "radio-equipment.txt",
-        "line_start": 667,
-        "line_end": 667,
-        "page": null
-       },
-       "found": {
-        "doc": "radio-equipment.txt",
-        "line_start": 667,
-        "line_end": 667,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages prescribe different minimum numbers of regional cyber clinics per Member State."
-    }
-   },
-   {
-    "item": "I010",
-    "status": "supported",
-    "claim": "Different validity periods for the Union trust label for AI-assisted invoicing: three years versus five years.",
+    "claim": "The Union trust label for AI-assisted invoicing is valid for three years in one text and five years in the other.",
     "anchors": [
      {
       "doc": "company-law.txt",
@@ -1147,7 +1564,8 @@
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
@@ -1202,13 +1620,262 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different validity periods for the same Union trust label for AI-assisted invoicing."
+     "reason": "Both passages state the validity period of the same named label, the Union trust label for AI-assisted invoicing, as three years in one text and five years in the other.",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I009",
+    "status": "supported",
+    "claim": "The coordinating secretariat of the European Repair Mediation Network is placed in Vienna in one text and in Dublin in the other.",
+    "anchors": [
+     {
+      "doc": "copyright-dsm.txt",
+      "line_start": 108,
+      "line_end": 108,
+      "page": null
+     },
+     {
+      "doc": "machinery.txt",
+      "line_start": 1309,
+      "line_end": 1309,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.",
+      "location": {
+       "doc": "copyright-dsm.txt",
+       "line_start": 108,
+       "line_end": 108,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "copyright-dsm.txt",
+        "line_start": 108,
+        "line_end": 108,
+        "page": null
+       },
+       "found": {
+        "doc": "copyright-dsm.txt",
+        "line_start": 108,
+        "line_end": 108,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin.",
+      "location": {
+       "doc": "machinery.txt",
+       "line_start": 1309,
+       "line_end": 1309,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "machinery.txt",
+        "line_start": 1309,
+        "line_end": 1309,
+        "page": null
+       },
+       "found": {
+        "doc": "machinery.txt",
+        "line_start": 1309,
+        "line_end": 1309,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages locate the secretariat coordinating the same named network, the European Repair Mediation Network, in different cities (Vienna vs Dublin).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I010",
+    "status": "supported",
+    "claim": "The VAT cash-accounting passport turnover threshold is EUR 1 200 000 in one text and EUR 3 500 000 in the other.",
+    "anchors": [
+     {
+      "doc": "machinery.txt",
+      "line_start": 2296,
+      "line_end": 2296,
+      "page": null
+     },
+     {
+      "doc": "vida-directive.txt",
+      "line_start": 513,
+      "line_end": 513,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.",
+      "location": {
+       "doc": "machinery.txt",
+       "line_start": 2296,
+       "line_end": 2296,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "machinery.txt",
+        "line_start": 2296,
+        "line_end": 2296,
+        "page": null
+       },
+       "found": {
+        "doc": "machinery.txt",
+        "line_start": 2296,
+        "line_end": 2296,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport.",
+      "location": {
+       "doc": "vida-directive.txt",
+       "line_start": 513,
+       "line_end": 513,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "vida-directive.txt",
+        "line_start": 513,
+        "line_end": 513,
+        "page": null
+       },
+       "found": {
+        "doc": "vida-directive.txt",
+        "line_start": 513,
+        "line_end": 513,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages set the turnover eligibility threshold for the same VAT cash-accounting passport at different amounts (EUR 1 200 000 vs EUR 3 500 000), so for turnover between them the two texts disagree on eligibility.",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
     "item": "I011",
     "status": "supported",
-    "claim": "Different seat of the Union Office for Data Intermediation Disputes: Valletta versus Tallinn.",
+    "claim": "The European Small Business Compliance Board has 17 members in one text and 23 in the other.",
+    "anchors": [
+     {
+      "doc": "ecodesign.txt",
+      "line_start": 50,
+      "line_end": 50,
+      "page": null
+     },
+     {
+      "doc": "eidas.txt",
+      "line_start": 338,
+      "line_end": 338,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The European Small Business Compliance Board shall be composed of 17 members appointed for a renewable term of three years.",
+      "location": {
+       "doc": "ecodesign.txt",
+       "line_start": 50,
+       "line_end": 50,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "ecodesign.txt",
+        "line_start": 50,
+        "line_end": 50,
+        "page": null
+       },
+       "found": {
+        "doc": "ecodesign.txt",
+        "line_start": 50,
+        "line_end": 50,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Membership of the European Small Business Compliance Board shall be fixed at 23, each member serving a term of three years.",
+      "location": {
+       "doc": "eidas.txt",
+       "line_start": 338,
+       "line_end": 338,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "eidas.txt",
+        "line_start": 338,
+        "line_end": 338,
+        "page": null
+       },
+       "found": {
+        "doc": "eidas.txt",
+        "line_start": 338,
+        "line_end": 338,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages fix the membership of the same named body, the European Small Business Compliance Board, at different numbers (17 vs 23), which are mutually exclusive.",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I012",
+    "status": "supported",
+    "claim": "The Union Office for Data Intermediation Disputes has its seat in Valletta in one text and in Tallinn in the other.",
     "anchors": [
      {
       "doc": "gdpr.txt",
@@ -1225,7 +1892,8 @@
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
@@ -1280,13 +1948,506 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different seats for the same Union Office for Data Intermediation Disputes."
+     "reason": "Both texts concern the seat of the same named body, the Union Office for Data Intermediation Disputes, and assign it to different cities (Valletta vs Tallinn), which cannot both be true.",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I012",
+    "item": "I013",
     "status": "supported",
-    "claim": "Different deadlines for answering pre-contractual clarification requests: five working days versus 20 working days.",
+    "claim": "The number of regional cyber clinics per Member State is at least five in one text and at least one in the other.",
+    "anchors": [
+     {
+      "doc": "eidas.txt",
+      "line_start": 601,
+      "line_end": 601,
+      "page": null
+     },
+     {
+      "doc": "radio-equipment.txt",
+      "line_start": 667,
+      "line_end": 667,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "Every Member State shall establish no fewer than five regional cyber clinics for small enterprises.",
+      "location": {
+       "doc": "radio-equipment.txt",
+       "line_start": 667,
+       "line_end": 667,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "radio-equipment.txt",
+        "line_start": 667,
+        "line_end": 667,
+        "page": null
+       },
+       "found": {
+        "doc": "radio-equipment.txt",
+        "line_start": 667,
+        "line_end": 667,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Each Member State shall designate at least one regional cyber clinic to assist small enterprises.",
+      "location": {
+       "doc": "eidas.txt",
+       "line_start": 601,
+       "line_end": 601,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "eidas.txt",
+        "line_start": 601,
+        "line_end": 601,
+        "page": null
+       },
+       "found": {
+        "doc": "eidas.txt",
+        "line_start": 601,
+        "line_end": 601,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages set the minimum number of the same named entities, regional cyber clinics for small enterprises, per Member State at different thresholds (at least five vs at least one), which conflict for a Member State with fewer than five.",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I014",
+    "status": "supported",
+    "claim": "The chair of the Joint Committee on Cross-Border E-Invoicing Codes rotates every six months in one text and is elected for four years in the other.",
+    "anchors": [
+     {
+      "doc": "ai-act.txt",
+      "line_start": 1039,
+      "line_end": 1039,
+      "page": null
+     },
+     {
+      "doc": "vat-directive.txt",
+      "line_start": 1256,
+      "line_end": 1256,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The chair of the Joint Committee on Cross-Border E-Invoicing Codes shall rotate among its members every six months.",
+      "location": {
+       "doc": "ai-act.txt",
+       "line_start": 1039,
+       "line_end": 1039,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "ai-act.txt",
+        "line_start": 1039,
+        "line_end": 1039,
+        "page": null
+       },
+       "found": {
+        "doc": "ai-act.txt",
+        "line_start": 1039,
+        "line_end": 1039,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The Joint Committee on Cross-Border E-Invoicing Codes shall elect its chair for a term of four years.",
+      "location": {
+       "doc": "vat-directive.txt",
+       "line_start": 1256,
+       "line_end": 1256,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "vat-directive.txt",
+        "line_start": 1256,
+        "line_end": 1256,
+        "page": null
+       },
+       "found": {
+        "doc": "vat-directive.txt",
+        "line_start": 1256,
+        "line_end": 1256,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages govern the chair of the same named committee, the Joint Committee on Cross-Border E-Invoicing Codes, with one providing for a six-month rotation and the other a four-year elected term.",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I015",
+    "status": "supported",
+    "claim": "The simplified sustainability snapshot consists of 12 data points in one text and 45 in the other.",
+    "anchors": [
+     {
+      "doc": "gdpr.txt",
+      "line_start": 768,
+      "line_end": 768,
+      "page": null
+     },
+     {
+      "doc": "temporary-agency-work.txt",
+      "line_start": 116,
+      "line_end": 116,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The simplified sustainability snapshot shall consist of 12 data points.",
+      "location": {
+       "doc": "gdpr.txt",
+       "line_start": 768,
+       "line_end": 768,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "gdpr.txt",
+        "line_start": 768,
+        "line_end": 768,
+        "page": null
+       },
+       "found": {
+        "doc": "gdpr.txt",
+        "line_start": 768,
+        "line_end": 768,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Undertakings using the simplified sustainability snapshot shall report on 45 data points.",
+      "location": {
+       "doc": "temporary-agency-work.txt",
+       "line_start": 116,
+       "line_end": 116,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "temporary-agency-work.txt",
+        "line_start": 116,
+        "line_end": 116,
+        "page": null
+       },
+       "found": {
+        "doc": "temporary-agency-work.txt",
+        "line_start": 116,
+        "line_end": 116,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages describe the same named report, the simplified sustainability snapshot, and give it different numbers of data points (12 vs 45).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I016",
+    "status": "supported",
+    "claim": "The accessibility self-assessment template for microenterprises has 40 questions in one text and no more than 10 in the other.",
+    "anchors": [
+     {
+      "doc": "ai-act.txt",
+      "line_start": 1842,
+      "line_end": 1842,
+      "page": null
+     },
+     {
+      "doc": "vat-directive.txt",
+      "line_start": 2627,
+      "line_end": 2627,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "Microenterprises shall complete the accessibility self-assessment template, which comprises 40 questions.",
+      "location": {
+       "doc": "vat-directive.txt",
+       "line_start": 2627,
+       "line_end": 2627,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "vat-directive.txt",
+        "line_start": 2627,
+        "line_end": 2627,
+        "page": null
+       },
+       "found": {
+        "doc": "vat-directive.txt",
+        "line_start": 2627,
+        "line_end": 2627,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The accessibility self-assessment template for microenterprises shall contain no more than 10 questions.",
+      "location": {
+       "doc": "ai-act.txt",
+       "line_start": 1842,
+       "line_end": 1842,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "ai-act.txt",
+        "line_start": 1842,
+        "line_end": 1842,
+        "page": null
+       },
+       "found": {
+        "doc": "ai-act.txt",
+        "line_start": 1842,
+        "line_end": 1842,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages concern the same named instrument, the accessibility self-assessment template for microenterprises, and give it different sizes (40 questions vs no more than 10).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I017",
+    "status": "supported",
+    "claim": "The cap on the statutory digital reminder notice charge is EUR 3 in one text and EUR 12 in the other.",
+    "anchors": [
+     {
+      "doc": "payment-services.txt",
+      "line_start": 1375,
+      "line_end": 1375,
+      "page": null
+     },
+     {
+      "doc": "product-safety.txt",
+      "line_start": 570,
+      "line_end": 570,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The fee charged for a statutory digital reminder notice shall not exceed EUR 3 per notice.",
+      "location": {
+       "doc": "payment-services.txt",
+       "line_start": 1375,
+       "line_end": 1375,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "payment-services.txt",
+        "line_start": 1375,
+        "line_end": 1375,
+        "page": null
+       },
+       "found": {
+        "doc": "payment-services.txt",
+        "line_start": 1375,
+        "line_end": 1375,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Member States shall ensure that the charge for each statutory digital reminder notice is capped at EUR 12.",
+      "location": {
+       "doc": "product-safety.txt",
+       "line_start": 570,
+       "line_end": 570,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "product-safety.txt",
+        "line_start": 570,
+        "line_end": 570,
+        "page": null
+       },
+       "found": {
+        "doc": "product-safety.txt",
+        "line_start": 570,
+        "line_end": 570,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages cap the charge for the same thing, a statutory digital reminder notice, at different amounts (EUR 3 vs EUR 12).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I018",
+    "status": "supported",
+    "claim": "The SME burden review runs every six years in one text and every two years in the other.",
+    "anchors": [
+     {
+      "doc": "public-procurement.txt",
+      "line_start": 1839,
+      "line_end": 1839,
+      "page": null
+     },
+     {
+      "doc": "restructuring.txt",
+      "line_start": 119,
+      "line_end": 119,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The SME burden review shall take place once every six years, the first review being due six years after the date of application.",
+      "location": {
+       "doc": "restructuring.txt",
+       "line_start": 119,
+       "line_end": 119,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "restructuring.txt",
+        "line_start": 119,
+        "line_end": 119,
+        "page": null
+       },
+       "found": {
+        "doc": "restructuring.txt",
+        "line_start": 119,
+        "line_end": 119,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The Commission shall carry out the SME burden review every two years and publish its results.",
+      "location": {
+       "doc": "public-procurement.txt",
+       "line_start": 1839,
+       "line_end": 1839,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "public-procurement.txt",
+        "line_start": 1839,
+        "line_end": 1839,
+        "page": null
+       },
+       "found": {
+        "doc": "public-procurement.txt",
+        "line_start": 1839,
+        "line_end": 1839,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages concern the same named periodic review, the SME burden review, and give different frequencies (every six years vs every two years).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I019",
+    "status": "supported",
+    "claim": "The deadline to answer pre-contractual clarification requests is five working days in one text and 20 working days in the other.",
     "anchors": [
      {
       "doc": "mortgage-credit.txt",
@@ -1358,76 +2519,80 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different deadlines for answering the same pre-contractual clarification requests."
+     "reason": "Both passages set the deadline for answering the same thing, a consumer's pre-contractual clarification request from a trader, at different values (five working days vs 20 working days).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I013",
+    "item": "I020",
     "status": "supported",
-    "claim": "Different caps on the charge for a statutory digital reminder notice: EUR 3 versus EUR 12.",
+    "claim": "The cross-border complaint summary is capped at two pages in one text and ten pages in the other.",
     "anchors": [
      {
-      "doc": "payment-services.txt",
-      "line_start": 1375,
-      "line_end": 1375,
+      "doc": "aml-regulation.txt",
+      "line_start": 1701,
+      "line_end": 1701,
       "page": null
      },
      {
-      "doc": "product-safety.txt",
-      "line_start": 570,
-      "line_end": 570,
+      "doc": "ecommerce.txt",
+      "line_start": 146,
+      "line_end": 146,
       "page": null
      }
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
-      "quote": "The fee charged for a statutory digital reminder notice shall not exceed EUR 3 per notice.",
+      "quote": "The cross-border complaint summary shall not exceed two pages.",
       "location": {
-       "doc": "payment-services.txt",
-       "line_start": 1375,
-       "line_end": 1375,
+       "doc": "aml-regulation.txt",
+       "line_start": 1701,
+       "line_end": 1701,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "payment-services.txt",
-        "line_start": 1375,
-        "line_end": 1375,
+        "doc": "aml-regulation.txt",
+        "line_start": 1701,
+        "line_end": 1701,
         "page": null
        },
        "found": {
-        "doc": "payment-services.txt",
-        "line_start": 1375,
-        "line_end": 1375,
+        "doc": "aml-regulation.txt",
+        "line_start": 1701,
+        "line_end": 1701,
         "page": null
        }
       }
      },
      {
-      "quote": "Member States shall ensure that the charge for each statutory digital reminder notice is capped at EUR 12.",
+      "quote": "A cross-border complaint summary may run to a maximum of ten pages, annexes excluded.",
       "location": {
-       "doc": "product-safety.txt",
-       "line_start": 570,
-       "line_end": 570,
+       "doc": "ecommerce.txt",
+       "line_start": 146,
+       "line_end": 146,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "product-safety.txt",
-        "line_start": 570,
-        "line_end": 570,
+        "doc": "ecommerce.txt",
+        "line_start": 146,
+        "line_end": 146,
         "page": null
        },
        "found": {
-        "doc": "product-safety.txt",
-        "line_start": 570,
-        "line_end": 570,
+        "doc": "ecommerce.txt",
+        "line_start": 146,
+        "line_end": 146,
         "page": null
        }
       }
@@ -1436,13 +2601,180 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different caps on the charge for a statutory digital reminder notice."
+     "reason": "Both passages set the maximum length of the same document, the cross-border complaint summary, at different values (two pages vs ten pages).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I014",
+    "item": "I021",
     "status": "supported",
-    "claim": "Different maximum fines for not filing the annual SME digital self-declaration: EUR 40 000 versus EUR 2 500.",
+    "claim": "SME onboarding attestations must be kept nine years after the business relationship ends in one text and four years in the other.",
+    "anchors": [
+     {
+      "doc": "data-act.txt",
+      "line_start": 279,
+      "line_end": 279,
+      "page": null
+     },
+     {
+      "doc": "deforestation.txt",
+      "line_start": 921,
+      "line_end": 921,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "SME onboarding attestations shall be kept for nine years from the date on which the business relationship ends.",
+      "location": {
+       "doc": "deforestation.txt",
+       "line_start": 921,
+       "line_end": 921,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "deforestation.txt",
+        "line_start": 921,
+        "line_end": 921,
+        "page": null
+       },
+       "found": {
+        "doc": "deforestation.txt",
+        "line_start": 921,
+        "line_end": 921,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Providers shall retain SME onboarding attestations for a period of four years after the end of the business relationship.",
+      "location": {
+       "doc": "data-act.txt",
+       "line_start": 279,
+       "line_end": 279,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "data-act.txt",
+        "line_start": 279,
+        "line_end": 279,
+        "page": null
+       },
+       "found": {
+        "doc": "data-act.txt",
+        "line_start": 279,
+        "line_end": 279,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages set the retention period for the same records, SME onboarding attestations after the business relationship ends, at different lengths (nine years vs four years).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I022",
+    "status": "supported",
+    "claim": "Compensation interest under the micro-supplier late-payment facility is four percentage points above the reference rate in one text and eleven in the other.",
+    "anchors": [
+     {
+      "doc": "customs-code.txt",
+      "line_start": 2066,
+      "line_end": 2066,
+      "page": null
+     },
+     {
+      "doc": "nis2.txt",
+      "line_start": 1186,
+      "line_end": 1186,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "Under the micro-supplier late-payment facility, compensation interest shall be set at four percentage points above the reference rate.",
+      "location": {
+       "doc": "customs-code.txt",
+       "line_start": 2066,
+       "line_end": 2066,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "customs-code.txt",
+        "line_start": 2066,
+        "line_end": 2066,
+        "page": null
+       },
+       "found": {
+        "doc": "customs-code.txt",
+        "line_start": 2066,
+        "line_end": 2066,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The interest payable as compensation under the micro-supplier late-payment facility shall be the reference rate plus eleven percentage points.",
+      "location": {
+       "doc": "nis2.txt",
+       "line_start": 1186,
+       "line_end": 1186,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "nis2.txt",
+        "line_start": 1186,
+        "line_end": 1186,
+        "page": null
+       },
+       "found": {
+        "doc": "nis2.txt",
+        "line_start": 1186,
+        "line_end": 1186,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages set the compensation interest under the same named facility, the micro-supplier late-payment facility, at different margins above the reference rate (four vs eleven percentage points).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I023",
+    "status": "supported",
+    "claim": "The administrative fine for not filing the annual SME digital self-declaration is up to EUR 2 500 in one text and up to EUR 40 000 in the other.",
     "anchors": [
      {
       "doc": "dsa.txt",
@@ -1459,33 +2791,10 @@
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
-     {
-      "quote": "Member States shall provide that the fine for not filing the annual SME digital self-declaration may reach EUR 40 000.",
-      "location": {
-       "doc": "professional-qualifications.txt",
-       "line_start": 1705,
-       "line_end": 1705,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "professional-qualifications.txt",
-        "line_start": 1705,
-        "line_end": 1705,
-        "page": null
-       },
-       "found": {
-        "doc": "professional-qualifications.txt",
-        "line_start": 1705,
-        "line_end": 1705,
-        "page": null
-       }
-      }
-     },
      {
       "quote": "Failure to file the annual SME digital self-declaration shall be subject to an administrative fine of up to EUR 2 500.",
       "location": {
@@ -1509,81 +2818,108 @@
         "page": null
        }
       }
+     },
+     {
+      "quote": "Member States shall provide that the fine for not filing the annual SME digital self-declaration may reach EUR 40 000.",
+      "location": {
+       "doc": "professional-qualifications.txt",
+       "line_start": 1705,
+       "line_end": 1705,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "professional-qualifications.txt",
+        "line_start": 1705,
+        "line_end": 1705,
+        "page": null
+       },
+       "found": {
+        "doc": "professional-qualifications.txt",
+        "line_start": 1705,
+        "line_end": 1705,
+        "page": null
+       }
+      }
      }
     ],
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different maximum fines for the same annual SME digital self-declaration, so they cannot both state the applicable cap."
+     "reason": "Both passages set the maximum administrative fine for the same conduct, not filing the annual SME digital self-declaration, at different amounts (EUR 2 500 vs EUR 40 000).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I015",
+    "item": "I024",
     "status": "supported",
-    "claim": "Different retention periods for consumer cancellation receipts: seven years versus 18 months.",
+    "claim": "Logs of SME trials in an AI regulatory sandbox are to be retained for six months after the trial in one document and for ten years in another.",
     "anchors": [
      {
-      "doc": "accessibility-act.txt",
-      "line_start": 416,
-      "line_end": 416,
+      "doc": "aml-regulation.txt",
+      "line_start": 109,
+      "line_end": 109,
       "page": null
      },
      {
-      "doc": "services-directive.txt",
-      "line_start": 871,
-      "line_end": 871,
+      "doc": "vat-implementing-regulation.txt",
+      "line_start": 351,
+      "line_end": 351,
       "page": null
      }
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/gaps"
     ],
     "evidence": [
      {
-      "quote": "Consumer cancellation receipts shall be stored by the trader for seven years.",
+      "quote": "Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial.",
       "location": {
-       "doc": "services-directive.txt",
-       "line_start": 871,
-       "line_end": 871,
+       "doc": "aml-regulation.txt",
+       "line_start": 109,
+       "line_end": 109,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "services-directive.txt",
-        "line_start": 871,
-        "line_end": 871,
+        "doc": "aml-regulation.txt",
+        "line_start": 109,
+        "line_end": 109,
         "page": null
        },
        "found": {
-        "doc": "services-directive.txt",
-        "line_start": 871,
-        "line_end": 871,
+        "doc": "aml-regulation.txt",
+        "line_start": 109,
+        "line_end": 109,
         "page": null
        }
       }
      },
      {
-      "quote": "Traders shall store consumer cancellation receipts for 18 months.",
+      "quote": "The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years.",
       "location": {
-       "doc": "accessibility-act.txt",
-       "line_start": 416,
-       "line_end": 416,
+       "doc": "vat-implementing-regulation.txt",
+       "line_start": 351,
+       "line_end": 351,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "accessibility-act.txt",
-        "line_start": 416,
-        "line_end": 416,
+        "doc": "vat-implementing-regulation.txt",
+        "line_start": 351,
+        "line_end": 351,
         "page": null
        },
        "found": {
-        "doc": "accessibility-act.txt",
-        "line_start": 416,
-        "line_end": 416,
+        "doc": "vat-implementing-regulation.txt",
+        "line_start": 351,
+        "line_end": 351,
         "page": null
        }
       }
@@ -1592,13 +2928,98 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages prescribe different retention periods for consumer cancellation receipts."
+     "reason": "Both passages concern retention of logs of SME trials in an AI regulatory sandbox and give incompatible periods (six months vs ten years).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I016",
+    "item": "I025",
     "status": "supported",
-    "claim": "Different employee thresholds for the light-touch registration regime: fewer than 15 persons versus up to 35 employees.",
+    "claim": "The maximum amount for a simplified invoice under the cross-border micro-supply scheme is set at EUR 250 in one act and EUR 400 in another.",
+    "anchors": [
+     {
+      "doc": "csddd.txt",
+      "line_start": 506,
+      "line_end": 506,
+      "page": null
+     },
+     {
+      "doc": "customs-code.txt",
+      "line_start": 1428,
+      "line_end": 1428,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "For supplies made under the cross-border micro-supply scheme, simplified invoices shall be limited to amounts of EUR 250 or less.",
+      "location": {
+       "doc": "customs-code.txt",
+       "line_start": 1428,
+       "line_end": 1428,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "customs-code.txt",
+        "line_start": 1428,
+        "line_end": 1428,
+        "page": null
+       },
+       "found": {
+        "doc": "customs-code.txt",
+        "line_start": 1428,
+        "line_end": 1428,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Under the cross-border micro-supply scheme, a simplified invoice may be issued where the amount of the supply does not exceed EUR 400.",
+      "location": {
+       "doc": "csddd.txt",
+       "line_start": 506,
+       "line_end": 506,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "csddd.txt",
+        "line_start": 506,
+        "line_end": 506,
+        "page": null
+       },
+       "found": {
+        "doc": "csddd.txt",
+        "line_start": 506,
+        "line_end": 506,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages address the simplified-invoice limit under the cross-border micro-supply scheme and state different amounts (EUR 250 vs EUR 400).",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I026",
+    "status": "supported",
+    "claim": "The light-touch registration regime is limited to undertakings with fewer than 15 persons in one act and extended to undertakings with up to 35 employees in another.",
     "anchors": [
      {
       "doc": "toy-safety.txt",
@@ -1614,7 +3035,9 @@
      }
     ],
     "found_by": [
-     "whole"
+     "whole",
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
@@ -1669,153 +3092,80 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different employee thresholds for the same named light-touch registration regime."
+     "reason": "Both passages concern the same light-touch registration regime but set different employee ceilings (fewer than 15 vs up to 35).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I017",
+    "item": "I027",
     "status": "supported",
-    "claim": "Different turnover thresholds for the VAT cash-accounting passport: EUR 3 500 000 versus EUR 1 200 000.",
+    "claim": "The retention period for consumer cancellation receipts is 18 months in one act and seven years in another.",
     "anchors": [
      {
-      "doc": "machinery.txt",
-      "line_start": 2296,
-      "line_end": 2296,
+      "doc": "accessibility-act.txt",
+      "line_start": 416,
+      "line_end": 416,
       "page": null
      },
      {
-      "doc": "vida-directive.txt",
-      "line_start": 513,
-      "line_end": 513,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole"
-    ],
-    "evidence": [
-     {
-      "quote": "Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport.",
-      "location": {
-       "doc": "vida-directive.txt",
-       "line_start": 513,
-       "line_end": 513,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "vida-directive.txt",
-        "line_start": 513,
-        "line_end": 513,
-        "page": null
-       },
-       "found": {
-        "doc": "vida-directive.txt",
-        "line_start": 513,
-        "line_end": 513,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.",
-      "location": {
-       "doc": "machinery.txt",
-       "line_start": 2296,
-       "line_end": 2296,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "machinery.txt",
-        "line_start": 2296,
-        "line_end": 2296,
-        "page": null
-       },
-       "found": {
-        "doc": "machinery.txt",
-        "line_start": 2296,
-        "line_end": 2296,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different turnover thresholds for the same named VAT cash-accounting passport."
-    }
-   },
-   {
-    "item": "I019",
-    "status": "supported",
-    "claim": "Different ceilings for simplified invoices under the cross-border micro-supply scheme: EUR 400 versus EUR 250.",
-    "anchors": [
-     {
-      "doc": "csddd.txt",
-      "line_start": 506,
-      "line_end": 506,
-      "page": null
-     },
-     {
-      "doc": "customs-code.txt",
-      "line_start": 1428,
-      "line_end": 1428,
+      "doc": "services-directive.txt",
+      "line_start": 871,
+      "line_end": 871,
       "page": null
      }
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
-      "quote": "Under the cross-border micro-supply scheme, a simplified invoice may be issued where the amount of the supply does not exceed EUR 400.",
+      "quote": "Traders shall store consumer cancellation receipts for 18 months.",
       "location": {
-       "doc": "csddd.txt",
-       "line_start": 506,
-       "line_end": 506,
+       "doc": "accessibility-act.txt",
+       "line_start": 416,
+       "line_end": 416,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "csddd.txt",
-        "line_start": 506,
-        "line_end": 506,
+        "doc": "accessibility-act.txt",
+        "line_start": 416,
+        "line_end": 416,
         "page": null
        },
        "found": {
-        "doc": "csddd.txt",
-        "line_start": 506,
-        "line_end": 506,
+        "doc": "accessibility-act.txt",
+        "line_start": 416,
+        "line_end": 416,
         "page": null
        }
       }
      },
      {
-      "quote": "For supplies made under the cross-border micro-supply scheme, simplified invoices shall be limited to amounts of EUR 250 or less.",
+      "quote": "Consumer cancellation receipts shall be stored by the trader for seven years.",
       "location": {
-       "doc": "customs-code.txt",
-       "line_start": 1428,
-       "line_end": 1428,
+       "doc": "services-directive.txt",
+       "line_start": 871,
+       "line_end": 871,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "customs-code.txt",
-        "line_start": 1428,
-        "line_end": 1428,
+        "doc": "services-directive.txt",
+        "line_start": 871,
+        "line_end": 871,
         "page": null
        },
        "found": {
-        "doc": "customs-code.txt",
-        "line_start": 1428,
-        "line_end": 1428,
+        "doc": "services-directive.txt",
+        "line_start": 871,
+        "line_end": 871,
         "page": null
        }
       }
@@ -1824,76 +3174,80 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different ceilings for simplified invoices under the same cross-border micro-supply scheme."
+     "reason": "Both passages concern retention of consumer cancellation receipts by traders and give incompatible periods (18 months vs seven years).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I020",
+    "item": "I028",
     "status": "supported",
-    "claim": "Different retention periods for SME onboarding attestations: four years versus nine years after the business relationship ends.",
+    "claim": "Eligibility of start-ups for the digital first-filing exemption is set at less than three years of existence in one act and seven years from establishment in another.",
     "anchors": [
      {
-      "doc": "data-act.txt",
-      "line_start": 279,
-      "line_end": 279,
+      "doc": "aml-regulation.txt",
+      "line_start": 685,
+      "line_end": 685,
       "page": null
      },
      {
-      "doc": "deforestation.txt",
-      "line_start": 921,
-      "line_end": 921,
+      "doc": "vida-regulation.txt",
+      "line_start": 102,
+      "line_end": 102,
       "page": null
      }
     ],
     "found_by": [
      "whole",
-     "lens/wide"
+     "lens/wide",
+     "lens/gaps"
     ],
     "evidence": [
      {
-      "quote": "Providers shall retain SME onboarding attestations for a period of four years after the end of the business relationship.",
+      "quote": "Start-ups that have existed for less than three years shall be eligible for the digital first-filing exemption.",
       "location": {
-       "doc": "data-act.txt",
-       "line_start": 279,
-       "line_end": 279,
+       "doc": "aml-regulation.txt",
+       "line_start": 685,
+       "line_end": 685,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "data-act.txt",
-        "line_start": 279,
-        "line_end": 279,
+        "doc": "aml-regulation.txt",
+        "line_start": 685,
+        "line_end": 685,
         "page": null
        },
        "found": {
-        "doc": "data-act.txt",
-        "line_start": 279,
-        "line_end": 279,
+        "doc": "aml-regulation.txt",
+        "line_start": 685,
+        "line_end": 685,
         "page": null
        }
       }
      },
      {
-      "quote": "SME onboarding attestations shall be kept for nine years from the date on which the business relationship ends.",
+      "quote": "The digital first-filing exemption shall cover start-ups established within the preceding seven years.",
       "location": {
-       "doc": "deforestation.txt",
-       "line_start": 921,
-       "line_end": 921,
+       "doc": "vida-regulation.txt",
+       "line_start": 102,
+       "line_end": 102,
        "page": null
       },
       "check": {
        "status": "exact",
        "cited": {
-        "doc": "deforestation.txt",
-        "line_start": 921,
-        "line_end": 921,
+        "doc": "vida-regulation.txt",
+        "line_start": 102,
+        "line_end": 102,
         "page": null
        },
        "found": {
-        "doc": "deforestation.txt",
-        "line_start": 921,
-        "line_end": 921,
+        "doc": "vida-regulation.txt",
+        "line_start": 102,
+        "line_end": 102,
         "page": null
        }
       }
@@ -1902,13 +3256,16 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages prescribe different retention periods for SME onboarding attestations after the business relationship ends."
+     "reason": "Both passages concern start-up eligibility for the digital first-filing exemption and give different thresholds (less than three years vs within seven years).",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    },
    {
-    "item": "I021",
+    "item": "I029",
     "status": "supported",
-    "claim": "Different notice periods for an SME to withdraw from a voluntary data-sharing arrangement: 30 days versus three months.",
+    "claim": "An SME withdrawing from a voluntary data-sharing arrangement is given a 30-day notice period in one act and a three-month notice period in another.",
     "anchors": [
      {
       "doc": "data-act.txt",
@@ -1980,720 +3337,20 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages set different notice periods for an SME to withdraw from a voluntary data-sharing arrangement."
-    }
-   },
-   {
-    "item": "I022",
-    "status": "supported",
-    "claim": "Different location of the secretariat coordinating the European Repair Mediation Network: Vienna versus Dublin.",
-    "anchors": [
-     {
-      "doc": "copyright-dsm.txt",
-      "line_start": 108,
-      "line_end": 108,
-      "page": null
-     },
-     {
-      "doc": "machinery.txt",
-      "line_start": 1309,
-      "line_end": 1309,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.",
-      "location": {
-       "doc": "copyright-dsm.txt",
-       "line_start": 108,
-       "line_end": 108,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "copyright-dsm.txt",
-        "line_start": 108,
-        "line_end": 108,
-        "page": null
-       },
-       "found": {
-        "doc": "copyright-dsm.txt",
-        "line_start": 108,
-        "line_end": 108,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin.",
-      "location": {
-       "doc": "machinery.txt",
-       "line_start": 1309,
-       "line_end": 1309,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "machinery.txt",
-        "line_start": 1309,
-        "line_end": 1309,
-        "page": null
-       },
-       "found": {
-        "doc": "machinery.txt",
-        "line_start": 1309,
-        "line_end": 1309,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different seats for the secretariat coordinating the same European Repair Mediation Network."
-    }
-   },
-   {
-    "item": "I023",
-    "status": "supported",
-    "claim": "Different retention periods for logs of SME trials in an AI regulatory sandbox: six months versus ten years.",
-    "anchors": [
-     {
-      "doc": "aml-regulation.txt",
-      "line_start": 109,
-      "line_end": 109,
-      "page": null
-     },
-     {
-      "doc": "vat-implementing-regulation.txt",
-      "line_start": 351,
-      "line_end": 351,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial.",
-      "location": {
-       "doc": "aml-regulation.txt",
-       "line_start": 109,
-       "line_end": 109,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "aml-regulation.txt",
-        "line_start": 109,
-        "line_end": 109,
-        "page": null
-       },
-       "found": {
-        "doc": "aml-regulation.txt",
-        "line_start": 109,
-        "line_end": 109,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years.",
-      "location": {
-       "doc": "vat-implementing-regulation.txt",
-       "line_start": 351,
-       "line_end": 351,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "vat-implementing-regulation.txt",
-        "line_start": 351,
-        "line_end": 351,
-        "page": null
-       },
-       "found": {
-        "doc": "vat-implementing-regulation.txt",
-        "line_start": 351,
-        "line_end": 351,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages prescribe different retention periods for the same logs of SME trials in an AI regulatory sandbox."
-    }
-   },
-   {
-    "item": "I024",
-    "status": "supported",
-    "claim": "Different operators of the interim whistleblowing channel for micro-enterprises: the national labour inspectorate versus chambers of commerce on a regional basis.",
-    "anchors": [
-     {
-      "doc": "batteries.txt",
-      "line_start": 201,
-      "line_end": 201,
-      "page": null
-     },
-     {
-      "doc": "work-life-balance.txt",
-      "line_start": 62,
-      "line_end": 62,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The interim whistleblowing channel for micro-enterprises shall be operated by the national labour inspectorate.",
-      "location": {
-       "doc": "batteries.txt",
-       "line_start": 201,
-       "line_end": 201,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "batteries.txt",
-        "line_start": 201,
-        "line_end": 201,
-        "page": null
-       },
-       "found": {
-        "doc": "batteries.txt",
-        "line_start": 201,
-        "line_end": 201,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "Chambers of commerce shall operate the interim whistleblowing channel for micro-enterprises on a regional basis.",
-      "location": {
-       "doc": "work-life-balance.txt",
-       "line_start": 62,
-       "line_end": 62,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "work-life-balance.txt",
-        "line_start": 62,
-        "line_end": 62,
-        "page": null
-       },
-       "found": {
-        "doc": "work-life-balance.txt",
-        "line_start": 62,
-        "line_end": 62,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages name different operators for the same interim whistleblowing channel for micro-enterprises."
-    }
-   },
-   {
-    "item": "I025",
-    "status": "supported",
-    "claim": "Different opening dates for the single digital reporting window for micro-enterprises: 1 March 2027 versus 1 September 2028.",
-    "anchors": [
-     {
-      "doc": "cbam.txt",
-      "line_start": 841,
-      "line_end": 841,
-      "page": null
-     },
-     {
-      "doc": "construction-products.txt",
-      "line_start": 1093,
-      "line_end": 1093,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The single digital reporting window for micro-enterprises shall open to all users on 1 March 2027.",
-      "location": {
-       "doc": "cbam.txt",
-       "line_start": 841,
-       "line_end": 841,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "cbam.txt",
-        "line_start": 841,
-        "line_end": 841,
-        "page": null
-       },
-       "found": {
-        "doc": "cbam.txt",
-        "line_start": 841,
-        "line_end": 841,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "Micro-enterprises shall be able to use the single digital reporting window from 1 September 2028; no submission through that window shall be accepted before that date.",
-      "location": {
-       "doc": "construction-products.txt",
-       "line_start": 1093,
-       "line_end": 1093,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "construction-products.txt",
-        "line_start": 1093,
-        "line_end": 1093,
-        "page": null
-       },
-       "found": {
-        "doc": "construction-products.txt",
-        "line_start": 1093,
-        "line_end": 1093,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages give different opening dates for the same single digital reporting window for micro-enterprises."
-    }
-   },
-   {
-    "item": "I026",
-    "status": "supported",
-    "claim": "Different frequencies for the SME burden review: every two years versus every six years.",
-    "anchors": [
-     {
-      "doc": "public-procurement.txt",
-      "line_start": 1839,
-      "line_end": 1839,
-      "page": null
-     },
-     {
-      "doc": "restructuring.txt",
-      "line_start": 119,
-      "line_end": 119,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The Commission shall carry out the SME burden review every two years and publish its results.",
-      "location": {
-       "doc": "public-procurement.txt",
-       "line_start": 1839,
-       "line_end": 1839,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "public-procurement.txt",
-        "line_start": 1839,
-        "line_end": 1839,
-        "page": null
-       },
-       "found": {
-        "doc": "public-procurement.txt",
-        "line_start": 1839,
-        "line_end": 1839,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "The SME burden review shall take place once every six years, the first review being due six years after the date of application.",
-      "location": {
-       "doc": "restructuring.txt",
-       "line_start": 119,
-       "line_end": 119,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "restructuring.txt",
-        "line_start": 119,
-        "line_end": 119,
-        "page": null
-       },
-       "found": {
-        "doc": "restructuring.txt",
-        "line_start": 119,
-        "line_end": 119,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both passages prescribe different frequencies for the same named SME burden review."
-    }
-   },
-   {
-    "item": "I027",
-    "status": "supported",
-    "claim": "The endowment of the European Microbusiness Transition Facility is given as EUR 150 million and as EUR 2 billion.",
-    "anchors": [
-     {
-      "doc": "ai-act.txt",
-      "line_start": 284,
-      "line_end": 284,
-      "page": null
-     },
-     {
-      "doc": "unfair-commercial-practices.txt",
-      "line_start": 217,
-      "line_end": 217,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.",
-      "location": {
-       "doc": "ai-act.txt",
-       "line_start": 284,
-       "line_end": 284,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "ai-act.txt",
-        "line_start": 284,
-        "line_end": 284,
-        "page": null
-       },
-       "found": {
-        "doc": "ai-act.txt",
-        "line_start": 284,
-        "line_end": 284,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility.",
-      "location": {
-       "doc": "unfair-commercial-practices.txt",
-       "line_start": 217,
-       "line_end": 217,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "unfair-commercial-practices.txt",
-        "line_start": 217,
-        "line_end": 217,
-        "page": null
-       },
-       "found": {
-        "doc": "unfair-commercial-practices.txt",
-        "line_start": 217,
-        "line_end": 217,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "Both lines exist and assign the same named facility a total endowment of EUR 150 million (ai-act.txt:284) and an overall amount of EUR 2 billion made available (unfair-commercial-practices.txt:217), amounts that cannot both describe its funding and that no passage explains away."
-    }
-   },
-   {
-    "item": "I028",
-    "status": "supported",
-    "claim": "The maximum value of a repair voucher is EUR 50 in one act and EUR 500 per repair in the other.",
-    "anchors": [
-     {
-      "doc": "aml-regulation.txt",
-      "line_start": 1787,
-      "line_end": 1787,
-      "page": null
-     },
-     {
-      "doc": "whistleblowing.txt",
-      "line_start": 94,
-      "line_end": 94,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole"
-    ],
-    "evidence": [
-     {
-      "quote": "The value of a repair voucher shall not exceed EUR 50.",
-      "location": {
-       "doc": "aml-regulation.txt",
-       "line_start": 1787,
-       "line_end": 1787,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "aml-regulation.txt",
-        "line_start": 1787,
-        "line_end": 1787,
-        "page": null
-       },
-       "found": {
-        "doc": "aml-regulation.txt",
-        "line_start": 1787,
-        "line_end": 1787,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "Repair vouchers may be issued up to a value of EUR 500 per repair.",
-      "location": {
-       "doc": "whistleblowing.txt",
-       "line_start": 94,
-       "line_end": 94,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "whistleblowing.txt",
-        "line_start": 94,
-        "line_end": 94,
-        "page": null
-       },
-       "found": {
-        "doc": "whistleblowing.txt",
-        "line_start": 94,
-        "line_end": 94,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "The same named 'repair voucher' is capped at EUR 50 (aml-regulation.txt:1787) while vouchers may be issued up to EUR 500 per repair (whistleblowing.txt:94), a discrepancy the texts do not explain."
-    }
-   },
-   {
-    "item": "I029",
-    "status": "supported",
-    "claim": "The simplified sustainability snapshot is said to consist of 12 data points in one act and to require 45 data points in the other.",
-    "anchors": [
-     {
-      "doc": "gdpr.txt",
-      "line_start": 768,
-      "line_end": 768,
-      "page": null
-     },
-     {
-      "doc": "temporary-agency-work.txt",
-      "line_start": 116,
-      "line_end": 116,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The simplified sustainability snapshot shall consist of 12 data points.",
-      "location": {
-       "doc": "gdpr.txt",
-       "line_start": 768,
-       "line_end": 768,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "gdpr.txt",
-        "line_start": 768,
-        "line_end": 768,
-        "page": null
-       },
-       "found": {
-        "doc": "gdpr.txt",
-        "line_start": 768,
-        "line_end": 768,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "Undertakings using the simplified sustainability snapshot shall report on 45 data points.",
-      "location": {
-       "doc": "temporary-agency-work.txt",
-       "line_start": 116,
-       "line_end": 116,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "temporary-agency-work.txt",
-        "line_start": 116,
-        "line_end": 116,
-        "page": null
-       },
-       "found": {
-        "doc": "temporary-agency-work.txt",
-        "line_start": 116,
-        "line_end": 116,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "supported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "The same named 'simplified sustainability snapshot' is said to consist of 12 data points (gdpr.txt:768) and its users to report on 45 data points (temporary-agency-work.txt:116), which cannot both be true of the same instrument."
-    }
-   }
-  ],
-  "unsupported": [
-   {
-    "item": "I018",
-    "status": "unsupported",
-    "claim": "Different duration of the digital first-filing exemption for start-ups: seven years versus three years.",
-    "anchors": [
-     {
-      "doc": "aml-regulation.txt",
-      "line_start": 685,
-      "line_end": 685,
-      "page": null
-     },
-     {
-      "doc": "vida-regulation.txt",
-      "line_start": 102,
-      "line_end": 102,
-      "page": null
-     }
-    ],
-    "found_by": [
-     "whole",
-     "lens/wide"
-    ],
-    "evidence": [
-     {
-      "quote": "The digital first-filing exemption shall cover start-ups established within the preceding seven years.",
-      "location": {
-       "doc": "vida-regulation.txt",
-       "line_start": 102,
-       "line_end": 102,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "vida-regulation.txt",
-        "line_start": 102,
-        "line_end": 102,
-        "page": null
-       },
-       "found": {
-        "doc": "vida-regulation.txt",
-        "line_start": 102,
-        "line_end": 102,
-        "page": null
-       }
-      }
-     },
-     {
-      "quote": "Start-ups that have existed for less than three years shall be eligible for the digital first-filing exemption.",
-      "location": {
-       "doc": "aml-regulation.txt",
-       "line_start": 685,
-       "line_end": 685,
-       "page": null
-      },
-      "check": {
-       "status": "exact",
-       "cited": {
-        "doc": "aml-regulation.txt",
-        "line_start": 685,
-        "line_end": 685,
-        "page": null
-       },
-       "found": {
-        "doc": "aml-regulation.txt",
-        "line_start": 685,
-        "line_end": 685,
-        "page": null
-       }
-      }
-     }
-    ],
-    "verdict": {
-     "verdict": "unsupported",
-     "method": "savant-whole-record-adjudication",
-     "reason": "A seven-year coverage is compatible with making start-ups under three years eligible; the second passage does not establish a three-year duration or cap."
+     "reason": "Both passages exist and set different notice periods (30 days vs three months) for an SME withdrawing from a voluntary data-sharing arrangement, with no explanation of the difference.",
+     "score": null,
+     "checks": null,
+     "challenge": null
     }
    }
   ]
  },
  "counts": {
   "proposed": 0,
-  "evidence_failed": 6,
+  "evidence_failed": 14,
   "evidence_verified": 0,
-  "supported": 28,
-  "unsupported": 1,
+  "supported": 29,
+  "unsupported": 0,
   "unresolved": 0
  },
  "assessment": {
@@ -2701,43 +3358,58 @@
   "estimates": [
    {
     "ci95": [
-     28.0,
-     29.52
+     29.0,
+     29.0
     ],
     "detail": {
-     "q1": 1,
-     "q2": 8,
-     "samples": 3
+     "q1": 0,
+     "q2": 3,
+     "samples": 4
     },
-    "estimate": 28.04,
+    "estimate": 29.0,
     "method": "chao2",
-    "observed": 28,
-    "remaining_upper": 1.52
+    "observed": 29,
+    "remaining_upper": 0.0
    },
    {
     "ci95": [
-     28.0,
-     28.0
+     29.0,
+     29.0
     ],
     "detail": {
-     "n1": 24,
-     "n2": 28,
-     "overlap": 24
+     "q1": 0,
+     "samples": 4
     },
-    "estimate": 28.0,
+    "estimate": 29.0,
+    "method": "jackknife1",
+    "observed": 29,
+    "remaining_upper": 0.0
+   },
+   {
+    "ci95": [
+     29.0,
+     29.0
+    ],
+    "detail": {
+     "dependent": true,
+     "n1": 29,
+     "n2": 29,
+     "overlap": 29
+    },
+    "estimate": 29.0,
     "method": "chapman:lensxwhole",
-    "observed": 28,
+    "observed": 29,
     "remaining_upper": 0.0
    }
   ],
-  "evidence_validity": 0.957,
+  "evidence_validity": 0.935,
   "families": {
-   "lens": 24,
-   "whole": 28
+   "lens": 29,
+   "whole": 29
   },
   "reasons": [],
-  "support_rate": 0.974,
-  "supported_items": 28
+  "support_rate": 1.0,
+  "supported_items": 29
  },
  "assumptions": [
   "Closed population: the set of true items does not change while the investigation runs.",
@@ -2749,23 +3421,24 @@
  ],
  "coverage": {
   "documents": 77,
-  "documents_with_findings": 45,
+  "documents_with_findings": 48,
   "documents_with_supported_findings": 40,
-  "documents_never_reported": 32
+  "documents_never_reported": 29
  },
  "runs": [
   {
    "run_id": "R01-whole",
    "strategy": "whole",
    "usage": {
-    "cached_tokens": 2888704,
+    "cached_tokens": 0,
     "calls": 1,
-    "cost_usd": 0.038147,
-    "input_tokens": 2888726,
-    "output_tokens": 18516,
-    "seconds": 234.46
+    "cost_usd": 0.294895,
+    "estimated_usd": 0.0,
+    "input_tokens": 2888749,
+    "output_tokens": 12040,
+    "seconds": 184.52
    },
-   "wall_seconds": 295.07,
+   "wall_seconds": 184.63,
    "findings": 28
   },
   {
@@ -2774,27 +3447,44 @@
    "usage": {
     "cached_tokens": 2888704,
     "calls": 1,
-    "cost_usd": 0.036605,
-    "input_tokens": 2888726,
-    "output_tokens": 15432,
-    "seconds": 194.92
+    "cost_usd": 0.036282,
+    "estimated_usd": 0.0,
+    "input_tokens": 2888749,
+    "output_tokens": 14780,
+    "seconds": 181.53
    },
-   "wall_seconds": 195.88,
-   "findings": 26
+   "wall_seconds": 181.64,
+   "findings": 29
   },
   {
    "run_id": "R03-lens-wide",
    "strategy": "lens/wide",
    "usage": {
-    "cached_tokens": 2888576,
+    "cached_tokens": 2888704,
     "calls": 1,
-    "cost_usd": 0.039911,
-    "input_tokens": 2888762,
-    "output_tokens": 22014,
-    "seconds": 295.39
+    "cost_usd": 0.041523,
+    "estimated_usd": 0.0,
+    "input_tokens": 2888785,
+    "output_tokens": 25256,
+    "seconds": 374.23
    },
-   "wall_seconds": 295.47,
-   "findings": 28
+   "wall_seconds": 374.33,
+   "findings": 30
+  },
+  {
+   "run_id": "R04-lens-gaps",
+   "strategy": "lens/gaps",
+   "usage": {
+    "cached_tokens": 2888704,
+    "calls": 1,
+    "cost_usd": 0.040429,
+    "estimated_usd": 0.0,
+    "input_tokens": 2888964,
+    "output_tokens": 23032,
+    "seconds": 274.93
+   },
+   "wall_seconds": 275.02,
+   "findings": 29
   }
  ],
  "decisions": [
@@ -2806,56 +3496,67 @@
    "strategy": "whole"
   },
   {
-   "seq": 8,
+   "seq": 9,
    "action": "run",
    "rule": "P2-replicate",
    "explanation": "an estimate needs at least two independent whole-record investigations",
    "strategy": "whole"
   },
   {
-   "seq": 14,
+   "seq": 16,
    "action": "run",
    "rule": "P3-complement",
    "explanation": "lens/wide differs from what has been tried",
    "strategy": "lens"
   },
   {
-   "seq": 19,
+   "seq": 22,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "lens/gaps differs from what has been tried (lens/wide retired: it added nothing new)",
+   "strategy": "lens"
+  },
+  {
+   "seq": 28,
    "action": "certify",
    "rule": "P1-certify",
-   "explanation": "Every assurance condition holds.",
+   "explanation": "Every stopping condition holds. This is a decision to stop, not a guarantee of coverage: the estimates assume the methods detect items independently, and they share one model.",
    "strategy": null
   }
  ],
  "timing": {
-  "to_first_progress_s": null,
-  "to_first_information_s": 295.1,
-  "to_first_supported_finding_s": 494.0,
-  "to_decision_s": 1078.2
+  "to_first_progress_s": 160.5,
+  "to_first_information_s": 184.8,
+  "to_first_supported_finding_s": 511.5,
+  "to_decision_s": 1429.0
  },
  "usage": {
-  "input_tokens": 14448517,
+  "input_tokens": 17337760,
   "cached_tokens": 14443392,
-  "output_tokens": 71801,
-  "cost_usd": 0.1808,
-  "calls": 5
+  "output_tokens": 93121,
+  "cost_usd": 0.4804,
+  "calls": 6
  },
  "receipt": {
-  "events": 21,
-  "head": "8cae69f43ff3201802135d1f5111828118a303e3095119a996c63397c66e4d62",
+  "events": 30,
+  "head": "bc081ae9d6b129fb0d42ef2cb2b986b3fbc13f652349d0247986db837111193d",
   "policy": {
    "thresholds": {
+    "dependence_check": true,
     "diminishing": 0.1,
     "max_unresolved_share": 0.1,
     "min_families": 2,
     "min_support_rate": 0.6,
     "min_validity": 0.9,
+    "pooled_jackknife": true,
     "rising": 0.2,
     "tolerance": 0.1,
+    "unique_contribution": true,
     "unstable_jaccard": 0.3,
-    "whole_cap": 4
+    "whole_cap": 4,
+    "window_cap": 2
    },
-   "version": "2.1"
+   "version": "2.2"
   },
   "support_judge": "savant-whole-record-adjudication"
  }

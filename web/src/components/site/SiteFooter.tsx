@@ -11,8 +11,9 @@ export function SiteFooter() {
         </p>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2">
           <Link className="hover:text-fg" href="/investigations/">Investigations</Link>
-          <Link className="hover:text-fg" href="/method/">How it works</Link>
-          <a className="hover:text-fg" href={`${REPO}/blob/main/SECURITY.md`}>Security</a>
+          <Link className="hover:text-fg" href="/docs/">Docs</Link>
+          <Link className="hover:text-fg" href="/docs/api/">API</Link>
+          <Link className="hover:text-fg" href="/docs/security/">Security</Link>
           <a className="hover:text-fg" href={REPO}>Source</a>
         </nav>
       </div>

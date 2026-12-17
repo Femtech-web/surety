@@ -172,6 +172,8 @@ class RateLimiter:
         limit, window = self.rates[action]
         with self.lock, self.db:
             now = self.clock()
+            longest = max(w for _, w in self.rates.values())
+            self.db.execute("DELETE FROM hits WHERE t <= ?", (now - longest,))  # clients who never return leave nothing behind
             self.db.execute("DELETE FROM hits WHERE client = ? AND action = ? AND t <= ?", (client, action, now - window))
             times = [t for (t,) in self.db.execute("SELECT t FROM hits WHERE client = ? AND action = ? ORDER BY t", (client, action))]
             if len(times) >= limit:
@@ -547,7 +549,10 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
         finally:
             os.remove(path)
         return {"ok": all(c.ok for c in checks), "complete": not any(c.skipped for c in checks),
-                "checks": [{**c.__dict__, "verdict": c.verdict} for c in checks]}
+                "checks": [{**c.__dict__, "verdict": c.verdict} for c in checks],
+                "scope": "integrity: the hash chain and everything re-derivable from the journal against the record",
+                "authenticity": "not checked here: a server cannot vouch for its own signature. Verify signature.json offline "
+                                "against the published key: surety verify events.jsonl <record> --signature signature.json"}
 
     return api
 

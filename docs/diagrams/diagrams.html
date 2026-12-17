@@ -66,14 +66,14 @@
         box(c, 40, 120, 230, 150, 'The record', ['millions of tokens', 'fingerprinted'], { fill: '#eeeeee' });
         box(c, 330, 110, 270, 170, '1. Discover', ['Savant reads the', 'whole record', '(or bounded windows)'], { fill: '#cfe8d8' });
         box(c, 660, 110, 280, 170, '2. Verify', ['quotes exist: code', 'claims supported:', 'Savant adjudication'], { fill: '#cfe8d8' });
-        box(c, 1000, 110, 340, 170, '3. Estimate', ['what may be missing,', 'from 2+ independent', 'methods (Chao2, Chapman)'], { fill: '#f6e3b3' });
+        box(c, 1000, 110, 340, 170, '3. Estimate', ['what may be missing,', 'from repeated readings', '(assumes independence)'], { fill: '#f6e3b3' });
         arrow(c, 270, 195, 330, 195);
         arrow(c, 600, 195, 660, 195);
         arrow(c, 940, 195, 1000, 195);
-        box(c, 420, 380, 560, 170, '4. Decide, by named rule', ['continue with a different method  ·  escalate', 'refuse, listing every unmet condition', 'certify only when every condition holds'], { fill: '#f6e3b3' });
+        box(c, 420, 380, 560, 170, '4. Decide, by named rule', ['continue with a different method  ·  escalate', 'refuse, listing every unmet condition', 'stop only when every condition holds: never a guarantee'], { fill: '#f6e3b3' });
         arrow(c, 1170, 280, 900, 380);
         arrow(c, 420, 470, 470, 285, 'different method', { dx: -70, dy: 0, dashed: true });
-        box(c, 1060, 420, 300, 150, 'Receipt', ['hash-chained journal', '`surety verify`: no model'], { fill: '#e3e3e3', dashed: true });
+        box(c, 1060, 420, 300, 150, 'Receipt', ['hash-chained journal', 'signed · `surety verify`: no model'], { fill: '#e3e3e3', dashed: true });
         arrow(c, 980, 470, 1060, 490);
         text(svg, 700, 640, 'Unsupported or unresolved findings never count towards coverage. A repeated failure to find something is not proof of absence.', { size: 20, color: MUTED });
       }
@@ -81,17 +81,17 @@
       function systemDesign(c) {
         const { svg } = c;
         text(svg, 700, 52, 'System design', { size: 34, weight: 700 });
-        box(c, 60, 100, 380, 120, 'Web workspace', ['Next.js · replays and live runs'], { fill: '#eeeeee' });
+        box(c, 60, 100, 380, 120, 'Web workspace', ['Next.js on Vercel · replays · live · docs'], { fill: '#eeeeee' });
         box(c, 520, 100, 360, 120, 'CLI · SDK', ['surety investigate / verify'], { fill: '#eeeeee' });
-        box(c, 960, 100, 380, 120, 'HTTP API', ['FastAPI · Server-Sent Events'], { fill: '#eeeeee' });
-        box(c, 300, 300, 800, 150, 'Investigation engine', ['event-sourced lifecycle · journal = receipt', 'budget · resume · cancel · response cache by run'], { fill: '#cfe8d8' });
+        box(c, 960, 100, 380, 120, 'HTTP API', ['FastAPI on Fly.io · streaming · signing'], { fill: '#eeeeee' });
+        box(c, 300, 300, 800, 150, 'Investigation engine', ['event-sourced · hash-chained journal = receipt', 'budget · resume · cancel · Ed25519-signed receipts'], { fill: '#cfe8d8' });
         arrow(c, 250, 220, 420, 300); arrow(c, 700, 220, 700, 300); arrow(c, 1150, 220, 980, 300);
         box(c, 40, 540, 300, 150, 'Strategies', ['whole · lens · expand', 'window sweep'], { fill: '#cfe8d8' });
-        box(c, 380, 540, 300, 150, 'Verification', ['quote existence (code)', 'semantic support (judge)'], { fill: '#cfe8d8' });
-        box(c, 720, 540, 300, 150, 'Assurance', ['estimators · assumptions', 'policy v2 (pure)'], { fill: '#f6e3b3' });
+        box(c, 380, 540, 300, 150, 'Verification', ['quotes: code, exact', 'support: Savant as judge'], { fill: '#cfe8d8' });
+        box(c, 720, 540, 300, 150, 'Assurance', ['estimators · assumptions', 'policy v2.2 (pure)'], { fill: '#f6e3b3' });
         box(c, 1060, 540, 300, 150, 'Corpus', ['content-addressed', 'manifest · staleness'], { fill: '#eeeeee' });
         arrow(c, 450, 450, 190, 540); arrow(c, 620, 450, 530, 540); arrow(c, 780, 450, 870, 540); arrow(c, 950, 450, 1210, 540);
-        box(c, 40, 770, 520, 100, 'Model ports', ['Savant (long context) · Snap (decisions) · fakes'], { fill: '#e3e3e3' });
+        box(c, 40, 770, 520, 100, 'Model ports', ['SubQ Savant (whole-record reads, judge) · test fakes'], { fill: '#e3e3e3' });
         arrow(c, 190, 690, 250, 770);
         box(c, 860, 770, 500, 100, 'eval/ (isolated)', ['benchmarks · answer keys · scorers'], { dashed: true });
         text(svg, 710, 830, 'never imported by the engine', { size: 18, color: MUTED });

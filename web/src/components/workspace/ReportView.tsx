@@ -1,6 +1,9 @@
 "use client";
 
+import { useState } from "react";
+import { API_BASE } from "@/lib/api";
 import { formatInt, formatUsd } from "@/lib/format";
+import { verifySignature, type SignatureResult } from "@/lib/receipt-check";
 import type { Item } from "@/lib/investigation";
 import { useReviews } from "@/lib/local";
 import { reportFacts, reportMarkdown } from "@/lib/report-md";
@@ -77,7 +80,7 @@ export function ReportView({ state, title, excerpts, downloads, items }: Workspa
         </dl>
         {f.unmet.length ? (
           <section className="mt-6">
-            <h3 className="text-[15px] font-medium">Why it did not stop with confidence</h3>
+            <h3 className="text-[15px] font-medium">Why the investigation did not stop</h3>
             <ul className="mt-2 list-disc space-y-1 pl-5 text-[13px] text-fg-2">{f.unmet.map((u) => <li key={u}>{u}</li>)}</ul>
           </section>
         ) : null}
@@ -103,8 +106,64 @@ export function ReportView({ state, title, excerpts, downloads, items }: Workspa
             {downloads.signatureKey ? ` The signature (key ${downloads.signatureKey}) shows this deployment produced it.` : " This receipt is not signed yet: it is signed once the investigation concludes."}
           </p>
         </div>
+        {downloads.receipt ? <Checks receipt={downloads.receipt} signature={downloads.signature} corpus={state.manifest.name} /> : null}
         <p className="px-1 text-[12px] text-fg-3">{items.length} findings in total, {STATUS.supported.label.toLowerCase()} first.</p>
       </aside>
+    </div>
+  );
+}
+
+type Integrity = { ok: boolean; checks: { name: string; verdict: string; detail: string }[] } | { error: string };
+
+/** Integrity is re-derived by the API; authenticity is checked here, against the key built into this app. */
+function Checks({ receipt, signature, corpus }: { receipt: string; signature: string | null; corpus: string }) {
+  const [integrity, setIntegrity] = useState<Integrity | null>(null);
+  const [authentic, setAuthentic] = useState<SignatureResult | null>(null);
+  const [busy, setBusy] = useState<string | null>(null);
+
+  async function checkIntegrity() {
+    if (!API_BASE) return;
+    setBusy("integrity");
+    try {
+      const body = await fetch(receipt).then((r) => r.text());
+      const r = await fetch(`${API_BASE}/api/verify?corpus=${encodeURIComponent(corpus)}`, { method: "POST", body });
+      setIntegrity(r.ok ? await r.json() : { error: `The API answered ${r.status}.` });
+    } catch {
+      setIntegrity({ error: "The API could not be reached." });
+    }
+    setBusy(null);
+  }
+
+  async function checkSignature() {
+    if (!signature) return;
+    setBusy("signature");
+    setAuthentic(await verifySignature(receipt, signature).catch(() => ({ ok: false, detail: "The receipt or signature could not be fetched." })));
+    setBusy(null);
+  }
+
+  return (
+    <div className="card p-5">
+      <h3 className="text-[15px] font-medium">Verify</h3>
+      <div className="mt-3 grid gap-2">
+        {API_BASE ? <button type="button" className="btn" onClick={checkIntegrity} disabled={busy !== null}>{busy === "integrity" ? "Re-deriving" : "Check integrity"}</button> : null}
+        {signature ? <button type="button" className="btn" onClick={checkSignature} disabled={busy !== null}>{busy === "signature" ? "Checking" : "Verify signature"}</button> : null}
+      </div>
+      {integrity ? (
+        "error" in integrity ? <p className="mt-3 text-[12px] text-bad">{integrity.error}</p> : (
+          <ul className="mt-3 space-y-1 text-[12px]">
+            {integrity.checks.map((c) => (
+              <li key={c.name} className="flex gap-2" title={c.detail}>
+                <span className="font-mono" style={{ color: c.verdict === "PASS" ? "var(--ok)" : c.verdict === "SKIP" ? "var(--warn)" : "var(--bad)" }}>{c.verdict}</span>
+                <span className="text-fg-2">{c.name}</span>
+              </li>
+            ))}
+          </ul>
+        )
+      ) : null}
+      {authentic ? <p className="mt-3 text-[12px]" style={{ color: authentic.ok ? "var(--ok)" : "var(--bad)" }}>{authentic.detail}</p> : null}
+      <p className="mt-3 text-[12px] leading-relaxed text-fg-3">
+        Integrity: the API re-derives every check from the receipt. Authenticity: your browser checks the signature against the published key.
+      </p>
     </div>
   );
 }

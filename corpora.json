@@ -5,7 +5,7 @@
   "documents": 5,
   "tokens": 5200,
   "kind": "sample",
-  "minutes": 3,
+  "minutes": 2,
   "description": "Five port-authority documents written for this demo: two genuine conflicts, one difference a regulation explains, and an instruction planted to mislead AI reviewers."
  },
  "nightshift-eu": {

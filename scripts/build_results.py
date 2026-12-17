@@ -4,14 +4,15 @@ Writes web/public/results.json. Each row names its source; nothing is typed by h
   uv run python scripts/build_results.py
 """
 import datetime
+import glob
 import json
 import os
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
-from eval.compare_with_merging import ipps_reads, naive_rule_over_orderings, nightshift_reads  # noqa: E402
-from eval.score_investigation import load, score_ipps, score_nightshift, summary  # noqa: E402
+from eval.compare_with_merging import ipps_reads, merged_at, naive_rule_over_orderings, nightshift_reads  # noqa: E402
+from eval.score_investigation import load, score_ipps, score_nightshift, score_sample, summary  # noqa: E402
 
 REC = os.path.join(ROOT, "web", "public", "recordings")
 KEYS = os.path.join(ROOT, "eval", "keys")
@@ -107,16 +108,74 @@ def main():
         snap["statement"] = (f"Snap separated correct from wrong findings with AUC {sn['auc']:.2f} against Savant's {sv['auc']:.2f}, "
                              + ("so it serves as the fast first-pass support judge." if snap["used"] else
                                 "so support is judged by Savant; Snap is not used for this step."))
-    out = {"generated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "rows": rows, "snap": snap}
+    out = {"generated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "rows": rows, "snap": snap,
+           "cases": ground_truth(ns, ip), "diversity": diversity(reads), "merging": merging(reads, ir)}
     with open(os.path.join(ROOT, "web", "public", "results.json"), "w") as f:
         json.dump(out, f, indent=1)
     write_readme(rows)
     print(json.dumps(out, indent=1))
 
 
+def ground_truth(ns, ip):
+    """Each replay scored against its independently established key, after the fact. The investigation never saw these."""
+    out = {}
+    if os.path.exists(ns):
+        t = score_nightshift(load(ns), os.path.join(KEYS, "nightshift-eu", "placement.json"))
+        out["nightshift-eu"] = {"key": "the benchmark's planted contradictions, committed by its authors", "unit": "contradictions",
+                                "found": t["found"], "of": t["planted"], "wrong": len(t["supported_not_planted"]), "missed": t["missed"]}
+    if os.path.exists(ip):
+        t = score_ipps(load(ip), os.path.join(KEYS, "ipps-fy2027", "key.json"))
+        out["ipps-fy2027"] = {"key": "the pages CMS corrected in notice 2026-19946", "unit": "corrected pages", "found": t["true_pages_found"],
+                              "of": t["of_true_pages"], "wrong": len(t["supported_pages_not_in_notice"]), "missed": None}
+    sp = os.path.join(REC, "sample-port-rules", "events.jsonl")
+    if os.path.exists(sp):
+        t = score_sample(load(sp), os.path.join(KEYS, "sample-port-rules", "key.json"))
+        out["sample-port-rules"] = {"key": "the demo record's own answer key", "unit": "genuine conflicts", "found": t["found"],
+                                    "of": t["genuine"], "wrong": len(t["supported_not_genuine"]), "missed": None}
+    return out
+
+
+def merging(ns_reads, ipps_reads_):
+    """Every kept live investigation against merging Experiment E's whole-record reads at about the same cost."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(ROOT, "eval", "data", "live", "*-policy-v*", "events.jsonl"))):
+        name = os.path.basename(os.path.dirname(path))
+        ev = load(path)
+        s = summary(ev)
+        if name.startswith("nightshift"):
+            t = score_nightshift(ev, os.path.join(KEYS, "nightshift-eu", "placement.json"))
+            adaptive, of, reads, unit = (t["found"], len(t["supported_not_planted"])), 30, ns_reads, "contradictions"
+        elif name.startswith("ipps"):
+            t = score_ipps(ev, os.path.join(KEYS, "ipps-fy2027", "key.json"))
+            adaptive, of, reads, unit = (t["true_pages_found"], len(t["supported_pages_not_in_notice"])), 33, ipps_reads_, "corrected pages"
+        else:
+            continue
+        m = merged_at(reads, s["cost_usd"])
+        out.append({"run": name, "policy": name.rsplit("-v", 1)[1], "outcome": s["outcome"], "unit": unit, "of": of,
+                    "adaptive": {"cost_usd": round(s["cost_usd"], 4), "found": adaptive[0], "wrong": adaptive[1]},
+                    "merged": {"reads": m["reads"], "cost_usd": m["cost_usd"], "found": m["true_found"],
+                               "wrong": m["wrong_items_counted"], "wrong_reports": m["wrong_reports_total"]}})
+    return out
+
+
+def diversity(reads):
+    """Which planted Nightshift contradictions each single read and each whole investigation found: detection differs
+    between runs, which no estimate within one investigation can see."""
+    rows = [{"label": "Benchmark authors' read" if i == 0 else f"Single read {i}", "kind": "read", "found": sorted(r["found"])}
+            for i, r in enumerate(reads)]
+    for version in ("2.0", "2.1", "2.2"):
+        path = os.path.join(ROOT, "eval", "data", "live", f"nightshift-policy-v{version}", "events.jsonl")
+        if os.path.exists(path):
+            t = score_nightshift(load(path), os.path.join(KEYS, "nightshift-eu", "placement.json"))
+            planted = sorted(json.load(open(os.path.join(KEYS, "nightshift-eu", "placement.json")))["items"])
+            rows.append({"label": f"Investigation, policy v{version}", "kind": "investigation", "found": [p for p in planted if p not in t["missed"]]})
+    items = sorted({p for r in rows for p in r["found"]} | set(json.load(open(os.path.join(KEYS, "nightshift-eu", "placement.json")))["items"]))
+    return {"record": "nightshift-eu", "items": items, "rows": rows}
+
+
 def write_readme(rows):
-    """Replace the README's results block with the computed rows, so the README cannot drift from the evidence."""
-    path = os.path.join(ROOT, "README.md")
+    """Replace the results block of the evaluation document with the computed rows, so it cannot drift from the evidence."""
+    path = os.path.join(ROOT, "docs", "evaluation.md")
     text = open(path).read()
     start, end = "<!-- RESULTS:START -->", "<!-- RESULTS:END -->"
     table = ["| Result | Value | Source |", "|---|---|---|"] + [f"| {r['measure']} | {r['value']} | `{r['source']}` |" for r in rows]

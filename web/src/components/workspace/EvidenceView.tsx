@@ -15,11 +15,23 @@ const BASE = 196;
 
 /** The whole record as one line, every finding at its true position. Two-passage findings are arcs: the farther apart
  * the passages, the higher the arc. Ticks mark where 128K-token windows would cut the record. */
+const FILTERS = [
+  { id: "supported", label: STATUS.supported.label, match: (s: Item["status"]) => s === "supported" },
+  { id: "unresolved", label: STATUS.unresolved.label, match: (s: Item["status"]) => s === "unresolved" },
+  { id: "rejected", label: "Rejected", match: (s: Item["status"]) => s === "unsupported" || s === "evidence_failed" },
+] as const;
+
 export function EvidenceView({ items, layout, excerpts, onOpen }: Props) {
   const [ref, width] = useElementWidth<HTMLDivElement>(960, 280);
   const [windows, setWindows] = useState(true);
   const [hover, setHover] = useState<Placed | null>(null);
-  const placed = useMemo(() => placeItems(items, layout, excerpts, width, BASE - 24), [items, layout, excerpts, width]);
+  const [hidden, setHidden] = useState<string[]>([]);
+  const visible = useMemo(() => items.filter((i) => !FILTERS.some((f) => hidden.includes(f.id) && f.match(i.status))), [items, hidden]);
+  const placed = useMemo(() => placeItems(visible, layout, excerpts, width, BASE - 24), [visible, layout, excerpts, width]);
+  const farthest = placed.filter((p): p is Extract<Placed, { kind: "arc" }> => p.kind === "arc" && p.item.status === "supported")
+    .sort((a, b) => b.distance - a.distance).slice(0, 6);
+  const byDoc = [...visible.reduce((m, i) => m.set(i.anchors[0]?.doc ?? "", (m.get(i.anchors[0]?.doc ?? "") ?? 0) + 1), new Map<string, number>())]
+    .sort((a, b) => b[1] - a[1]).slice(0, 6);
   const far = farthestSupported(items, layout, excerpts);
   const beyond = placed.filter((p) => p.kind === "arc" && p.item.status === "supported" && p.distance > CONTEXT_WINDOW).length;
   const scale = width / Math.max(1, layout.tokens);
@@ -29,22 +41,27 @@ export function EvidenceView({ items, layout, excerpts, onOpen }: Props) {
       <div className="grid gap-3 sm:grid-cols-3">
         <Fact label="Record" value={`${formatTokens(layout.tokens)} tokens`} hint={`${formatInt(layout.documents.length)} documents${layout.approximate ? " · positions estimated" : ""}`} />
         <Fact label="Farthest supported pair" value={far !== null ? `${formatTokens(far)} tokens apart` : "—"} hint="distance between its two passages" />
-        <Fact label="Beyond a 128K window" value={formatInt(beyond)} hint="supported pairs no single window could hold" />
+        <Fact label="Too far apart for most AI models" value={formatInt(beyond)} hint="supported pairs farther apart than a 128K-token window" />
       </div>
 
       <div className="card p-4 sm:p-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-fg-2" aria-label="Legend">
-            {(["supported", "unresolved", "unsupported", "evidence_failed"] as const).map((s) => (
-              <li key={s} className="flex items-center gap-1.5">
-                <svg width="18" height="6" aria-hidden="true"><line x1="0" y1="3" x2="18" y2="3" stroke={STATUS[s].color} strokeWidth="2" strokeDasharray={STATUS[s].dash} /></svg>
-                {STATUS[s].label}
-              </li>
-            ))}
-          </ul>
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Show findings by status">
+            {FILTERS.map((f) => {
+              const s = f.id === "rejected" ? "unsupported" : f.id;
+              const on = !hidden.includes(f.id);
+              return (
+                <button key={f.id} type="button" aria-pressed={on} onClick={() => setHidden(on ? [...hidden, f.id] : hidden.filter((h) => h !== f.id))}
+                  className={`chip h-7 gap-2 px-2.5 text-[12px] ${on ? "" : "opacity-45"}`}>
+                  <svg width="16" height="6" aria-hidden="true"><line x1="0" y1="3" x2="16" y2="3" stroke={STATUS[s as Item["status"]].color} strokeWidth="2" strokeDasharray={STATUS[s as Item["status"]].dash} /></svg>
+                  {f.label} <span className="num opacity-70">{items.filter((i) => f.match(i.status)).length}</span>
+                </button>
+              );
+            })}
+          </div>
           <label className="flex items-center gap-2 text-[12px] text-fg-2">
             <input type="checkbox" checked={windows} onChange={(e) => setWindows(e.target.checked)} className="accent-(--accent)" />
-            Show 128K windows
+            Show 128K-token window sizes
           </label>
         </div>
         <div ref={ref} className="relative mt-4">
@@ -83,6 +100,26 @@ export function EvidenceView({ items, layout, excerpts, onOpen }: Props) {
         <p className="mt-3 text-[12px] text-fg-3">
           The bar is the record, one segment per document. Select an arc or mark to open the finding.
         </p>
+      </div>
+
+      <div className="card p-5">
+        <h3 className="text-[15px] font-medium">{farthest.length ? "Farthest-apart supported pairs" : "Documents with the most findings"}</h3>
+        <ul className="mt-3 divide-y divide-line">
+          {farthest.length ? farthest.map((p) => (
+            <li key={p.item.key}>
+              <button type="button" onClick={() => onOpen(p.item.key)} onMouseEnter={() => setHover(p)} onMouseLeave={() => setHover(null)}
+                className="grid w-full gap-1 py-2.5 text-left sm:grid-cols-[110px_minmax(0,1fr)] sm:gap-4">
+                <span className="num font-mono text-[12px] text-fg-2">{formatTokens(p.distance)} apart</span>
+                <span className="line-clamp-2 text-[13px] leading-snug hover:underline">{p.item.claim}</span>
+              </button>
+            </li>
+          )) : byDoc.map(([doc, n]) => (
+            <li key={doc} className="flex items-baseline justify-between gap-4 py-2 text-[13px]">
+              <span className="truncate font-mono text-[12px]">{doc}</span>
+              <span className="num text-fg-2">{n}</span>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
   );

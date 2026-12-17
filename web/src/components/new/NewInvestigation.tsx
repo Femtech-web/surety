@@ -112,7 +112,7 @@ export function NewInvestigation() {
           {options.map((c) => (
             <Choice key={c.name} active={source?.kind === "registered" && source.name === c.name} onClick={() => setSource({ kind: "registered", name: c.name })}
               title={c.kind === "sample" ? "Sample: port authority rules" : c.name}
-              badge={c.kind === "sample" ? "about 3 minutes" : c.minutes ? `about ${c.minutes} minutes` : null}
+              badge={c.kind === "sample" ? "about 2 minutes" : c.minutes ? `about ${c.minutes} minutes` : null}
               text={c.description ?? ""}
               meta={`${formatInt(c.documents ?? 0)} documents · ${formatTokens(c.tokens ?? 0)} tokens`} />
           ))}

@@ -45,18 +45,18 @@ export const STATUS_ORDER: readonly FindingStatus[] = [
 
 export const PHASE: Record<Phase, { label: string; tone: string; wash: string; sentence: string }> = {
   created: { label: "Starting", tone: "var(--fg-2)", wash: "var(--surface-2)", sentence: "The investigation has been set up." },
-  investigating: { label: "Investigating", tone: "var(--accent)", wash: "var(--accent-wash)", sentence: "Reading, checking and deciding what to do next." },
+  investigating: { label: "In progress", tone: "var(--accent)", wash: "var(--accent-wash)", sentence: "Reading, checking and deciding what to do next." },
   certified: {
-    label: "Stopping criteria met", tone: "var(--ok)", wash: "var(--ok-wash)",
-    sentence: "Every stopping condition held. This is a decision to stop, not a guarantee that nothing was missed.",
+    label: "Enough evidence to stop", tone: "var(--ok)", wash: "var(--ok-wash)",
+    sentence: "Surety found enough evidence to stop looking. That is a judgement under stated assumptions, not proof that nothing was missed.",
   },
   refused: {
     label: "Not enough evidence", tone: "var(--bad)", wash: "var(--bad-wash)",
     sentence: "Surety could not show that the investigation was thorough enough, so it did not sign it off.",
   },
-  escalated: { label: "Escalated", tone: "var(--warn)", wash: "var(--warn-wash)", sentence: "No affordable method could close the gap, so it was handed on." },
+  escalated: { label: "Handed on", tone: "var(--warn)", wash: "var(--warn-wash)", sentence: "Nothing affordable could close the gap, so it was handed to another kind of search." },
   cancelled: { label: "Cancelled", tone: "var(--fg-2)", wash: "var(--surface-2)", sentence: "Stopped before a decision." },
-  failed: { label: "Interrupted", tone: "var(--warn)", wash: "var(--warn-wash)", sentence: "The model failed repeatedly; the investigation can resume from its journal." },
+  failed: { label: "Interrupted", tone: "var(--warn)", wash: "var(--warn-wash)", sentence: "The AI service failed repeatedly. The investigation can resume where it stopped, without repeating paid work." },
 };
 
 const STRATEGIES: Record<string, string> = {
@@ -77,12 +77,12 @@ export function describeStrategy(name: string | null): string {
 }
 
 const RULES: Record<string, string> = {
-  "P1-certify": "Stop: every stopping condition holds",
-  "P2-replicate": "Read again: one reading cannot estimate what it missed",
-  "P3-complement": "Change method: try a reading unlike those already tried",
-  "P4-resample": "Repeat a method that is still finding new evidence",
-  "P5-escalate": "Escalate: nothing affordable can close the gap",
-  "P6-refuse": "Refuse: the evidence is not enough to stop",
+  "P1-certify": "Stopped: the evidence was enough",
+  "P2-replicate": "Read the documents again",
+  "P3-complement": "Try a different way of reading",
+  "P4-resample": "Repeat a reading that is still finding new evidence",
+  "P5-escalate": "Hand the gap to another kind of search",
+  "P6-refuse": "Stopped: not enough evidence",
 };
 
 export function describeRule(rule: string): string {
@@ -112,6 +112,27 @@ export const JUDGE_CHECKS: { key: string; label: string; question: string }[] = 
 ];
 
 const FAMILIES = ["whole", "lens", "expand", "window", "retrieval", "agent"];
+
+/** The engine's unmet conditions, said plainly. Estimator lines collapse into one: the largest bound is what matters. */
+export function plainUnmet(reasons: readonly string[]): string[] {
+  const out: string[] = [];
+  let worst: { up: number; allowed: number } | null = null;
+  for (const r of reasons) {
+    const m = r.match(/up to ([\d.]+) items may remain unfound \(allowed ([\d.]+)\)/);
+    if (m) {
+      const up = Number(m[1]);
+      if (!worst || up > worst.up) worst = { up, allowed: Number(m[2]) };
+    } else if (r.includes("method(s)")) out.push("The different ways of reading have not yet confirmed each other.");
+    else if (r.includes("at least two investigations")) out.push("More than one reading is needed before anything can be estimated.");
+    else if (r.includes("no supported findings")) out.push("Nothing has been confirmed yet.");
+    else if (r.includes("of cited quotes exist")) out.push("Too many quoted passages could not be found in the documents.");
+    else if (r.includes("evidence-verified findings are supported")) out.push("Too many findings were not supported by their own evidence.");
+    else if (r.includes("remain unresolved")) out.push(`${r.split(" ")[0]} findings still need a decision.`);
+    else out.push(r);
+  }
+  if (worst) out.unshift(`Up to ${Math.round(worst.up)} more findings may exist; the stopping rule allows about ${Math.round(worst.allowed)}.`);
+  return out;
+}
 
 export function describeEstimator(method: string): string {
   if (method === "chao2") return "Chao2 across every reading";
