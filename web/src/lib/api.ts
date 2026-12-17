@@ -97,6 +97,11 @@ export const api = {
       method: "POST",
       headers: { "X-Control-Token": controlToken(id) ?? "" },
     }),
+  resume: (base: string, id: string) =>
+    request(base, `/api/investigations/${encodeURIComponent(id)}/resume`, z.object({ resuming: z.string() }), {
+      method: "POST",
+      headers: { "X-Control-Token": controlToken(id) ?? "" },
+    }),
   receiptUrl: (base: string, id: string) => `${base}/api/investigations/${encodeURIComponent(id)}/receipt`,
   signatureUrl: (base: string, id: string) => `${base}/api/investigations/${encodeURIComponent(id)}/signature`,
   excerpts: (base: string, id: string) => request(base, `/api/investigations/${encodeURIComponent(id)}/excerpts`, Excerpts),

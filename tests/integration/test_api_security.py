@@ -251,3 +251,22 @@ def test_s18_concluded_receipts_are_signed_and_the_signature_binds_the_journal(m
     assert signing.verify(sig, public, head, n)[0]
     assert not signing.verify(sig, public, "0" * 64, n)[0]
     assert not signing.verify(sig, signing.public_of(signing.load_private(signing.new_private_key())), head, n)[0]
+
+
+def test_s19_an_interrupted_investigation_resumes_with_its_control_token(make_client, model, monkeypatch):
+    from surety.models.ports import ModelError
+    calls = {"n": 0}
+    script = model.respond
+
+    def flaky(user, i):
+        calls["n"] += 1
+        return ModelError("stalled", sent=True) if calls["n"] <= 2 else script(user, i)
+    model.respond = flaky
+    client = make_client()
+    body = started(client)
+    assert wait_terminal(client, body["id"])["phase"] == "failed"
+    url = f"/api/investigations/{body['id']}/resume"
+    assert client.post(url).status_code == 403
+    assert client.post(url, headers={"X-Control-Token": body["control_token"]}).status_code == 202
+    assert wait_terminal(client, body["id"])["phase"] == "certified"
+    assert client.post(url, headers={"X-Control-Token": body["control_token"]}).status_code == 409

@@ -478,6 +478,22 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
         inv.cancel()
         return {"cancelling": inv_id}
 
+    @api.post("/api/investigations/{inv_id}/resume", status_code=202)
+    def resume(inv_id: str, x_control_token: str | None = Header(default=None)):
+        """Continue an interrupted investigation from its journal; responses already paid for are not paid again."""
+        inv = m.get(inv_id)
+        m.authorise(inv, x_control_token)
+        if inv.fold().phase.value != "failed":
+            raise HTTPException(409, "only an interrupted investigation can be resumed")
+        if os.path.exists(os.path.join(inv.root, "own-key")):
+            raise HTTPException(409, "this investigation ran on its own SubQ key, which is never stored; start it again")
+        with open(os.path.join(inv.root, "events.jsonl")) as fh:
+            name = json.loads(fh.readline())["payload"]["manifest"]["name"]
+        live = composition.reopen(inv.root, m.corpus_dir(name), VAR)
+        m.live[inv_id] = live
+        threading.Thread(target=live.resume, name=f"inv-{inv_id}", daemon=True).start()
+        return {"resuming": inv_id}
+
     @api.get("/api/investigations/{inv_id}/receipt")
     def receipt(inv_id: str):
         inv = m.get(inv_id)

@@ -225,6 +225,7 @@ export function applyEvent(state: InvestigationState | null, ev: JournalEvent): 
       s.concludedT = null;
       break;
     case "support_failed":
+      if (ev.payload.usage) s.usage = addUsage(s.usage, ev.payload.usage);
       break;
   }
   return s;

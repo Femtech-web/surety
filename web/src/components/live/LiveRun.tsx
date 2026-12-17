@@ -48,12 +48,16 @@ function LiveWorkspace({ base, id }: { base: string; id: string }) {
   const [excerpts, setExcerpts] = useState<Excerpts | null>(null);
   const [signatureKey, setSignatureKey] = useState<string | null>(null);
   const [cancelling, setCancelling] = useState(false);
+  const [generation, setGeneration] = useState(0);
   const canCancel = useSyncExternalStore(noChanges, () => controlToken(id) !== null, () => false);
   const layout = useMemo(() => (state ? layoutFromManifest(state.manifest) : null), [state]);
   const checked = state ? Object.keys(state.checks).length : 0;
   const concluded = state?.conclusion !== null && state !== null;
 
-  useEffect(() => (gone ? undefined : followEvents(base, id, { onEvent: dispatch, onStatus: setStatus, onError: setProblem })), [base, id, gone]);
+  useEffect(
+    () => (gone ? undefined : followEvents(base, id, { onEvent: dispatch, onStatus: setStatus, onError: setProblem })),
+    [base, id, gone, generation],
+  );
 
   useEffect(() => {
     let live = true;
@@ -89,6 +93,17 @@ function LiveWorkspace({ base, id }: { base: string; id: string }) {
       live = false;
     };
   }, [base, id, concluded]);
+
+  async function resume() {
+    setProblem(null);
+    try {
+      await api.resume(base, id);
+      setStatus("connecting");
+      setGeneration((g) => g + 1);
+    } catch (e) {
+      setProblem(e instanceof Error ? e.message : String(e));
+    }
+  }
 
   async function cancel() {
     setCancelling(true);
@@ -126,6 +141,7 @@ function LiveWorkspace({ base, id }: { base: string; id: string }) {
           </p>
           <div className="flex gap-2">
             {!concluded && canCancel ? <button type="button" className="btn btn-sm" onClick={cancel} disabled={cancelling}>{cancelling ? "Cancelling" : "Cancel investigation"}</button> : null}
+            {state?.phase === "failed" && canCancel ? <button type="button" className="btn btn-sm btn-primary" onClick={resume}>Resume</button> : null}
           </div>
         </div>
       </div>

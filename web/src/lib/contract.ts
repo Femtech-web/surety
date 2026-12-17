@@ -180,7 +180,7 @@ const payloads = {
     usage: Usage,
     verdicts: z.record(z.string(), SupportCheck),
   }),
-  support_failed: z.object({ run_id: z.string(), error: z.string() }),
+  support_failed: z.object({ run_id: z.string(), error: z.string(), usage: Usage.optional() }),
   concluded: z.object({ phase: Phase, decision: Decision }),
   cancelled: z.object({ reason: z.string().default("cancelled") }),
   failed: z.object({ reason: z.string().default("failed") }),
