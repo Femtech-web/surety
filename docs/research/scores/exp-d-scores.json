@@ -1,0 +1,1244 @@
+{
+ "orig/Lexical reach (root terms)/lexical": {
+  "group_recall": "3/24",
+  "group_recall_frac": 0.125,
+  "keyword_free_recall": "1/21",
+  "keyword_free_recall_frac": 0.048,
+  "pages_flagged": 29,
+  "pages_listed": 3,
+  "pages_unlisted": 26,
+  "page_precision_vs_notice": 0.103,
+  "missed_groups": [
+   "G02",
+   "G04",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [
+   49646,
+   49676,
+   49790,
+   49800,
+   49801,
+   49802,
+   49803,
+   49804,
+   49805,
+   49853,
+   49860,
+   49957,
+   50016,
+   50017,
+   50129,
+   50203,
+   50212,
+   50213,
+   50276,
+   50341,
+   50353,
+   50370,
+   50372,
+   50373,
+   50380,
+   50414
+  ],
+  "tables_affected_found": "0/9",
+  "tables_false": [],
+  "quotes_verified": "0/0",
+  "cost": null
+ },
+ "orig/Savant full context/subq-savant-1.4-full-1.json": {
+  "group_recall": "7/24",
+  "group_recall_frac": 0.292,
+  "keyword_free_recall": "6/21",
+  "keyword_free_recall_frac": 0.286,
+  "pages_flagged": 9,
+  "pages_listed": 8,
+  "pages_unlisted": 1,
+  "page_precision_vs_notice": 0.889,
+  "missed_groups": [
+   "G01",
+   "G02",
+   "G08",
+   "G09",
+   "G10",
+   "G12",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [
+   50393
+  ],
+  "tables_affected_found": "3/9",
+  "tables_false": [],
+  "quotes_verified": "11/20",
+  "cost": {
+   "wall_secs": 440.4,
+   "tokens": {
+    "input": 1548146,
+    "cached": 0,
+    "output": 41208
+   },
+   "cost_usd_list": 0.1754
+  }
+ },
+ "orig/Savant full context/subq-savant-1.4-full-2.json": {
+  "group_recall": "10/24",
+  "group_recall_frac": 0.417,
+  "keyword_free_recall": "10/21",
+  "keyword_free_recall_frac": 0.476,
+  "pages_flagged": 16,
+  "pages_listed": 12,
+  "pages_unlisted": 4,
+  "page_precision_vs_notice": 0.75,
+  "missed_groups": [
+   "G01",
+   "G03",
+   "G04",
+   "G05",
+   "G07",
+   "G10",
+   "G12",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G22"
+  ],
+  "unlisted_pages": [
+   50412,
+   50418,
+   50455,
+   50456
+  ],
+  "tables_affected_found": "8/9",
+  "tables_false": [],
+  "quotes_verified": "21/29",
+  "cost": {
+   "wall_secs": 372.1,
+   "tokens": {
+    "input": 1548146,
+    "cached": 1548032,
+    "output": 34171
+   },
+   "cost_usd_list": 0.0326
+  }
+ },
+ "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json": {
+  "group_recall": "6/24",
+  "group_recall_frac": 0.25,
+  "keyword_free_recall": "6/21",
+  "keyword_free_recall_frac": 0.286,
+  "pages_flagged": 19,
+  "pages_listed": 6,
+  "pages_unlisted": 13,
+  "page_precision_vs_notice": 0.316,
+  "missed_groups": [
+   "G01",
+   "G02",
+   "G03",
+   "G04",
+   "G05",
+   "G07",
+   "G08",
+   "G10",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G20",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [
+   49790,
+   49801,
+   49804,
+   49806,
+   50369,
+   50372,
+   50373,
+   50375,
+   50393,
+   50397,
+   50402,
+   50404,
+   50417
+  ],
+  "tables_affected_found": "1/9",
+  "tables_false": [],
+  "quotes_verified": "14/36",
+  "cost": {
+   "wall_secs": 117.1,
+   "tokens": {
+    "input": 97046,
+    "cached": 0,
+    "output": 9856
+   },
+   "cost_usd_list": 0.0146
+  }
+ },
+ "orig/Snap page screening (p>=0.5)/snap-1.json": {
+  "group_recall": "0/24",
+  "group_recall_frac": 0.0,
+  "keyword_free_recall": "0/21",
+  "keyword_free_recall_frac": 0.0,
+  "pages_flagged": 0,
+  "pages_listed": 0,
+  "pages_unlisted": 0,
+  "page_precision_vs_notice": null,
+  "missed_groups": [
+   "G01",
+   "G02",
+   "G03",
+   "G04",
+   "G05",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [],
+  "tables_affected_found": "3/9",
+  "tables_false": [],
+  "quotes_verified": "0/0",
+  "cost": {
+   "wall_secs": 16.6,
+   "tokens": {
+    "input": 1868573,
+    "cached": 0,
+    "output": 0
+   },
+   "cost_usd_list": 0.0747
+  }
+ },
+ "orig/Codex search agent/codex-1.json": {
+  "group_recall": "21/24",
+  "group_recall_frac": 0.875,
+  "keyword_free_recall": "19/21",
+  "keyword_free_recall_frac": 0.905,
+  "pages_flagged": 28,
+  "pages_listed": 26,
+  "pages_unlisted": 2,
+  "page_precision_vs_notice": 0.929,
+  "missed_groups": [
+   "G07",
+   "G10",
+   "G20"
+  ],
+  "unlisted_pages": [
+   50392,
+   50393
+  ],
+  "tables_affected_found": "4/9",
+  "tables_false": [],
+  "quotes_verified": "116/117",
+  "cost": null
+ },
+ "orig/Codex search agent/codex-2.json": {
+  "group_recall": "21/24",
+  "group_recall_frac": 0.875,
+  "keyword_free_recall": "19/21",
+  "keyword_free_recall_frac": 0.905,
+  "pages_flagged": 30,
+  "pages_listed": 26,
+  "pages_unlisted": 4,
+  "page_precision_vs_notice": 0.867,
+  "missed_groups": [
+   "G07",
+   "G10",
+   "G20"
+  ],
+  "unlisted_pages": [
+   49676,
+   50392,
+   50393,
+   50452
+  ],
+  "tables_affected_found": "4/9",
+  "tables_false": [],
+  "quotes_verified": "121/124",
+  "cost": null
+ },
+ "orig/repeatability_full": 0.19,
+ "orig/snap_sweep": {
+  "0.05": {
+   "group_recall": "6/24",
+   "keyword_free_recall": "5/21",
+   "pages_flagged": 62,
+   "page_precision_vs_notice": 0.129
+  },
+  "0.1": {
+   "group_recall": "1/24",
+   "keyword_free_recall": "1/21",
+   "pages_flagged": 5,
+   "page_precision_vs_notice": 0.2
+  },
+  "0.2": {
+   "group_recall": "0/24",
+   "keyword_free_recall": "0/21",
+   "pages_flagged": 0,
+   "page_precision_vs_notice": null
+  },
+  "0.3": {
+   "group_recall": "0/24",
+   "keyword_free_recall": "0/21",
+   "pages_flagged": 0,
+   "page_precision_vs_notice": null
+  },
+  "0.5": {
+   "group_recall": "0/24",
+   "keyword_free_recall": "0/21",
+   "pages_flagged": 0,
+   "page_precision_vs_notice": null
+  }
+ },
+ "orig/adjudication_queue": [
+  {
+   "page": 49646,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49676,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Codex search agent/codex-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49790,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49800,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49801,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49802,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49803,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49804,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49805,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49806,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49853,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49860,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49957,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50016,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50017,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50129,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50203,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50212,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50213,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50276,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50341,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50353,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50369,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50370,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50372,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50373,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50375,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50380,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50392,
+   "flagged_by": [
+    "Codex search agent/codex-1.json",
+    "Codex search agent/codex-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50393,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-1.json",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "Codex search agent/codex-1.json",
+    "Codex search agent/codex-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50397,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50402,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50404,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50412,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50414,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50417,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50418,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50452,
+   "flagged_by": [
+    "Codex search agent/codex-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50455,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50456,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-2.json"
+   ],
+   "restated_old_values": []
+  }
+ ],
+ "ren/Lexical reach (root terms)/lexical": {
+  "group_recall": "3/24",
+  "group_recall_frac": 0.125,
+  "keyword_free_recall": "1/21",
+  "keyword_free_recall_frac": 0.048,
+  "pages_flagged": 29,
+  "pages_listed": 3,
+  "pages_unlisted": 26,
+  "page_precision_vs_notice": 0.103,
+  "missed_groups": [
+   "G02",
+   "G04",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [
+   49646,
+   49676,
+   49790,
+   49800,
+   49801,
+   49802,
+   49803,
+   49804,
+   49805,
+   49853,
+   49860,
+   49957,
+   50016,
+   50017,
+   50129,
+   50203,
+   50212,
+   50213,
+   50276,
+   50341,
+   50353,
+   50370,
+   50372,
+   50373,
+   50380,
+   50414
+  ],
+  "tables_affected_found": "0/9",
+  "tables_false": [],
+  "quotes_verified": "0/0",
+  "cost": null
+ },
+ "ren/Savant full context/subq-savant-1.4-full-1.json": {
+  "group_recall": "15/24",
+  "group_recall_frac": 0.625,
+  "keyword_free_recall": "13/21",
+  "keyword_free_recall_frac": 0.619,
+  "pages_flagged": 22,
+  "pages_listed": 16,
+  "pages_unlisted": 6,
+  "page_precision_vs_notice": 0.727,
+  "missed_groups": [
+   "G01",
+   "G02",
+   "G07",
+   "G09",
+   "G10",
+   "G12",
+   "G14",
+   "G16",
+   "G21"
+  ],
+  "unlisted_pages": [
+   49817,
+   49821,
+   50414,
+   50427,
+   50429,
+   50455
+  ],
+  "tables_affected_found": "4/9",
+  "tables_false": [],
+  "quotes_verified": "45/50",
+  "cost": {
+   "wall_secs": 525.3,
+   "tokens": {
+    "input": 1549220,
+    "cached": 0,
+    "output": 38926
+   },
+   "cost_usd_list": 0.1744
+  }
+ },
+ "ren/Savant full context/subq-savant-1.4-full-2.json": {
+  "group_recall": "5/24",
+  "group_recall_frac": 0.208,
+  "keyword_free_recall": "4/21",
+  "keyword_free_recall_frac": 0.19,
+  "pages_flagged": 5,
+  "pages_listed": 5,
+  "pages_unlisted": 0,
+  "page_precision_vs_notice": 1.0,
+  "missed_groups": [
+   "G01",
+   "G02",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [],
+  "tables_affected_found": "3/9",
+  "tables_false": [],
+  "quotes_verified": "14/16",
+  "cost": {
+   "wall_secs": 223.1,
+   "tokens": {
+    "input": 1549220,
+    "cached": 1549184,
+    "output": 19357
+   },
+   "cost_usd_list": 0.0252
+  }
+ },
+ "ren/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json": {
+  "group_recall": "3/24",
+  "group_recall_frac": 0.125,
+  "keyword_free_recall": "3/21",
+  "keyword_free_recall_frac": 0.143,
+  "pages_flagged": 13,
+  "pages_listed": 3,
+  "pages_unlisted": 10,
+  "page_precision_vs_notice": 0.231,
+  "missed_groups": [
+   "G01",
+   "G02",
+   "G03",
+   "G05",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [
+   49789,
+   49797,
+   49801,
+   49804,
+   50370,
+   50372,
+   50373,
+   50398,
+   50400,
+   50408
+  ],
+  "tables_affected_found": "1/9",
+  "tables_false": [],
+  "quotes_verified": "19/32",
+  "cost": {
+   "wall_secs": 329.6,
+   "tokens": {
+    "input": 95363,
+    "cached": 0,
+    "output": 24091
+   },
+   "cost_usd_list": 0.0216
+  }
+ },
+ "ren/Snap page screening (p>=0.5)/snap-1.json": {
+  "group_recall": "0/24",
+  "group_recall_frac": 0.0,
+  "keyword_free_recall": "0/21",
+  "keyword_free_recall_frac": 0.0,
+  "pages_flagged": 0,
+  "pages_listed": 0,
+  "pages_unlisted": 0,
+  "page_precision_vs_notice": null,
+  "missed_groups": [
+   "G01",
+   "G02",
+   "G03",
+   "G04",
+   "G05",
+   "G06",
+   "G07",
+   "G08",
+   "G09",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24"
+  ],
+  "unlisted_pages": [],
+  "tables_affected_found": "3/9",
+  "tables_false": [],
+  "quotes_verified": "0/0",
+  "cost": {
+   "wall_secs": 16.4,
+   "tokens": {
+    "input": 1870219,
+    "cached": 0,
+    "output": 0
+   },
+   "cost_usd_list": 0.0748
+  }
+ },
+ "ren/Codex search agent/codex-1.json": {
+  "group_recall": "22/24",
+  "group_recall_frac": 0.917,
+  "keyword_free_recall": "19/21",
+  "keyword_free_recall_frac": 0.905,
+  "pages_flagged": 30,
+  "pages_listed": 28,
+  "pages_unlisted": 2,
+  "page_precision_vs_notice": 0.933,
+  "missed_groups": [
+   "G07",
+   "G10"
+  ],
+  "unlisted_pages": [
+   50392,
+   50393
+  ],
+  "tables_affected_found": "4/9",
+  "tables_false": [],
+  "quotes_verified": "104/105",
+  "cost": null
+ },
+ "ren/Codex search agent/codex-2.json": {
+  "group_recall": "21/24",
+  "group_recall_frac": 0.875,
+  "keyword_free_recall": "19/21",
+  "keyword_free_recall_frac": 0.905,
+  "pages_flagged": 28,
+  "pages_listed": 26,
+  "pages_unlisted": 2,
+  "page_precision_vs_notice": 0.929,
+  "missed_groups": [
+   "G07",
+   "G10",
+   "G20"
+  ],
+  "unlisted_pages": [
+   50392,
+   50393
+  ],
+  "tables_affected_found": "4/9",
+  "tables_false": [],
+  "quotes_verified": "113/114",
+  "cost": null
+ },
+ "ren/repeatability_full": 0.227,
+ "ren/snap_sweep": {
+  "0.05": {
+   "group_recall": "17/24",
+   "keyword_free_recall": "16/21",
+   "pages_flagged": 115,
+   "page_precision_vs_notice": 0.183
+  },
+  "0.1": {
+   "group_recall": "3/24",
+   "keyword_free_recall": "3/21",
+   "pages_flagged": 16,
+   "page_precision_vs_notice": 0.25
+  },
+  "0.2": {
+   "group_recall": "0/24",
+   "keyword_free_recall": "0/21",
+   "pages_flagged": 0,
+   "page_precision_vs_notice": null
+  },
+  "0.3": {
+   "group_recall": "0/24",
+   "keyword_free_recall": "0/21",
+   "pages_flagged": 0,
+   "page_precision_vs_notice": null
+  },
+  "0.5": {
+   "group_recall": "0/24",
+   "keyword_free_recall": "0/21",
+   "pages_flagged": 0,
+   "page_precision_vs_notice": null
+  }
+ },
+ "ren/adjudication_queue": [
+  {
+   "page": 49646,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49676,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49789,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49790,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49797,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49800,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49801,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49802,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49803,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49804,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49805,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49817,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49821,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49853,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49860,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 49957,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50016,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50017,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50129,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50203,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50212,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50213,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50276,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50341,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50353,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50370,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50372,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50373,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50380,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50392,
+   "flagged_by": [
+    "Codex search agent/codex-1.json",
+    "Codex search agent/codex-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50393,
+   "flagged_by": [
+    "Codex search agent/codex-1.json",
+    "Codex search agent/codex-2.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50398,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50400,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50408,
+   "flagged_by": [
+    "Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50414,
+   "flagged_by": [
+    "Lexical reach (root terms)/lexical",
+    "Savant full context/subq-savant-1.4-full-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50427,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50429,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-1.json"
+   ],
+   "restated_old_values": []
+  },
+  {
+   "page": 50455,
+   "flagged_by": [
+    "Savant full context/subq-savant-1.4-full-1.json"
+   ],
+   "restated_old_values": []
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+{
+ "summary": {
+  "downstream_page_groups": 26,
+  "reachable_by_root_terms": 5,
+  "not_reachable": [
+   "relative-weight normalization factor",
+   "unadjusted national average hourly wage",
+   "occupational-mix counts and adjusted average hourly wage; nursing subcategory table",
+   "Summary of FY2027 budget neutrality factors table",
+   "national average case-weighted CCRs and CCR adjustment factors (operating and capital)",
+   "fixed-loss outlier threshold; total operating payments; outlier payments; capital outlier factor",
+   "FY2026->FY2027 standardized amounts table",
+   "capital Federal rate percent increase",
+   "GAF/DRG budget neutrality factor; capital Federal rate; capital comparison table",
+   "fixed-loss threshold restated",
+   "LTCH area wage level budget neutrality factor; LTCH standard Federal rate",
+   "LTCH site-neutral HCO threshold (= site-neutral rate + IPPS fixed-loss amount)",
+   "LTCH payment example (rate; CBSA 16984 wage index)",
+   "Tables 1A-1E standardized amounts, capital rate, LTCH rate",
+   "hospital count in impact analysis",
+   "Impact Table I",
+   "Impact Table II",
+   "capital impact discussion",
+   "Table III total payments per case",
+   "LTCH impact Table IV",
+   "Table X small business impact"
+  ],
+  "seed_page_counts": {
+   "I-R3": 15,
+   "I-R4": 16,
+   "I-R13": 36,
+   "I-R2": 101
+  },
+  "rule_pages": 884,
+  "downstream_span_pages": [
+   49669,
+   50458
+  ],
+  "downstream_span_tokens_est": 1270664,
+  "precision_if_all_seed_pages_flagged": {
+   "I-R3": 0.133,
+   "I-R4": 0.0,
+   "I-R13": 0.028,
+   "I-R2": 0.02
+  }
+ },
+ "rows": [
+  {
+   "pages": [
+    49672
+   ],
+   "artifact": "MedPAR discharge count for relative weights",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": true
+  },
+  {
+   "pages": [
+    49677
+   ],
+   "artifact": "relative-weight normalization factor",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    49791
+   ],
+   "artifact": "count of hospitals removed for REH; count of hospitals in wage index",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": true
+  },
+  {
+   "pages": [
+    49798
+   ],
+   "artifact": "unadjusted national average hourly wage",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    49799
+   ],
+   "artifact": "occupational-mix counts and adjusted average hourly wage; nursing subcategory table",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50374
+   ],
+   "artifact": "Summary of FY2027 budget neutrality factors table",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50383
+   ],
+   "artifact": "national average case-weighted CCRs and CCR adjustment factors (operating and capital)",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50384
+   ],
+   "artifact": "fixed-loss outlier threshold; total operating payments; outlier payments; capital outlier factor",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50386
+   ],
+   "artifact": "FY2026->FY2027 standardized amounts table",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50391
+   ],
+   "artifact": "capital Federal rate percent increase",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50394
+   ],
+   "artifact": "GAF/DRG budget neutrality factor; capital Federal rate; capital comparison table",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50395
+   ],
+   "artifact": "fixed-loss threshold restated",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50396,
+    50399
+   ],
+   "artifact": "LTCH area wage level budget neutrality factor; LTCH standard Federal rate",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50406
+   ],
+   "artifact": "LTCH site-neutral HCO threshold (= site-neutral rate + IPPS fixed-loss amount)",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50407
+   ],
+   "artifact": "LTCH payment example (rate; CBSA 16984 wage index)",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50409
+   ],
+   "artifact": "Tables 1A-1E standardized amounts, capital rate, LTCH rate",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50413
+   ],
+   "artifact": "hospital count in impact analysis",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50415,
+    50416
+   ],
+   "artifact": "Impact Table I",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50419,
+    50420
+   ],
+   "artifact": "Impact Table II",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50424,
+    50425,
+    50426
+   ],
+   "artifact": "uncompensated care discussion and table",
+   "roots": [
+    "I-R3",
+    "I-R13"
+   ],
+   "lexically_reachable_from_root_terms": true
+  },
+  {
+   "pages": [
+    50446,
+    50447
+   ],
+   "artifact": "capital impact discussion",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50448,
+    50449
+   ],
+   "artifact": "Table III total payments per case",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50451
+   ],
+   "artifact": "LTCH impact Table IV",
+   "roots": [
+    "I-R3"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    50457,
+    50458
+   ],
+   "artifact": "Table X small business impact",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "lexically_reachable_from_root_terms": false
+  },
+  {
+   "pages": [
+    49669
+   ],
+   "artifact": "ICD-10-PCS new/total code counts (3 cells)",
+   "roots": [
+    "I-R2"
+   ],
+   "lexically_reachable_from_root_terms": true
+  },
+  {
+   "pages": [
+    49750
+   ],
+   "artifact": "Infuse NTAP qualifying code list",
+   "roots": [
+    "I-R2"
+   ],
+   "lexically_reachable_from_root_terms": true
+  }
+ ]
+}

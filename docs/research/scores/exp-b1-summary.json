@@ -1,0 +1,351 @@
+{
+ "Savant full context": {
+  "runs": 3,
+  "accuracy_decided": [
+   0.958,
+   0.891,
+   1.0
+  ],
+  "recall_affected": [
+   0.882,
+   0.778,
+   1.0
+  ],
+  "precision_affected": [
+   0.983,
+   0.972,
+   1.0
+  ],
+  "specificity": [
+   0.957,
+   0.933,
+   1.0
+  ],
+  "cannot_determine": [
+   7,
+   9,
+   3
+  ],
+  "errors_per_run": [
+   [],
+   [
+    "T5:unaffected",
+    "Q_RW_NORM:unaffected",
+    "Q_MEDPAR_N:unaffected",
+    "Q_BN_DRG:unaffected",
+    "Q_BN_CAPDRG:unaffected",
+    "Q_UCP_FACTOR1_2:affected"
+   ],
+   [
+    "Q_UCP_FACTOR1_2:affected"
+   ]
+  ],
+  "agreement": [
+   "pairwise status agreement: [0.719, 0.891, 0.828]"
+  ],
+  "quotes_ok/total": [
+   "69/83",
+   "69/76",
+   "66/74"
+  ],
+  "scope_checks_passed(of 5)": [
+   4,
+   3,
+   5
+  ],
+  "wall_secs": [
+   417.3,
+   454.9,
+   524.2
+  ],
+  "cost_usd_list": [
+   0.1724,
+   0.0329,
+   0.0337
+  ]
+ },
+ "Savant restricted (search agent)": {
+  "runs": 1,
+  "accuracy_decided": [
+   0.885,
+   0.885,
+   0.885
+  ],
+  "recall_affected": [
+   0.667,
+   0.667,
+   0.667
+  ],
+  "precision_affected": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "specificity": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cannot_determine": [
+   12
+  ],
+  "errors_per_run": [
+   [
+    "T8C:unaffected",
+    "T12B:unaffected",
+    "Q_RW_NORM:unaffected",
+    "Q_BN_DRG:unaffected",
+    "Q_BN_CAPDRG:unaffected",
+    "Q_IMPUTED_FLOOR:unaffected"
+   ]
+  ],
+  "agreement": [],
+  "quotes_ok/total": [
+   "63/72"
+  ],
+  "scope_checks_passed(of 5)": [
+   1
+  ],
+  "wall_secs": [
+   1485.5
+  ],
+  "cost_usd_list": [
+   0.0865
+  ]
+ },
+ "Savant no documents": {
+  "runs": 3,
+  "accuracy_decided": [
+   0.877,
+   0.786,
+   0.942
+  ],
+  "recall_affected": [
+   0.629,
+   0.444,
+   0.8
+  ],
+  "precision_affected": [
+   0.982,
+   0.947,
+   1.0
+  ],
+  "specificity": [
+   0.956,
+   0.867,
+   1.0
+  ],
+  "cannot_determine": [
+   22,
+   12,
+   13
+  ],
+  "errors_per_run": [
+   [
+    "T4A:unaffected",
+    "T5:unaffected",
+    "T8C:unaffected",
+    "Q_RW_NORM:unaffected",
+    "Q_MEDPAR_N:unaffected",
+    "Q_BN_DRG:unaffected",
+    "Q_BN_CAPDRG:unaffected",
+    "Q_AHW:unaffected",
+    "Q_IMPUTED_FLOOR:unaffected"
+   ],
+   [
+    "T8C:unaffected",
+    "Q_UCP_FACTOR1_2:affected",
+    "Q_DSH_EMPIRICAL:affected"
+   ],
+   [
+    "T5:unaffected",
+    "T8C:unaffected",
+    "Q_RW_NORM:unaffected",
+    "Q_BN_DRG:unaffected",
+    "Q_BN_CAPDRG:unaffected"
+   ]
+  ],
+  "agreement": [
+   "pairwise status agreement: [0.562, 0.734, 0.75]"
+  ],
+  "quotes_ok/total": [
+   "0/0",
+   "0/0",
+   "0/0"
+  ],
+  "scope_checks_passed(of 5)": [
+   0,
+   3,
+   1
+  ],
+  "wall_secs": [
+   424.3,
+   881.8,
+   583.6
+  ],
+  "cost_usd_list": [
+   0.0087,
+   0.0149,
+   0.0104
+  ]
+ },
+ "Codex gpt-6.1-sol search agent": {
+  "runs": 3,
+  "accuracy_decided": [
+   0.97,
+   0.963,
+   0.982
+  ],
+  "recall_affected": [
+   0.844,
+   0.822,
+   0.867
+  ],
+  "precision_affected": [
+   0.958,
+   0.949,
+   0.974
+  ],
+  "specificity": [
+   0.903,
+   0.882,
+   0.944
+  ],
+  "cannot_determine": [
+   8,
+   10,
+   8
+  ],
+  "errors_per_run": [
+   [
+    "Q_SCH_MDH:affected"
+   ],
+   [
+    "Q_SCH_MDH:affected",
+    "Q_LOWVOLUME:affected"
+   ],
+   [
+    "T11:affected",
+    "Q_SCH_MDH:affected"
+   ]
+  ],
+  "agreement": [
+   "pairwise status agreement: [0.953, 0.938, 0.922]"
+  ],
+  "quotes_ok/total": [
+   "218/219",
+   "231/235",
+   "215/217"
+  ],
+  "scope_checks_passed(of 5)": [
+   2,
+   2,
+   2
+  ]
+ },
+ "Claude Opus search agent": {
+  "runs": 3,
+  "accuracy_decided": [
+   0.994,
+   0.982,
+   1.0
+  ],
+  "recall_affected": [
+   0.807,
+   0.756,
+   0.844
+  ],
+  "precision_affected": [
+   0.991,
+   0.974,
+   1.0
+  ],
+  "specificity": [
+   0.981,
+   0.944,
+   1.0
+  ],
+  "cannot_determine": [
+   9,
+   11,
+   9
+  ],
+  "errors_per_run": [
+   [
+    "Q_SCH_MDH:affected"
+   ],
+   [],
+   []
+  ],
+  "agreement": [
+   "pairwise status agreement: [0.922, 0.953, 0.906]"
+  ],
+  "quotes_ok/total": [
+   "208/208",
+   "167/167",
+   "177/177"
+  ],
+  "scope_checks_passed(of 5)": [
+   2,
+   2,
+   3
+  ]
+ },
+ "Claude no documents": {
+  "runs": 3,
+  "accuracy_decided": [
+   0.95,
+   0.911,
+   0.976
+  ],
+  "recall_affected": [
+   0.733,
+   0.556,
+   0.822
+  ],
+  "precision_affected": [
+   0.983,
+   0.974,
+   1.0
+  ],
+  "specificity": [
+   0.955,
+   0.933,
+   1.0
+  ],
+  "cannot_determine": [
+   22,
+   8,
+   11
+  ],
+  "errors_per_run": [
+   [
+    "T8C:unaffected"
+   ],
+   [
+    "T5:unaffected",
+    "T8C:unaffected",
+    "Q_RW_NORM:unaffected",
+    "Q_MEDPAR_N:unaffected",
+    "Q_LTCH_FIXEDLOSS:affected"
+   ],
+   [
+    "T8C:unaffected",
+    "Q_LTCH_FIXEDLOSS:affected"
+   ]
+  ],
+  "agreement": [
+   "pairwise status agreement: [0.688, 0.766, 0.922]"
+  ],
+  "quotes_ok/total": [
+   "0/0",
+   "0/0",
+   "0/0"
+  ],
+  "scope_checks_passed(of 5)": [
+   3,
+   3,
+   2
+  ]
+ }
+}

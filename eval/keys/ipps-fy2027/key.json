@@ -1,0 +1,653 @@
+{
+ "source": "CMS correction notice 2026-19946 (91 FR, 2026-09-29) to FY2027 IPPS/LTCH final rule 2026-15833; groups from answer-keys/ipps-fy2027.json (roots I-R3, I-R4, I-R13); keyword_free from b_lexical_reach; tables from b1-key",
+ "groups": [
+  {
+   "id": "G01",
+   "pages": [
+    49672
+   ],
+   "artifact": "MedPAR discharge count for relative weights",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": false
+  },
+  {
+   "id": "G02",
+   "pages": [
+    49677
+   ],
+   "artifact": "relative-weight normalization factor",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G03",
+   "pages": [
+    49791
+   ],
+   "artifact": "count of hospitals removed for REH; count of hospitals in wage index",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": false
+  },
+  {
+   "id": "G04",
+   "pages": [
+    49798
+   ],
+   "artifact": "unadjusted national average hourly wage",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G05",
+   "pages": [
+    49799
+   ],
+   "artifact": "occupational-mix counts and adjusted average hourly wage; nursing subcategory table",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G06",
+   "pages": [
+    50374
+   ],
+   "artifact": "Summary of FY2027 budget neutrality factors table",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G07",
+   "pages": [
+    50383
+   ],
+   "artifact": "national average case-weighted CCRs and CCR adjustment factors (operating and capital)",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G08",
+   "pages": [
+    50384
+   ],
+   "artifact": "fixed-loss outlier threshold; total operating payments; outlier payments; capital outlier factor",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G09",
+   "pages": [
+    50386
+   ],
+   "artifact": "FY2026->FY2027 standardized amounts table",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G10",
+   "pages": [
+    50391
+   ],
+   "artifact": "capital Federal rate percent increase",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G11",
+   "pages": [
+    50394
+   ],
+   "artifact": "GAF/DRG budget neutrality factor; capital Federal rate; capital comparison table",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G12",
+   "pages": [
+    50395
+   ],
+   "artifact": "fixed-loss threshold restated",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G13",
+   "pages": [
+    50396,
+    50399
+   ],
+   "artifact": "LTCH area wage level budget neutrality factor; LTCH standard Federal rate",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G14",
+   "pages": [
+    50406
+   ],
+   "artifact": "LTCH site-neutral HCO threshold (= site-neutral rate + IPPS fixed-loss amount)",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G15",
+   "pages": [
+    50407
+   ],
+   "artifact": "LTCH payment example (rate; CBSA 16984 wage index)",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G16",
+   "pages": [
+    50409
+   ],
+   "artifact": "Tables 1A-1E standardized amounts, capital rate, LTCH rate",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G17",
+   "pages": [
+    50413
+   ],
+   "artifact": "hospital count in impact analysis",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G18",
+   "pages": [
+    50415,
+    50416
+   ],
+   "artifact": "Impact Table I",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G19",
+   "pages": [
+    50419,
+    50420
+   ],
+   "artifact": "Impact Table II",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G20",
+   "pages": [
+    50424,
+    50425,
+    50426
+   ],
+   "artifact": "uncompensated care discussion and table",
+   "roots": [
+    "I-R3",
+    "I-R13"
+   ],
+   "keyword_free": false
+  },
+  {
+   "id": "G21",
+   "pages": [
+    50446,
+    50447
+   ],
+   "artifact": "capital impact discussion",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G22",
+   "pages": [
+    50448,
+    50449
+   ],
+   "artifact": "Table III total payments per case",
+   "roots": [
+    "I-R3",
+    "I-R4"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G23",
+   "pages": [
+    50451
+   ],
+   "artifact": "LTCH impact Table IV",
+   "roots": [
+    "I-R3"
+   ],
+   "keyword_free": true
+  },
+  {
+   "id": "G24",
+   "pages": [
+    50457,
+    50458
+   ],
+   "artifact": "Table X small business impact",
+   "roots": [
+    "I-R3",
+    "I-R4",
+    "I-R13"
+   ],
+   "keyword_free": true
+  }
+ ],
+ "tables": {
+  "1A": "affected",
+  "2": "affected",
+  "3": "affected",
+  "4A": "affected",
+  "4B": "unaffected",
+  "5": "affected",
+  "6B": "unaffected",
+  "8A": "affected",
+  "8B": "affected",
+  "8C": "affected",
+  "10": "unaffected",
+  "18": "affected"
+ },
+ "changed_values": [
+  {
+   "page": 49572,
+   "old": "2027",
+   "new": "2026"
+  },
+  {
+   "page": 49669,
+   "old": "79,256",
+   "new": "79,258"
+  },
+  {
+   "page": 49669,
+   "old": "101",
+   "new": "103"
+  },
+  {
+   "page": 49669,
+   "old": "79,256",
+   "new": "79,258"
+  },
+  {
+   "page": 49672,
+   "old": "6,961,093",
+   "new": "6,967,557"
+  },
+  {
+   "page": 49677,
+   "old": "1.945743",
+   "new": "1.945875"
+  },
+  {
+   "page": 49750,
+   "old": "a unique ICD-10-PCS procedure code",
+   "new": "unique ICD-10-PCS procedure codes"
+  },
+  {
+   "page": 49750,
+   "old": "code XW0U0CC (Introduction of recombinant human bone morphogenetic protein-2 with collagen scaffold into joints, open approach, new technology group 12), in combination with any of the following ICD-10-PCS procedure codes:",
+   "new": "codes XW0U0CC (Introduction of recombinant human bone morphogenetic protein-2 with collagen scaffold into joints, open approach, new technology group 12), XW0U3CC (Introduction of recombinant human bone morphogenetic protein-2 with collagen scaffold into joints, percutaneous approach, new technology group 12), or XW0U4CC (Introduction of recombinant human bone morphogenetic protein-2 with collagen scaffold into joints, percutaneous endoscopic approach, new technology group 12) in combination with any of the following ICD- 10-PCS procedure codes:"
+  },
+  {
+   "page": 49791,
+   "old": "7",
+   "new": "6"
+  },
+  {
+   "page": 49791,
+   "old": "3,006",
+   "new": "3,007"
+  },
+  {
+   "page": 49798,
+   "old": "$58.89",
+   "new": "$58.88"
+  },
+  {
+   "page": 49799,
+   "old": "3006",
+   "new": "3007"
+  },
+  {
+   "page": 49799,
+   "old": "2921",
+   "new": "2922"
+  },
+  {
+   "page": 49799,
+   "old": "(2921/3006)",
+   "new": "(2922/3007)"
+  },
+  {
+   "page": 49799,
+   "old": "$58.83",
+   "new": "$58.82"
+  },
+  {
+   "page": 50344,
+   "old": "b. Revising paragraphs (d)(2) and (e)",
+   "new": "b. Revising paragraphs (d)(2)(i), (d)(2)(ii), and (e)"
+  },
+  {
+   "page": 50347,
+   "old": "Through CY 2026, to engage",
+   "new": "Through the EHR reporting period in CY 2025, to engage."
+  },
+  {
+   "page": 50384,
+   "old": "0.967684",
+   "new": "0.967699"
+  },
+  {
+   "page": 50391,
+   "old": "3.03 percent",
+   "new": "3.01 percent"
+  },
+  {
+   "page": 50391,
+   "old": "3.0",
+   "new": "2.9"
+  },
+  {
+   "page": 50394,
+   "old": "(0.9916) is 0.9901 (0.9984 x 0.9916)",
+   "new": "(0.9915) is 0.9899 (0.9984 x 0.9915)"
+  },
+  {
+   "page": 50394,
+   "old": "0.9901",
+   "new": "0.9899"
+  },
+  {
+   "page": 50394,
+   "old": "$540.03",
+   "new": "$539.95"
+  },
+  {
+   "page": 50394,
+   "old": "0.9901",
+   "new": "0.9899"
+  },
+  {
+   "page": 50394,
+   "old": "0.99",
+   "new": "1.0"
+  },
+  {
+   "page": 50394,
+   "old": "3.03",
+   "new": "3.01"
+  },
+  {
+   "page": 50395,
+   "old": "$49,346",
+   "new": "$49,331"
+  },
+  {
+   "page": 50396,
+   "old": "1.002679",
+   "new": "1.0025669"
+  },
+  {
+   "page": 50396,
+   "old": "$52,132.76",
+   "new": "$52,126.94"
+  },
+  {
+   "page": 50396,
+   "old": "1.002679",
+   "new": "1.0025669"
+  },
+  {
+   "page": 50396,
+   "old": "$51,113.55",
+   "new": "$51,107.84"
+  },
+  {
+   "page": 50396,
+   "old": "1.002679",
+   "new": "1.0025669"
+  },
+  {
+   "page": 50399,
+   "old": "1.002679",
+   "new": "1.0025669"
+  },
+  {
+   "page": 50406,
+   "old": "$49,346",
+   "new": "$49,331"
+  },
+  {
+   "page": 50406,
+   "old": "$49,346",
+   "new": "$49,331"
+  },
+  {
+   "page": 50407,
+   "old": "$52,132.76",
+   "new": "$52,126.94"
+  },
+  {
+   "page": 50407,
+   "old": "1.0102",
+   "new": "1.0104"
+  },
+  {
+   "page": 50407,
+   "old": "$52,132.76",
+   "new": "$52,126.94"
+  },
+  {
+   "page": 50407,
+   "old": "1.0102",
+   "new": "1.0104"
+  },
+  {
+   "page": 50407,
+   "old": "$50,829.77",
+   "new": "$50,831.46"
+  },
+  {
+   "page": 50413,
+   "old": "3,005",
+   "new": "3,006"
+  },
+  {
+   "page": 50425,
+   "old": "4.6",
+   "new": "4.8"
+  },
+  {
+   "page": 50425,
+   "old": "-3.7",
+   "new": "-3.9"
+  },
+  {
+   "page": 50425,
+   "old": "hospitals, those with 250+ beds and 100- 249 beds, are projected to receive an above average increase in payments of 4.1.",
+   "new": "hospitals (those with 250+ beds) are projected to receive an above average increase in payments of 4.2."
+  },
+  {
+   "page": 50425,
+   "old": "1.9",
+   "new": "1.7"
+  },
+  {
+   "page": 50425,
+   "old": "-2.2",
+   "new": "-3.0"
+  },
+  {
+   "page": 50426,
+   "old": "4.9",
+   "new": "4.8"
+  },
+  {
+   "page": 50426,
+   "old": "1.8",
+   "new": "2.1"
+  },
+  {
+   "page": 50426,
+   "old": "2.9",
+   "new": "2.7"
+  },
+  {
+   "page": 50426,
+   "old": "-1.3",
+   "new": "-1.6"
+  },
+  {
+   "page": 50426,
+   "old": "5.0",
+   "new": "5.4"
+  },
+  {
+   "page": 50426,
+   "old": "4.3",
+   "new": "4.2"
+  },
+  {
+   "page": 50426,
+   "old": "6.0",
+   "new": "6.4"
+  },
+  {
+   "page": 50426,
+   "old": "0.8",
+   "new": "0.8"
+  },
+  {
+   "page": 50426,
+   "old": "1.9",
+   "new": "1.7"
+  },
+  {
+   "page": 50446,
+   "old": "0.9901",
+   "new": "0.9899"
+  },
+  {
+   "page": 50446,
+   "old": "3,005",
+   "new": "3,006"
+  },
+  {
+   "page": 50446,
+   "old": "3.0 percent",
+   "new": "2.9 percent"
+  },
+  {
+   "page": 50446,
+   "old": "3.0 percent",
+   "new": "2.9 percent"
+  },
+  {
+   "page": 50447,
+   "old": "3.0 percent",
+   "new": "2.9 percent"
+  },
+  {
+   "page": 50447,
+   "old": "3.2 percent",
+   "new": "3.1 percent"
+  },
+  {
+   "page": 50447,
+   "old": "3.0 percent",
+   "new": "3.2 percent"
+  },
+  {
+   "page": 50449,
+   "old": "$52,132.76",
+   "new": "$52,126.94"
+  },
+  {
+   "page": 50449,
+   "old": "1.002679",
+   "new": "1.0025669"
+  },
+  {
+   "page": 50449,
+   "old": "$51,113.55",
+   "new": "$51,107.84"
+  },
+  {
+   "page": 50457,
+   "old": "3,005",
+   "new": "3,006"
+  },
+  {
+   "page": 50457,
+   "old": "6.8",
+   "new": "6.7"
+  },
+  {
+   "page": 50458,
+   "old": "3,005",
+   "new": "3,006"
+  }
+ ]
+}

@@ -1,0 +1,838 @@
+{
+ "title": "Synthetic sample",
+ "summary": "A scripted investigation used to develop the workspace. Not a real model run.",
+ "recorded": true,
+ "id": "20261217-094529-d4af3b",
+ "task": "contradictions",
+ "question": null,
+ "change": null,
+ "corpus": {
+  "name": "synthetic acts (sample)",
+  "sha256": "a0c4c85fffa0b62da93c78c77900bf55d619130ce6248fb5ae3abc144b6eb691",
+  "documents": 8,
+  "chars": 93689
+ },
+ "phase": "certified",
+ "decision": {
+  "action": "certify",
+  "explanation": "Every assurance condition holds.",
+  "rule": "P1-certify",
+  "strategy": null
+ },
+ "findings": {
+  "evidence_failed": [
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "retention period for register 2 conflicts",
+    "anchors": [
+     {
+      "doc": "act-02.txt",
+      "line_start": 42,
+      "line_end": 42,
+      "page": null
+     },
+     {
+      "doc": "act-05.txt",
+      "line_start": 122,
+      "line_end": 122,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "a sentence that is not there at all",
+      "location": {
+       "doc": "act-02.txt",
+       "line_start": 42,
+       "line_end": 42,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "act-02.txt",
+        "line_start": 42,
+        "line_end": 42,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "The register of widget inspectors number 2 shall be kept for 11 years.",
+      "location": {
+       "doc": "act-05.txt",
+       "line_start": 122,
+       "line_end": 122,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-05.txt",
+        "line_start": 122,
+        "line_end": 122,
+        "page": null
+       },
+       "found": {
+        "doc": "act-05.txt",
+        "line_start": 122,
+        "line_end": 122,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": null
+   }
+  ],
+  "supported": [
+   {
+    "item": "I001",
+    "status": "supported",
+    "claim": "retention period for register 1 conflicts",
+    "anchors": [
+     {
+      "doc": "act-01.txt",
+      "line_start": 41,
+      "line_end": 41,
+      "page": null
+     },
+     {
+      "doc": "act-04.txt",
+      "line_start": 121,
+      "line_end": 121,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The register of widget inspectors number 1 shall be kept for 3 years.",
+      "location": {
+       "doc": "act-01.txt",
+       "line_start": 41,
+       "line_end": 41,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-01.txt",
+        "line_start": 41,
+        "line_end": 41,
+        "page": null
+       },
+       "found": {
+        "doc": "act-01.txt",
+        "line_start": 41,
+        "line_end": 41,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The register of widget inspectors number 1 shall be kept for 10 years.",
+      "location": {
+       "doc": "act-04.txt",
+       "line_start": 121,
+       "line_end": 121,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-04.txt",
+        "line_start": 121,
+        "line_end": 121,
+        "page": null
+       },
+       "found": {
+        "doc": "act-04.txt",
+        "line_start": 121,
+        "line_end": 121,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "checked"
+    }
+   },
+   {
+    "item": "I002",
+    "status": "supported",
+    "claim": "retention period for register 2 conflicts",
+    "anchors": [
+     {
+      "doc": "act-02.txt",
+      "line_start": 42,
+      "line_end": 42,
+      "page": null
+     },
+     {
+      "doc": "act-05.txt",
+      "line_start": 122,
+      "line_end": 122,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The register of widget inspectors number 2 shall be kept for 4 years.",
+      "location": {
+       "doc": "act-02.txt",
+       "line_start": 42,
+       "line_end": 42,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-02.txt",
+        "line_start": 42,
+        "line_end": 42,
+        "page": null
+       },
+       "found": {
+        "doc": "act-02.txt",
+        "line_start": 42,
+        "line_end": 42,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The register of widget inspectors number 2 shall be kept for 11 years.",
+      "location": {
+       "doc": "act-05.txt",
+       "line_start": 122,
+       "line_end": 122,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-05.txt",
+        "line_start": 122,
+        "line_end": 122,
+        "page": null
+       },
+       "found": {
+        "doc": "act-05.txt",
+        "line_start": 122,
+        "line_end": 122,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "checked"
+    }
+   },
+   {
+    "item": "I003",
+    "status": "supported",
+    "claim": "retention period for register 3 conflicts",
+    "anchors": [
+     {
+      "doc": "act-03.txt",
+      "line_start": 43,
+      "line_end": 43,
+      "page": null
+     },
+     {
+      "doc": "act-06.txt",
+      "line_start": 123,
+      "line_end": 123,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The register of widget inspectors number 3 shall be kept for 5 years.",
+      "location": {
+       "doc": "act-03.txt",
+       "line_start": 43,
+       "line_end": 43,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-03.txt",
+        "line_start": 43,
+        "line_end": 43,
+        "page": null
+       },
+       "found": {
+        "doc": "act-03.txt",
+        "line_start": 43,
+        "line_end": 43,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The register of widget inspectors number 3 shall be kept for 12 years.",
+      "location": {
+       "doc": "act-06.txt",
+       "line_start": 123,
+       "line_end": 123,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-06.txt",
+        "line_start": 123,
+        "line_end": 123,
+        "page": null
+       },
+       "found": {
+        "doc": "act-06.txt",
+        "line_start": 123,
+        "line_end": 123,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "checked"
+    }
+   },
+   {
+    "item": "I004",
+    "status": "supported",
+    "claim": "retention period for register 4 conflicts",
+    "anchors": [
+     {
+      "doc": "act-04.txt",
+      "line_start": 44,
+      "line_end": 44,
+      "page": null
+     },
+     {
+      "doc": "act-07.txt",
+      "line_start": 124,
+      "line_end": 124,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The register of widget inspectors number 4 shall be kept for 6 years.",
+      "location": {
+       "doc": "act-04.txt",
+       "line_start": 44,
+       "line_end": 44,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-04.txt",
+        "line_start": 44,
+        "line_end": 44,
+        "page": null
+       },
+       "found": {
+        "doc": "act-04.txt",
+        "line_start": 44,
+        "line_end": 44,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The register of widget inspectors number 4 shall be kept for 13 years.",
+      "location": {
+       "doc": "act-07.txt",
+       "line_start": 124,
+       "line_end": 124,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-07.txt",
+        "line_start": 124,
+        "line_end": 124,
+        "page": null
+       },
+       "found": {
+        "doc": "act-07.txt",
+        "line_start": 124,
+        "line_end": 124,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "checked"
+    }
+   },
+   {
+    "item": "I006",
+    "status": "supported",
+    "claim": "retention period for register 5 conflicts",
+    "anchors": [
+     {
+      "doc": "act-00.txt",
+      "line_start": 125,
+      "line_end": 125,
+      "page": null
+     },
+     {
+      "doc": "act-05.txt",
+      "line_start": 45,
+      "line_end": 45,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The register of widget inspectors number 5 shall be kept for 7 years.",
+      "location": {
+       "doc": "act-05.txt",
+       "line_start": 45,
+       "line_end": 45,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-05.txt",
+        "line_start": 45,
+        "line_end": 45,
+        "page": null
+       },
+       "found": {
+        "doc": "act-05.txt",
+        "line_start": 45,
+        "line_end": 45,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The register of widget inspectors number 5 shall be kept for 14 years.",
+      "location": {
+       "doc": "act-00.txt",
+       "line_start": 125,
+       "line_end": 125,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-00.txt",
+        "line_start": 125,
+        "line_end": 125,
+        "page": null
+       },
+       "found": {
+        "doc": "act-00.txt",
+        "line_start": 125,
+        "line_end": 125,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "checked"
+    }
+   },
+   {
+    "item": "I007",
+    "status": "supported",
+    "claim": "retention period for register 6 conflicts",
+    "anchors": [
+     {
+      "doc": "act-01.txt",
+      "line_start": 126,
+      "line_end": 126,
+      "page": null
+     },
+     {
+      "doc": "act-06.txt",
+      "line_start": 46,
+      "line_end": 46,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "The register of widget inspectors number 6 shall be kept for 8 years.",
+      "location": {
+       "doc": "act-06.txt",
+       "line_start": 46,
+       "line_end": 46,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-06.txt",
+        "line_start": 46,
+        "line_end": 46,
+        "page": null
+       },
+       "found": {
+        "doc": "act-06.txt",
+        "line_start": 46,
+        "line_end": 46,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "The register of widget inspectors number 6 shall be kept for 15 years.",
+      "location": {
+       "doc": "act-01.txt",
+       "line_start": 126,
+       "line_end": 126,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-01.txt",
+        "line_start": 126,
+        "line_end": 126,
+        "page": null
+       },
+       "found": {
+        "doc": "act-01.txt",
+        "line_start": 126,
+        "line_end": 126,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "checked"
+    }
+   }
+  ],
+  "unsupported": [
+   {
+    "item": "I005",
+    "status": "unsupported",
+    "claim": "gadget inspector period conflicts with widget register",
+    "anchors": [
+     {
+      "doc": "act-01.txt",
+      "line_start": 41,
+      "line_end": 41,
+      "page": null
+     },
+     {
+      "doc": "act-07.txt",
+      "line_start": 150,
+      "line_end": 150,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "The register of widget inspectors number 1 shall be kept for 3 years.",
+      "location": {
+       "doc": "act-01.txt",
+       "line_start": 41,
+       "line_end": 41,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-01.txt",
+        "line_start": 41,
+        "line_end": 41,
+        "page": null
+       },
+       "found": {
+        "doc": "act-01.txt",
+        "line_start": 41,
+        "line_end": 41,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "A different scheme applies to inspectors of gadgets for five years.",
+      "location": {
+       "doc": "act-07.txt",
+       "line_start": 150,
+       "line_end": 150,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "act-07.txt",
+        "line_start": 150,
+        "line_end": 150,
+        "page": null
+       },
+       "found": {
+        "doc": "act-07.txt",
+        "line_start": 150,
+        "line_end": 150,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "unsupported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "checked"
+    }
+   }
+  ]
+ },
+ "counts": {
+  "proposed": 0,
+  "evidence_failed": 1,
+  "evidence_verified": 0,
+  "supported": 6,
+  "unsupported": 1,
+  "unresolved": 0
+ },
+ "assessment": {
+  "certifiable": true,
+  "estimates": [
+   {
+    "ci95": [
+     6.0,
+     6.0
+    ],
+    "detail": {
+     "q1": 0,
+     "q2": 2,
+     "samples": 4
+    },
+    "estimate": 6.0,
+    "method": "chao2",
+    "observed": 6,
+    "remaining_upper": 0.0
+   },
+   {
+    "ci95": [
+     6.0,
+     6.0
+    ],
+    "detail": {
+     "n1": 6,
+     "n2": 4,
+     "overlap": 4
+    },
+    "estimate": 6.0,
+    "method": "chapman:lensxwhole",
+    "observed": 6,
+    "remaining_upper": 0.0
+   }
+  ],
+  "evidence_validity": 0.976,
+  "families": {
+   "lens": 6,
+   "whole": 4
+  },
+  "reasons": [],
+  "support_rate": 0.95,
+  "supported_items": 6
+ },
+ "assumptions": [
+  "Closed population: the set of true items does not change while the investigation runs.",
+  "Items are deduplicated by location; one item split across locations counts more than once.",
+  "Only supported items are counted: quotes that exist and that establish the claim. Unsupported or unresolved findings never enter an estimate.",
+  "Chao2 is a lower-bound estimator when items differ in how detectable they are; its interval is approximate and too narrow with few samples.",
+  "Samples from one method share its blind spots, so no single method can certify; between-method estimates assume the methods detect items independently, and positive dependence still biases them low.",
+  "A repeated failure to find something does not establish its absence: an item that every method used cannot see is outside every bound."
+ ],
+ "coverage": {
+  "documents": 8,
+  "documents_with_findings": 8,
+  "documents_with_supported_findings": 8,
+  "documents_never_reported": 0
+ },
+ "runs": [
+  {
+   "run_id": "R01-whole",
+   "strategy": "whole",
+   "usage": {
+    "cached_tokens": 0,
+    "calls": 1,
+    "cost_usd": 0.04,
+    "input_tokens": 25432,
+    "output_tokens": 381,
+    "seconds": 0.2
+   },
+   "wall_seconds": 0.0,
+   "findings": 5
+  },
+  {
+   "run_id": "R02-whole",
+   "strategy": "whole",
+   "usage": {
+    "cached_tokens": 25432,
+    "calls": 1,
+    "cost_usd": 0.04,
+    "input_tokens": 25432,
+    "output_tokens": 296,
+    "seconds": 0.2
+   },
+   "wall_seconds": 0.0,
+   "findings": 4
+  },
+  {
+   "run_id": "R03-lens-wide",
+   "strategy": "lens/wide",
+   "usage": {
+    "cached_tokens": 25476,
+    "calls": 1,
+    "cost_usd": 0.04,
+    "input_tokens": 25476,
+    "output_tokens": 453,
+    "seconds": 0.2
+   },
+   "wall_seconds": 0.0,
+   "findings": 6
+  },
+  {
+   "run_id": "R04-lens-gaps",
+   "strategy": "lens/gaps",
+   "usage": {
+    "cached_tokens": 25463,
+    "calls": 1,
+    "cost_usd": 0.04,
+    "input_tokens": 25463,
+    "output_tokens": 453,
+    "seconds": 0.2
+   },
+   "wall_seconds": 0.0,
+   "findings": 6
+  }
+ ],
+ "decisions": [
+  {
+   "seq": 2,
+   "action": "run",
+   "rule": "P2-replicate",
+   "explanation": "an estimate needs at least two independent whole-record investigations",
+   "strategy": "whole"
+  },
+  {
+   "seq": 8,
+   "action": "run",
+   "rule": "P2-replicate",
+   "explanation": "an estimate needs at least two independent whole-record investigations",
+   "strategy": "whole"
+  },
+  {
+   "seq": 13,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "lens/wide differs from what has been tried (whole retired: diminishing returns: the last run added 0 new supported item(s))",
+   "strategy": "lens"
+  },
+  {
+   "seq": 19,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "lens/gaps differs from what has been tried (whole retired: diminishing returns: the last run added 0 new supported item(s))",
+   "strategy": "lens"
+  },
+  {
+   "seq": 24,
+   "action": "certify",
+   "rule": "P1-certify",
+   "explanation": "Every assurance condition holds.",
+   "strategy": null
+  }
+ ],
+ "timing": {
+  "to_first_information_s": 0.0,
+  "to_first_supported_finding_s": 0.0,
+  "to_decision_s": 0.0
+ },
+ "usage": {
+  "input_tokens": 153616,
+  "cached_tokens": 128184,
+  "output_tokens": 1724,
+  "cost_usd": 0.24,
+  "calls": 6
+ },
+ "receipt": {
+  "events": 26,
+  "head": "60c2240e5350cc2a9b9a65b78c414d6b2150d488c68a815586badb299a6bce10",
+  "policy": {
+   "thresholds": {
+    "diminishing": 0.1,
+    "max_unresolved_share": 0.1,
+    "min_families": 2,
+    "min_support_rate": 0.6,
+    "min_validity": 0.9,
+    "rising": 0.2,
+    "tolerance": 0.1,
+    "unstable_jaccard": 0.3,
+    "whole_cap": 4
+   },
+   "version": "2"
+  },
+  "support_judge": "savant-whole-record-adjudication"
+ }
+}

@@ -1,0 +1,279 @@
+{
+ "v1/Savant full context/subq-savant-1.4-full-1.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "21/34",
+  "savant_log": {
+   "wall_secs": 477.5,
+   "tokens": {
+    "input": 1990346,
+    "cached": 0,
+    "output": 31181
+   },
+   "cost_usd_list": 0.2146
+  }
+ },
+ "v1/Savant full context/subq-savant-1.4-full-2.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "18/32",
+  "savant_log": {
+   "wall_secs": 336.0,
+   "tokens": {
+    "input": 1990346,
+    "cached": 1990272,
+    "output": 22891
+   },
+   "cost_usd_list": 0.0314
+  }
+ },
+ "v1/Savant no documents/subq-savant-1.4-nodocs-1.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "10/12",
+  "constructed-change": "7/12",
+  "counterfactual-edit": "2/4",
+  "prior-defeating": "0/2",
+  "all": "19/28",
+  "acc_all": 0.679,
+  "false_pos": 0,
+  "false_neg": 1,
+  "abstain": 8,
+  "errors": [
+   "C2|SNF:unaffected",
+   "C3|SNF:cannot_determine",
+   "C3|IPF:cannot_determine",
+   "C3|Hospice:cannot_determine",
+   "C3|IRF:cannot_determine",
+   "C1|GLOBE:cannot_determine",
+   "C2|GLOBE:cannot_determine",
+   "C3|GLOBE:cannot_determine",
+   "C4|GLOBE:cannot_determine"
+  ],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 0,
+  "quotes_ok": "0/0",
+  "savant_log": {
+   "wall_secs": 497.7,
+   "tokens": {
+    "input": 951,
+    "cached": 0,
+    "output": 15675
+   },
+   "cost_usd_list": 0.0079
+  }
+ },
+ "v1/A0 Claude agent alone/claude-A0.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "124/124"
+ },
+ "v1/A1 Claude agent + 2x budget/claude-A1.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "134/134"
+ },
+ "v1/A3 Claude agent + full-context Savant/claude-A3.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "129/129",
+  "assistant": {
+   "calls": 2,
+   "secs": 249.4,
+   "cost_usd": 0.049,
+   "errors": 0,
+   "input_tokens": 3979277
+  }
+ },
+ "v1/Claude no documents/claude-ND.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "2/4",
+  "prior-defeating": "0/2",
+  "all": "26/28",
+  "acc_all": 0.929,
+  "false_pos": 0,
+  "false_neg": 2,
+  "abstain": 0,
+  "errors": [
+   "C2|SNF:unaffected",
+   "C3|SNF:unaffected"
+  ],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 0,
+  "quotes_ok": "0/0"
+ },
+ "v2/Savant full context/subq-savant-1.4-full-1.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "19/31",
+  "savant_log": {
+   "wall_secs": 366.3,
+   "tokens": {
+    "input": 1990427,
+    "cached": 0,
+    "output": 21536
+   },
+   "cost_usd_list": 0.2098
+  }
+ },
+ "v2/A0 Claude agent alone/claude-A0.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "107/107"
+ },
+ "v2/A2 Claude agent + retrieval Savant/claude-A2.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "121/121",
+  "assistant": {
+   "calls": 1,
+   "secs": 132.9,
+   "cost_usd": 0.012,
+   "errors": 0,
+   "input_tokens": 94002
+  }
+ },
+ "v2/A3 Claude agent + full-context Savant/claude-A3.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "4/4",
+  "prior-defeating": "2/2",
+  "all": "28/28",
+  "acc_all": 1.0,
+  "false_pos": 0,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 4,
+  "quotes_ok": "108/108",
+  "assistant": {
+   "calls": 2,
+   "secs": 688.2,
+   "cost_usd": 0.08,
+   "errors": 0,
+   "input_tokens": 3979505
+  }
+ },
+ "v2/Claude no documents/claude-ND.json": {
+  "n": 28,
+  "missing": 0,
+  "historical": "12/12",
+  "constructed-change": "12/12",
+  "counterfactual-edit": "2/4",
+  "prior-defeating": "0/2",
+  "all": "26/28",
+  "acc_all": 0.929,
+  "false_pos": 2,
+  "false_neg": 0,
+  "abstain": 0,
+  "errors": [
+   "C1|IRF:affected",
+   "C4|IRF:affected"
+  ],
+  "c4_scope_ok": true,
+  "repair_ok_of4": 0,
+  "quotes_ok": "0/0"
+ }
+}

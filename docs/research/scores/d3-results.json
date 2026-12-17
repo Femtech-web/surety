@@ -1,0 +1,98 @@
+{
+ "orig/codex-1": {
+  "codex_groups": 21,
+  "added_pages": [
+   49801,
+   49803,
+   50398,
+   50412,
+   50418,
+   50452,
+   50455
+  ],
+  "new_true_groups": [],
+  "additions_precision": 0.0,
+  "unadjudicated": [],
+  "after": 21,
+  "wall_secs": 344.9,
+  "cost_usd_list": 0.0236
+ },
+ "orig/codex-2": {
+  "codex_groups": 21,
+  "added_pages": [
+   49673,
+   49801,
+   49809,
+   49881
+  ],
+  "new_true_groups": [],
+  "additions_precision": 0.0,
+  "unadjudicated": [
+   49673,
+   49809,
+   49881
+  ],
+  "after": 21,
+  "wall_secs": 59.5,
+  "cost_usd_list": 0.0171
+ },
+ "ren/codex-1": {
+  "codex_groups": 22,
+  "added_pages": [
+   49801,
+   49804,
+   49806,
+   49808,
+   50391,
+   50398,
+   50412,
+   50414,
+   50417,
+   50418,
+   50452,
+   50455,
+   50456
+  ],
+  "new_true_groups": [
+   "G10"
+  ],
+  "additions_precision": 0.077,
+  "unadjudicated": [
+   49808
+  ],
+  "after": 23,
+  "wall_secs": 496.6,
+  "cost_usd_list": 0.0282
+ },
+ "ren/codex-2": {
+  "codex_groups": 21,
+  "added_pages": [
+   49801,
+   49804,
+   49806,
+   49808,
+   49818,
+   49821,
+   49901,
+   50398,
+   50417,
+   50426,
+   50450,
+   50452,
+   50455
+  ],
+  "new_true_groups": [
+   "G20"
+  ],
+  "additions_precision": 0.077,
+  "unadjudicated": [
+   49808,
+   49818,
+   49901,
+   50450
+  ],
+  "after": 22,
+  "wall_secs": 450.5,
+  "cost_usd_list": 0.0279
+ }
+}

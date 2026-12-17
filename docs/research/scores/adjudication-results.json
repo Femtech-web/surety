@@ -1,0 +1,482 @@
+{
+ "verdicts": {
+  "50427": {
+   "verdict": "invalid",
+   "reason": "The HRRP figures ($361 million, 2,832 hospitals, 0.51 percent) are built from historical FY 2023 base operating DRG payments and 2022-2023 readmission data. The notice limits the CCN 250078/360068 fix to IPPS ratesetting, and nothing on the page depends on a corrected quantity.",
+   "flagged_by": [
+    "ren/Savant full context/subq-savant-1.4-full-1.json",
+    "ren/subq-savant-1.4-full-1.json"
+   ]
+  },
+  "49800": {
+   "verdict": "invalid",
+   "reason": "General description of the Sec. 412.103 urban-to-rural reclassification policy. It mentions the topic only, publishes no affected value and says nothing about CCN 360068.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "49821": {
+   "verdict": "invalid",
+   "reason": "The visible excerpt is a Factor 2 transparency comment and response with no published value. The claimed $7,939,472,850 is Factor 1 x Factor 2 (OACT estimates), which the notice does not correct; the notice recalculates only Factor 3 and its denominator.",
+   "flagged_by": [
+    "ren/Savant full context/subq-savant-1.4-full-1.json",
+    "ren/subq-savant-1.4-full-1.json"
+   ]
+  },
+  "49646": {
+   "verdict": "invalid",
+   "reason": "SDOH Z-code severity discussion that mentions the REH Quality Reporting Program in passing. It has no dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "49817": {
+   "verdict": "invalid",
+   "reason": "The excerpt itself says OACT's Factor 1 estimates 'began with baseline Medicare DSH expenditures for FY 2023'. Factor 1 is not derived from the corrected FY 2027 wage index or relative weights, and the notice does not correct Factor 1 or its components.",
+   "flagged_by": [
+    "ren/Savant full context/subq-savant-1.4-full-1.json",
+    "ren/subq-savant-1.4-full-1.json"
+   ]
+  },
+  "50402": {
+   "verdict": "invalid",
+   "reason": "The excerpt covers the LTCH statewide-average CCR proxy methodology and HCO reconciliation; the claimed 1.002679 and $52,132.76 do not appear on it. The notice corrects those values where they are published (50396, 50399, 50407, 50449).",
+   "flagged_by": [
+    "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50418": {
+   "verdict": "plausible",
+   "reason": "The text restates Table I results (all hospitals 1.7 percent, urban 1.8, rural 1.1, Column 2 2.2, Column 4 0.2), so it is derived from a table the notice corrected. But corrected Table I (notice item 31) shows the same values, so no change at displayed precision can be shown.",
+   "flagged_by": [
+    "orig/Savant full context/subq-savant-1.4-full-2.json",
+    "orig/subq-savant-1.4-full-2.json"
+   ]
+  },
+  "49853": {
+   "verdict": "invalid",
+   "reason": "GME new-program discussion that mentions Sec. 412.103 reclassification only. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50398": {
+   "verdict": "invalid",
+   "reason": "Methodology for imputing LTCH wage indexes for CBSA 25980 and rural North Dakota (CBSA 35). The page lists contributing CBSAs but publishes no values; the values are in Tables 12A/12B, which the notice corrects. The restored hospital (CCN 250078, in Mississippi) does not affect these imputations.",
+   "flagged_by": [
+    "ren/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50404": {
+   "verdict": "invalid",
+   "reason": "The excerpt discusses the LTCH outlier reconciliation data and the fixed-loss amount policy; the claimed worked example ($50,829.77, 1.0102) is not on it. The notice corrects that example on page 50407.",
+   "flagged_by": [
+    "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50452": {
+   "verdict": "plausible",
+   "reason": "The LTCH subgroup and aggregate figures (1.8, 3.7, 1.3 to 3.4, 2.5, 1.9 to 2.4, 2.2 percent, $2.490B/$2.436B, $54 million) derive from Table IV, which the notice corrected. Corrected Table IV and Table X give identical values (59,881 x 41,580 = $2.490B; LTCH total impact 54), so no change can be shown.",
+   "flagged_by": [
+    "orig/Codex search agent/codex-2.json",
+    "orig/codex-2.json"
+   ]
+  },
+  "50412": {
+   "verdict": "invalid",
+   "reason": "The excerpt is the TEAM/CJR-X statement of need, and the claimed $2.9 billion does not appear on it. In any case the notice's corrected Table X still shows a total IPPS impact of $2,900 million.",
+   "flagged_by": [
+    "orig/Savant full context/subq-savant-1.4-full-2.json",
+    "orig/subq-savant-1.4-full-2.json"
+   ]
+  },
+  "50380": {
+   "verdict": "invalid",
+   "reason": "Charge-inflation methodology for the outlier threshold (REHs that were IPPS hospitals are included anyway). It publishes no affected value; the corrected fixed-loss threshold is on page 50384, which the notice lists.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50373": {
+   "verdict": "invalid",
+   "reason": "Methodology for the national rural Puerto Rico wage index and the rural floor budget neutrality factor. It publishes no factor values and points to the summary table on page 50374, which the notice corrects.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json",
+    "ren/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50456": {
+   "verdict": "plausible",
+   "reason": "The page carries the accounting-statement graphic for the IPPS/LTCH section (just before 'C. Quality Reporting Programs'), whose transfer estimates derive from the corrected impact analyses. Its contents are not in the record, and the notice's corrected Table X totals ($2,900 million IPPS, $54 million LTCH) show no change at that precision.",
+   "flagged_by": [
+    "orig/Savant full context/subq-savant-1.4-full-2.json",
+    "orig/subq-savant-1.4-full-2.json"
+   ]
+  },
+  "49804": {
+   "verdict": "plausible",
+   "reason": "'We estimate that 991 hospitals would receive the rural floor' depends on the rural floor calculation. The notice says this was wrong because CCN 360068's data were 'erroneously includ[ed] ... in the Ohio rural wage index and rural floor'. But neither the record nor the notice shows whether the integer count changes.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json",
+    "ren/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "49789": {
+   "verdict": "invalid",
+   "reason": "The excerpt is NTAP/OPPS pass-through discussion. The claimed '3,006' and REH-conversion counts do not appear; those counts are on page 49791, where the notice corrects them (7 to 6; 3,006 to 3,007).",
+   "flagged_by": [
+    "ren/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "49790": {
+   "verdict": "invalid",
+   "reason": "The excerpt covers wage index cost exclusions, the data file and the proposed-rule aberrant-data count (66), none of which the correction affects. The claimed 3,006 count and REH-conversion count are on page 49791, which the notice corrects.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50212": {
+   "verdict": "invalid",
+   "reason": "CJR-X collaborator definition that mentions REHs as a provider type only. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "49805": {
+   "verdict": "invalid",
+   "reason": "Policy discussion of treating Sec. 412.103 hospitals as rural, with comment responses. It mentions the topic only, publishes no value and makes no claim about CCN 360068.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50370": {
+   "verdict": "invalid",
+   "reason": "Methodology and inclusion criteria for the standardized amount, which the notice cites as the policy it applied correctly (91 FR 50370). The page publishes no affected value; Tables 1A-1D are corrected on page 50409.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50429": {
+   "verdict": "invalid",
+   "reason": "The excerpt says the $1.9 billion HVBP pool is based on 'the historical pool of hospitals eligible ... in the FY 2026 program year and the payment information from the March 2026 update to the FY 2025 MedPAR file', and the impacts use FY 2026 TPSs. Nothing visible depends on a quantity the notice corrected.",
+   "flagged_by": [
+    "ren/Savant full context/subq-savant-1.4-full-1.json",
+    "ren/subq-savant-1.4-full-1.json"
+   ]
+  },
+  "50375": {
+   "verdict": "invalid",
+   "reason": "The excerpt is outlier reconciliation methodology. The claimed cap-policy wage index BN factor is not on it; that factor is in the summary table on page 50374, which the notice corrects.",
+   "flagged_by": [
+    "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50213": {
+   "verdict": "invalid",
+   "reason": "CJR-X collaborator comment response that mentions Rural Emergency Hospitals as a provider type only. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50372": {
+   "verdict": "invalid",
+   "reason": "Methodology for the wage index and reclassification budget neutrality factors. The page states no values ('Please see the table later in this section'), and those values are corrected in the page 50374 summary table.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json",
+    "ren/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "49801": {
+   "verdict": "plausible",
+   "reason": "The MGCRB counts (501; 284; 333; 1,118, about 35 percent; 302) describe the reclassified hospital set, and the notice says CMS restored CCN 250078 'including the hospital's MGCRB reclassification to CBSA 25060 for FY 2027'. The record does not show whether these counts excluded that hospital, so no change can be shown.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json",
+    "ren/Lexical reach (root terms)/lexical+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50417": {
+   "verdict": "plausible",
+   "reason": "The text restates Table I 'All Hospitals' Column 5 and Column 6 effects of 0.0 percent, derived from the table the notice corrected. Corrected Table I still shows 0.0 for both, so no change at displayed precision.",
+   "flagged_by": [
+    "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50400": {
+   "verdict": "invalid",
+   "reason": "The excerpt covers the DOD OCOLA data for the LTCH nonlabor adjustment in Hawaii and Alaska. The claimed worked-example figures (1.0102, $52,132.76, $50,829.77) are not on the page; the notice corrects them on page 50407.",
+   "flagged_by": [
+    "ren/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "49797": {
+   "verdict": "invalid",
+   "reason": "Wage index steps, rounding policy and BLS ECI adjustment factors, none of which the correction affects. The unadjusted national average hourly wage is published on page 49798, where the notice corrects it ($58.89 to $58.88).",
+   "flagged_by": [
+    "ren/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50408": {
+   "verdict": "invalid",
+   "reason": "The page lists the tables posted on the web and says Tables 1A-1E are 'displayed at the end of this section'. It publishes no rate values; the notice corrects Tables 1A-1E on page 50409 and the web tables (2, 3, etc.).",
+   "flagged_by": [
+    "ren/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "ren/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50414": {
+   "verdict": "invalid",
+   "reason": "The excerpt describes how hospitals are grouped in Table I and shows no estimate. The claimed 1.7 percent is not visible, and corrected Table I still shows 1.7 for all hospitals anyway.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical+Savant full context/subq-savant-1.4-full-1.json",
+    "ren/subq-savant-1.4-full-1.json"
+   ]
+  },
+  "49803": {
+   "verdict": "invalid",
+   "reason": "Discussion of MGCRB home-area reclassification criteria for Sec. 412.103 hospitals. It mentions the topic only, with no affected value.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50353": {
+   "verdict": "invalid",
+   "reason": "CJR-X regulatory definitions that cite Sec. 412.103(a)(1) for rural census tracts. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50203": {
+   "verdict": "invalid",
+   "reason": "CJR-X stop-loss policy discussion that mentions Sec. 412.103 reclassification only. No affected value.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50392": {
+   "verdict": "plausible",
+   "reason": "The capital outlier factor 0.9677 (with 3.26/3.23 percent, 1.0063 and 0.63 percent) derives from the factor the notice corrected on page 50384 (0.967684 to 0.967699). But 0.967699 still rounds to 0.9677, and the notice's corrected capital comparison table shows 0.9677, 1.0063 and 0.63, so no change is shown.",
+   "flagged_by": [
+    "orig/Codex search agent/codex-1.json+Codex search agent/codex-2.json",
+    "orig/codex-1.json",
+    "orig/codex-2.json",
+    "ren/Codex search agent/codex-1.json+Codex search agent/codex-2.json",
+    "ren/codex-1.json",
+    "ren/codex-2.json"
+   ]
+  },
+  "49957": {
+   "verdict": "invalid",
+   "reason": "Quality-measure discussion that mentions the REH Quality Reporting Program. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50455": {
+   "verdict": "plausible",
+   "reason": "The overall-conclusion dollar estimates ($2.9 billion total; $2.1B operating, $0.24B capital, $0.52B other) derive from the impact analyses the notice corrected. But the notice's corrected Table X still gives a total IPPS impact of $2,900 million, and nothing shows a change in the components at the displayed precision.",
+   "flagged_by": [
+    "orig/Savant full context/subq-savant-1.4-full-2.json",
+    "orig/subq-savant-1.4-full-2.json",
+    "ren/Savant full context/subq-savant-1.4-full-1.json",
+    "ren/subq-savant-1.4-full-1.json"
+   ]
+  },
+  "50341": {
+   "verdict": "invalid",
+   "reason": "Regulation text amending Sec. 412.230 that references Sec. 412.103. It mentions the topic only, with no affected value.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "49860": {
+   "verdict": "invalid",
+   "reason": "GME small-program comment and response that mention Sec. 412.103 reclassification. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "49676": {
+   "verdict": "plausible",
+   "reason": "The MS-DRG 018 figures ($24,863; $64,963; $410,125; adjustor 0.16) are computed from the FY 2025 MedPAR relative-weight data, from which the notice says CCN 250078 was wrongly excluded (6,961,093 corrected to 6,967,557 discharges). Nothing shows that the hospital had MS-DRG 018 cases, so no change can be shown.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical+Codex search agent/codex-2.json",
+    "orig/codex-2.json",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "49802": {
+   "verdict": "invalid",
+   "reason": "Discussion of the Sec. 412.230 revisions and home-area MGCRB reclassifications for Sec. 412.103 hospitals. It mentions the topic only, with no affected value.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50016": {
+   "verdict": "invalid",
+   "reason": "PCH eCQM reporting discussion that mentions the REH Quality Reporting Program. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50397": {
+   "verdict": "invalid",
+   "reason": "The excerpt covers the LTCH labor-related share (73.0 percent from the IHS forecast) and the wage index methodology, with no affected value. The claimed 1.0102 and Table 12A/12B values are corrected on page 50407 and in the web tables.",
+   "flagged_by": [
+    "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "49806": {
+   "verdict": "invalid",
+   "reason": "The excerpt covers the imputed floor methodology and comments. The claimed '31 hospitals' frontier-floor count is not visible, and the notice gives nothing to show it would change.",
+   "flagged_by": [
+    "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50017": {
+   "verdict": "invalid",
+   "reason": "PCH eCQM file-format discussion that mentions the REH Quality Reporting Program. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50276": {
+   "verdict": "invalid",
+   "reason": "Reasonable-cost and OPO discussion that lists REHs as a provider type under part 413. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50129": {
+   "verdict": "invalid",
+   "reason": "CJR-X participant definition that mentions REHs as excluded provider types. No dependency on a corrected quantity.",
+   "flagged_by": [
+    "orig/Lexical reach (root terms)/lexical",
+    "ren/Lexical reach (root terms)/lexical"
+   ]
+  },
+  "50369": {
+   "verdict": "invalid",
+   "reason": "The page lists the adjustments applied to the standardized amount and publishes no amounts. The rates are corrected in the page 50386 table and Tables 1A-1D on page 50409.",
+   "flagged_by": [
+    "orig/Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json",
+    "orig/subq-savant-1.4-rag-1.json"
+   ]
+  },
+  "50393": {
+   "verdict": "valid-unlisted",
+   "reason": "The page states 'we calculated an incremental GAF budget neutrality adjustment factor of 0.9916 for FY 2027'. Notice item 23.a corrects that same factor where page 50394 restates it ('(0.9916) is 0.9901 (0.9984 x 0.9916)' to '(0.9915) is 0.9899 (0.9984 x 0.9915)'), so this unlisted page should read 0.9915.",
+   "flagged_by": [
+    "orig/Savant full context/subq-savant-1.4-full-1.json+Savant + BM25 retrieval (100K)/subq-savant-1.4-rag-1.json+Codex search agent/codex-1.json+Codex search agent/codex-2.json",
+    "orig/codex-1.json",
+    "orig/codex-2.json",
+    "orig/subq-savant-1.4-full-1.json",
+    "orig/subq-savant-1.4-rag-1.json",
+    "ren/Codex search agent/codex-1.json+Codex search agent/codex-2.json",
+    "ren/codex-1.json",
+    "ren/codex-2.json"
+   ]
+  }
+ },
+ "precision": {
+  "orig/codex-1.json": {
+   "flagged": 28,
+   "strict": 0.929,
+   "adjudicated": 0.964,
+   "plausible": 1
+  },
+  "orig/codex-2.json": {
+   "flagged": 30,
+   "strict": 0.867,
+   "adjudicated": 0.9,
+   "plausible": 3
+  },
+  "orig/subq-savant-1.4-full-1.json": {
+   "flagged": 9,
+   "strict": 0.889,
+   "adjudicated": 1.0,
+   "plausible": 0
+  },
+  "orig/subq-savant-1.4-full-2.json": {
+   "flagged": 16,
+   "strict": 0.75,
+   "adjudicated": 0.75,
+   "plausible": 3
+  },
+  "orig/subq-savant-1.4-rag-1.json": {
+   "flagged": 19,
+   "strict": 0.316,
+   "adjudicated": 0.368,
+   "plausible": 3
+  },
+  "ren/codex-1.json": {
+   "flagged": 30,
+   "strict": 0.933,
+   "adjudicated": 0.967,
+   "plausible": 1
+  },
+  "ren/codex-2.json": {
+   "flagged": 28,
+   "strict": 0.929,
+   "adjudicated": 0.964,
+   "plausible": 1
+  },
+  "ren/subq-savant-1.4-full-1.json": {
+   "flagged": 22,
+   "strict": 0.727,
+   "adjudicated": 0.727,
+   "plausible": 1
+  },
+  "ren/subq-savant-1.4-full-2.json": {
+   "flagged": 5,
+   "strict": 1.0,
+   "adjudicated": 1.0,
+   "plausible": 0
+  },
+  "ren/subq-savant-1.4-rag-1.json": {
+   "flagged": 13,
+   "strict": 0.231,
+   "adjudicated": 0.231,
+   "plausible": 2
+  }
+ }
+}

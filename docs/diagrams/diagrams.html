@@ -1,0 +1,125 @@
+<!doctype html>
+<!--
+  Source of the hand-drawn diagrams in docs/images/. Open with ?d=<name> to show one, then capture it at its width and
+  height with a device scale of 2 (scripts/render_diagrams.sh). rough.js sketches every render slightly differently.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Surety diagrams</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/roughjs@4.6.6/bundled/rough.js"></script>
+    <style>
+      html, body { margin: 0; background: #ffffff; }
+      svg { display: block; font-family: 'Kalam', cursive; }
+    </style>
+  </head>
+  <body>
+    <script>
+      const INK = '#1b1b1b', MUTED = '#5c5c5c', GREEN = '#2f8f5b', OCHRE = '#e0a526', RED = '#c2412d', SLATE = '#6b7a8f';
+      const NS = 'http://www.w3.org/2000/svg';
+      const diagrams = {
+        'how-it-works': { width: 1400, height: 700, draw: howItWorks },
+        'system-design': { width: 1400, height: 900, draw: systemDesign },
+        'distant-evidence': { width: 1400, height: 600, draw: distantEvidence },
+      };
+
+      function canvas(width, height) {
+        const svg = document.createElementNS(NS, 'svg');
+        for (const [k, v] of Object.entries({ width, height, viewBox: `0 0 ${width} ${height}` })) svg.setAttribute(k, v);
+        const bg = document.createElementNS(NS, 'rect');
+        for (const [k, v] of Object.entries({ width, height, fill: '#ffffff' })) bg.setAttribute(k, v);
+        svg.appendChild(bg);
+        document.body.appendChild(svg);
+        return { svg, rc: rough.svg(svg) };
+      }
+
+      function text(svg, x, y, value, { size = 22, weight = 400, color = INK, anchor = 'middle' } = {}) {
+        const node = document.createElementNS(NS, 'text');
+        for (const [k, v] of Object.entries({ x, y, 'font-size': size, 'font-weight': weight, fill: color, 'text-anchor': anchor })) node.setAttribute(k, v);
+        node.textContent = value;
+        svg.appendChild(node);
+      }
+
+      function box({ svg, rc }, x, y, w, h, title, lines = [], { fill, dashed = false, titleSize = 26 } = {}) {
+        svg.appendChild(rc.rectangle(x, y, w, h, { stroke: INK, strokeWidth: dashed ? 1.6 : 2.2, roughness: 1.3, fill, fillStyle: 'hachure',
+          hachureGap: 7, fillWeight: 1.5, strokeLineDash: dashed ? [10, 8] : undefined }));
+        if (!title) return;
+        const total = titleSize + lines.length * 28;
+        let line = y + h / 2 - total / 2 + titleSize * 0.85;
+        text(svg, x + w / 2, line, title, { size: titleSize, weight: 700 });
+        for (const value of lines) { line += 28; text(svg, x + w / 2, line, value, { size: 19 }); }
+      }
+
+      function arrow({ svg, rc }, x1, y1, x2, y2, label, { dx = 0, dy = -12, dashed = false, anchor = 'middle', color = INK } = {}) {
+        const o = { stroke: color, strokeWidth: 2, roughness: 1.1, strokeLineDash: dashed ? [8, 7] : undefined };
+        svg.appendChild(rc.line(x1, y1, x2, y2, o));
+        const a = Math.atan2(y2 - y1, x2 - x1), L = 16;
+        svg.appendChild(rc.line(x2, y2, x2 - L * Math.cos(a - 0.45), y2 - L * Math.sin(a - 0.45), o));
+        svg.appendChild(rc.line(x2, y2, x2 - L * Math.cos(a + 0.45), y2 - L * Math.sin(a + 0.45), o));
+        if (label) text(svg, (x1 + x2) / 2 + dx, (y1 + y2) / 2 + dy, label, { size: 18, color: MUTED, anchor });
+      }
+
+      function howItWorks(c) {
+        const { svg } = c;
+        text(svg, 700, 52, 'One investigation, four questions, one receipt', { size: 34, weight: 700 });
+        box(c, 40, 120, 230, 150, 'The record', ['millions of tokens', 'fingerprinted'], { fill: '#eeeeee' });
+        box(c, 330, 110, 270, 170, '1. Discover', ['Savant reads the', 'whole record', '(or bounded windows)'], { fill: '#cfe8d8' });
+        box(c, 660, 110, 280, 170, '2. Verify', ['quotes exist: code', 'claims supported:', 'Savant adjudication'], { fill: '#cfe8d8' });
+        box(c, 1000, 110, 340, 170, '3. Estimate', ['what may be missing,', 'from 2+ independent', 'methods (Chao2, Chapman)'], { fill: '#f6e3b3' });
+        arrow(c, 270, 195, 330, 195);
+        arrow(c, 600, 195, 660, 195);
+        arrow(c, 940, 195, 1000, 195);
+        box(c, 420, 380, 560, 170, '4. Decide, by named rule', ['continue with a different method  ·  escalate', 'refuse, listing every unmet condition', 'certify only when every condition holds'], { fill: '#f6e3b3' });
+        arrow(c, 1170, 280, 900, 380);
+        arrow(c, 420, 470, 470, 285, 'different method', { dx: -70, dy: 0, dashed: true });
+        box(c, 1060, 420, 300, 150, 'Receipt', ['hash-chained journal', '`surety verify`: no model'], { fill: '#e3e3e3', dashed: true });
+        arrow(c, 980, 470, 1060, 490);
+        text(svg, 700, 640, 'Unsupported or unresolved findings never count towards coverage. A repeated failure to find something is not proof of absence.', { size: 20, color: MUTED });
+      }
+
+      function systemDesign(c) {
+        const { svg } = c;
+        text(svg, 700, 52, 'System design', { size: 34, weight: 700 });
+        box(c, 60, 100, 380, 120, 'Web workspace', ['Next.js · replays and live runs'], { fill: '#eeeeee' });
+        box(c, 520, 100, 360, 120, 'CLI · SDK', ['surety investigate / verify'], { fill: '#eeeeee' });
+        box(c, 960, 100, 380, 120, 'HTTP API', ['FastAPI · Server-Sent Events'], { fill: '#eeeeee' });
+        box(c, 300, 300, 800, 150, 'Investigation engine', ['event-sourced lifecycle · journal = receipt', 'budget · resume · cancel · response cache by run'], { fill: '#cfe8d8' });
+        arrow(c, 250, 220, 420, 300); arrow(c, 700, 220, 700, 300); arrow(c, 1150, 220, 980, 300);
+        box(c, 40, 540, 300, 150, 'Strategies', ['whole · lens · expand', 'window sweep'], { fill: '#cfe8d8' });
+        box(c, 380, 540, 300, 150, 'Verification', ['quote existence (code)', 'semantic support (judge)'], { fill: '#cfe8d8' });
+        box(c, 720, 540, 300, 150, 'Assurance', ['estimators · assumptions', 'policy v2 (pure)'], { fill: '#f6e3b3' });
+        box(c, 1060, 540, 300, 150, 'Corpus', ['content-addressed', 'manifest · staleness'], { fill: '#eeeeee' });
+        arrow(c, 450, 450, 190, 540); arrow(c, 620, 450, 530, 540); arrow(c, 780, 450, 870, 540); arrow(c, 950, 450, 1210, 540);
+        box(c, 40, 770, 520, 100, 'Model ports', ['Savant (long context) · Snap (decisions) · fakes'], { fill: '#e3e3e3' });
+        arrow(c, 190, 690, 250, 770);
+        box(c, 860, 770, 500, 100, 'eval/ (isolated)', ['benchmarks · answer keys · scorers'], { dashed: true });
+        text(svg, 710, 830, 'never imported by the engine', { size: 18, color: MUTED });
+      }
+
+      function distantEvidence(c) {
+        const { svg, rc } = c;
+        text(svg, 700, 50, 'Why distant evidence needs the whole record', { size: 34, weight: 700 });
+        const x0 = 80, x1 = 1320, y = 380, total = 2.888;
+        svg.appendChild(rc.rectangle(x0, y, x1 - x0, 40, { stroke: INK, strokeWidth: 2, roughness: 1.2, fill: '#eeeeee', fillStyle: 'hachure', hachureGap: 9 }));
+        const px = t => x0 + (t / total) * (x1 - x0);
+        for (let t = 0.128; t < total; t += 0.128) svg.appendChild(rc.line(px(t), y - 8, px(t), y + 48, { stroke: SLATE, strokeWidth: 1, roughness: 0.6 }));
+        text(svg, px(0.064), y + 76, '128K', { size: 16, color: SLATE });
+        text(svg, px(0.064), y + 96, 'window', { size: 16, color: SLATE });
+        // The 30 planted pairs at their measured token positions (from the benchmark's public planted list).
+        const arcs = [[0.016, 2.582], [0.049, 2.615], [0.08, 2.646], [0.09, 1.164], [0.113, 2.68], [0.139, 0.247], [0.146, 2.712], [0.179, 2.744], [0.212, 2.774], [0.245, 2.807], [0.274, 1.349], [0.277, 2.839], [0.309, 2.872], [0.417, 0.523], [0.456, 1.532], [0.637, 1.715], [0.696, 0.804], [0.821, 1.898], [0.976, 1.084], [1.004, 2.081], [1.189, 2.263], [1.259, 1.366], [1.373, 2.434], [1.538, 1.646], [1.556, 2.618], [1.738, 2.797], [1.818, 1.925], [2.098, 2.205], [2.371, 2.473], [2.645, 2.751]];
+        for (const [a, b] of arcs) {
+          const ax = px(a), bx = px(b), h = Math.min(250, 18 + (bx - ax) * 0.2);
+          svg.appendChild(rc.path(`M ${ax} ${y} Q ${(ax + bx) / 2} ${y - h * 2} ${bx} ${y}`, { stroke: GREEN, strokeWidth: 1.6, roughness: 0.7 }));
+        }
+        text(svg, 700, 510, 'All 30 contradictions planted by the Nightshift benchmark in 2.89M tokens of EU law, drawn at their measured positions', { size: 20, color: MUTED });
+        text(svg, 260, 565, 'whole record, one read: 21-29 of 30', { size: 24, weight: 700, color: GREEN });
+        text(svg, 760, 565, '128K windows: 2 of 30', { size: 24, weight: 700, color: RED });
+        text(svg, 1150, 565, 'retrieval: 0 of 30', { size: 24, weight: 700, color: RED });
+      }
+
+      const name = new URLSearchParams(location.search).get('d');
+      for (const [key, d] of Object.entries(diagrams)) if (!name || name === key) d.draw(canvas(d.width, d.height));
+    </script>
+  </body>
+</html>

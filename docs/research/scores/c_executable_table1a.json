@@ -1,0 +1,9 @@
+{
+ "claim": "Table 1A (FY2027 IPPS, corrected) is reproducible from relationships and factors stated in the correction notice's standardized-amount table (91 FR 61333-61334)",
+ "formula": "FY2026 base (labor/nonlabor, wage index > 1) x FY2027 update x MS-DRG recal BN x cap MS-DRG BN x wage index BN x reclass BN x cap wage index BN x low-wage transition BN x outlier factor",
+ "published_CN": [4519.68, 2328.32, 4413.65, 2273.70, 4484.34, 2310.11, 4378.30, 2255.49],
+ "recomputed": [4519.68, 2328.32, 4413.64, 2273.69, 4484.33, 2310.11, 4378.30, 2255.48],
+ "max_abs_diff": 0.01,
+ "published_FR_original": [4520.33, 2328.65, 4414.28, 2274.02, 4484.98, 2310.44, 4378.93, 2255.81],
+ "note": "differences of 0.01 are rounding; the FR->CN change is explained by the corrected budget neutrality factors"
+}

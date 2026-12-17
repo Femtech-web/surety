@@ -1,0 +1,187 @@
+{
+ "Table 2 (by CCN)": {
+  "rows_FR": 3221,
+  "rows_CN": 3222,
+  "rows_only_in_FR": [],
+  "n_only_FR": 0,
+  "rows_only_in_CN": [
+   "250078"
+  ],
+  "n_only_CN": 1,
+  "rows_changed": 3102,
+  "rows_unchanged": 119,
+  "cells_changed": 10240,
+  "changed_columns": {
+   "": 10240
+  },
+  "sample_changed_keys": [
+   "010001",
+   "010005",
+   "010006",
+   "010007",
+   "010011",
+   "010012",
+   "010016",
+   "010018"
+  ]
+ },
+ "Table 3 (by CBSA)": {
+  "rows_FR": 473,
+  "rows_CN": 473,
+  "rows_only_in_FR": [],
+  "n_only_FR": 0,
+  "rows_only_in_CN": [],
+  "n_only_CN": 0,
+  "rows_changed": 465,
+  "rows_unchanged": 8,
+  "cells_changed": 2337,
+  "changed_columns": {
+   "": 2337
+  },
+  "sample_changed_keys": [
+   "01",
+   "02",
+   "03",
+   "04",
+   "05",
+   "06",
+   "07",
+   "08"
+  ]
+ },
+ "Table 4A (by county)": {
+  "rows_FR": 205,
+  "rows_CN": 205,
+  "rows_only_in_FR": [],
+  "n_only_FR": 0,
+  "rows_only_in_CN": [],
+  "n_only_CN": 0,
+  "rows_changed": 11,
+  "rows_unchanged": 194,
+  "cells_changed": 11,
+  "changed_columns": {
+   "FY 2027 Out Migration Adjustment": 11
+  },
+  "sample_changed_keys": [
+   "06101",
+   "35039",
+   "39027",
+   "39083",
+   "39171",
+   "45023",
+   "45085",
+   "51013"
+  ]
+ },
+ "Table 5 (by MS-DRG)": {
+  "rows_FR": 769,
+  "rows_CN": 769,
+  "rows_only_in_FR": [],
+  "n_only_FR": 0,
+  "rows_only_in_CN": [],
+  "n_only_CN": 0,
+  "rows_changed": 727,
+  "rows_unchanged": 42,
+  "cells_changed": 1435,
+  "changed_columns": {
+   "": 1435
+  },
+  "sample_changed_keys": [
+   "001",
+   "002",
+   "003",
+   "004",
+   "005",
+   "006",
+   "007",
+   "008"
+  ]
+ },
+ "Table 8A (by state)": {
+  "rows_FR": 54,
+  "rows_CN": 54,
+  "rows_only_in_FR": [
+   "Delaware*"
+  ],
+  "n_only_FR": 1,
+  "rows_only_in_CN": [
+   "Delaware"
+  ],
+  "n_only_CN": 1,
+  "rows_changed": 1,
+  "rows_unchanged": 52,
+  "cells_changed": 1,
+  "changed_columns": {
+   "": 1
+  },
+  "sample_changed_keys": [
+   "Mississippi"
+  ]
+ },
+ "Table 8B (by state)": {
+  "rows_FR": 53,
+  "rows_CN": 53,
+  "rows_only_in_FR": [],
+  "n_only_FR": 0,
+  "rows_only_in_CN": [],
+  "n_only_CN": 0,
+  "rows_changed": 2,
+  "rows_unchanged": 51,
+  "cells_changed": 2,
+  "changed_columns": {
+   "": 2
+  },
+  "sample_changed_keys": [
+   "Mississippi",
+   "Virginia"
+  ]
+ },
+ "Table 8C (by state)": {
+  "rows_FR": 56,
+  "rows_CN": 56,
+  "rows_only_in_FR": [],
+  "n_only_FR": 0,
+  "rows_only_in_CN": [],
+  "n_only_CN": 0,
+  "rows_changed": 1,
+  "rows_unchanged": 55,
+  "cells_changed": 1,
+  "changed_columns": {
+   "": 1
+  },
+  "sample_changed_keys": [
+   "Mississippi"
+  ]
+ },
+ "Table 18 (by CCN)": {
+  "rows_FR": 3019,
+  "rows_CN": 3013,
+  "rows_only_in_FR": [
+   "050551",
+   "050570",
+   "050589",
+   "420015",
+   "420106",
+   "670095"
+  ],
+  "n_only_FR": 6,
+  "rows_only_in_CN": [],
+  "n_only_CN": 0,
+  "rows_changed": 1235,
+  "rows_unchanged": 1778,
+  "cells_changed": 1239,
+  "changed_columns": {
+   "": 1239
+  },
+  "sample_changed_keys": [
+   "010001",
+   "010011",
+   "010016",
+   "010018",
+   "010019",
+   "010023",
+   "010024",
+   "010029"
+  ]
+ }
+}

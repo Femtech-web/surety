@@ -1,0 +1,10 @@
+.env
+.secrets/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+var/
+node_modules/
+.next/
+web/out/

@@ -1,0 +1,69 @@
+"""surety investigate | resume | report | verify"""
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from .corpus.corpus import Corpus
+from .engine.investigation import Spec
+
+
+def _print_event(ev) -> None:
+    p = ev.payload
+    line = {
+        "decided": lambda: f"decide   {p['rule']}: {p['explanation'][:150]}",
+        "run_started": lambda: f"run      {p['run_id']} (projected ${p['projected_cost_usd']:.3f})",
+        "run_completed": lambda: f"result   {p['run_id']}: {len(p['findings'])} findings, {len(p['rejected'])} rejected, "
+                                 f"${p['usage']['cost_usd']:.3f}, {p['wall_seconds']:.0f}s",
+        "run_failed": lambda: f"failure  {p['run_id']}: {p['error'][:120]}",
+        "evidence_checked": lambda: f"evidence {sum(1 for v in p['checks'].values() if v)} findings checked, {len(p['items'])} with evidence that exists",
+        "support_judged": lambda: f"support  {sum(1 for v in p['verdicts'].values() if v['verdict'] == 'supported')}/{len(p['verdicts'])} supported",
+        "assessed": lambda: f"assess   {p['supported_items']} supported items; " + ("certifiable" if p["certifiable"] else "; ".join(p["reasons"])[:200]),
+        "concluded": lambda: f"CONCLUDE {p['phase'].upper()}: {p['decision']['explanation'][:200]}",
+    }.get(ev.type)
+    if line:
+        print(f"[{ev.seq:03d}] {line()}", flush=True)
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(prog="surety", description="Whole-record investigation with verified evidence and honest stopping.")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    i = sub.add_parser("investigate", help="start an investigation of a corpus directory")
+    i.add_argument("corpus"); i.add_argument("--task", choices=["contradictions", "change_impact"], required=True)
+    i.add_argument("--question"); i.add_argument("--change-file"); i.add_argument("--budget", type=float, default=1.0)
+    i.add_argument("--name"); i.add_argument("--var", default="var"); i.add_argument("--escalation", action="store_true")
+    r = sub.add_parser("resume", help="resume an interrupted investigation"); r.add_argument("investigation"); r.add_argument("corpus")
+    r.add_argument("--var", default="var")
+    rp = sub.add_parser("report", help="print an investigation report as JSON"); rp.add_argument("investigation"); rp.add_argument("corpus")
+    v = sub.add_parser("verify", help="verify a receipt offline, with no model"); v.add_argument("events"); v.add_argument("corpus")
+    a = ap.parse_args(argv)
+
+    from . import app
+    from .engine.report import build_report
+    if a.cmd == "investigate":
+        change = open(a.change_file).read() if a.change_file else None
+        inv = app.start(a.corpus, Spec(kind=a.task, question=a.question, change=change, budget_usd=a.budget,
+                                       escalation_available=a.escalation), a.var, name=a.name)
+        print(f"investigation {inv.id} in {inv.root}", flush=True)
+        inv.journal.listeners.append(_print_event)
+        phase = inv.run()
+        print(json.dumps({k: build_report(inv)[k] for k in ("phase", "counts", "usage", "timing")}, indent=1))
+        return 0 if phase.value in ("certified", "refused", "escalated") else 1
+    if a.cmd == "resume":
+        inv = app.reopen(a.investigation, a.corpus, a.var)
+        inv.journal.listeners.append(_print_event)
+        print(inv.resume().value)
+        return 0
+    if a.cmd == "report":
+        print(json.dumps(build_report(app.reopen(a.investigation, a.corpus)), indent=1))
+        return 0
+    from .engine.verify import verify_receipt
+    checks = verify_receipt(a.events, Corpus.load(a.corpus))
+    for c in checks:
+        print(f"{'PASS' if c.ok else 'FAIL'}  {c.name}: {c.detail}")
+    return 0 if all(c.ok for c in checks) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

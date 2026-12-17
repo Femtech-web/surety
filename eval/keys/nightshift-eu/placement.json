@@ -1,0 +1,365 @@
+{
+ "spec_sha256": "b4fadc2d1d9fa43edd1a5be2388ee653604c6462ad3f2a91eb7e1f3ca93429f5",
+ "items": {
+  "P01": {
+   "a": {
+    "doc": "ai-act.txt",
+    "line": 845
+   },
+   "b": {
+    "doc": "aml-regulation.txt",
+    "line": 801
+   },
+   "bucket": "0.1M",
+   "subject": "European register of SME compliance helpdesks, host"
+  },
+  "P02": {
+   "a": {
+    "doc": "cbam.txt",
+    "line": 841
+   },
+   "b": {
+    "doc": "construction-products.txt",
+    "line": 1093
+   },
+   "bucket": "0.1M",
+   "subject": "single digital reporting window for micro-enterprises, opening date"
+  },
+  "P03": {
+   "a": {
+    "doc": "csddd.txt",
+    "line": 506
+   },
+   "b": {
+    "doc": "customs-code.txt",
+    "line": 1428
+   },
+   "bucket": "0.1M",
+   "subject": "cross-border micro-supply scheme, simplified invoice ceiling"
+  },
+  "P04": {
+   "a": {
+    "doc": "data-act.txt",
+    "line": 279
+   },
+   "b": {
+    "doc": "deforestation.txt",
+    "line": 921
+   },
+   "bucket": "0.1M",
+   "subject": "SME onboarding attestations, retention period"
+  },
+  "P05": {
+   "a": {
+    "doc": "ecodesign.txt",
+    "line": 50
+   },
+   "b": {
+    "doc": "eidas.txt",
+    "line": 338
+   },
+   "bucket": "0.1M",
+   "subject": "European Small Business Compliance Board, number of members"
+  },
+  "P06": {
+   "a": {
+    "doc": "gdpr.txt",
+    "line": 299
+   },
+   "b": {
+    "doc": "insurance-distribution.txt",
+    "line": 356
+   },
+   "bucket": "0.1M",
+   "subject": "Union Office for Data Intermediation Disputes, seat"
+  },
+  "P07": {
+   "a": {
+    "doc": "mortgage-credit.txt",
+    "line": 413
+   },
+   "b": {
+    "doc": "osh-framework.txt",
+    "line": 66
+   },
+   "bucket": "0.1M",
+   "subject": "pre-contractual clarification request, trader reply deadline"
+  },
+  "P08": {
+   "a": {
+    "doc": "payment-services.txt",
+    "line": 1375
+   },
+   "b": {
+    "doc": "product-safety.txt",
+    "line": 570
+   },
+   "bucket": "0.1M",
+   "subject": "statutory digital reminder notices, fee cap"
+  },
+  "P09": {
+   "a": {
+    "doc": "public-procurement.txt",
+    "line": 1839
+   },
+   "b": {
+    "doc": "restructuring.txt",
+    "line": 119
+   },
+   "bucket": "0.1M",
+   "subject": "SME burden review, frequency"
+  },
+  "P10": {
+   "a": {
+    "doc": "toy-safety.txt",
+    "line": 1235
+   },
+   "b": {
+    "doc": "vat-directive.txt",
+    "line": 2928
+   },
+   "bucket": "0.1M",
+   "subject": "light-touch registration regime, employee ceiling"
+  },
+  "P11": {
+   "a": {
+    "doc": "ai-act.txt",
+    "line": 111
+   },
+   "b": {
+    "doc": "digital-markets-act.txt",
+    "line": 1117
+   },
+   "bucket": "1M",
+   "subject": "first-time labelling errors, grace period"
+  },
+  "P12": {
+   "a": {
+    "doc": "aml-regulation.txt",
+    "line": 1701
+   },
+   "b": {
+    "doc": "ecommerce.txt",
+    "line": 146
+   },
+   "bucket": "1M",
+   "subject": "cross-border complaint summary, maximum length"
+  },
+  "P13": {
+   "b": {
+    "doc": "gdpr.txt",
+    "line": 226
+   },
+   "a": {
+    "doc": "company-law.txt",
+    "line": 1191
+   },
+   "bucket": "1M",
+   "subject": "Union trust label for AI-assisted invoicing, validity"
+  },
+  "P14": {
+   "a": {
+    "doc": "copyright-dsm.txt",
+    "line": 108
+   },
+   "b": {
+    "doc": "machinery.txt",
+    "line": 1309
+   },
+   "bucket": "1M",
+   "subject": "European Repair Mediation Network, coordinating secretariat location"
+  },
+  "P15": {
+   "a": {
+    "doc": "customs-code.txt",
+    "line": 2066
+   },
+   "b": {
+    "doc": "nis2.txt",
+    "line": 1186
+   },
+   "bucket": "1M",
+   "subject": "micro-supplier late-payment facility, compensation interest rate"
+  },
+  "P16": {
+   "a": {
+    "doc": "data-act.txt",
+    "line": 1085
+   },
+   "b": {
+    "doc": "payment-services.txt",
+    "line": 793
+   },
+   "bucket": "1M",
+   "subject": "voluntary data-sharing withdrawal by SMEs, notice period"
+  },
+  "P17": {
+   "a": {
+    "doc": "dsa.txt",
+    "line": 202
+   },
+   "b": {
+    "doc": "professional-qualifications.txt",
+    "line": 1705
+   },
+   "bucket": "1M",
+   "subject": "annual SME digital self-declaration, maximum fine for non-filing"
+  },
+  "P18": {
+   "a": {
+    "doc": "eidas.txt",
+    "line": 601
+   },
+   "b": {
+    "doc": "radio-equipment.txt",
+    "line": 667
+   },
+   "bucket": "1M",
+   "subject": "regional cyber clinics, minimum number per Member State"
+  },
+  "P19": {
+   "a": {
+    "doc": "gdpr.txt",
+    "line": 768
+   },
+   "b": {
+    "doc": "temporary-agency-work.txt",
+    "line": 116
+   },
+   "bucket": "1M",
+   "subject": "simplified sustainability snapshot, number of data points"
+  },
+  "P20": {
+   "a": {
+    "doc": "machinery.txt",
+    "line": 2296
+   },
+   "b": {
+    "doc": "vida-directive.txt",
+    "line": 513
+   },
+   "bucket": "1M",
+   "subject": "VAT cash-accounting passport, turnover threshold"
+  },
+  "P21": {
+   "a": {
+    "doc": "accessibility-act.txt",
+    "line": 416
+   },
+   "b": {
+    "doc": "services-directive.txt",
+    "line": 871
+   },
+   "bucket": "2.4M",
+   "subject": "consumer cancellation receipts, storage period"
+  },
+  "P22": {
+   "a": {
+    "doc": "accounting-directive.txt",
+    "line": 347
+   },
+   "b": {
+    "doc": "taxonomy.txt",
+    "line": 768
+   },
+   "bucket": "2.4M",
+   "subject": "SME cybersecurity alert hotline, acknowledgement time"
+  },
+  "P23": {
+   "a": {
+    "doc": "ai-act.txt",
+    "line": 42
+   },
+   "b": {
+    "doc": "toy-safety.txt",
+    "line": 1274
+   },
+   "bucket": "2.4M",
+   "subject": "platform seller verification badge, renewal interval"
+  },
+  "P24": {
+   "a": {
+    "doc": "ai-act.txt",
+    "line": 284
+   },
+   "b": {
+    "doc": "unfair-commercial-practices.txt",
+    "line": 217
+   },
+   "bucket": "2.4M",
+   "subject": "European Microbusiness Transition Facility, total endowment"
+  },
+  "P25": {
+   "a": {
+    "doc": "ai-act.txt",
+    "line": 1039
+   },
+   "b": {
+    "doc": "vat-directive.txt",
+    "line": 1256
+   },
+   "bucket": "2.4M",
+   "subject": "Joint Committee on Cross-Border E-Invoicing Codes, chair term"
+  },
+  "P26": {
+   "a": {
+    "doc": "ai-act.txt",
+    "line": 1842
+   },
+   "b": {
+    "doc": "vat-directive.txt",
+    "line": 2627
+   },
+   "bucket": "2.4M",
+   "subject": "accessibility self-assessment template, number of questions"
+  },
+  "P27": {
+   "a": {
+    "doc": "aml-regulation.txt",
+    "line": 109
+   },
+   "b": {
+    "doc": "vat-implementing-regulation.txt",
+    "line": 351
+   },
+   "bucket": "2.4M",
+   "subject": "AI regulatory sandbox trial logs for SMEs, retention"
+  },
+  "P28": {
+   "a": {
+    "doc": "aml-regulation.txt",
+    "line": 685
+   },
+   "b": {
+    "doc": "vida-regulation.txt",
+    "line": 102
+   },
+   "bucket": "2.4M",
+   "subject": "digital first-filing exemption, maximum age of eligible start-ups"
+  },
+  "P29": {
+   "a": {
+    "doc": "aml-regulation.txt",
+    "line": 1787
+   },
+   "b": {
+    "doc": "whistleblowing.txt",
+    "line": 94
+   },
+   "bucket": "2.4M",
+   "subject": "repair voucher, maximum value"
+  },
+  "P30": {
+   "a": {
+    "doc": "batteries.txt",
+    "line": 201
+   },
+   "b": {
+    "doc": "work-life-balance.txt",
+    "line": 62
+   },
+   "bucket": "2.4M",
+   "subject": "interim whistleblowing channel for micro-enterprises, operator"
+  }
+ }
+}

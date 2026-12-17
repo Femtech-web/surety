@@ -1,0 +1,8 @@
+[
+  {
+    "slug": "sample",
+    "title": "Synthetic sample",
+    "summary": "A scripted investigation used to develop the workspace. Not a real model run.",
+    "outcome": "certified"
+  }
+]

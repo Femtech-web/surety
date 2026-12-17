@@ -1,0 +1,55 @@
+"TABLE 8B.—FY 2027 STATEWIDE AVERAGE CAPITAL COST-TO-CHARGE RATIOS (CCRs) FOR ACUTE CARE HOSPITALS - FINAL RULE
+"	
+State	Ratio
+Alabama	0.015
+Alaska	0.015
+Arizona	0.013
+Arkansas	0.014
+California	0.011
+Colorado	0.014
+Connecticut	0.015
+Delaware	0.017
+District of Columbia	0.012
+Florida	0.012
+Georgia	0.014
+Hawaii	0.012
+Idaho	0.018
+Illinois	0.015
+Indiana	0.018
+Iowa	0.015
+Kansas	0.015
+Kentucky	0.015
+Louisiana	0.016
+Maine	0.016
+Maryland	0.048
+Massachusetts	0.025
+Michigan	0.015
+Minnesota	0.017
+Mississippi	0.017
+Missouri	0.015
+Montana	0.019
+Nebraska	0.02
+Nevada	0.009
+New Hampshire	0.013
+New Jersey	0.01
+New Mexico	0.017
+New York	0.016
+North Carolina	0.017
+North Dakota	0.02
+Ohio	0.015
+Oklahoma	0.015
+Oregon	0.017
+Pennsylvania	0.013
+Puerto Rico	0.039
+Rhode Island	0.015
+South Carolina	0.013
+South Dakota	0.01
+Tennessee	0.012
+Texas	0.013
+Utah	0.017
+Vermont	0.022
+Virginia	0.018
+Washington	0.013
+West Virginia	0.017
+Wisconsin	0.017
+Wyoming	0.028

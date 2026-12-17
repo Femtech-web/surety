@@ -1,0 +1,19 @@
+{
+ "nightshift-eu": {
+  "path": "corpora/nightshift-eu/corpus",
+  "task": "contradictions",
+  "documents": 77,
+  "tokens": 2888856,
+  "description": "77 EU acts in English (about 2.7M tokens) from the Atropos Nightshift benchmark, with 30 contradictions planted by its authors. Planted, not naturally occurring.",
+  "tokens_note": "measured by SubQ on a whole-corpus request with line prefixes"
+ },
+ "ipps-fy2027": {
+  "path": "corpora/ipps-fy2027/record",
+  "task": "change_impact",
+  "change": "After publication of the FY 2027 IPPS/LTCH PPS final rule (FR Doc. 2026-15833), CMS learned that two inputs to FY 2027 ratesetting were wrong:\n1. CCN 250078 was treated as a hospital that had converted to a Rural Emergency Hospital (REH). It is in fact a current IPPS hospital and should not have been excluded. It has an MGCRB reclassification to CBSA 25060 for FY 2027.\n2. CCN 360068 was treated as reclassified as rural under \u00a7412.103. It had timely canceled that reclassification, so for FY 2027 it is not reclassified as rural.\nCMS will correct the inputs and redo the ratesetting under the methodologies the rule finalized. No policy or methodology changes.",
+  "documents": 13,
+  "tokens": 1548146,
+  "description": "The FY 2027 Medicare IPPS/LTCH final rule (FR Doc. 2026-15833, 884 pages) with 12 CMS web tables, and the real post-publication data corrections CMS made in notice 2026-19946.",
+  "tokens_note": "measured by SubQ on a whole-record request"
+ }
+}

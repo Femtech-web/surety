@@ -1,0 +1,23 @@
+app = "surety-api"
+primary_region = "iad"
+
+[build]
+
+[env]
+  SURETY_MAX_BUDGET_USD = "1.0"
+  SURETY_DAILY_BUDGET_USD = "5"
+  SURETY_MAX_LIVE = "1"
+
+[[mounts]]
+  source = "surety_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "off"
+  min_machines_running = 1
+
+[[vm]]
+  memory = "1gb"
+  cpus = 1

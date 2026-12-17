@@ -1,0 +1,1285 @@
+{
+ "summary": {
+  "heading_paths": 717,
+  "flags_total": 225,
+  "flags_by_check": {
+   "unresolved_internal_section_ref": 158,
+   "stale_proposed_language": 13,
+   "placeholder": 1,
+   "placeholder_code": 52,
+   "staging_url": 1
+  },
+  "roots_with_a_flag_on_a_corrected_page": [
+   "P-R12",
+   "P-R15",
+   "P-R16",
+   "P-R2",
+   "P-R20",
+   "P-R5",
+   "P-R6",
+   "P-R8",
+   "P-R9"
+  ],
+  "discoverable_roots": 27,
+  "flags_on_uncorrected_pages": 182
+ },
+ "flags": [
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49267,
+   "text": "section II.I."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49267,
+   "text": "section II.J."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49267,
+   "text": "section II.K."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49267,
+   "text": "section II.L."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49267,
+   "text": "section II.M."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49267,
+   "text": "section II.N."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49288,
+   "text": "sections II.N."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49296,
+   "text": "sections II.E.24"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49296,
+   "text": "section II.K."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49296,
+   "text": "sections II.E.25"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49296,
+   "text": "section II.K."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49324,
+   "text": "section II.X.4.a.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49378,
+   "text": "section II.M"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49478,
+   "text": "section II.E.23."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49478,
+   "text": "sections II.E.24."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49494,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49506,
+   "text": "section II.N",
+   "matched_roots": [
+    "P-R20"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49546,
+   "text": "section III.A.3.a."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49575,
+   "text": "section III.C.2.c.(3).(a).(iii)",
+   "matched_roots": [
+    "P-R6"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49575,
+   "text": "section III.C.2.c.(3).(a).(iii)",
+   "matched_roots": [
+    "P-R6"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49579,
+   "text": "section III.C.2.c.(3).(a).(iii)",
+   "matched_roots": [
+    "P-R6",
+    "P-R16"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49591,
+   "text": "section III.C.3.c.(3).(b)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49599,
+   "text": "sections III.C.2.d.(2).(b).(i)",
+   "matched_roots": [
+    "P-R16"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49600,
+   "text": "section III.C.2.c.(3).(a).(i).",
+   "matched_roots": [
+    "P-R5"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49601,
+   "text": "section III.C.2.d.(e).(4)",
+   "matched_roots": [
+    "P-R5"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49601,
+   "text": "section III.C.2.(c).(3)",
+   "matched_roots": [
+    "P-R5"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49602,
+   "text": "section III.C.2.d.(2).(h).(i)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49602,
+   "text": "section III.C.2.(d).(i)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49603,
+   "text": "section III.C.2.d.(2).(h).(i)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49618,
+   "text": "section III.C.2.d.(2).(h).(ii)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49640,
+   "text": "section III.C.d.2.(b).(i)",
+   "matched_roots": [
+    "P-R16"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49641,
+   "text": "section III.C.d.4.(3)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49641,
+   "text": "section III.C.d.4.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49642,
+   "text": "sections III.C.d.(2).(g)",
+   "matched_roots": [
+    "P-R16"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49643,
+   "text": "section III.C.2.e.e"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49643,
+   "text": "section III.C.2.e.2d.e"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49645,
+   "text": "section III.C.2.e.(b)",
+   "matched_roots": [
+    "P-R16"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49657,
+   "text": "section III.C.2.s"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49662,
+   "text": "section III.C.2.d.(5).(c).(ii)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49662,
+   "text": "section III.C.2.d.(5).(c).(i)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49662,
+   "text": "section III.C.2.d.(5).(ii)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49676,
+   "text": "section III.C.d.(1)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49683,
+   "text": "sections III.C.2.(d)",
+   "matched_roots": [
+    "P-R8"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49683,
+   "text": "section III.C.2.(e).(4)",
+   "matched_roots": [
+    "P-R8"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49685,
+   "text": "section III.C.2.f.(4).(b).(i)",
+   "matched_roots": [
+    "P-R5"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49685,
+   "text": "section III.C.2.f.(4).(b).(ii)",
+   "matched_roots": [
+    "P-R5"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49687,
+   "text": "section III.C.2.f.(4).(b).(ii)",
+   "matched_roots": [
+    "P-R16"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49690,
+   "text": "section III.C.1.(b)",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49698,
+   "text": "section III.C.2.c.(3).(ii)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49705,
+   "text": "section III.C.d.(3).(g).(ii)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49718,
+   "text": "section III.C.D.h.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49748,
+   "text": "section III.E.3.c.i"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49748,
+   "text": "section III.E.3.c.i"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49748,
+   "text": "section III.E.3.c.i"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49796,
+   "text": "section II.I"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49796,
+   "text": "section II.I"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49811,
+   "text": "section III.F.8.(2)",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49814,
+   "text": "section III.F.2.(2)",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49815,
+   "text": "section III.F.6.c.(3)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49817,
+   "text": "section XXX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49817,
+   "text": "section XXX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49817,
+   "text": "section XXX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49819,
+   "text": "section XXX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49822,
+   "text": "section XXX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49840,
+   "text": "section IV.A.4.d.(1).(b)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49845,
+   "text": "section V.B.5.c.(6).(b)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49845,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49845,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49848,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49855,
+   "text": "section X.XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49860,
+   "text": "section IV.A.4.d.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49860,
+   "text": "section IV.A.4.d.(2).(d)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49860,
+   "text": "section V.B.5.c."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49860,
+   "text": "section IV.A.4.d.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49865,
+   "text": "section V.B.5.e"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49866,
+   "text": "sections IV.A.4.d.(3)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49870,
+   "text": "section IV.A.4.d.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49872,
+   "text": "section IV.A.4.d.(4).(h).(ii)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49878,
+   "text": "section IV.A.4.d.(4).(h).(i)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49884,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49887,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49891,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49891,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49905,
+   "text": "section IV.A.4.d.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49907,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49918,
+   "text": "section VII.I.5.d.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49922,
+   "text": "section V.B.5.b."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49927,
+   "text": "section XX.XX.x.(2).",
+   "matched_roots": [
+    "P-R15"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49931,
+   "text": "section VII.I.5.",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49932,
+   "text": "section III.I."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49932,
+   "text": "section III.I."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49936,
+   "text": "section II.K."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49938,
+   "text": "section V.B.5.a.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49938,
+   "text": "section VII.I.5."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49938,
+   "text": "section V.B.5.a.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49938,
+   "text": "section V.B.5.a.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49938,
+   "text": "section V.B.5.b.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49939,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49939,
+   "text": "section V.B.5.c."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49939,
+   "text": "section V.B.5.b.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49941,
+   "text": "section V.B.5.b."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49941,
+   "text": "section V.B.5.b.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49942,
+   "text": "section V.B.5.c."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49943,
+   "text": "sections V.B.5.d."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49943,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49943,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49943,
+   "text": "section VII.I.5.e.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49944,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49944,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49944,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49944,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49944,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49945,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49945,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49945,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49945,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49945,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49945,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49946,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49946,
+   "text": "section IV.A.4.d.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49946,
+   "text": "sections V.B.5.c.(3)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49946,
+   "text": "section V.B.5.c.(6)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49946,
+   "text": "section V.B.5.a.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49949,
+   "text": "section V.B.5.c.(6)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49949,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49950,
+   "text": "section V.B.5.c.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49952,
+   "text": "section IV.A.4.d.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49952,
+   "text": "section IV.A.4.d.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49952,
+   "text": "sections IV.A.4.d.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49952,
+   "text": "sections IV.A.4.d.(4)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49952,
+   "text": "section XX"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49953,
+   "text": "section IV.A.4.d.(3)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49953,
+   "text": "section VII.I.5.e.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49953,
+   "text": "section IV.A.4.d.(2)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49968,
+   "text": "section II.K.D."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49968,
+   "text": "section II.K."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49970,
+   "text": "sections III.D.C.d.(2).",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49970,
+   "text": "section VI.E.7.b.(1).",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49971,
+   "text": "section VI.E.b.(1).",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49972,
+   "text": "section III.D.2.d.(2)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49975,
+   "text": "section III.E.3.c.iii."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49977,
+   "text": "section VI.A.2.e."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49981,
+   "text": "section VII.I.5.d"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49982,
+   "text": "section IV.A.4.d.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49982,
+   "text": "section IV.A.4.d.(1)"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49982,
+   "text": "section IV.A.4.(d).(2).(c)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49982,
+   "text": "section IV.A.4.(d).(2).(d)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49982,
+   "text": "section IV.A.4.d.(4)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49983,
+   "text": "section IV.A.4.d.(3).(b)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49983,
+   "text": "section VII.I.5.d.(3)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49983,
+   "text": "section VII.E.17.c.(2)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49993,
+   "text": "section IV.A.4.d"
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49993,
+   "text": "section IV.A.4.d.(3).(b).(ii)."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 49994,
+   "text": "section V.B.8.",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 50000,
+   "text": "section II.N."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 50000,
+   "text": "section II.N."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 50001,
+   "text": "section II.K.D."
+  },
+  {
+   "check": "unresolved_internal_section_ref",
+   "page": 50002,
+   "text": "section IV.A.4.g.(2).(c).",
+   "matched_roots": [
+    "P-R8",
+    "P-R9"
+   ]
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49300,
+   "text": "ted nomination, which is posted in the public use files for this proposed rule available on our public website under P"
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49314,
+   "text": "ted nomination, which is posted in the public use files for this proposed rule available on our public website under P"
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49511,
+   "text": "nd Addendum B are both located under the Download files for this proposed rule at: https://www.cms.gov/medicare/paymen"
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49518,
+   "text": "fer from those reflected in the GAF. See Addenda D and E to this proposed rule for the CY 2026 proposed GPCIs and summ"
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49525,
+   "text": "n, along with the GAFs, are displayed in Addenda D and E to this proposed rule available on our website under the supp"
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49536,
+   "text": "e concession to be deducted from ASP. For these reasons, in this proposed rule, we are proposing policies to provide a"
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49633,
+   "text": "leteness requirement but meets the required case minimum of this proposed rule would receive a score of zero for the m",
+   "matched_roots": [
+    "P-R8"
+   ]
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49665,
+   "text": "coring adjustments, as discussed earlier in this section of this proposed rule, would overcome the potential challenge",
+   "matched_roots": [
+    "P-R8"
+   ]
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49675,
+   "text": "ion of final scores as discussed earlier in this section of this proposed rule to simplify the data submission require",
+   "matched_roots": [
+    "P-R8"
+   ]
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49679,
+   "text": "y for each ASM cohort as described later in this section of this proposed rule. We also proposed to define at Sec. 512",
+   "matched_roots": [
+    "P-R8"
+   ]
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49683,
+   "text": "surgical practices. As discussed earlier in this section of this proposed rule, we did not consider incentive payments",
+   "matched_roots": [
+    "P-R8"
+   ]
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 49936,
+   "text": "le IV of the CAA, 2021 (for the purposes of this section of this proposed rule, hereinafter is referred to as ``sectio"
+  },
+  {
+   "check": "stale_proposed_language",
+   "page": 50002,
+   "text": "f this final rule, we discussed the proposed mandatory ASM. As proposed, we would test whether ASM leads to improved chro",
+   "matched_roots": [
+    "P-R8",
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder",
+   "page": 49927,
+   "text": " of both the level of determination as discussed in section XX.XX.x.(2). of this final rule, and the services in",
+   "matched_roots": [
+    "P-R15"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49347,
+   "text": "t concurrent CT or CT angiography of the same anatomy), and 77X09 (Surface radiation therapy; superficial",
+   "matched_roots": [
+    "P-R2"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49379,
+   "text": "412, and 77417), Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09), and Proton B"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49379,
+   "text": "d 77417), Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09), and Proton Beam Tre"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49379,
+   "text": "), Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09), and Proton Beam Treatment "
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49379,
+   "text": "ial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09), and Proton Beam Treatment Delivery (C"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": " [[Page 49386]] C. Superficial Radiation Therapy (CPT Codes 77X05, 77X07, 77X08, and 77X09) Superficial r"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": " 49386]] C. Superficial Radiation Therapy (CPT Codes 77X05, 77X07, 77X08, and 77X09) Superficial radiatio"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "] C. Superficial Radiation Therapy (CPT Codes 77X05, 77X07, 77X08, and 77X09) Superficial radiation thera"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "icial Radiation Therapy (CPT Codes 77X05, 77X07, 77X08, and 77X09) Superficial radiation therapy is curre"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "the January 2025 RUC meeting. The new codes are as follows: 77X05: Surface radiation therapy; superficial"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "age, treatment planning and simulation-aided field setting. 77X07: Surface radiation therapy, superficial"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "g. 77X07: Surface radiation therapy, superficial, delivery, 77X08: Surface radiation therapy, orthovoltag"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": " therapy, orthovoltage, delivery, 150-500 kV, per fraction. 77X09: Surface radiation therapy, superficial"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "ave a work RVU. We proposed a work RVU of 0.77 for CPT code 77X05 and a work RVU of 0.30 for CPT code 77X"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "0.77 for CPT code 77X05 and a work RVU of 0.30 for CPT code 77X09. Similar to our approach for the radiat"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "5621 and 5732 to inform the valuation of PE- only CPT codes 77X07 ((Surface radiation therapy, superficia"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": " per fraction), and for the technical component of CPT code 77X05 (Surface radiation therapy; superficial"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "ocedure Status ``B'' to the technical component of CPT code 77X09 to align with OPPS of this code whose c"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": " packaged into payment for the treatment delivery CPT codes 77X07 and 77X08. We are proposing to display "
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "into payment for the treatment delivery CPT codes 77X07 and 77X08. We are proposing to display CPT code 7"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "codes 77X07 and 77X08. We are proposing to display CPT code 77X09 in Addendum B with the professional and"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "he proposal of the RUC- recommended work RVUs for CPT codes 77X05 and 77X09. Commenters stated their appr"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "l of the RUC- recommended work RVUs for CPT codes 77X05 and 77X09. Commenters stated their appreciation t"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "menters disagreed with the proposed work RVUs for CPT codes 77X05 and 77X09 stating that the proposed wor"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "sagreed with the proposed work RVUs for CPT codes 77X05 and 77X09 stating that the proposed work valuatio"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "ntinue to believe that our proposed work RVUs for CPT codes 77X05 and 77X09, based on the RUC recommendat"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "believe that our proposed work RVUs for CPT codes 77X05 and 77X09, based on the RUC recommendations, are "
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "s, are accurate. The proposed work RVU of 0.77 for CPT code 77X05 was based on a RUC crosswalk to CPT cod"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "alue which would be typical for radiation therapy. CPT code 77X09 was valued based on the 25th percentile"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "ot separately payable, it is bundled into the valuation for 77X05 and 77X09. Specifically, we redistribut"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "ely payable, it is bundled into the valuation for 77X05 and 77X09. Specifically, we redistributed the PE "
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": " 5621 and 5732 to inform the valuation of PE-only CPT codes 77X07 and 77X08, and for the technical compon"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "5732 to inform the valuation of PE-only CPT codes 77X07 and 77X08, and for the technical component of CPT"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49386,
+   "text": "7X07 and 77X08, and for the technical component of CPT code 77X05. Commenters stated that SRT services ar"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": "ore the relative weights of the OPPS APCs for for CPT codes 77X05, 77X07, and 77X09 are irrelevant to the"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": " relative weights of the OPPS APCs for for CPT codes 77X05, 77X07, and 77X09 are irrelevant to the PE cos"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": "eights of the OPPS APCs for for CPT codes 77X05, 77X07, and 77X09 are irrelevant to the PE costs associat"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": "h ultrasound image guidance being bundled into the CPT code 77X07 through the use of the OPPS crosswalk. "
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": "ommenters stated that CMS has proposed PE RVUs for CPT code 77X07 that incorporated the cost of ultrasoun"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": " commenters disagreed with the coding revisions to CPT code 77X09 which would restrict its billing to a s"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": "ng SRT services. Response: The coding revisions to CPT code 77X09 described by the commenters were adopte"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49387,
+   "text": "rns over the ``per course of treatment'' aspect of CPT code 77X09's code descriptor to the CPT Editorial "
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49388,
+   "text": " G code with a modified code descriptor to replace CPT code 77X09. For the comments that this coding revi"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49388,
+   "text": "rasound guidance is bundled into the valuation for CPT code 77X09, the valuation reflects the resource co"
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": ", and 77417) and Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": "7417) and Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss in sec",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": "nd Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss in sections I",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": "ial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss in sections II.B and II.",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": ", and 77417) and Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": "7417) and Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss in sec",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": "nd Superficial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss in sections I",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "placeholder_code",
+   "page": 49994,
+   "text": "ial Radiation Treatment (CPT Codes 77X05, 77X07, 77X08, and 77X09) As we discuss in sections II.B. and II",
+   "matched_roots": [
+    "P-R9"
+   ]
+  },
+  {
+   "check": "staging_url",
+   "page": 49744,
+   "text": " of the Maximum Fair Price in 2026, 2027, and 2028, https://edit.cms.gov/files/document/ipay-2028-final-guidance",
+   "matched_roots": [
+    "P-R12"
+   ]
+  }
+ ]
+}

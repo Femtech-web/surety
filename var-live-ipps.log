@@ -1,0 +1,16 @@
+investigation 20261217-093739-73c9f6 in var/investigations/20261217-093739-73c9f6
+[001] assess   0 supported items; no supported findings yet; 0 method(s) contributed supported findings; 2 are required so that one method's blind spots cannot pass for completeness; at least two investigations are needed before anyth
+[002] decide   P2-replicate: P2-replicate: an estimate needs at least two independent whole-record investigations
+[003] run      R01-whole (projected $0.214)
+[004] result   R01-whole: 8 findings, 0 rejected, $0.205, 731s
+[005] evidence 8 findings checked, 7 with evidence that exists
+[006] support  4/6 supported
+[007] assess   4 supported items; 1 method(s) contributed supported findings; 2 are required so that one method's blind spots cannot pass for completeness; at least two investigations are needed before anything can be estimated; only 
+[008] decide   P2-replicate: P2-replicate: an estimate needs at least two independent whole-record investigations
+[009] run      R02-whole (projected $0.063)
+[010] result   R02-whole: 13 findings, 0 rejected, $0.029, 452s
+[011] evidence 13 findings checked, 9 with evidence that exists
+[012] support  5/5 supported
+[013] assess   9 supported items; 1 method(s) contributed supported findings; 2 are required so that one method's blind spots cannot pass for completeness; chao2: up to 11 items may remain unfound (allowed 1); only 86% of cited quotes
+[014] decide   P3-complement: P3-complement: window differs from what has been tried
+[015] run      R03-window (projected $0.311)

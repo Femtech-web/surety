@@ -1,0 +1,301 @@
+{
+ "Savant full context": {
+  "runs": 3,
+  "accuracy_decided": [
+   0.963,
+   0.946,
+   0.972
+  ],
+  "recall_affected": [
+   0.955,
+   0.864,
+   1.0
+  ],
+  "precision_affected": [
+   0.941,
+   0.917,
+   0.957
+  ],
+  "specificity": [
+   0.908,
+   0.867,
+   0.929
+  ],
+  "cannot_determine": [
+   4,
+   1,
+   0
+  ],
+  "errors_per_run": [
+   [
+    "IPF_OUTLIER:affected"
+   ],
+   [
+    "IPF_OUTLIER:affected"
+   ],
+   [
+    "SNF_IMPACT:affected",
+    "IPF_OUTLIER:affected"
+   ]
+  ],
+  "agreement": [
+   "pairwise agreement: [0.919, 0.892, 0.973]"
+  ],
+  "quotes_ok/total": [
+   "45/62",
+   "33/41",
+   "29/40"
+  ],
+  "x360068_correct(of 4)": [
+   4,
+   4,
+   4
+  ],
+  "wall_secs": [
+   719.8,
+   324.3,
+   479.4
+  ],
+  "cost_usd_list": [
+   0.1122,
+   0.0321,
+   0.0368
+  ]
+ },
+ "Savant restricted (search agent)": {
+  "runs": 1,
+  "accuracy_decided": [
+   0.848,
+   0.848,
+   0.848
+  ],
+  "recall_affected": [
+   0.864,
+   0.864,
+   0.864
+  ],
+  "precision_affected": [
+   0.792,
+   0.792,
+   0.792
+  ],
+  "specificity": [
+   0.643,
+   0.643,
+   0.643
+  ],
+  "cannot_determine": [
+   4
+  ],
+  "errors_per_run": [
+   [
+    "IPF_OUTLIER:affected",
+    "SNF_360068:affected",
+    "IPF_360068:affected",
+    "HOS_360068:affected",
+    "IRF_360068:affected"
+   ]
+  ],
+  "agreement": [],
+  "quotes_ok/total": [
+   "47/52"
+  ],
+  "x360068_correct(of 4)": [
+   0
+  ],
+  "wall_secs": [
+   1161.0
+  ],
+  "cost_usd_list": [
+   0.0812
+  ]
+ },
+ "Savant no documents": {
+  "runs": 2,
+  "accuracy_decided": [
+   0.953,
+   0.906,
+   1.0
+  ],
+  "recall_affected": [
+   0.431,
+   0.136,
+   0.727
+  ],
+  "precision_affected": [
+   0.97,
+   0.941,
+   1.0
+  ],
+  "specificity": [
+   0.965,
+   0.929,
+   1.0
+  ],
+  "cannot_determine": [
+   26,
+   5
+  ],
+  "errors_per_run": [
+   [],
+   [
+    "SNF_PERDIEM:unaffected",
+    "SNF_CASEMIX_RATES:unaffected",
+    "IPF_OUTLIER:affected"
+   ]
+  ],
+  "agreement": [
+   "pairwise agreement: [0.432]"
+  ],
+  "quotes_ok/total": [
+   "0/0",
+   "0/0"
+  ],
+  "x360068_correct(of 4)": [
+   0,
+   4
+  ],
+  "wall_secs": [
+   429.6,
+   591.5
+  ],
+  "cost_usd_list": [
+   0.0079,
+   0.0098
+  ]
+ },
+ "Codex gpt-6.1-sol search agent": {
+  "runs": 3,
+  "accuracy_decided": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall_affected": [
+   0.56,
+   0.045,
+   0.818
+  ],
+  "precision_affected": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "specificity": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cannot_determine": [
+   6,
+   6,
+   23
+  ],
+  "errors_per_run": [
+   [],
+   [],
+   []
+  ],
+  "agreement": [
+   "pairwise agreement: [1.0, 0.541, 0.541]"
+  ],
+  "quotes_ok/total": [
+   "71/71",
+   "72/72",
+   "75/75"
+  ],
+  "x360068_correct(of 4)": [
+   4,
+   4,
+   4
+  ]
+ },
+ "Claude Opus search agent": {
+  "runs": 3,
+  "accuracy_decided": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall_affected": [
+   0.818,
+   0.818,
+   0.818
+  ],
+  "precision_affected": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "specificity": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cannot_determine": [
+   6,
+   6,
+   6
+  ],
+  "errors_per_run": [
+   [],
+   [],
+   []
+  ],
+  "agreement": [
+   "pairwise agreement: [1.0, 1.0, 1.0]"
+  ],
+  "quotes_ok/total": [
+   "101/101",
+   "160/160",
+   "142/142"
+  ],
+  "x360068_correct(of 4)": [
+   4,
+   4,
+   4
+  ]
+ },
+ "Claude no documents": {
+  "runs": 2,
+  "accuracy_decided": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "recall_affected": [
+   0.818,
+   0.818,
+   0.818
+  ],
+  "precision_affected": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "specificity": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "cannot_determine": [
+   6,
+   6
+  ],
+  "errors_per_run": [
+   [],
+   []
+  ],
+  "agreement": [
+   "pairwise agreement: [1.0]"
+  ],
+  "quotes_ok/total": [
+   "0/0",
+   "0/0"
+  ],
+  "x360068_correct(of 4)": [
+   4,
+   4
+  ]
+ }
+}
