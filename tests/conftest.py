@@ -7,10 +7,13 @@ from surety.corpus.corpus import Corpus
 from surety.models.fakes import answer
 
 PAIRS = {  # id: (doc a, line a, text a, doc b, line b, text b)
-    f"P{i}": (f"act-{i:02d}.txt", 40 + i, f"The register of widget inspectors number {i} shall be kept for {i + 2} years.",
+    f"P{i}": (f"act-{i % 8:02d}.txt", 40 + i, f"The register of widget inspectors number {i} shall be kept for {i + 2} years.",
               f"act-{(i + 3) % 8:02d}.txt", 120 + i, f"The register of widget inspectors number {i} shall be kept for {i + 9} years.")
-    for i in range(1, 7)
+    for i in range(1, 13)
 }
+WHOLE = [f"P{i}" for i in range(1, 12)]   # what whole-record reads find in the standard scenario
+LENS = [f"P{i}" for i in range(2, 13)]    # what the lenses find: each method finds an item the other misses
+CERTIFIES = {"whole": [WHOLE, WHOLE], "lens": [LENS, LENS]}
 DECOY = ("act-07.txt", 150, "A different scheme applies to inspectors of gadgets for five years.")
 
 

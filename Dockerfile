@@ -9,6 +9,7 @@ COPY eval/harness/holdout ./eval/harness/holdout
 COPY scripts/prepare_corpora.sh ./scripts/
 RUN ./scripts/prepare_corpora.sh && rm -rf var/sources eval/keys
 COPY corpora/ipps-fy2027 ./corpora/ipps-fy2027
+COPY corpora/sample-port-rules ./corpora/sample-port-rules
 COPY corpora.json README.md ./
 COPY surety ./surety
 RUN uv sync --frozen --no-dev

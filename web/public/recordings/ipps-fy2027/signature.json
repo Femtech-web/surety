@@ -1,0 +1,10 @@
+{
+ "algorithm": "ed25519",
+ "investigation": "20261217-104839-c4099f",
+ "head": "1eeb756789f1e3d191c65119868891c3a34e97eb198bebf1e718df21eff26714",
+ "events": 66,
+ "key_id": "006fcc587e362b59",
+ "public_key": "l83M4N8gJhDtaFyr++Z8SEkXUvfFvcCU2a4IbdpEaqU=",
+ "signed_at": "2026-12-17T16:01:08Z",
+ "signature": "5U5Y+fy71dFah6Pj6jd/a4ys2Lp6EkKe0ZINfEyf2eXg/f15vGhAGlEhlTkBApEvYMulorE9Wir16Ib6RYk4Bg=="
+}

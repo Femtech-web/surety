@@ -23,4 +23,12 @@ index.append({"slug": slug, "title": title, "summary": summary, "outcome": phase
 order = {"nightshift-eu": 0, "ipps-fy2027": 1}
 index.sort(key=lambda c: order.get(c["slug"], 9))
 json.dump(index, open(index_path, "w"), indent=1)
+key_file = os.path.join(os.path.dirname(root), "..", "..", ".secrets", "surety-signing.key")
+key_b64 = os.environ.get("SURETY_SIGNING_KEY") or (open(key_file).read().strip() if os.path.exists(key_file) else None)
+if key_b64:
+    from surety.engine import signing  # noqa: E402
+    events = inv.journal.events
+    sig = signing.sign(signing.load_private(key_b64), inv.id, events[-1].hash, len(events))
+    json.dump(sig, open(os.path.join(root, slug, "signature.json"), "w"), indent=1)
+    print(f"signed with key {sig['key_id']}")
 print(f"published {slug}: {phase}")

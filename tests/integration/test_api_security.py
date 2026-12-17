@@ -92,9 +92,17 @@ def test_s6_per_client_rate_limits(make_client, monkeypatch):
 
 
 def test_s6b_concurrency_cap_is_separate_from_rate_limits(make_client, monkeypatch):
-    monkeypatch.setattr(server, "MAX_LIVE", 0)
+    monkeypatch.setattr(server, "MAX_LIVE_SMALL", 0)
     r = make_client().post("/api/investigations", json={"corpus": "acts", "task": "contradictions"})
     assert r.status_code == 429 and "maximum number of live investigations" in r.json()["detail"]
+
+
+def test_s6c_rate_limits_persist_across_restarts(tmp_path):
+    path = str(tmp_path / "limits.sqlite")
+    server.RateLimiter({"start": (1, 3600)}, path=path).check("1.2.3.4", "start")
+    with pytest.raises(server.HTTPException) as refused:
+        server.RateLimiter({"start": (1, 3600)}, path=path).check("1.2.3.4", "start")
+    assert refused.value.status_code == 429
 
 
 def test_s7_hostile_receipts_are_rejected_not_crashing(client):
@@ -201,3 +209,45 @@ def test_s15_keep_awake_pings_only_while_a_run_is_live(monkeypatch):
     with pytest.raises(StopIteration):
         server.keep_awake(manager, "https://surety.example/")
     assert pings == ["https://surety.example/api/health"]
+
+
+def test_s16_a_large_investigation_does_not_block_the_sample(make_client, monkeypatch):
+    with open(server.CORPORA_FILE) as fh:
+        registry = json.load(fh)
+    registry["acts-large"] = {**registry["acts"], "tokens": 3_000_000}
+    with open(server.CORPORA_FILE, "w") as fh:
+        json.dump(registry, fh)
+    monkeypatch.setattr(server, "MAX_LIVE", 0)
+    client = make_client()
+    blocked = client.post("/api/investigations", json={"corpus": "acts-large", "task": "contradictions"})
+    assert blocked.status_code == 429 and "sample record can still be started" in blocked.json()["detail"]
+    started(client)
+
+
+def test_s17_records_and_investigations_expire_after_the_retention_period(make_client):
+    manager = server.Manager()
+    client = make_client(manager=manager)
+    inv_id = started(client)["id"]
+    wait_terminal(client, inv_id)
+    files = [{"path": "a.txt", "text": "x" * 50}]
+    key = client.post("/api/corpora", json={"name": "old", "files": files}).json()["corpus"]
+    old = time.time() - (server.RETENTION_DAYS + 1) * 86400
+    os.utime(os.path.join(server.VAR, "investigations", inv_id), (old, old))
+    os.utime(server.uploaded()[key]["path"], (old, old))
+    assert manager.purge() == 2
+    assert key not in server.uploaded() and client.get(f"/api/investigations/{inv_id}").status_code == 404
+
+
+def test_s18_concluded_receipts_are_signed_and_the_signature_binds_the_journal(make_client, monkeypatch):
+    from surety.engine import signing
+    monkeypatch.setattr(server, "SIGNING_KEY", signing.load_private(signing.new_private_key()))
+    client = make_client()
+    inv_id = started(client)["id"]
+    wait_terminal(client, inv_id)
+    public = client.get("/api/receipt-key").json()["public_key"]
+    sig = client.get(f"/api/investigations/{inv_id}/signature").json()
+    lines = client.get(f"/api/investigations/{inv_id}/receipt").text.splitlines()
+    head, n = json.loads(lines[-1])["hash"], len(lines)
+    assert signing.verify(sig, public, head, n)[0]
+    assert not signing.verify(sig, public, "0" * 64, n)[0]
+    assert not signing.verify(sig, signing.public_of(signing.load_private(signing.new_private_key())), head, n)[0]

@@ -11,7 +11,7 @@ from surety.engine.verify import verify_receipt
 from surety.models.fakes import ScriptedModel
 from surety.models.ports import ModelError
 from surety.verify.support import WholeRecordJudge
-from tests.conftest import responder
+from tests.conftest import CERTIFIES, LENS, WHOLE, responder
 
 ALL = ["P1", "P2", "P3", "P4", "P5", "P6"]
 
@@ -22,13 +22,24 @@ def start(var, corpus, plan, budget=1.0, **spec):
     return inv, model
 
 
-def test_certifies_when_two_methods_agree_and_receipt_verifies(var, corpus):
-    inv, _ = start(var, corpus, {"whole": [ALL, ALL], "lens": [ALL]})
+def test_certifies_when_two_methods_each_contribute_and_receipt_verifies(var, corpus):
+    inv, _ = start(var, corpus, CERTIFIES)
     assert inv.run() == Phase.certified
     r = build_report(inv)
-    assert r["counts"]["supported"] == 6
+    assert r["counts"]["supported"] == 12
     assert [d["rule"] for d in r["decisions"]][-1] == "P1-certify"
+    assert "not a guarantee of coverage" in r["decision"]["explanation"]
     assert all(c.ok for c in verify_receipt(os.path.join(inv.root, "events.jsonl"), corpus))
+
+
+def test_methods_that_only_confirm_each_other_never_certify(var, corpus):
+    """Policy v2.2 regression: the live Nightshift run certified when its lens found only items whole reads had found."""
+    inv, _ = start(var, corpus, {"whole": [ALL, ALL[:5]], "lens": [ALL[:5]] * 4, "expand": [ALL[:5]]}, budget=0.6)
+    assert inv.run() == Phase.refused
+    r = build_report(inv)
+    assert any("rest on a single run" in reason for reason in r["assessment"]["reasons"])
+    chapman = next(e for e in r["assessment"]["estimates"] if e["method"].startswith("chapman"))
+    assert chapman["detail"]["dependent"] is True
 
 
 def test_shared_blind_spot_never_certifies_from_one_method(var, corpus):
@@ -40,10 +51,10 @@ def test_shared_blind_spot_never_certifies_from_one_method(var, corpus):
 
 
 def test_complementary_method_closes_a_blind_spot_then_certifies(var, corpus):
-    inv, _ = start(var, corpus, {"whole": [ALL[:4], ALL[:4]], "lens": [ALL, ALL, ALL]})
+    inv, _ = start(var, corpus, {"whole": [WHOLE[:10], WHOLE[:10]], "lens": [LENS, LENS, LENS]})
     assert inv.run() == Phase.certified
     r = build_report(inv)
-    assert r["counts"]["supported"] == 6
+    assert r["counts"]["supported"] == 12
     assert any(d["rule"].startswith("P3-complement") for d in r["decisions"])
 
 
@@ -57,14 +68,14 @@ def test_unsupported_and_unverified_findings_never_count(var, corpus):
 
 
 def test_rate_limits_then_recovery(var, corpus):
-    plan = {"whole": [ModelError("HTTP 429"), ALL, ALL], "lens": [ALL]}
+    plan = {"whole": [ModelError("HTTP 429"), WHOLE, WHOLE], "lens": [LENS, LENS]}
     inv, _ = start(var, corpus, plan)
     assert inv.run() == Phase.certified
     assert len(inv.journal.of("run_failed")) == 1
 
 
 def test_repeated_failures_stop_then_resume_without_paying_twice(var, corpus):
-    plan = {"whole": [ALL, ModelError("HTTP 503"), ModelError("HTTP 503"), ALL], "lens": [ALL]}
+    plan = {"whole": [WHOLE, ModelError("HTTP 503"), ModelError("HTTP 503"), WHOLE], "lens": [LENS, LENS]}
     inv, model = start(var, corpus, plan)
     assert inv.run() == Phase.failed
     calls_before = model.calls
@@ -76,7 +87,7 @@ def test_repeated_failures_stop_then_resume_without_paying_twice(var, corpus):
 
 
 def test_interrupted_run_resumes_from_the_response_cache(var, corpus):
-    inv, model = start(var, corpus, {"whole": [ALL, ALL], "lens": [ALL]})
+    inv, model = start(var, corpus, CERTIFIES)
     inv.run()
     with open(os.path.join(inv.root, "events.jsonl")) as f:
         lines = f.read().splitlines()
@@ -121,7 +132,7 @@ def test_changed_corpus_makes_evidence_stale(var, corpus, corpus_dir):
 
 
 def test_tampered_receipt_is_detected(var, corpus):
-    inv, _ = start(var, corpus, {"whole": [ALL, ALL], "lens": [ALL]})
+    inv, _ = start(var, corpus, CERTIFIES)
     inv.run()
     path = os.path.join(inv.root, "events.jsonl")
     with open(path) as f:

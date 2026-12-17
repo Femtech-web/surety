@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import os
+import socket
 import ssl
 import threading
 import time
@@ -82,6 +83,24 @@ class Savant:
                  bytes_per_token: float = 3.8, sleep=time.sleep):
         self.limiter, self.attempts, self.read_timeout = limiter, attempts, read_timeout
         self.api_key, self.bpt, self.sleep = api_key, bytes_per_token, sleep
+        self._aborted = threading.Event()
+        self._open: set = set()
+        self._lock = threading.Lock()
+
+    def abort(self) -> None:
+        """Stop every call of this client now, including one waiting minutes for its first token."""
+        self._aborted.set()
+        with self._lock:
+            responses = list(self._open)
+        for r in responses:
+            try:
+                r.fp.raw._sock.shutdown(socket.SHUT_RDWR)
+            except (AttributeError, OSError):
+                pass
+            try:
+                r.close()
+            except OSError:
+                pass
 
     def complete(self, system: str, user: str, *, cache_key: str, effort: str = "high", max_tokens: int = 100_000,
                  on_first_token=None) -> Completion:
@@ -91,23 +110,41 @@ class Savant:
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         estimate = int((len(system) + len(user)) / self.bpt)
         errors: list[str] = []
+        lost = 0.0   # attempts that reached the model and then failed are charged at the cached input rate, an estimate
         for attempt in range(1, self.attempts + 1):
+            if self._aborted.is_set():
+                raise ModelError("cancelled", retryable=False)
             self.limiter.acquire(estimate)
             try:
-                return self._stream(body, on_first_token)
+                c = self._stream(body, on_first_token)
+                if lost:
+                    u = c.usage
+                    c = c.model_copy(update={"usage": u.model_copy(update={"cost_usd": round(u.cost_usd + lost, 6),
+                                                                           "estimated_usd": round(lost, 6), "calls": u.calls + attempt - 1})})
+                return c
             except ModelError as e:
                 errors.append(str(e))
+                lost += cost(self.name, estimate, estimate, 0) if e.sent else 0.0
+                if self._aborted.is_set():
+                    e = ModelError("cancelled while the model was reading", retryable=False, sent=e.sent)
                 if not e.retryable:
-                    raise
+                    e.estimated_cost_usd = round(lost, 6)
+                    raise e from None
             finally:
                 self.limiter.release()
             self.sleep(min(30 * attempt, 120))
-        raise ModelError(f"Savant failed after {self.attempts} attempts: {errors[-3:]}")
+        err = ModelError(f"Savant failed after {self.attempts} attempts: {errors[-3:]}")
+        err.estimated_cost_usd = round(lost, 6)
+        raise err
 
     def _stream(self, body: dict, on_first_token=None) -> Completion:
         t0, first, parts, usage, finish = time.monotonic(), None, [], {}, None
         try:
             with _post("/chat/completions", body, self.read_timeout, self.api_key) as r:
+                with self._lock:
+                    self._open.add(r)
+                if self._aborted.is_set():
+                    raise ModelError("cancelled", retryable=False, sent=True)
                 for raw in r:
                     line = raw.decode("utf-8", "replace").strip()
                     if not line.startswith("data:"):
@@ -128,11 +165,14 @@ class Savant:
                         finish = ch.get("finish_reason") or finish
         except urllib.error.HTTPError as e:
             raise ModelError(f"HTTP {e.code}", retryable=e.code in RETRYABLE_HTTP) from None
-        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
-            raise ModelError(f"{type(e).__name__}: {e}"[:200]) from None
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError, ValueError, OSError, AttributeError) as e:
+            raise ModelError(f"{type(e).__name__}: {e}"[:200], sent=not isinstance(e, urllib.error.URLError) or first is not None) from None
+        finally:
+            with self._lock:
+                self._open = {x for x in self._open if not getattr(x, "closed", False)}
         text = "".join(parts)
         if not text or not usage:
-            raise ModelError("stream ended without an answer")
+            raise ModelError("stream ended without an answer", sent=True)
         inp, out = usage.get("prompt_tokens", 0), usage.get("completion_tokens", 0)
         cached = (usage.get("prompt_tokens_details") or {}).get("cached_tokens", 0)
         return Completion(text=text, model=self.name, finish=finish, first_token_seconds=round(first, 2) if first else None,
@@ -162,7 +202,7 @@ class Snap:
                 if e.code not in RETRYABLE_HTTP:
                     raise ModelError(f"Snap HTTP {e.code}: {e.read().decode()[:200]}", retryable=False) from None
                 errors.append(f"HTTP {e.code}")
-            except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError) as e:
+            except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError, ValueError, OSError, AttributeError) as e:
                 errors.append(f"{type(e).__name__}")
             finally:
                 self.limiter.release()

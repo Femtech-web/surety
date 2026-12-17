@@ -1,0 +1,6 @@
+{
+ "algorithm": "ed25519",
+ "public_key": "l83M4N8gJhDtaFyr++Z8SEkXUvfFvcCU2a4IbdpEaqU=",
+ "key_id": "006fcc587e362b59",
+ "use": "signs the head of every concluded receipt served by https://surety-api.fly.dev and of every published replay"
+}

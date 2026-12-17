@@ -13,7 +13,7 @@ from dataclasses import dataclass, field
 from ..assurance.policy import POLICY_VERSION, RunStats, State, Thresholds, assess, decide
 from ..corpus.corpus import Corpus
 from ..domain.models import (Action, Family, Finding, FindingStatus, Location, Phase, QuoteCheck, QuoteStatus, Strategy, Support,
-                             SupportCheck)
+                             SupportCheck, Usage)
 from ..findings.items import ItemRegistry
 from ..models.ports import Completion, LongContextModel, ModelError
 from ..strategy.executors import Context, Executor
@@ -23,6 +23,9 @@ from ..verify.support import SupportJudge
 from .journal import Journal, digest
 
 MAX_CONSECUTIVE_FAILURES = 2
+
+
+CACHE_TTL_SECONDS = 900  # SubQ's prompt cache was observed to expire after about 20 idle minutes
 
 
 @dataclass(frozen=True)
@@ -109,7 +112,11 @@ class Investigation:
         return os.path.basename(self.root)
 
     def cancel(self) -> None:
+        """Takes effect at once: the model call in flight is aborted, and the run is recorded as stopped by cancellation."""
         self._cancel.set()
+        abort = getattr(self.model, "abort", None)
+        if abort:
+            abort()
 
     def run(self) -> Phase:
         task = self.spec.task()
@@ -135,9 +142,7 @@ class Investigation:
             state = self.policy_state(f)
             state.assessments.append(assess(state, self.th))
             self.journal.append("assessed", state.assessments[-1].model_dump(mode="json"))
-            warm = any(r.get("ok") for r in f.runs)
-            costs = {s.name: executor.projected_cost(s, warm) + executor.projected_cost(Strategy(family=Family.whole), True)
-                     for s in self._candidates()}
+            costs = self._projected_costs(executor)
             d = decide(state, self.spec.kind, costs, self.th)
             self.journal.append("decided", {**d.model_dump(mode="json"), "projected_costs": costs,
                                             "remaining_budget_usd": round(self.spec.budget_usd - f.spent, 6)})
@@ -154,6 +159,20 @@ class Investigation:
     def _candidates(self) -> list[Strategy]:
         return [Strategy(family=Family.whole), Strategy(family=Family.window), Strategy(family=Family.expand)] + \
                [Strategy(family=Family.lens, lens=l) for l in ("wide", "gaps", "back", "front")]
+
+    def _projected_costs(self, executor: Executor) -> dict[str, float]:
+        """Upper-bound cost of each candidate run, including the support judging that follows it. SubQ's prompt cache is
+        assumed warm only if a call succeeded within its expiry window; otherwise the next read is priced cold."""
+        last_ok = max((e.t for e in self.journal.events if e.type in ("run_completed", "support_judged")), default=None)
+        warm = last_ok is not None and self.clock() - last_ok < CACHE_TTL_SECONDS
+        whole = Strategy(family=Family.whole)
+        judge_calls = getattr(self.judge, "calls_per_batch", 1)
+        costs = {}
+        for s in self._candidates():
+            reads_whole = s.family != Family.window   # the judge's first call shares the run's cached prefix
+            judging = executor.projected_cost(whole, warm or reads_whole) + (judge_calls - 1) * executor.projected_cost(whole, True)
+            costs[s.name] = round(executor.projected_cost(s, warm) + judging, 4)
+        return costs
 
     def _execute(self, executor: Executor, task: Task, strategy: Strategy, run_id: str) -> None:
         f = self.fold()
@@ -175,6 +194,9 @@ class Investigation:
         try:
             report, usage, _ = executor.run(strategy, ctx, run_id, complete)
         except ModelError as e:
+            if e.estimated_cost_usd:
+                calls.append({"model": self.model.name, "finish": None, "first_token_seconds": None, "from_response_cache": False,
+                              "usage": Usage(cost_usd=e.estimated_cost_usd, estimated_usd=e.estimated_cost_usd).model_dump()})
             self.journal.append("run_failed", {"run_id": run_id, "strategy": strategy.model_dump(mode="json"), "error": str(e),
                                                "retryable": e.retryable, "calls": calls})
             return
@@ -212,7 +234,8 @@ class Investigation:
         try:
             verdicts, usage = self.judge.judge(self.corpus, task, findings)
         except ModelError as e:
-            self.journal.append("support_failed", {"run_id": run_id, "error": str(e)})
+            self.journal.append("support_failed", {"run_id": run_id, "error": str(e),
+                                                   "usage": Usage(cost_usd=e.estimated_cost_usd, estimated_usd=e.estimated_cost_usd).model_dump()})
             return False
         self.journal.append("support_judged", {"run_id": run_id, "method": self.judge.name, "usage": usage.model_dump(),
                                                "verdicts": {fid: v.model_dump(mode="json") for fid, v in verdicts.items()}})
@@ -243,6 +266,8 @@ class Investigation:
                 f.checks.update({k: [QuoteCheck.model_validate(c) for c in v] for k, v in p["checks"].items()})
                 f.item_of.update(p["items"])
                 f.item_anchors = p["item_anchors"]
+            elif e.type == "support_failed":
+                f.spent += (p.get("usage") or {}).get("cost_usd", 0.0)
             elif e.type == "support_judged":
                 f.spent += p["usage"]["cost_usd"]
                 for fid, v in p["verdicts"].items():

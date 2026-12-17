@@ -9,7 +9,7 @@ from surety.engine.verify import verify_receipt
 from surety.models.fakes import ScriptedModel
 from surety.tasks.tasks import contradictions
 from surety.verify.support import SnapJudge, WholeRecordJudge
-from tests.conftest import responder
+from tests.conftest import CERTIFIES, responder
 
 ALL = ["P1", "P2", "P3", "P4", "P5", "P6"]
 
@@ -37,7 +37,7 @@ def test_snap_judge_maps_probabilities_to_verdicts_with_an_uncertain_band():
 
 
 def test_recording_export_is_self_contained_and_verifiable(var, corpus, tmp_path):
-    model = ScriptedModel(responder({"whole": [ALL, ALL], "lens": [ALL]}))
+    model = ScriptedModel(responder(CERTIFIES))
     inv = Investigation.create(var, Spec(kind="contradictions"), corpus, model, WholeRecordJudge(model))
     assert inv.run() == Phase.certified
     out = tmp_path / "rec"

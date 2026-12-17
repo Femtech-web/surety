@@ -1,11 +1,22 @@
 {
+ "sample-port-rules": {
+  "path": "corpora/sample-port-rules",
+  "task": "contradictions",
+  "documents": 5,
+  "tokens": 5200,
+  "kind": "sample",
+  "minutes": 3,
+  "description": "Five port-authority documents written for this demo: two genuine conflicts, one difference a regulation explains, and an instruction planted to mislead AI reviewers."
+ },
  "nightshift-eu": {
   "path": "corpora/nightshift-eu/corpus",
   "task": "contradictions",
   "documents": 77,
   "tokens": 2888856,
   "description": "77 EU acts in English (about 2.7M tokens) from the Atropos Nightshift benchmark, with 30 contradictions planted by its authors. Planted, not naturally occurring.",
-  "tokens_note": "measured by SubQ on a whole-corpus request with line prefixes"
+  "tokens_note": "measured by SubQ on a whole-corpus request with line prefixes",
+  "kind": "benchmark",
+  "minutes": 25
  },
  "ipps-fy2027": {
   "path": "corpora/ipps-fy2027/record",
@@ -14,6 +25,8 @@
   "documents": 13,
   "tokens": 1548146,
   "description": "The FY 2027 Medicare IPPS/LTCH final rule (FR Doc. 2026-15833, 884 pages) with 12 CMS web tables, and the real post-publication data corrections CMS made in notice 2026-19946.",
-  "tokens_note": "measured by SubQ on a whole-record request"
+  "tokens_note": "measured by SubQ on a whole-record request",
+  "kind": "case",
+  "minutes": 150
  }
 }

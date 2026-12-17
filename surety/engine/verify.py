@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass
 
-from ..assurance.policy import POLICY_VERSION, Thresholds, assess, decide
+from ..assurance.policy import POLICY_VERSION, SUPPORTED_VERSIONS, Thresholds, assess, decide, thresholds_for
 from ..corpus.corpus import Corpus
 from ..domain.models import Finding, QuoteStatus
 from ..findings.items import ItemRegistry
@@ -37,6 +37,17 @@ def _view(events: list[Event], corpus: Corpus, spec: Spec, th: Thresholds) -> In
     return inv
 
 
+def verify_signature(events_path: str, signature_path: str, public_key: str) -> Check:
+    """Authenticity: was this exact journal signed by the trusted key? Separate from the hash chain's integrity."""
+    from . import signing
+    with open(events_path) as f:
+        lines = f.read().splitlines()
+    with open(signature_path) as f:
+        sig = json.load(f)
+    ok, detail = signing.verify(sig, public_key, json.loads(lines[-1])["hash"], len(lines))
+    return Check("signature", ok, detail)
+
+
 def verify_receipt(path: str, corpus: Corpus) -> list[Check]:
     with open(path, encoding="utf-8") as f:
         raw = [json.loads(line) for line in f if line.strip()]
@@ -49,7 +60,7 @@ def verify_receipt(path: str, corpus: Corpus) -> list[Check]:
     created = events[0].payload
     checks.append(Check("corpus fingerprint", created["manifest"]["sha256"] == corpus.sha256,
                         f"receipt {created['manifest']['sha256'][:16]}, corpus {corpus.sha256[:16]}"))
-    spec, th = Spec(**created["spec"]), Thresholds(**created["policy"]["thresholds"])
+    spec, th = Spec(**created["spec"]), thresholds_for(str(created["policy"]["version"]), created["policy"]["thresholds"])
     task = spec.task()
     verifier = QuoteVerifier(corpus)
     registry = ItemRegistry(task.tolerance)
@@ -77,8 +88,8 @@ def verify_receipt(path: str, corpus: Corpus) -> list[Check]:
     checks.append(Check("quote checks", q_bad == 0, f"{q_n} quotes re-checked against the corpus, {q_bad} differ"))
     checks.append(Check("deduplication", item_bad == 0, f"{len(registry.items)} items re-derived, {item_bad} differ"))
     recorded = str(created["policy"]["version"])
-    if recorded != POLICY_VERSION:
-        note = f"recorded under policy v{recorded}; this verifier implements v{POLICY_VERSION}, so they are not re-derived"
+    if recorded not in SUPPORTED_VERSIONS:
+        note = f"recorded under policy v{recorded}; this verifier re-derives v{', v'.join(SUPPORTED_VERSIONS)}, so they are not re-derived"
         return checks + [Check("assessments", True, note, skipped=True), Check("policy decisions", True, note, skipped=True)]
     a_bad = d_bad = n_a = n_d = 0
     for i, e in enumerate(events):
@@ -89,7 +100,8 @@ def verify_receipt(path: str, corpus: Corpus) -> list[Check]:
         a = assess(state, th)
         if e.type == "assessed":
             n_a += 1
-            a_bad += a.model_dump(mode="json") != e.payload
+            redone = a.model_dump(mode="json")
+            a_bad += {k: redone.get(k) for k in e.payload} != e.payload
         else:
             n_d += 1
             state.assessments.append(a)

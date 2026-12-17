@@ -6,7 +6,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from surety.corpus.corpus import Corpus  # noqa: E402
-from surety.engine.verify import verify_receipt  # noqa: E402
+from surety.engine.verify import verify_receipt, verify_signature  # noqa: E402
 
 registry = json.load(open("corpora.json"))
 corpora = {}
@@ -15,6 +15,7 @@ for name, path in [(n, e["path"]) for n, e in registry.items()] + [("injection-p
         c = Corpus.load(path, name)
         corpora[c.sha256] = c
 heads = {c["slug"]: c.get("receipt_head") for c in json.load(open("web/public/recordings/index.json"))}
+public_key = json.load(open("docs/release/receipt-signing-key.json"))["public_key"]
 failed = 0
 receipts = sorted(glob.glob("web/public/recordings/*/events.jsonl")) + sorted(glob.glob("eval/data/live/*/events.jsonl")) + \
     ["eval/data/injection-probe/events.jsonl"]
@@ -37,4 +38,9 @@ for events in receipts:
         print(f"        {c.verdict.lower() if c.ok else 'FAIL'} {c.name}: {c.detail}")
     if published:
         print(f"        {'ok  ' if head_ok else 'FAIL'} published head: {head[:16]} {'matches' if head_ok else 'does not match'} index.json")
+        sig_path = os.path.join(os.path.dirname(events), "signature.json")
+        sig = verify_signature(events, sig_path, public_key) if os.path.exists(sig_path) else None
+        print(f"        {'ok  ' if sig and sig.ok else 'FAIL'} signature: {sig.detail if sig else 'missing'}")
+        if not (sig and sig.ok):
+            failed += 1
 sys.exit(1 if failed else 0)

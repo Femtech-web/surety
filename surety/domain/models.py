@@ -57,6 +57,9 @@ class SupportCheck(Frozen):
     verdict: Support
     method: str
     reason: str = ""
+    score: float | None = None                 # graded support, 0 to 1, when the judge gives one
+    checks: dict[str, str] | None = None       # subject, scope, temporal, numbers, qualifications, entailment
+    challenge: str | None = None               # the sceptical reading's outcome: stands, falls or unclear
 
 
 class FindingStatus(str, Enum):
@@ -112,6 +115,7 @@ class Usage(Frozen):
     cost_usd: float = 0.0
     seconds: float = 0.0
     calls: int = 0
+    estimated_usd: float = 0.0   # part of cost_usd that is estimated: failed attempts the provider may still have billed
 
     def __add__(self, other: "Usage") -> "Usage":
         return Usage(**{k: getattr(self, k) + getattr(other, k) for k in Usage.model_fields})

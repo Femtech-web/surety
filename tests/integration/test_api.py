@@ -14,7 +14,7 @@ def test_investigation_over_http(client):
         kinds = [line.strip().split(": ", 1)[1] for line in s.iter_lines() if line.startswith("event: ")]
     assert kinds[0] == "created" and kinds[-1] == "end" and "concluded" in kinds
     report = client.get(f"/api/investigations/{inv_id}").json()
-    assert report["phase"] == "certified" and report["counts"]["supported"] == 6
+    assert report["phase"] == "certified" and report["counts"]["supported"] == 12
     receipt = client.get(f"/api/investigations/{inv_id}/receipt").content
     verdict = client.post("/api/verify?corpus=acts", content=receipt).json()
     assert verdict["ok"], verdict

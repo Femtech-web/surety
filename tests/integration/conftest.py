@@ -9,14 +9,14 @@ from surety.corpus.corpus import Corpus
 from surety.engine.investigation import Investigation
 from surety.models.fakes import ScriptedModel
 from surety.verify.support import WholeRecordJudge
-from tests.conftest import responder
+from tests.conftest import CERTIFIES, responder
 
 ALL = ["P1", "P2", "P3", "P4", "P5", "P6"]
 
 
 @pytest.fixture
 def model():
-    return ScriptedModel(responder({"whole": [ALL, ALL], "lens": [ALL]}))
+    return ScriptedModel(responder(CERTIFIES))
 
 
 @pytest.fixture

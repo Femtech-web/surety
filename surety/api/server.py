@@ -8,7 +8,9 @@ Security model (SECURITY.md):
 - Cancelling needs the control token returned at start.
 - Uploaded records are never listed; their key is a capability.
 - Shared spend is capped per run and per day, from the journals on disk.
-- Requests are size-limited and rate-limited per client.
+- Requests are size-limited and rate-limited per client; the limits persist on disk across restarts.
+- Uploads and investigations are deleted after the retention period.
+- Concluded receipts are signed with the deployment's Ed25519 key (authenticity), on top of the hash chain (integrity).
 - Documents and model outputs are treated as data, never as instructions.
 """
 from __future__ import annotations
@@ -21,12 +23,12 @@ import os
 import re
 import secrets
 import shutil
+import sqlite3
 import tempfile
 import threading
 import time
 import urllib.request
 import uuid
-from collections import defaultdict, deque
 
 from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -37,12 +39,17 @@ from .. import __version__
 from .. import app as composition
 from ..corpus.corpus import Corpus
 from ..engine.investigation import Investigation, Spec
+from ..engine import signing
 from ..engine.report import build_report
 from ..engine.verify import verify_receipt
 
 VAR = os.environ.get("SURETY_VAR", "var")
 MAX_BUDGET = float(os.environ.get("SURETY_MAX_BUDGET_USD", "1.5"))
-MAX_LIVE = int(os.environ.get("SURETY_MAX_LIVE", "2"))
+MAX_LIVE = int(os.environ.get("SURETY_MAX_LIVE", "2"))              # investigations of large records at once
+MAX_LIVE_SMALL = int(os.environ.get("SURETY_MAX_LIVE_SMALL", "3"))  # small records (such as the sample) have their own slots
+SMALL_TOKENS = 250_000
+RETENTION_DAYS = float(os.environ.get("SURETY_RETENTION_DAYS", "7"))
+SIGNING_KEY = signing.load_private(os.environ["SURETY_SIGNING_KEY"]) if os.environ.get("SURETY_SIGNING_KEY") else None
 DAILY_BUDGET = float(os.environ.get("SURETY_DAILY_BUDGET_USD", "5"))
 CORPORA_FILE = os.environ.get("SURETY_CORPORA", "corpora.json")
 MAX_UPLOAD_CHARS = int(os.environ.get("SURETY_MAX_UPLOAD_CHARS", str(13_000_000)))  # about 3.5M tokens, Savant's practical window
@@ -151,22 +158,24 @@ def _stored_bytes(root: str) -> int:
 
 
 class RateLimiter:
-    """Sliding-window request limits per client and action. In memory: a restart forgets, the spend cap does not."""
+    """Sliding-window request limits per client and action, kept in SQLite so a restart does not reset them."""
 
-    def __init__(self, rates: dict, clock=time.monotonic):
+    def __init__(self, rates: dict, clock=time.time, path: str = ":memory:"):
         self.rates, self.clock = rates, clock
-        self.hits: dict[tuple[str, str], deque] = defaultdict(deque)
         self.lock = threading.Lock()
+        self.db = sqlite3.connect(path, check_same_thread=False)
+        self.db.execute("CREATE TABLE IF NOT EXISTS hits (client TEXT, action TEXT, t REAL)")
+        self.db.execute("CREATE INDEX IF NOT EXISTS hits_by ON hits (client, action, t)")
 
     def check(self, client: str, action: str) -> None:
         limit, window = self.rates[action]
-        with self.lock:
-            q, now = self.hits[(client, action)], self.clock()
-            while q and now - q[0] >= window:
-                q.popleft()
-            if len(q) >= limit:
-                raise HTTPException(429, f"too many {action} requests from this client; try again in {int(window - (now - q[0])) + 1} s")
-            q.append(now)
+        with self.lock, self.db:
+            now = self.clock()
+            self.db.execute("DELETE FROM hits WHERE client = ? AND action = ? AND t <= ?", (client, action, now - window))
+            times = [t for (t,) in self.db.execute("SELECT t FROM hits WHERE client = ? AND action = ? ORDER BY t", (client, action))]
+            if len(times) >= limit:
+                raise HTTPException(429, f"too many {action} requests from this client; try again in {int(window - (now - times[0])) + 1} s")
+            self.db.execute("INSERT INTO hits VALUES (?, ?, ?)", (client, action, now))
 
 
 def journal_summary(path: str) -> dict:
@@ -182,6 +191,8 @@ def journal_summary(path: str) -> dict:
                 out["spent"] += p["usage"]["cost_usd"]
             elif e["type"] == "run_failed":
                 out["spent"] += sum(c["usage"]["cost_usd"] for c in p.get("calls", []))
+            elif e["type"] == "support_failed":
+                out["spent"] += (p.get("usage") or {}).get("cost_usd", 0.0)
             elif e["type"] == "concluded":
                 out["phase"] = p["phase"]
             elif e["type"] in ("cancelled", "failed"):
@@ -198,12 +209,49 @@ def client_of(request: Request) -> str:
 class Manager:
     def __init__(self, clock=time.time):
         self.live: dict[str, Investigation] = {}
+        self.small: set[str] = set()
         self.clock = clock
         self.streams = 0
         self.lock = threading.Lock()
 
-    def running(self) -> int:
-        return sum(1 for i in list(self.live.values()) if not i.fold().phase.terminal and i.fold().phase.value != "failed")
+    def running(self, small: bool | None = None) -> int:
+        return sum(1 for k, i in list(self.live.items()) if (small is None or (k in self.small) == small)
+                   and not i.fold().phase.terminal and i.fold().phase.value != "failed")
+
+    def tokens_of(self, name: str) -> int:
+        c = registered().get(name) or uploaded().get(name) or {}
+        return int(c.get("tokens") or 0)
+
+    def purge(self) -> int:
+        """Delete investigations, uploads and cached responses older than the retention period."""
+        cutoff = self.clock() - RETENTION_DAYS * 86400
+        removed = 0
+        root = os.path.join(VAR, "investigations")
+        for inv_id in os.listdir(root) if os.path.isdir(root) else []:
+            path = os.path.join(root, inv_id)
+            inv = self.live.get(inv_id)
+            running = inv is not None and not inv.fold().phase.terminal and inv.fold().phase.value != "failed"
+            if not running and os.path.getmtime(path) < cutoff:
+                shutil.rmtree(path, ignore_errors=True)
+                self.live.pop(inv_id, None)
+                self.small.discard(inv_id)
+                removed += 1
+        with _upload_lock:
+            registry = uploaded()
+            for key, entry in list(registry.items()):
+                if os.path.isdir(entry["path"]) and os.path.getmtime(entry["path"]) < cutoff:
+                    shutil.rmtree(entry["path"], ignore_errors=True)
+                    del registry[key]
+                    removed += 1
+            if os.path.isdir(VAR):
+                with open(os.path.join(VAR, "corpora.json.tmp"), "w") as fh:
+                    json.dump(registry, fh, indent=1)
+                os.replace(os.path.join(VAR, "corpora.json.tmp"), os.path.join(VAR, "corpora.json"))
+        for d, _, files in os.walk(os.path.join(VAR, "responses")):
+            for f in files:
+                if os.path.getmtime(os.path.join(d, f)) < cutoff:
+                    os.remove(os.path.join(d, f))
+        return removed
 
     def corpus_dir(self, name: str) -> str:
         c = registered().get(name) or uploaded().get(name)
@@ -232,8 +280,12 @@ class Manager:
         with self.lock:
             if not api_key and self.spent_today() + req.budget_usd > DAILY_BUDGET:
                 raise HTTPException(429, "today's shared demo budget is used up; send your own SubQ key in the X-SubQ-Key header, or watch a replay")
-            if self.running() >= MAX_LIVE:
-                raise HTTPException(429, "the maximum number of live investigations is running; try again shortly")
+            small = self.tokens_of(req.corpus) <= SMALL_TOKENS
+            if small and self.running(small=True) >= MAX_LIVE_SMALL:
+                raise HTTPException(429, "the maximum number of live investigations of small records is running; try again shortly")
+            if not small and self.running(small=False) >= MAX_LIVE:
+                raise HTTPException(429, "the maximum number of live investigations is running; a large record is being investigated. "
+                                         "The sample record can still be started.")
             spec = Spec(kind=req.task, question=req.question, change=req.change, budget_usd=req.budget_usd)
             try:
                 inv = composition.start(self.corpus_dir(req.corpus), spec, VAR, api_key=api_key, name=req.corpus)
@@ -245,6 +297,8 @@ class Manager:
             if api_key:
                 open(os.path.join(inv.root, "own-key"), "w").close()
             self.live[inv.id] = inv
+            if small:
+                self.small.add(inv.id)
         threading.Thread(target=inv.run, name=f"inv-{inv.id}", daemon=True).start()
         return inv, token
 
@@ -341,7 +395,9 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
     api.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"],
                        allow_headers=["Content-Type", "X-SubQ-Key", "X-Control-Token"])
     m = manager or Manager()
-    rl = limiter or RateLimiter(RATES)
+    os.makedirs(VAR, exist_ok=True)
+    rl = limiter or RateLimiter(RATES, path=os.path.join(VAR, "limits.sqlite"))
+    m.purge()
     m.recover()
     if KEEPALIVE_URL:
         threading.Thread(target=keep_awake, args=(m, KEEPALIVE_URL), name="keep-awake", daemon=True).start()
@@ -356,11 +412,40 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
     @api.get("/api/health")
     def health():
         return {"ok": True, "version": __version__, "build": BUILD, "model": "subq-savant-1.4", "live": m.running(),
-                "max_budget_usd": MAX_BUDGET, "shared_budget_left_usd": round(max(0.0, DAILY_BUDGET - m.spent_today()), 2)}
+                "live_large": m.running(small=False), "max_budget_usd": MAX_BUDGET,
+                "shared_budget_left_usd": round(max(0.0, DAILY_BUDGET - m.spent_today()), 2), "retention_days": RETENTION_DAYS,
+                "signing_key_id": signing.key_id(signing.public_of(SIGNING_KEY)) if SIGNING_KEY else None}
+
+    @api.get("/api/receipt-key")
+    def receipt_key():
+        if not SIGNING_KEY:
+            raise HTTPException(404, "this deployment does not sign receipts")
+        public = signing.public_of(SIGNING_KEY)
+        return {"algorithm": signing.ALGORITHM, "public_key": public, "key_id": signing.key_id(public)}
+
+    @api.get("/api/investigations/{inv_id}/signature")
+    def signature(inv_id: str):
+        inv = m.get(inv_id)
+        if not SIGNING_KEY:
+            raise HTTPException(404, "this deployment does not sign receipts")
+        phase = inv.fold().phase
+        if not (phase.terminal or phase.value == "failed"):
+            raise HTTPException(409, "the journal is still growing; it is signed once the investigation concludes")
+        events = inv.journal.events
+        path = os.path.join(inv.root, "signature.json")
+        if os.path.exists(path):
+            with open(path) as fh:
+                sig = json.load(fh)
+            if sig.get("head") == events[-1].hash and sig.get("events") == len(events):
+                return sig
+        sig = signing.sign(SIGNING_KEY, inv.id, events[-1].hash, len(events))
+        with open(path, "w") as fh:
+            json.dump(sig, fh)
+        return sig
 
     @api.get("/api/corpora")
     def corpora():
-        return [{"name": k, **{x: v.get(x) for x in ("description", "task", "question", "change", "documents", "tokens")}}
+        return [{"name": k, **{x: v.get(x) for x in ("description", "task", "question", "change", "documents", "tokens", "kind", "minutes")}}
                 for k, v in registered().items()]
 
     @api.post("/api/corpora", status_code=201)

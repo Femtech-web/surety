@@ -8,9 +8,9 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from ..domain.models import Action, Assessment, Decision, Estimate, Family, Strategy
-from .estimators import chao2, chapman, jaccard
+from .estimators import chao2, chapman, jackknife1, jaccard
 
-POLICY_VERSION = "2.1"
+POLICY_VERSION = "2.2"
 
 
 @dataclass(frozen=True)
@@ -24,6 +24,19 @@ class Thresholds:
     diminishing: float = 0.10        # a run adding fewer new items than this share of what is known adds little
     rising: float = 0.20             # an estimate growing this much between assessments is not converging
     unstable_jaccard: float = 0.30   # consecutive runs of one family overlapping less than this are sampling, not converging
+    unique_contribution: bool = True # v2.2: two methods must each find items the other missed, unless no item rests on one run
+    dependence_check: bool = True    # v2.2: a between-method estimate is flagged when one method found nothing the other missed
+    pooled_jackknife: bool = True    # v2.2: a first-order jackknife over all runs, more cautious than Chao2 with few samples
+    window_cap: int = 2              # v2.2: window sweeps may repeat while they still add supported items
+
+
+# Receipts record their thresholds. Fields added after a version default to that version's behaviour when re-derived.
+LEGACY = {"2.1": {"unique_contribution": False, "dependence_check": False, "pooled_jackknife": False, "window_cap": 1}}
+SUPPORTED_VERSIONS = ("2.1", POLICY_VERSION)
+
+
+def thresholds_for(version: str, recorded: dict) -> Thresholds:
+    return Thresholds(**{**LEGACY.get(version, {}), **recorded})
 
 
 @dataclass(frozen=True)
@@ -59,18 +72,32 @@ def assess(state: State, th: Thresholds = Thresholds()) -> Assessment:
     reasons: list[str] = []
     if len(samples) >= 2:
         estimates.append(chao2(samples))
+        if th.pooled_jackknife:
+            estimates.append(jackknife1(samples))
     live = {f: s for f, s in families.items() if s}
     names = sorted(live)
     for i in range(len(names)):
         for j in range(i + 1, len(names)):
-            estimates.append(chapman(live[names[i]], live[names[j]], (names[i], names[j])))
+            e = chapman(live[names[i]], live[names[j]], (names[i], names[j]))
+            if th.dependence_check and e.detail["overlap"] == min(e.detail["n1"], e.detail["n2"]):
+                e = e.model_copy(update={"detail": {**e.detail, "dependent": True}})
+            estimates.append(e)
+    if th.unique_contribution:
+        contributing = {f for f, s in live.items() if s - frozenset().union(*[o for g, o in live.items() if g != f])}
+        singletons = sum(1 for x in union if sum(x in s for s in samples) == 1)
+    else:
+        contributing, singletons = set(live), 0
     q_tot = sum(r.quotes_total for r in state.runs)
     validity = sum(r.quotes_verified for r in state.runs) / q_tot if q_tot else 0.0
     f_ver = sum(r.findings_verified for r in state.runs)
     support = sum(r.findings_supported for r in state.runs) / f_ver if f_ver else 0.0
     if not union:
         reasons.append("no supported findings yet")
-    if len(live) < th.min_families:
+    if th.unique_contribution and len(live) >= th.min_families and len(contributing) < th.min_families and singletons:
+        reasons.append(f"{len(contributing)} method(s) found supported items no other method found, and {singletons} item(s) rest on a "
+                       "single run: methods that only confirm each other may share one blind spot, so either two methods must each "
+                       "find something new or every item must be found again")
+    elif len(live) < th.min_families:
         reasons.append(f"{len(live)} method(s) contributed supported findings; {th.min_families} are required so that one method's blind spots cannot pass for completeness")
     if len(samples) < 2:
         reasons.append("at least two investigations are needed before anything can be estimated")
@@ -138,7 +165,9 @@ def decide(state: State, task_kind: str, costs: dict[str, float], th: Thresholds
     a = state.assessments[-1] if state.assessments else assess(state, th)
     remaining = state.budget_usd - state.spent_usd
     if a.certifiable:
-        return Decision(action=Action.certify, rule="P1-certify", explanation="Every assurance condition holds.")
+        return Decision(action=Action.certify, rule="P1-certify",
+                        explanation="Every stopping condition holds. This is a decision to stop, not a guarantee of coverage: the "
+                                    "estimates assume the methods detect items independently, and they share one model.")
     whole_runs = sum(1 for r in state.runs if r.strategy.family == Family.whole)
     candidates: list[tuple[Strategy, str]] = []
     if whole_runs < 2:
@@ -158,6 +187,9 @@ def decide(state: State, task_kind: str, costs: dict[str, float], th: Thresholds
                               + (f" ({'; '.join(f'{k} retired: {v}' for k, v in sorted(retired.items()))})" if retired else "")))
     if "whole" not in retired and whole_runs >= 2 and whole_runs < th.whole_cap:
         candidates.append((Strategy(family=Family.whole), "P4-resample: whole-record reads are still adding supported items"))
+    window_runs = sum(1 for r in state.runs if r.strategy.family == Family.window)
+    if "window" not in retired and 1 <= window_runs < th.window_cap and any(s.family == Family.window for s in PREFERENCES.get(task_kind, [])):
+        candidates.append((Strategy(family=Family.window), "P4-resample: window sweeps are still adding supported items"))
     for s, why in candidates:
         if costs.get(s.name, 0.0) <= remaining:
             rule, _, text = why.partition(": ")
