@@ -1,7 +1,7 @@
 import { readFile } from "node:fs/promises";
 import path from "node:path";
 import type { z } from "zod";
-import { CaseIndex, CorpusMap, Excerpts, Report, parseJournal, type CaseEntry, type JournalEvent } from "./contract";
+import { CaseIndex, CorpusMap, Excerpts, Report, Results, parseJournal, type CaseEntry, type JournalEvent } from "./contract";
 import { countByStatus, foldEvents, itemsOf } from "./investigation";
 
 /* Build-time access to public/recordings. A malformed recording fails the build with the file and field at fault. */
@@ -25,6 +25,11 @@ async function readJson<T>(file: string, schema: z.ZodType<T>): Promise<T> {
     throw new Error(`recordings/${file}: ${issue ? `${issue.path.join(".")}: ${issue.message}` : "invalid"}`);
   }
   return parsed.data;
+}
+
+/** public/results.json, one level above the recordings. */
+export async function loadResults(): Promise<Results> {
+  return readJson(path.join("..", "results.json"), Results);
 }
 
 export async function loadIndex(): Promise<CaseEntry[]> {

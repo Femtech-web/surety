@@ -94,7 +94,7 @@ export default async function Home() {
             <Link href="/method/" className="btn">How it decides</Link>
             <Link href="/live/" className="btn">Run one live</Link>
           </div>
-          <p className="mt-6 text-sm text-ink-3">Built on SubQ Savant, a model with a 4M-token context, and SubQ Snap.</p>
+          <p className="mt-6 text-sm text-ink-3">Built on SubQ Savant, a model with a 4M-token context. Deterministic code checks every quote, estimate and decision.</p>
         </div>
         {first ? <LatestVerdict rec={first} /> : <EmptyIndex />}
       </section>

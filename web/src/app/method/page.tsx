@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { FindingStatus, QuoteStatus } from "@/lib/contract";
-import { loadIndex, loadReport } from "@/lib/recordings";
+import { loadIndex, loadReport, loadResults } from "@/lib/recordings";
 import { QUOTE_CHECK, STATUS, STATUS_ORDER, describeRule, describeStrategy } from "@/lib/vocabulary";
 import { StatusLabel } from "@/components/ui/StatusSwatch";
 import { CopyButton } from "@/components/ui/CopyButton";
@@ -36,7 +36,7 @@ const ROLES = [
   ["Discover findings", "SubQ Savant", "Reads the entire record in one context, so both halves of a finding can be millions of tokens apart and still be seen together."],
   ["Sweep in windows", "SubQ Savant, over bounded windows", "A structurally different method for items that can be decided locally; it covers the record evenly."],
   ["Check that quotes exist", "Deterministic code", "Exact or normalised match at the cited lines, or found elsewhere, or missing. No model is trusted to say its own quote is real."],
-  ["Deduplicate into items", "Deterministic code", "Findings within a location tolerance are one item (3 lines for contradictions, 40 for change impact)."],
+  ["Deduplicate into items", "Deterministic code", "Findings at the same place are one item: within 3 lines for contradictions; on the same page (or within 40 lines) for change impact."],
   ["Judge support", "SubQ Savant, re-reading the whole record", "Whether the passages establish the claim is a separate question from whether they exist. The judge is named in every receipt."],
   ["Estimate what remains", "Deterministic statistics", "Chao2 and Chapman estimators over the supported items each run found."],
   ["Decide the next step", "Deterministic policy", "Same recorded state, same decision. Each decision names its rule, so it can be recomputed."],
@@ -59,19 +59,8 @@ const THRESHOLDS: Record<string, string> = {
   unstable_jaccard: "Consecutive runs of one method overlapping less than this are sampling, not converging.",
 };
 
-/* Slots the engine team fills from machine-readable results. Never filled by hand-typed numbers. */
-const RECORD: { measure: string; source: string; value: string | null }[] = [
-  { measure: "Nightshift EU: planted contradictions found and supported (of 30)", source: "eval results, nightshift-eu", value: null },
-  { measure: "Nightshift EU: supported findings that match no planted contradiction", source: "eval results, nightshift-eu", value: null },
-  { measure: "Nightshift EU: cost and time to decision", source: "recordings/nightshift-eu/report.json", value: null },
-  { measure: "Nightshift EU: search-agent baseline on the same benchmark", source: "eval results, baselines", value: null },
-  { measure: "IPPS FY2027: affected locations found against the CMS correction", source: "eval results, ipps-fy2027", value: null },
-  { measure: "IPPS FY2027: outcome and the rule that decided it", source: "recordings/ipps-fy2027/report.json", value: null },
-  { measure: "Quote validity across all recorded runs", source: "eval results, evidence", value: null },
-  { measure: "Support judge agreement with ground truth", source: "eval results, support", value: null },
-];
-
 export default async function MethodPage() {
+  const results = await loadResults();
   const index = await loadIndex();
   const report = index[0] ? await loadReport(index[0].slug) : null;
   const policy = report?.receipt.policy ?? null;
@@ -124,10 +113,10 @@ export default async function MethodPage() {
               or by a second, independent reading before it counts.
             </p>
             <Table head={["Step", "Done by", "Why"]} rows={ROLES.map((r) => [...r])} />
-            <Todo>
-              SubQ Snap: the engine includes a Snap client for fast typed decisions. Name the step it serves in the recorded runs before
-              publishing this page.
-            </Todo>
+            <p className="mt-5 border-l-2 border-rule-2 pl-4 text-sm text-ink-2">
+              <span className="font-medium text-ink">SubQ Snap. </span>
+              {results.snap.statement} <span className="font-mono text-xs text-ink-3">{results.snap.source}</span>
+            </p>
           </Section>
 
           <Section id="evidence" title="Evidence checks">
@@ -243,11 +232,11 @@ export default async function MethodPage() {
                   </tr>
                 </thead>
                 <tbody>
-                  {RECORD.map((r) => (
+                  {results.rows.map((r) => (
                     <tr key={r.measure} className="border-b border-rule align-top">
                       <td className="py-3 pr-4 text-ink">{r.measure}</td>
                       <td className="py-3 pr-4">
-                        {r.value ?? <span className="inline-block border border-dashed border-rule-2 px-2 py-0.5 font-mono text-xs text-ink-3">TODO</span>}
+                        {r.value}
                       </td>
                       <td className="py-3 font-mono text-xs text-ink-3">{r.source}</td>
                     </tr>
@@ -318,11 +307,3 @@ function Table({ head, rows, mono }: { head: string[]; rows: string[][]; mono?: 
   );
 }
 
-function Todo({ children }: { children: React.ReactNode }) {
-  return (
-    <p className="mt-5 border border-dashed border-rule-2 px-4 py-3 text-sm text-ink-2">
-      <span className="mr-2 font-mono text-xs text-ink-3">TODO</span>
-      {children}
-    </p>
-  );
-}

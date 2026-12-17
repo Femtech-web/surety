@@ -95,7 +95,7 @@ class Investigation:
     # -- lifecycle -------------------------------------------------------------------------------------------------
     @classmethod
     def create(cls, root_dir: str, spec: Spec, corpus: Corpus, model: LongContextModel, judge: SupportJudge, **kw) -> "Investigation":
-        inv_id = time.strftime("%Y%m%d-%H%M%S") + "-" + uuid.uuid4().hex[:6]
+        inv_id = time.strftime("%Y%m%d-%H%M%S", time.gmtime()) + "-" + uuid.uuid4().hex
         inv = cls(os.path.join(root_dir, inv_id), corpus, model, judge, **kw)
         spec.task()
         inv.spec = spec

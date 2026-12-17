@@ -1,0 +1,60 @@
+{
+ "generated": "2026-12-17T09:49:44+00:00",
+ "rows": [
+  {
+   "measure": "Nightshift EU: planted contradictions found and supported (of 30)",
+   "value": "28 of 30",
+   "source": "web/public/recordings/nightshift-eu/events.jsonl scored by eval/score_investigation.py"
+  },
+  {
+   "measure": "Nightshift EU: supported findings that match no planted contradiction",
+   "value": "0",
+   "source": "web/public/recordings/nightshift-eu/events.jsonl scored by eval/score_investigation.py"
+  },
+  {
+   "measure": "Nightshift EU: outcome, cost and time to decision",
+   "value": "certified, $0.18, 18 min (its first read hit SubQ's prompt cache from an earlier run; from a cold start add $0.26)",
+   "source": "web/public/recordings/nightshift-eu/events.jsonl"
+  },
+  {
+   "measure": "Nightshift EU: one pass, whole record vs 128K windows vs retrieval (same model)",
+   "value": "21-29 vs 2 vs 0 of 30",
+   "source": "eval/data/exp-e/nightshift (8 reads); windows and retrieval: Nightshift's committed runs, reproduced by eval/harness/holdout"
+  },
+  {
+   "measure": "Nightshift EU: search-agent baseline",
+   "value": "not run (Codex allowance kept for independent review)",
+   "source": "docs/research/RESULTS-E.md"
+  },
+  {
+   "measure": "Merging reads, stop when nothing new: stopped with contradictions still missing",
+   "value": "61% of 40,320 orderings (mean recall 0.977)",
+   "source": "eval/compare_with_merging.py over eval/data/exp-e/nightshift"
+  },
+  {
+   "measure": "IPPS: merging whole-record reads, stop when nothing new: stopped with locations still missing",
+   "value": "87% of 5,040 orderings (mean recall 0.45)",
+   "source": "eval/compare_with_merging.py over eval/data/exp-e/ipps-orig"
+  },
+  {
+   "measure": "IPPS: strong search agent (Codex) vs Savant whole-record, keyword-free consequences found (of 21, both record versions)",
+   "value": "19 in every one of 4 runs vs 4-13 across 4 runs",
+   "source": "docs/research/scores/exp-d-scores.json"
+  },
+  {
+   "measure": "Quotes that exist where cited, across recorded runs",
+   "value": "157 of 164 (96%)",
+   "source": "evidence_checked events in the recorded journals"
+  },
+  {
+   "measure": "Support judge on IPPS findings with known truth (AUC: 0.5 = chance)",
+   "value": "Savant whole-record 0.61; Snap 0.37 (29 correct, 14 wrong)",
+   "source": "docs/research/scores/support-judges-ipps.json"
+  }
+ ],
+ "snap": {
+  "used": false,
+  "statement": "Snap separated correct from wrong findings with AUC 0.37 against Savant's 0.61, so support is judged by Savant; Snap is not used for this step.",
+  "source": "docs/research/scores/support-judges-ipps.json"
+ }
+}

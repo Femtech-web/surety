@@ -1,8 +1,9 @@
 [
-  {
-    "slug": "sample",
-    "title": "Synthetic sample",
-    "summary": "A scripted investigation used to develop the workspace. Not a real model run.",
-    "outcome": "certified"
-  }
+ {
+  "slug": "nightshift-eu",
+  "title": "Contradictions across 77 EU acts",
+  "summary": "Savant read 2.89M tokens of EU law, the Nightshift benchmark with 30 contradictions planted by its authors. Two whole-record reads and a complementary lens agreed, so the investigation certified with a stated bound on what may remain.",
+  "outcome": "certified",
+  "receipt_head": "8cae69f43ff3201802135d1f5111828118a303e3095119a996c63397c66e4d62"
+ }
 ]

@@ -125,6 +125,16 @@ const Manifest = z.object({
 });
 export type Manifest = z.infer<typeof Manifest>;
 
+/** One model call, exactly as the engine journalled it: which model, how much context, how fast. */
+export const Call = z.object({
+  model: z.string().default(""),
+  finish: z.string().nullable().default(null),
+  first_token_seconds: nullableNumber.default(null),
+  from_response_cache: z.boolean().default(false),
+  usage: Usage,
+});
+export type Call = z.infer<typeof Call>;
+
 const payloads = {
   created: z.object({ id: z.string(), spec: Spec, manifest: Manifest, policy: Policy, support_judge: z.string(), model: z.string().default("") }),
   assessed: Assessment,
@@ -133,18 +143,25 @@ const payloads = {
     remaining_budget_usd: nullableNumber.default(null),
   }),
   run_started: z.object({ run_id: z.string(), strategy: Strategy, projected_cost_usd: nullableNumber.default(null) }),
+  run_progress: z.object({
+    run_id: z.string(),
+    call: z.string().default(""),
+    first_token_seconds: count,
+    meaning: z.string().default(""),
+  }),
   run_completed: z.object({
     run_id: z.string(),
     strategy: Strategy,
     usage: Usage,
     wall_seconds: count,
+    calls: z.array(Call).default([]),
     findings: z.array(Finding),
   }),
   run_failed: z.object({
     run_id: z.string(),
     strategy: Strategy,
     error: z.string(),
-    calls: z.array(z.object({ usage: Usage })).default([]),
+    calls: z.array(Call).default([]),
   }),
   evidence_checked: z.object({
     run_id: z.string(),
@@ -271,3 +288,12 @@ export const CaseEntry = z.object({
 export type CaseEntry = z.infer<typeof CaseEntry>;
 
 export const CaseIndex = z.array(CaseEntry);
+
+/* public/results.json: every published number, computed by scripts/build_results.py from receipts and scorers. */
+export const ResultRow = z.object({ measure: z.string(), value: z.string(), source: z.string() });
+export const Results = z.object({
+  generated: z.string(),
+  rows: z.array(ResultRow),
+  snap: z.object({ used: z.boolean(), statement: z.string(), source: z.string() }),
+});
+export type Results = z.infer<typeof Results>;

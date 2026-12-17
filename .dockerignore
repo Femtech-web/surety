@@ -1,0 +1,15 @@
+.venv
+.pytest_cache
+**/__pycache__
+.env
+.secrets
+var
+var-*
+*.log
+web
+tests
+docs
+eval/data
+eval/keys
+eval/*.py
+corpora/nightshift-eu

@@ -2,3 +2,43 @@ investigation 20261217-101731-53ebf9 in var/investigations/20261217-101731-53ebf
 [001] assess   0 supported items; no supported findings yet; 0 method(s) contributed supported findings; 2 are required so that one method's blind spots cannot pass for completeness; at least two investigations are needed before anyth
 [002] decide   P2-replicate: an estimate needs at least two independent whole-record investigations
 [003] run      R01-whole (projected $0.418)
+[004] result   R01-whole: 28 findings, 0 rejected, $0.038, 295s
+[005] evidence 28 findings checked, 26 with evidence that exists
+[006] support  25/26 supported
+[007] assess   25 supported items; 1 method(s) contributed supported findings; 2 are required so that one method's blind spots cannot pass for completeness; at least two investigations are needed before anything can be estimated
+[008] decide   P2-replicate: an estimate needs at least two independent whole-record investigations
+[009] run      R02-whole (projected $0.100)
+[010] result   R02-whole: 26 findings, 0 rejected, $0.037, 196s
+[011] evidence 26 findings checked, 25 with evidence that exists
+[012] support  3/3 supported
+[013] assess   28 supported items; 1 method(s) contributed supported findings; 2 are required so that one method's blind spots cannot pass for completeness; chao2: up to 4.2 items may remain unfound (allowed 2.8)
+[014] decide   P3-complement: lens/wide differs from what has been tried
+[015] run      R03-lens-wide (projected $0.100)
+[016] result   R03-lens-wide: 28 findings, 0 rejected, $0.040, 295s
+[017] evidence 28 findings checked, 25 with evidence that exists
+[018] assess   28 supported items; certifiable
+[019] decide   P1-certify: Every assurance condition holds.
+[020] CONCLUDE CERTIFIED: Every assurance condition holds.
+{
+ "phase": "certified",
+ "counts": {
+  "proposed": 0,
+  "evidence_failed": 6,
+  "evidence_verified": 0,
+  "supported": 28,
+  "unsupported": 1,
+  "unresolved": 0
+ },
+ "usage": {
+  "input_tokens": 14448517,
+  "cached_tokens": 14443392,
+  "output_tokens": 71801,
+  "cost_usd": 0.1808,
+  "calls": 5
+ },
+ "timing": {
+  "to_first_information_s": 295.1,
+  "to_first_supported_finding_s": 494.0,
+  "to_decision_s": 1078.2
+ }
+}

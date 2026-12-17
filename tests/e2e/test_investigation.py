@@ -93,7 +93,9 @@ def test_interrupted_run_resumes_from_the_response_cache(var, corpus):
 def test_budget_exhaustion_refuses_with_reasons(var, corpus):
     inv, _ = start(var, corpus, {"whole": [ALL[:2], ALL[2:4]]}, budget=0.05)
     assert inv.run() == Phase.refused
-    assert build_report(inv)["decision"]["rule"] == "P6-refuse"
+    decision = build_report(inv)["decision"]
+    assert decision["rule"] == "P6-refuse"
+    assert "the cheapest next step" in decision["explanation"] and "of budget left" in decision["explanation"]
 
 
 def test_escalates_instead_of_refusing_when_an_agent_is_available(var, corpus):

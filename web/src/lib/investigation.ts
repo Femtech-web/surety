@@ -1,5 +1,6 @@
 import type {
   Assessment,
+  Call,
   Decision,
   Finding,
   FindingStatus,
@@ -29,9 +30,12 @@ export type Run = {
   startedT: number | null;
   projectedCostUsd: number | null;
   status: "running" | "completed" | "failed";
+  /** Seconds until the model had processed its whole input and began writing (first streamed token), if recorded. */
+  readSeconds: number | null;
   endedSeq: number | null;
   endedT: number | null;
   usage: Usage | null;
+  calls: Call[];
   wallSeconds: number | null;
   findingIds: string[];
   error: string | null;
@@ -100,8 +104,8 @@ function updateRun(runs: Run[], runId: string, patch: Partial<Run>, strategy: st
   const i = runs.findIndex((r) => r.runId === runId);
   if (i < 0) {
     const fresh: Run = {
-      runId, strategy, startedSeq: null, startedT: null, projectedCostUsd: null, status: "running",
-      endedSeq: null, endedT: null, usage: null, wallSeconds: null, findingIds: [], error: null,
+      runId, strategy, startedSeq: null, startedT: null, projectedCostUsd: null, status: "running", readSeconds: null,
+      endedSeq: null, endedT: null, usage: null, calls: [], wallSeconds: null, findingIds: [], error: null,
     };
     return [...runs, { ...fresh, ...patch }];
   }
@@ -149,10 +153,18 @@ export function applyEvent(state: InvestigationState | null, ev: JournalEvent): 
       }
       break;
     }
+    case "run_progress": {
+      const p = ev.payload;
+      const run = s.runs.find((r) => r.runId === p.run_id);
+      if (run && run.readSeconds === null) {
+        s.runs = s.runs.map((r) => (r.runId === p.run_id ? { ...r, readSeconds: p.first_token_seconds } : r));
+      }
+      break;
+    }
     case "run_completed": {
       const p = ev.payload;
       s.runs = updateRun(s.runs, p.run_id, {
-        status: "completed", endedSeq: ev.seq, endedT: ev.t, usage: p.usage, wallSeconds: p.wall_seconds,
+        status: "completed", endedSeq: ev.seq, endedT: ev.t, usage: p.usage, calls: p.calls, wallSeconds: p.wall_seconds,
         findingIds: p.findings.map((f) => f.id),
       }, strategyName(p.strategy)!);
       const findings = { ...s.findings };
@@ -169,7 +181,7 @@ export function applyEvent(state: InvestigationState | null, ev: JournalEvent): 
     }
     case "run_failed": {
       const p = ev.payload;
-      s.runs = updateRun(s.runs, p.run_id, { status: "failed", endedSeq: ev.seq, endedT: ev.t, error: p.error }, strategyName(p.strategy)!);
+      s.runs = updateRun(s.runs, p.run_id, { status: "failed", endedSeq: ev.seq, endedT: ev.t, error: p.error, calls: p.calls }, strategyName(p.strategy)!);
       s.usage = p.calls.reduce((u, c) => addUsage(u, c.usage), s.usage);
       break;
     }

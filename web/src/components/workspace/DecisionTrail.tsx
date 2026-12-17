@@ -1,4 +1,5 @@
-import { formatDuration, formatInt, formatOffset, formatUsd, plural } from "@/lib/format";
+import type { Call } from "@/lib/contract";
+import { formatDuration, formatInt, formatOffset, formatTokens, formatUsd, plural } from "@/lib/format";
 import {
   explanationText,
   retiredFamilies,
@@ -107,10 +108,19 @@ function RunLine({ run, t0, contribution }: { run: Run; t0: number; contribution
         <p className="mt-1 text-ink-2">
           Running since {run.startedT !== null ? formatOffset(run.startedT - t0) : "—"}
           {run.projectedCostUsd !== null ? <> · projected {formatUsd(run.projectedCostUsd)}</> : null}
+          <span className="block text-ink-3">
+            {run.readSeconds !== null
+              ? `The model read its whole input in ${formatDuration(run.readSeconds)} and is now writing its findings.`
+              : "The model is reading its input. Long records take minutes before the first word is written."}
+          </span>
         </p>
       ) : run.status === "failed" ? (
-        <p className="mt-1 text-refused">Failed: {run.error}</p>
+        <>
+          <p className="mt-1 text-refused">Failed: {run.error}</p>
+          <CallEvidence calls={run.calls} />
+        </>
       ) : (
+        <>
         <p className="num mt-1 flex flex-wrap gap-x-4 gap-y-1 text-ink-2">
           <span>{formatUsd(run.usage?.cost_usd ?? 0)}</span>
           <span>{formatDuration(run.wallSeconds)}</span>
@@ -123,7 +133,30 @@ function RunLine({ run, t0, contribution }: { run: Run; t0: number; contribution
             <span className="text-ink-3">no new supported items</span>
           )}
         </p>
+        <CallEvidence calls={run.calls} />
+        </>
       )}
     </div>
+  );
+}
+
+/** What the API reported for this run's model calls: the model, the context it read, and how long reading took. */
+function CallEvidence({ calls }: { calls: Call[] }) {
+  if (calls.length === 0) return null;
+  const models = [...new Set(calls.map((c) => c.model).filter(Boolean))].join(", ");
+  const largest = Math.max(...calls.map((c) => c.usage.input_tokens));
+  const input = calls.reduce((n, c) => n + c.usage.input_tokens, 0);
+  const cached = calls.reduce((n, c) => n + c.usage.cached_tokens, 0);
+  const output = calls.reduce((n, c) => n + c.usage.output_tokens, 0);
+  const firsts = calls.map((c) => c.first_token_seconds).filter((s): s is number => s !== null);
+  const replayed = calls.filter((c) => c.from_response_cache).length;
+  return (
+    <p className="num mt-1 font-mono text-xs leading-relaxed text-ink-3">
+      {models} · {plural(calls.length, "call")} ·{" "}
+      {calls.length === 1 ? `${formatTokens(largest)}-token context` : `largest context ${formatTokens(largest)} tokens, ${formatTokens(input)} in all`}
+      {cached > 0 ? ` (${formatTokens(cached)} from SubQ's prompt cache)` : ""} · {formatTokens(output)} output
+      {firsts.length > 0 ? ` · first token after ${formatDuration(Math.max(...firsts))}` : ""}
+      {replayed > 0 ? ` · ${plural(replayed, "response")} replayed from Surety's own cache after a resume` : ""}
+    </p>
   );
 }

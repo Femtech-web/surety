@@ -56,10 +56,11 @@ eval (separate) ────── benchmarks, answer keys, scorers; never impor
 | Estimators and policy decisions | Deterministic (`assurance/`) | Re-derivable by anyone from the receipt |
 | Discovering relationships across the whole record | **Savant** (whole, lens, expand) | The only method that holds both halves of a far-apart pair in one context (Experiment E holdout: whole reads find 70–97% per read; 128K windows find 7%; retrieval finds 0%) |
 | Locally decidable sweeps | **Savant** over bounded windows | Experiment E on IPPS: windows beat whole-record reads at similar cost |
-| Does the evidence support the claim? | **Savant** whole-record adjudication by default; Snap only if measurement supports it | An inventory check over the full record is the mode in which Savant matched frontier agents (B1, B2, C). Snap is used only where `docs/research/scores/support-judges-ipps.json` shows it discriminates |
+| Does the evidence support the claim? | **Savant** whole-record adjudication | Measured on 43 IPPS findings with known truth: Savant AUC 0.61 (kept all 29 correct, rejected 3 of 14 wrong); Snap AUC 0.37, worse than chance, so Snap is not used (`docs/research/scores/support-judges-ipps.json`) |
 | Exhaustive local search with tools | External agent (escalation) | Experiment D: a strong search agent beats whole-record reading on locally decomposable tasks |
+| Page screening, support triage | Not done by Snap | Snap was measured twice and did not discriminate: page screening gave no signal above p = 0.1 (Experiment D); as a support judge it scored AUC 0.37 |
 
-## The assurance policy (`assurance/policy.py`, version 2)
+## The assurance policy (`assurance/policy.py`, version 2.1)
 
 **Certification (`P1`).** An investigation certifies only when all of these hold:
 - at least two investigation methods contributed supported findings;
@@ -75,9 +76,9 @@ eval (separate) ────── benchmarks, answer keys, scorers; never impor
 | `P2-replicate` | Fewer than two whole-record investigations exist; no estimate is possible yet |
 | `P3-complement` | A method that differs from everything tried, in a task-specific order (contradictions: lenses, then expansion; change impact: a window sweep, then expansion, then lenses) |
 | `P4-resample` | Another whole-record read, only while that family has not been retired |
-| `P5-escalate` / `P6-refuse` | Nothing affordable is left that could close the gap. The refusal lists every unmet condition |
+| `P5-escalate` / `P6-refuse` | Nothing affordable is left that could close the gap. The refusal names what blocked it (the cheapest next step against the budget left, or every retired method and why) and lists every unmet condition |
 
-**Retirement.** A method family is retired when any of these holds:
+**Retirement.** A method is retired when any of these holds. Lenses are retired one at a time: in v2.0 one unproductive lens retired every lens, and Nightshift refused with two thirds of its budget left (`tests/regression/test_policy_lens_retirement.py`).
 - its findings are mostly unsupported;
 - its quotes mostly fail;
 - repeated runs overlap by less than 0.3 while the estimate keeps rising;
@@ -100,7 +101,7 @@ This is the fix for the policy v1 flaw recorded in `docs/research/RESULTS-E.md`,
 
 ## Receipts
 
-`surety verify events.jsonl <corpus>` re-derives, with no model:
+`surety verify events.jsonl <corpus>` re-derives, with no model (assessments and decisions only for receipts recorded under the verifier's policy version; older receipts report them as SKIP):
 - the hash chain;
 - the corpus fingerprint;
 - every quote check;

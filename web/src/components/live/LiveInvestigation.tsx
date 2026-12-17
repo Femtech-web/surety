@@ -1,7 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useReducer, useState } from "react";
-import { api, followEvents, type StreamStatus } from "@/lib/api";
+import { useEffect, useMemo, useReducer, useState, useSyncExternalStore } from "react";
+import { api, controlToken, followEvents, type StreamStatus } from "@/lib/api";
 import { layoutFromManifest } from "@/lib/corpus";
 import { applyEvent } from "@/lib/investigation";
 import { PHASE } from "@/lib/vocabulary";
@@ -14,6 +14,8 @@ const STATUS_TEXT: Record<StreamStatus, string> = {
   ended: "The journal is closed",
 };
 
+const noChanges = () => () => {};
+
 /** A live investigation: the same reducer and workspace as a replay, fed by the API's event stream. */
 export function LiveInvestigation({ base, id, onNew }: { base: string; id: string; onNew: () => void }) {
   const [state, dispatch] = useReducer(applyEvent, null);
@@ -24,6 +26,7 @@ export function LiveInvestigation({ base, id, onNew }: { base: string; id: strin
   const layout = useMemo(() => (state ? layoutFromManifest(state.manifest) : null), [state]);
 
   useEffect(() => followEvents(base, id, { onEvent: dispatch, onStatus: setStatus, onError: setProblem }), [base, id]);
+  const canCancel = useSyncExternalStore(noChanges, () => controlToken(id) !== null, () => false);
 
   useEffect(() => {
     let live = true;
@@ -61,7 +64,7 @@ export function LiveInvestigation({ base, id, onNew }: { base: string; id: strin
             {state ? <span className="num font-mono text-xs text-ink-3">· {state.events} events · {PHASE[state.phase].label}</span> : null}
           </p>
           <div className="flex flex-wrap gap-2">
-            {!finished ? (
+            {!finished && canCancel ? (
               <button type="button" className="btn" onClick={cancel} disabled={cancelling}>
                 {cancelling ? "Cancelling" : "Cancel investigation"}
               </button>

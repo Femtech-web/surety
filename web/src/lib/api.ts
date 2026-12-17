@@ -9,6 +9,8 @@ const Health = z.object({
   ok: z.boolean(),
   max_budget_usd: z.number(),
   shared_budget_left_usd: z.number().nullable().default(null),
+  build: z.string().nullable().default(null),
+  model: z.string().nullable().default(null),
 });
 export type Health = z.infer<typeof Health>;
 
@@ -24,7 +26,7 @@ const CorpusOption = z.object({
 });
 export type CorpusOption = z.infer<typeof CorpusOption>;
 
-const Started = z.object({ id: z.string() });
+const Started = z.object({ id: z.string(), control_token: z.string() });
 const Uploaded = z.object({ corpus: z.string(), sha256: z.string(), documents: z.number(), estimated_tokens: z.number() });
 export type Uploaded = z.infer<typeof Uploaded>;
 
@@ -67,20 +69,43 @@ export const api = {
   corpora: (base: string) => request(base, "/api/corpora", z.array(CorpusOption)),
   upload: (base: string, req: UploadRequest) =>
     request(base, "/api/corpora", Uploaded, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(req) }),
-  start: (base: string, req: StartRequest, subqKey: string | null) =>
-    request(base, "/api/investigations", Started, {
+  start: async (base: string, req: StartRequest, subqKey: string | null) => {
+    const started = await request(base, "/api/investigations", Started, {
       method: "POST",
       headers: { "Content-Type": "application/json", ...(subqKey ? { "X-SubQ-Key": subqKey } : {}) },
       body: JSON.stringify(req),
-    }),
+    });
+    rememberControl(started.id, started.control_token);
+    return { id: started.id };
+  },
   assumptions: async (base: string, id: string) => (await request(base, `/api/investigations/${encodeURIComponent(id)}`, LiveReport)).assumptions,
   cancel: (base: string, id: string) =>
-    request(base, `/api/investigations/${encodeURIComponent(id)}/cancel`, z.object({ cancelling: z.string() }), { method: "POST" }),
+    request(base, `/api/investigations/${encodeURIComponent(id)}/cancel`, z.object({ cancelling: z.string() }), {
+      method: "POST",
+      headers: { "X-Control-Token": controlToken(id) ?? "" },
+    }),
   receiptUrl: (base: string, id: string) => `${base}/api/investigations/${encodeURIComponent(id)}/receipt`,
 };
 
+/* Only the browser tab that started an investigation holds its control token, so only it can cancel. */
+function rememberControl(id: string, token: string) {
+  try {
+    sessionStorage.setItem(`surety-control:${id}`, token);
+  } catch {
+    /* storage unavailable: the investigation runs, but this tab cannot cancel it after a reload */
+  }
+}
+
+export function controlToken(id: string): string | null {
+  try {
+    return sessionStorage.getItem(`surety-control:${id}`);
+  } catch {
+    return null;
+  }
+}
+
 const STREAMED: EventType[] = [
-  "created", "assessed", "decided", "run_started", "run_completed", "run_failed", "evidence_checked",
+  "created", "assessed", "decided", "run_started", "run_progress", "run_completed", "run_failed", "evidence_checked",
   "support_judged", "support_failed", "concluded", "cancelled", "failed", "resumed",
 ];
 

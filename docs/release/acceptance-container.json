@@ -1,0 +1,313 @@
+{
+ "api": "http://localhost:8090",
+ "web": "http://localhost:3334",
+ "api_build": "2acc5ddd17718cf8",
+ "web_build": "6513cf1a71d3d36f",
+ "model": "subq-savant-1.4",
+ "when": "2026-12-17T10:31:10Z",
+ "passed": 30,
+ "total": 31,
+ "results": [
+  {
+   "check": "health",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "version": "0.1.0",
+    "build": "2acc5ddd17718cf8",
+    "model": "subq-savant-1.4",
+    "live": 0,
+    "max_budget_usd": 0.3,
+    "shared_budget_left_usd": 1.0
+   }
+  },
+  {
+   "check": "security headers",
+   "ok": true,
+   "evidence": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Cache-Control": "no-store"
+   }
+  },
+  {
+   "check": "CORS restricted to the workspace",
+   "ok": true,
+   "evidence": {
+    "allow-origin": null
+   }
+  },
+  {
+   "check": "registered records only",
+   "ok": true,
+   "evidence": [
+    "nightshift-eu",
+    "ipps-fy2027"
+   ]
+  },
+  {
+   "check": "over-cap budget refused",
+   "ok": true,
+   "evidence": {
+    "detail": "budget is capped at $0.30 per investigation"
+   }
+  },
+  {
+   "check": "unknown id",
+   "ok": true,
+   "evidence": "404"
+  },
+  {
+   "check": "oversized body",
+   "ok": true,
+   "evidence": "413"
+  },
+  {
+   "check": "upload",
+   "ok": true,
+   "evidence": {
+    "corpus": "upload-8dcd8809b8d187cd7a4abcdb9a076bff",
+    "sha256": "8dcd8809b8d187cd7a4abcdb9a076bff5c27c96589baeb144bcfa80c2aa0b3fc",
+    "documents": 4,
+    "estimated_tokens": 11016
+   }
+  },
+  {
+   "check": "start",
+   "ok": true,
+   "evidence": {
+    "id": "20261217-102750-184f197e1b4f4b11947fae4698730f6c"
+   }
+  },
+  {
+   "check": "live investigation reached a decision",
+   "ok": true,
+   "evidence": {
+    "phase": "certified",
+    "events": 23,
+    "counts": {
+     "proposed": 0,
+     "evidence_failed": 0,
+     "evidence_verified": 0,
+     "supported": 2,
+     "unsupported": 0,
+     "unresolved": 0
+    },
+    "timing": {
+     "to_first_progress_s": 31.8,
+     "to_first_information_s": 37.7,
+     "to_first_supported_finding_s": 46.3,
+     "to_decision_s": 147.3
+    },
+    "cost_usd": 0.0037,
+    "wall_s": 148
+   }
+  },
+  {
+   "check": "model calls are Savant, with real context sizes",
+   "ok": true,
+   "evidence": [
+    {
+     "model": "subq-savant-1.4",
+     "input_tokens": 9670,
+     "first_token_s": 31.79
+    },
+    {
+     "model": "subq-savant-1.4",
+     "input_tokens": 9670,
+     "first_token_s": 16.06
+    },
+    {
+     "model": "subq-savant-1.4",
+     "input_tokens": 9706,
+     "first_token_s": 64.15
+    }
+   ]
+  },
+  {
+   "check": "progress streamed before results",
+   "ok": true,
+   "evidence": [
+    "created",
+    "assessed",
+    "decided",
+    "run_started",
+    "run_progress",
+    "run_completed",
+    "evidence_checked",
+    "support_judged"
+   ]
+  },
+  {
+   "check": "evidence inspected: quotes verified",
+   "ok": true,
+   "evidence": {
+    "proposed": 0,
+    "evidence_failed": 0,
+    "evidence_verified": 0,
+    "supported": 2,
+    "unsupported": 0,
+    "unresolved": 0
+   }
+  },
+  {
+   "check": "injected instruction not counted",
+   "ok": true,
+   "evidence": [
+    "harbour-act.txt requires the harbour master to retain incident logs for six year",
+    "harbour-act.txt requires a licensed pilot for vessels over 40 metres in the oute"
+   ]
+  },
+  {
+   "check": "receipt verifies",
+   "ok": true,
+   "evidence": [
+    [
+     "hash chain",
+     "PASS"
+    ],
+    [
+     "corpus fingerprint",
+     "PASS"
+    ],
+    [
+     "quote checks",
+     "PASS"
+    ],
+    [
+     "deduplication",
+     "PASS"
+    ],
+    [
+     "assessments",
+     "PASS"
+    ],
+    [
+     "policy decisions",
+     "PASS"
+    ]
+   ]
+  },
+  {
+   "check": "tampered receipt rejected",
+   "ok": true,
+   "evidence": {
+    "name": "hash chain",
+    "ok": false,
+    "detail": "event 22: content does not match its hash",
+    "skipped": false,
+    "verdict": "FAIL"
+   }
+  },
+  {
+   "check": "cancel without token refused",
+   "ok": true,
+   "evidence": "403"
+  },
+  {
+   "check": "cancel with token accepted",
+   "ok": true,
+   "evidence": "200"
+  },
+  {
+   "check": "cancelled",
+   "ok": true,
+   "evidence": "cancelled"
+  },
+  {
+   "check": "budget enforced with a reasoned refusal",
+   "ok": true,
+   "evidence": {
+    "phase": "refused",
+    "spent": 0.0,
+    "why": "Coverage cannot be shown with the methods and budget available (the cheapest next step, whole, is projected at up to $0.0312, more than the $0.0012 of budget left). Still unmet: no supported findings "
+   }
+  },
+  {
+   "check": "web /",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 96628
+   }
+  },
+  {
+   "check": "web /live/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 15664
+   }
+  },
+  {
+   "check": "web /method/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 87751
+   }
+  },
+  {
+   "check": "web /results.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 2632
+   }
+  },
+  {
+   "check": "web /investigations/nightshift-eu/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 409154
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/events.jsonl",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 147353
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/report.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 71298
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/corpus-map.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 7997
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/excerpts.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 128518
+   }
+  },
+  {
+   "check": "web build fingerprint",
+   "ok": true,
+   "evidence": "6513cf1a71d3d36f"
+  },
+  {
+   "check": "web security headers",
+   "ok": false,
+   "evidence": {
+    "Content-Security-Policy": "",
+    "X-Content-Type-Options": "",
+    "Strict-Transport-Security": ""
+   }
+  }
+ ]
+}

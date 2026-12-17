@@ -1,0 +1,51 @@
+{
+ "sample": {
+  "correct": 29,
+  "wrong": 14
+ },
+ "snap": {
+  "auc": 0.37438423645320196,
+  "at_0.7": {
+   "kept_correct": 16,
+   "kept_wrong": 12,
+   "dropped_correct": 13,
+   "dropped_wrong": 2
+  },
+  "at_0.5": {
+   "kept_correct": 23,
+   "kept_wrong": 14,
+   "dropped_correct": 6,
+   "dropped_wrong": 0
+  },
+  "usage": {
+   "input_tokens": 12102,
+   "cached_tokens": 0,
+   "output_tokens": 0,
+   "cost_usd": 0.000484,
+   "seconds": 2.28,
+   "calls": 1
+  }
+ },
+ "savant_whole_record": {
+  "auc": 0.6071428571428571,
+  "supported_only": {
+   "kept_correct": 29,
+   "kept_wrong": 11,
+   "dropped_correct": 0,
+   "dropped_wrong": 3
+  },
+  "usage": {
+   "input_tokens": 3700910,
+   "cached_tokens": 3689472,
+   "output_tokens": 30670,
+   "cost_usd": 0.053374,
+   "seconds": 618.45,
+   "calls": 2
+  },
+  "verdicts": {
+   "supported": 40,
+   "unsupported": 1,
+   "uncertain": 2
+  }
+ }
+}

@@ -10,6 +10,7 @@ export function SiteFooter() {
             Whole-record investigation and assurance, built on SubQ Savant. Every step is written to a hash-chained journal that
             anyone can re-verify offline.
           </p>
+          <p className="font-mono text-xs text-ink-3">web build {process.env.NEXT_PUBLIC_WEB_BUILD}</p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2">
           <Link className="link" href="/#investigations">Replays</Link>

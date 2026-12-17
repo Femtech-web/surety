@@ -61,14 +61,6 @@ export function formatRecordedAt(unixSeconds: number): string {
   return `${dateFmt.format(new Date(unixSeconds * 1000))} UTC`;
 }
 
-export function formatPercent(x: number): string {
-  return `${trim(x * 100, 1)}%`;
-}
-
-export function shortHash(h: string, n = 12): string {
-  return h.slice(0, n);
-}
-
 export function plural(n: number, one: string, many = `${one}s`): string {
   return `${formatInt(n)} ${n === 1 ? one : many}`;
 }

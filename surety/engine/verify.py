@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass
 
-from ..assurance.policy import Thresholds, assess, decide
+from ..assurance.policy import POLICY_VERSION, Thresholds, assess, decide
 from ..corpus.corpus import Corpus
 from ..domain.models import Finding, QuoteStatus
 from ..findings.items import ItemRegistry
@@ -22,6 +22,11 @@ class Check:
     name: str
     ok: bool
     detail: str
+    skipped: bool = False
+
+    @property
+    def verdict(self) -> str:
+        return "SKIP" if self.skipped else "PASS" if self.ok else "FAIL"
 
 
 def _view(events: list[Event], corpus: Corpus, spec: Spec, th: Thresholds) -> Investigation:
@@ -71,6 +76,10 @@ def verify_receipt(path: str, corpus: Corpus) -> list[Check]:
                     item_bad += 1
     checks.append(Check("quote checks", q_bad == 0, f"{q_n} quotes re-checked against the corpus, {q_bad} differ"))
     checks.append(Check("deduplication", item_bad == 0, f"{len(registry.items)} items re-derived, {item_bad} differ"))
+    recorded = str(created["policy"]["version"])
+    if recorded != POLICY_VERSION:
+        note = f"recorded under policy v{recorded}; this verifier implements v{POLICY_VERSION}, so they are not re-derived"
+        return checks + [Check("assessments", True, note, skipped=True), Check("policy decisions", True, note, skipped=True)]
     a_bad = d_bad = n_a = n_d = 0
     for i, e in enumerate(events):
         if e.type not in ("assessed", "decided"):

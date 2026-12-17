@@ -5,12 +5,13 @@ COPY --from=ghcr.io/astral-sh/uv:0.10.2 /uv /usr/local/bin/uv
 WORKDIR /app
 COPY pyproject.toml uv.lock ./
 RUN uv sync --frozen --no-dev --no-install-project
-COPY surety ./surety
 COPY eval/harness/holdout ./eval/harness/holdout
 COPY scripts/prepare_corpora.sh ./scripts/
+RUN ./scripts/prepare_corpora.sh && rm -rf var/sources eval/keys
 COPY corpora/ipps-fy2027 ./corpora/ipps-fy2027
 COPY corpora.json README.md ./
-RUN uv sync --frozen --no-dev && ./scripts/prepare_corpora.sh && rm -rf var/sources eval/keys
+COPY surety ./surety
+RUN uv sync --frozen --no-dev
 ENV SURETY_VAR=/data SURETY_CORPORA=/app/corpora.json
 EXPOSE 8080
-CMD ["uv", "run", "--no-sync", "uvicorn", "surety.api.server:app", "--host", "0.0.0.0", "--port", "8080"]
+CMD ["uv", "run", "--no-sync", "uvicorn", "surety.api.server:app", "--host", "0.0.0.0", "--port", "8080", "--limit-concurrency", "400"]

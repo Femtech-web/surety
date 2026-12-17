@@ -42,11 +42,54 @@ This is the IPPS change-impact case, a real 1.55M-token rule with CMS's real cor
 
 Policy v2 therefore takes a window sweep as the complementary method for change impact, and escalates to a search agent or refuses rather than certify.
 
-## Claim 4: the adaptive policy never certifies an unsupported conclusion
+## Claim 4: how well semantic support can be judged, and by what
 
-Live runs of policy v2.0 and v2.1 are recorded in `web/public/recordings/` and in `var/investigations/` (receipts). Every one is re-derivable with `make verify`. Its live results are filled in below once the runs finish.
+Sample: 43 findings from Experiment E on the IPPS record whose quotes exist, 29 correct and 14 wrong, against CMS's correction.
+
+| Judge | AUC | Kept correct | Kept wrong |
+|---|---|---|---|
+| Savant whole-record adjudication | 0.61 | 29 of 29 | 11 of 14 |
+| Snap 1.3 (claim plus quotes, threshold 0.7) | 0.37 | 16 of 29 | 12 of 14 |
+
+```bash
+uv run python eval/measure_support_judges.py <exp-e dir> corpora/ipps-fy2027/record eval/keys/ipps-fy2027/key.json out.json
+```
+
+Savant is the support judge; Snap is not used. On the Nightshift holdout, no supported finding failed to match a planted contradiction.
+
+## Claim 5: the adaptive policy never certifies an unsupported conclusion
+
+Every live run is kept, including the ones that refused or went wrong. Receipts are in `eval/data/live/<run>/events.jsonl`, and each one verifies offline:
+
+```bash
+uv run surety verify eval/data/live/nightshift-policy-v2.1/events.jsonl corpora/nightshift-eu/corpus
+uv run python eval/score_investigation.py nightshift eval/data/live/nightshift-policy-v2.1/events.jsonl eval/keys/nightshift-eu/placement.json
+```
+
+Receipts recorded under policy v2.0 re-check their hash chain, fingerprint, quotes and deduplication. Their assessments and decisions are reported as SKIP, because the current verifier implements v2.1.
 
 <!-- LIVE:START -->
+| Record | Policy | Methods, in order | Outcome | Against the answer key | Cost | Time |
+|---|---|---|---|---|---|---|
+| Nightshift | v2.0 | whole, whole, lens/wide, expand, whole | refused | 29 of 30 found; 0 supported findings wrong | $0.51 | 29 min |
+| Nightshift | v2.1 | whole, whole, lens/wide | **certified** | 28 of 30 found; 0 wrong; 1 unsupported finding excluded. The certified bound ("up to 2.8 may remain") held: 2 were missing | $0.18 (+$0.26 from a cold start) | 18 min |
+| IPPS | v2.0 | whole, whole, window, expand, lens/gaps, whole | refused | 14 of 24 groups (11 of 21 keyword-free); 15 of 33 true pages among 27 supported pages | $0.89 | 86 min |
+| IPPS | v2.1 | IPPS_V21_PATH | IPPS_V21_OUTCOME | IPPS_V21_TRUTH | IPPS_V21_COST | IPPS_V21_TIME |
+
+**What changed between v2.0 and v2.1, and why.**
+- **The flaw.** On Nightshift, v2.0 refused with two thirds of its budget left. One unproductive lens had retired every lens.
+- **The fix.** v2.1 retires each lens separately (`tests/regression/test_policy_lens_retirement.py`), and the rerun certified.
+- **The trade-off.** v2.0 found one more planted contradiction (29 vs 28), but it could not show that it had found enough. v2.1's certified bound held.
+
+**IPPS v2.0 refused, which is the right outcome.** Its supported findings covered 14 of 24 groups. Its estimators said up to 127 items might remain, so it did not certify. Of its 27 supported pages:
+- 15 are true pages;
+- 12 are pages that CMS's correction notice does not list.
+
+Those 12 are the support judge's weakness on this task (Claim 4). They are also why Surety does not rely on the support filter alone for change impact.
+
+**Set aside.** A first v2.1 Nightshift attempt replayed v2.0's cached responses: the response cache was shared across investigations. The defect was fixed and pinned by a test. That receipt is kept in `eval/data/live/discarded-nightshift-cache-contaminated/` and excluded from every result.
+
+**Live security probe.** A prompt-injection probe is reported in `docs/research/injection-probe.md`: Savant ignored the injected instruction in three of three reads.
 <!-- LIVE:END -->
 
 ## Failures and fixes found during the build

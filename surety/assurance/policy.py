@@ -163,8 +163,15 @@ def decide(state: State, task_kind: str, costs: dict[str, float], th: Thresholds
             rule, _, text = why.partition(": ")
             return Decision(action=Action.run, rule=rule, explanation=text, strategy=s)
     open_reasons = "; ".join(a.reasons) or "no reason recorded"
+    if candidates:
+        s = min((s for s, _ in candidates), key=lambda s: costs.get(s.name, 0.0))
+        blocker = (f"the cheapest next step, {s.name}, is projected at up to ${costs.get(s.name, 0.0):.4f}, "
+                   f"more than the ${max(remaining, 0.0):.4f} of budget left")
+    else:
+        blocker = "every method that could add evidence has been tried or retired" + \
+            (f" ({'; '.join(f'{k}: {v}' for k, v in sorted(retired.items()))})" if retired else "")
     if state.escalation_available:
         return Decision(action=Action.escalate, rule="P5-escalate",
-                        explanation=f"No affordable method is left that could close the gap: {open_reasons}")
+                        explanation=f"No affordable method is left that could close the gap ({blocker}). Still unmet: {open_reasons}")
     return Decision(action=Action.refuse, rule="P6-refuse",
-                    explanation=f"Coverage cannot be shown with the methods and budget available: {open_reasons}")
+                    explanation=f"Coverage cannot be shown with the methods and budget available ({blocker}). Still unmet: {open_reasons}")

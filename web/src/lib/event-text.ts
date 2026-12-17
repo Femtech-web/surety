@@ -17,6 +17,8 @@ export function describeEvent(ev: JournalEvent): string {
         : `Decided ${ev.payload.rule}: ${ev.payload.action}`;
     case "run_started":
       return `Run ${ev.payload.run_id} started`;
+    case "run_progress":
+      return `Run ${ev.payload.run_id}: input read in ${Math.round(ev.payload.first_token_seconds)} s, now writing`;
     case "run_completed":
       return `Run ${ev.payload.run_id} reported ${ev.payload.findings.length} finding${ev.payload.findings.length === 1 ? "" : "s"}`;
     case "run_failed":

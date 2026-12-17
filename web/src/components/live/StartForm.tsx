@@ -36,6 +36,7 @@ export function StartForm({ base, onStarted }: { base: string; onStarted: (id: s
       ([corpora, health]) => {
         if (!live) return;
         setLoaded({ corpora, health });
+        setBudget((b) => (Number(b) > health.max_budget_usd ? health.max_budget_usd.toFixed(2) : b));
         const first = corpora.find((c) => !c.uploaded) ?? corpora[0];
         if (first) {
           setCorpus(first.name);
@@ -239,6 +240,18 @@ export function StartForm({ base, onStarted }: { base: string; onStarted: (id: s
             <div className="flex items-baseline justify-between gap-4 py-2">
               <dt className="text-ink-2">Shared budget left today</dt>
               <dd className="num font-mono text-ink">{formatUsd(health.shared_budget_left_usd)}</dd>
+            </div>
+          ) : null}
+          {health.model ? (
+            <div className="flex items-baseline justify-between gap-4 py-2">
+              <dt className="text-ink-2">Model</dt>
+              <dd className="font-mono text-ink">{health.model}</dd>
+            </div>
+          ) : null}
+          {health.build ? (
+            <div className="flex items-baseline justify-between gap-4 py-2">
+              <dt className="text-ink-2">API build</dt>
+              <dd className="font-mono text-xs text-ink-3">{health.build}</dd>
             </div>
           ) : null}
         </dl>

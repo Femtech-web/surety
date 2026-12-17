@@ -8,3 +8,5 @@ var/
 node_modules/
 .next/
 web/out/
+var-*/
+var-*.log

@@ -61,7 +61,7 @@ def main(argv=None) -> int:
     from .engine.verify import verify_receipt
     checks = verify_receipt(a.events, Corpus.load(a.corpus))
     for c in checks:
-        print(f"{'PASS' if c.ok else 'FAIL'}  {c.name}: {c.detail}")
+        print(f"{c.verdict}  {c.name}: {c.detail}")
     return 0 if all(c.ok for c in checks) else 1
 
 
