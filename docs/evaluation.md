@@ -54,7 +54,7 @@ Merging also counts every finding whose quote exists. On IPPS, 30–37% of those
 
 ## Claim 3: tasks that decompose locally favour agents and windows, and Surety routes accordingly
 
-This is the IPPS change-impact case, a real 1.55M-token rule with CMS's real correction:
+This is the IPPS change-impact case, a real Medicare rule with its web tables (1.85M tokens as Savant counts them) and CMS's real correction:
 
 | Method | Groups (of 24) | Keyword-free (of 21) |
 |---|---|---|

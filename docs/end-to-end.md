@@ -85,7 +85,7 @@ Each lens is retired on its own.
   - **Answer key:** `eval/keys/sample-port-rules`.
 - **Distant evidence: `nightshift-eu`.** 77 EU acts, 2.89M tokens, with 30 contradictions planted by the Nightshift benchmark's authors.
   - **What it shows:** whole-record readings connect passages millions of tokens apart.
-- **The honest limitation: `ipps-fy2027`.** A real 1.55M-token Medicare rule and CMS's real data correction.
+- **The honest limitation: `ipps-fy2027`.** A real Medicare rule with its web tables (1.85M tokens) and CMS's real data correction.
   - **What it shows:** whole-record readings are unstable on this locally decomposable task. The policy turns to section sweeps, and refuses when coverage cannot be shown.
 
 ## 6. Live investigations
