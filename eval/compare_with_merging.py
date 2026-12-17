@@ -79,7 +79,7 @@ def ipps_reads(variant):
             if isinstance(page, int) and ok:
                 pages.add(page)
         cost = json.load(open(f.replace(".json", ".log.json"))).get("cost_usd_list") or 0.0
-        reads.append({"found": pages & truth, "reported": len(pages), "other": len(pages - truth), "cost": cost})
+        reads.append({"found": pages & truth, "reported": len(pages), "other": len(pages - truth), "other_set": pages - truth, "cost": cost})
     return normalise(reads)
 
 
@@ -109,14 +109,18 @@ def naive_rule_over_orderings(reads, total):
 
 
 def merged_at(reads, budget):
-    best, spent, union, wrong = None, 0.0, set(), 0
+    """Merging the first k reads, for the k whose cost is closest to the budget. Merging has no support filter, so every
+    reported item whose quote exists counts, including wrong ones (exact sets where the scorer keeps them)."""
+    best, spent, union, wrong, wrong_reports = None, 0.0, set(), set(), 0
     for k, r in enumerate(reads, 1):
         prev = set(union)
         spent += r["cost"]
         union |= r["found"]
-        wrong = max(wrong, r["other"])
+        wrong |= r.get("other_set", set())
+        wrong_reports += r["other"]
         naive_stop = k >= 2 and not (r["found"] - prev)
-        row = {"reads": k, "cost_usd": round(spent, 4), "true_found": len(union), "naive_rule_would_stop": naive_stop}
+        row = {"reads": k, "cost_usd": round(spent, 4), "true_found": len(union), "naive_rule_would_stop": naive_stop,
+               "wrong_items_counted": len(wrong) if "other_set" in r else None, "wrong_reports_total": wrong_reports}
         if best is None or abs(spent - budget) <= abs(best["cost_usd"] - budget):
             best = row
     return best

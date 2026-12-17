@@ -20,7 +20,7 @@ export(inv, os.path.join(root, slug), title, summary)
 index_path = os.path.join(root, "index.json")
 index = [c for c in json.load(open(index_path)) if c["slug"] not in (slug, "sample")] if os.path.exists(index_path) else []
 index.append({"slug": slug, "title": title, "summary": summary, "outcome": phase, "receipt_head": inv.journal.events[-1].hash})
-order = {"nightshift-eu": 0, "ipps-fy2027": 1}
+order = {"nightshift-eu": 0, "ipps-fy2027": 1, "sample-port-rules": 2}
 index.sort(key=lambda c: order.get(c["slug"], 9))
 json.dump(index, open(index_path, "w"), indent=1)
 key_file = os.path.join(os.path.dirname(root), "..", "..", ".secrets", "surety-signing.key")

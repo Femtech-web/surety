@@ -43,36 +43,50 @@ This guide follows one investigation from the record to the receipt, then walks 
 
 ## 3. Statuses a finding can have
 
-| Status | Meaning | Counts towards coverage? |
-|---|---|---|
-| `proposed` | Reported by a model, not yet checked | No |
-| `evidence_failed` | A cited quote does not exist where cited | No |
-| `evidence_verified` | The quotes exist; support not yet judged | No |
-| `supported` | The quotes exist **and** establish the claim | **Yes** |
-| `unsupported` | The quotes exist but do not establish the claim | No, and they lower the support rate |
-| `unresolved` | Neither established nor refuted | No; too many block certification |
+| Status (engine) | Shown as | Meaning | Counts towards coverage? |
+|---|---|---|---|
+| `proposed` | Being checked | Reported by a reading, not yet checked | No |
+| `evidence_failed` | Quote not found | A cited quote does not exist where cited | No |
+| `evidence_verified` | Being judged | The quotes exist; support not yet judged | No |
+| `supported` | Supported | The quotes exist **and** the judge found they establish the claim | **Yes** |
+| `unsupported` | Rejected | The quotes exist but do not establish the claim | No, and they lower the support rate |
+| `unresolved` | Needs review | Neither established nor refuted | No; too many block stopping |
 
-## 4. The decision rules
+## 4. The decision rules (policy v2.2)
 
 | Rule | When | Effect |
 |---|---|---|
-| `P1-certify` | Every condition holds (see the README) | Certified |
-| `P2-replicate` | Fewer than two whole-record investigations | Another whole-record read |
-| `P3-complement` | A method differing from everything tried is available and affordable | That method |
-| `P4-resample` | Whole-record reads still add supported items and are under their cap | Another whole-record read |
+| `P1-certify` | Every condition holds (README, "How it decides") | Stop. Shown as "Stopping criteria met" with the explicit caveat that this is not a coverage guarantee |
+| `P2-replicate` | Fewer than two whole-record readings | Another whole-record reading |
+| `P3-complement` | A method unlike everything tried is available and affordable | That method |
+| `P4-resample` | Whole-record readings, or a section sweep, still add supported items and are under their cap | Repeat that method |
 | `P5-escalate` | Nothing affordable can close the gap, and escalation is enabled | Escalated, with the gap described |
-| `P6-refuse` | Nothing affordable can close the gap | Refused, with every unmet condition listed |
+| `P6-refuse` | Nothing affordable can close the gap | Shown as "Not enough evidence", naming the blocker and every unmet condition |
 
-A method is retired when it shows diminishing returns, when its repeated runs disagree while the estimate keeps rising, when its findings are mostly unsupported, when its quotes mostly fail, or when it reaches its cap.
+**Retiring a method.** A method is retired when any of these holds:
+- it shows diminishing returns;
+- its repeated runs disagree while the estimate keeps rising;
+- its findings are mostly unsupported;
+- its quotes mostly fail;
+- it reaches its cap.
 
-## 5. The two demonstration scenarios
+Each lens is retired on its own.
 
-- **Certified (or honestly refused): distant evidence.** `nightshift-eu`
-  - **Corpus:** 77 EU acts, 2.89M tokens, with 30 contradictions planted by the Nightshift benchmark's authors.
-  - **What it shows:** whole-record reads connect passages millions of tokens apart, and complementary lenses target what repeated reads miss. The run concludes only when two methods agree.
-- **Refused or escalated: the honest limitation.** `ipps-fy2027`
-  - **Corpus:** a real 1.55M-token Medicare rule and CMS's real data correction.
-  - **What it shows:** whole-record reads are unstable on this locally decomposable task. The policy leaves them after two reads for a window sweep, and if coverage still cannot be shown it refuses or escalates, listing exactly why.
+**v2.2 independence rule.** Methods that only confirm each other count as one, unless every item has been found at least twice.
+
+## 5. The three records
+
+- **The sample: `sample-port-rules`.** Five documents written for this demo.
+  - **Contents:**
+    - two genuine conflicts;
+    - one difference the regulations explain;
+    - an instruction planted to mislead AI investigators and reviewers.
+  - **Run time:** about two minutes, live, for under a cent.
+  - **Answer key:** `eval/keys/sample-port-rules`.
+- **Distant evidence: `nightshift-eu`.** 77 EU acts, 2.89M tokens, with 30 contradictions planted by the Nightshift benchmark's authors.
+  - **What it shows:** whole-record readings connect passages millions of tokens apart.
+- **The honest limitation: `ipps-fy2027`.** A real 1.55M-token Medicare rule and CMS's real data correction.
+  - **What it shows:** whole-record readings are unstable on this locally decomposable task. The policy turns to section sweeps, and refuses when coverage cannot be shown.
 
 ## 6. Live investigations
 
@@ -92,6 +106,9 @@ cd web && NEXT_PUBLIC_SURETY_API=http://localhost:8080 pnpm dev
 | `GET /api/investigations/{id}` | The report |
 | `POST /api/investigations/{id}/cancel` | Cancel, with header `X-Control-Token`. Takes effect between steps |
 | `GET /api/investigations/{id}/receipt` | Download the journal |
+| `GET /api/investigations/{id}/excerpts` | The lines around every cited passage, for reading quotes in context |
+| `GET /api/investigations/{id}/signature` | Ed25519 signature over the journal's head, once concluded (409 while it grows) |
+| `GET /api/receipt-key` | The deployment's public signing key |
 | `POST /api/verify?corpus=NAME` | Verify an uploaded receipt against a corpus |
 
 The id is a read capability (128 random bits); the control token is the only way to cancel.
@@ -99,8 +116,9 @@ The id is a read capability (128 random bits); the control token is the only way
 **Guardrails** (details and the internal security review: `SECURITY.md`):
 - a per-run budget cap (`SURETY_MAX_BUDGET_USD`);
 - a shared daily budget (`SURETY_DAILY_BUDGET_USD`), bypassed by sending your own key, and recomputed from the journals so a restart does not reset it;
-- a concurrency cap (`SURETY_MAX_LIVE`);
-- per-client rate limits: 6 starts, 20 uploads and 60 verifications per hour;
+- separate live slots: one investigation of a large record at a time (`SURETY_MAX_LIVE`), and three of small records such as the sample (`SURETY_MAX_LIVE_SMALL`), so a long run never blocks the sample;
+- 7-day retention of uploads and journals (`SURETY_RETENTION_DAYS`);
+- per-client rate limits: 6 starts, 20 uploads and 60 verifications per hour, kept in SQLite so a restart does not reset them;
 - a 40 MB request limit and an upload storage cap;
 - after a restart, interrupted shared-budget runs resume from their journals without paying twice.
 
@@ -118,120 +136,65 @@ The check re-derives everything below, using no model and no key:
 - every assessment;
 - every decision.
 
-## 8. The workspace
+Assessments and decisions are re-derived under the policy version the receipt records (v2.1 or v2.2). Older receipts report them as SKIP.
 
-The web workspace (`web/`, Next.js) renders recorded investigations and live ones with the same components. One reducer (`web/src/lib/investigation.ts`) rebuilds state from journal events, mirroring the engine's `Investigation.fold`, so a replay and a live run cannot disagree about what happened.
+**Integrity and authenticity are separate.**
+- **Integrity:** the hash chain shows the journal was not edited.
+- **Authenticity:** the deployment's signature shows who produced it.
 
-### 8.1 Landing page (`/`)
+```bash
+uv run surety verify events.jsonl <corpus> --signature signature.json     # trusts docs/release/receipt-signing-key.json
+```
 
-| Region | What it shows | Where the data comes from |
-|---|---|---|
-| Hero | The promise in two lines, and what Surety does | Static copy |
-| Latest verdict | The first published case: outcome and deciding rule, supported findings, how many may remain unfound (95% interval and estimator), cost, time to decision, a miniature evidence map, and the assumptions next to the estimate | `recordings/<case>/report.json` |
-| Four questions | Each question, linked to the workspace region that answers it | Static |
-| How an investigation works | The loop, and who does each step (Savant, deterministic code, statistics, policy) | Static |
-| Two outcomes | Certified and refused side by side, each linked to its replay | `recordings/index.json` |
-| What we learned | Six honest findings from the experiments | Static, sourced from `docs/research/` |
+## 8. The web app
 
-### 8.2 Investigation workspace (`/investigations/<case>/`)
+**Design.**
+- Geist and Geist Mono type, a graphite palette in light and dark themes, and one accent.
+- Status colours mean evidence status only, and each status also carries a label and a stroke pattern.
+- Every view works at 390 px.
 
-**Header.** Labelled **"Replay of a recorded investigation"** with the recording time (the first journal event). It shows the task, the record (documents and tokens), the budget and the investigation id.
+### 8.1 Home (`/`)
+- **The value:** "Know when an investigation is finished". The primary action runs the 3-minute sample, live.
+- **A real result:** a card from the Nightshift replay, drawn from its receipt. It shows the outcome, a miniature evidence map, the supported count, what may remain, and the cost and time.
+- **Further down:** the four steps (ask, investigate, verify, decide), the finished investigations, and key measured results, including where Surety falls short.
 
-**Playback bar.** It stays visible while scrolling and announces each decision to screen readers.
+### 8.2 New investigation (`/new/`)
+1. **Review type:** conflicting statements, or the impact of a change.
+2. **Documents:** the sample (preselected from the home page), a registered record, or your own `.txt` and `.md` files.
+   - The privacy notice says the files go to Subquadratic's API, are kept 7 days, and are readable by anyone with the link.
+3. **Objective:** an optional question, or the change. A registered change-impact record fills in its own correction.
+4. **Budget:** capped by the API. An optional own SubQ key goes behind a disclosure.
+   - The start line shows the model and the API build fingerprint.
 
-| Control | Effect |
+### 8.3 Investigations (`/investigations/`)
+- **Started in this browser:** each with its current phase, fetched from the API. Expired runs can be removed.
+- **Recorded investigations:** replays from signed receipts.
+
+### 8.4 The workspace (`/investigations/<case>/` for replays, `/run/?id=` for live runs)
+The workspace is the same for replays and live runs: every view is folded from the same journal.
+
+- **Replays:** a playback bar (play, scrub, speed) shows the state at any point.
+- **Live runs:**
+  - a status line shows the stream state and elapsed time;
+  - **Cancel investigation** appears only in the tab that started the run, and takes effect at once;
+  - reconnection resumes from the last event.
+
+| View | What it answers |
 |---|---|
-| Replay / Pause | Steps through the recorded events in compressed time |
-| Jump to end | Shows the final state |
-| 1×, 2×, 4×, 8× | Playback speed |
-| Scrubber | Moves to any event; ticks mark decisions |
-| Position text | Event *n* of *N*, the recorded time since the start, and what the event was |
+| **Overview** | The outcome and what it means. What to do next. Counts: supported, needs review, rejected, and what may remain unfound, with its allowance and "an estimate, not a guarantee". The unmet conditions in plain language. Cost, readings, largest context, time to the first supported finding and to the decision. |
+| **Findings** | Filterable, searchable list. Selecting a finding shows:<br>- its claim and which readings found it;<br>- the passages side by side, in context with the cited lines highlighted, each with its quote check;<br>- how far apart the passages are;<br>- the judge's reasoning, and with the structured judge its six checks and the sceptical reading's outcome;<br>- **Your review** (accept, reject or follow up, with a note), saved in this browser and included in the export. |
+| **Evidence map** | The record as one bar, one segment per document. Each finding sits at its true position: arcs for two-passage findings, marks for single locations. Shows the farthest supported pair, how many pairs no 128K window could hold, and an optional overlay of 128K window boundaries. Selecting an arc opens the finding. |
+| **Activity** | Every decision with its rule and recorded reason. The reading it started, with findings, new supported items, cost and duration. Model calls (model id, context, cached and output tokens, time to first token, estimated cost of failed attempts) and the inputs to each decision (projected costs, budget left) sit behind disclosure. A sidebar lists every estimator with its interval exactly as recorded and any dependence flag, plus the policy thresholds. |
+| **Report** | The actionable report:<br>- the outcome, scope and counts;<br>- why it did not stop with confidence;<br>- supported, needs-review and rejected findings with their quotes and your decisions;<br>- what the report does not establish;<br>- provenance.<br>Exports: Markdown, print or PDF, the receipt (`.jsonl`) and its signature (`.json`). |
 
-**Verdict: "Is there enough evidence to stop?"**
-- The outcome (certified, refused or escalated) with its rule and explanation, and the event at which it was decided.
-- Four figures: supported findings, may remain unfound (95% upper bound), cost, time to decision.
-- **Conditions for certification**, each shown as met or unmet with its numbers. On a refusal, the unmet conditions come first. The conditions are:
-  - supported findings exist;
-  - independent methods agree;
-  - enough investigations to estimate;
-  - few items likely remain;
-  - quoted passages exist;
-  - evidence establishes the claims;
-  - little left unresolved.
-
-**Evidence map: "What did the investigation discover?"**
-- The whole record is drawn to scale: documents as segments, width proportional to measured tokens.
-- Contradictions appear as arcs between their two passages. The farther apart the passages, the higher the arc.
-- Dashed lines every 128K tokens, with a bracket labelled "one 128K-token context window", show which findings no bounded window could hold.
-- Status is shown by colour **and** line style:
-
-  | Status | Line |
-  |---|---|
-  | Supported | Solid |
-  | Unsupported | Dashed |
-  | Unresolved | Dotted |
-  | Evidence failed | Faint |
-
-- Change-impact findings appear as marks.
-- Hover or keyboard focus highlights a finding; selecting it opens the evidence drawer.
-- During a replay, arcs rise into place as they are discovered.
-
-**Decision trail: "Why it continued, changed method, and stopped".** Every decision in order, showing:
-- the rule (for example `P2-replicate`, `P3-complement`, `P1-certify`, `P6-refuse`);
-- the reason recorded in the receipt;
-- the conditions still open at that moment;
-- which methods were retired and why;
-- each run's cost, time, number of findings and new supported items.
-
-While a run is in progress, it says whether the model is still reading its input or has read it (the recorded `run_progress` event) and is now writing.
-
-**Coverage: "What might it have missed?"**
-- Supported items as a solid bar.
-- Each estimator's 95% interval as a hatched band, with the policy's limit marked, and unresolved items dotted.
-- The assumptions behind every estimate sit in a disclosure next to the numbers.
-- A coverage note says how many documents hold a supported finding and how many were never cited.
-
-**Findings list.**
-- Filter by status: supported, unsupported, unresolved, evidence failed.
-- Each row opens the **evidence drawer**, which shows:
-  - the claim;
-  - each quoted passage in its source lines, with the cited lines highlighted, plus document, line and page;
-  - the quote check (exact, normalised, elsewhere, missing);
-  - the support verdict and its reason, judged as a separate question;
-  - which methods found it.
-
-**Cost and timing.** Total cost and tokens (input, cached, output), with time to first progress, first information, first supported finding and decision, exactly as recorded.
-
-**Receipt.**
-- The event count, head hash and policy version.
-- A download link for `events.jsonl`.
-- The verification command, with a copy button.
-
-### 8.3 Live (`/live/`)
-
-**Connecting.**
-- Requires `NEXT_PUBLIC_SURETY_API` at build time.
-- Without it, the page explains that no API is connected and links to the replays.
-
-**Starting an investigation.**
-- **What to investigate:** a registered record, or **your own record**. For your own record, choose `.txt`/`.md` files or a folder; they are read in the browser and uploaded with `POST /api/corpora`.
-- **Task:** contradictions or change impact (change impact needs a change description).
-- **Optional question:** for contradictions.
-- **Budget:** the page shows the per-run cap, the shared budget left today, the model id and the API build fingerprint. The budget field never defaults above the cap.
-- **Optional SubQ key:** sent once as `X-SubQ-Key` and never stored.
-
-**While it runs.**
-- The same workspace fills in as events arrive. The status line shows the stream state, the event count and the phase.
-- **Cancel investigation** stops it between steps. It appears only in the browser tab that started the run, which holds the control token.
-- Each run in the decision trail shows what the API reported for its model calls: model id, context size in tokens, how much came from SubQ's prompt cache, output tokens, time to first token, and any response replayed from Surety's own cache after a resume.
-- If the connection drops, the page reconnects from the last event received, so nothing is lost or applied twice.
-- A finished live run offers its receipt from the API.
-
-### 8.4 Method (`/method/`)
-
-- **How it works:** the lifecycle, who does what, quote and finding statuses, the methods, the estimators, the assumptions and the policy rules. The thresholds are read from the receipt.
-- **What we can and cannot claim:** a results table generated by `scripts/build_results.py`, where every value carries its source file.
-- **How to verify.**
+### 8.5 How it works (`/method/`)
+The method page covers:
+- the readings;
+- verification and the judge's checks;
+- the stopping rules;
+- every measured result with its source, including Snap's measured non-use;
+- receipts (integrity and authenticity, with the signing key);
+- the limits.
 
 ## 9. Deployment (performed by the maintainer)
 

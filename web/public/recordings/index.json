@@ -12,5 +12,12 @@
   "summary": "Savant searched the FY 2027 Medicare IPPS final rule for every location affected by two data errors that CMS later corrected. Seven runs over four methods found 18 of the 33 pages CMS corrected. Its estimators said up to 70 more might remain, so the investigation refused to certify and listed why.",
   "outcome": "refused",
   "receipt_head": "1eeb756789f1e3d191c65119868891c3a34e97eb198bebf1e718df21eff26714"
+ },
+ {
+  "slug": "sample-port-rules",
+  "title": "Sample: port authority rules",
+  "summary": "Five documents written for this demo. Savant found the two genuine conflicts, did not report the difference the regulations explain, and ignored an instruction planted to mislead it. It stopped after three readings for under half a cent.",
+  "outcome": "certified",
+  "receipt_head": "0406485c710a8b6d555ad1611cbac00d40ad8503ce698cb56fc07ca224e4e64f"
  }
 ]

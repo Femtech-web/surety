@@ -72,14 +72,24 @@ Receipts recorded under policy v2.0 re-check their hash chain, fingerprint, quot
 | Record | Policy | Methods, in order | Outcome | Against the answer key | Cost | Time |
 |---|---|---|---|---|---|---|
 | Nightshift | v2.0 | whole, whole, lens/wide, expand, whole | refused | 29 of 30 found; 0 supported findings wrong | $0.51 | 29 min |
-| Nightshift | v2.1 | whole, whole, lens/wide | **certified** | 28 of 30 found; 0 wrong; 1 unsupported finding excluded. The certified bound ("up to 2.8 may remain") held: 2 were missing | $0.18 (+$0.26 from a cold start) | 18 min |
+| Nightshift | v2.1 | whole, whole, lens/wide | **certified** | 28 of 30 found; 0 wrong; 1 unsupported finding excluded. Its bound said up to 1.52 might remain, but 2 were missing: the bound did not hold (see below) | $0.18 (+$0.26 from a cold start) | 18 min |
 | IPPS | v2.0 | whole, whole, window, expand, lens/gaps, whole | refused | 14 of 24 groups (11 of 21 keyword-free); 15 of 33 true pages among 27 supported pages | $0.89 | 86 min |
 | IPPS | v2.1 | whole, whole, window, expand, lens/gaps, lens/wide, whole | refused | 14 of 24 groups (11 of 21 keyword-free); 18 of 33 true pages among 39 supported pages | $0.92 | 152 min |
 
 **What changed between v2.0 and v2.1, and why.**
 - **The flaw.** On Nightshift, v2.0 refused with two thirds of its budget left. One unproductive lens had retired every lens.
 - **The fix.** v2.1 retires each lens separately (`tests/regression/test_policy_lens_retirement.py`), and the rerun certified.
-- **The trade-off.** v2.0 found one more planted contradiction (29 vs 28), but it could not show that it had found enough. v2.1's certified bound held.
+- **The trade-off.** v2.0 found one more planted contradiction (29 vs 28), but it could not show that it had found enough.
+
+**Correction: v2.1's certification rested on an interval that missed the truth.**
+- **What was wrong.** An earlier version of this page said v2.1's certified bound "held". That was wrong: 2.8 was the policy's tolerance, not a bound. The bound was the largest upper estimate of what remained, 1.52, from Chao2's interval of 28.00–29.52. The truth was 30, so the interval did not cover it.
+- **The second estimate.** The between-method estimate (lens against whole) was 28.00–28.00. All 24 of the lens's items were among the whole-record reads' 28, so it measured dependence, not coverage.
+- **The fix.** Policy v2.2 (`tests/regression/test_policy_v22.py` reproduces this run):
+  - It flags dependent estimates.
+  - It adds a jackknife, whose upper bound on this run is 30.3 and does cover the truth.
+  - It refuses to stop when methods only confirm each other while an item rests on a single run.
+- **Under v2.2, this run would have continued instead of certifying.**
+- **What still holds.** Every displayed interval is now the exact recorded value. A stop is called a stopping decision, never a coverage guarantee.
 
 **IPPS v2.1 also refused, and its receipt shows why.**
 - **The window sweep did most of the work.** Whole-record reads found 9, then 16 supported items. The complementary window sweep raised that to 39. Expansion and the lenses added the rest.

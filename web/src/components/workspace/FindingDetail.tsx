@@ -39,7 +39,7 @@ export function FindingDetail({ item, state, layout, excerpts, onBack }: Props) 
       <header className="card p-5 sm:p-6">
         <div className="flex flex-wrap items-center gap-2">
           <StatusChip status={item.status} />
-          {item.foundBy.length ? <span className="chip">found by {item.foundBy.map((f) => describeStrategy(f).toLowerCase()).join(", ")}</span> : null}
+          {item.foundBy.length ? <span className="text-[12px] text-fg-3">Found by {item.foundBy.map((f) => describeStrategy(f).toLowerCase()).join(", ")}</span> : null}
         </div>
         <h2 id="finding-claim" className="mt-3 text-[19px] font-medium leading-snug tracking-tight">{item.claim}</h2>
         <p className="mt-2 text-[13px] text-fg-3">{STATUS[item.status].meaning}</p>

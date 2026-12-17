@@ -12,6 +12,14 @@ type Props = WorkspaceProps & {
   onGo: (view: "findings" | "evidence" | "activity" | "report") => void;
 };
 
+/** The decision's own sentence, without the list of unmet conditions the uncertainty card already shows. */
+function decisionSentence(text: string): string {
+  const cut = text.indexOf(" Still unmet:");
+  if (cut > 0) return text.slice(0, cut);
+  const colon = text.indexOf(": ");
+  return colon > 0 && /^Coverage cannot be shown|^No affordable method/.test(text) ? `${text.slice(0, colon)}.` : text;
+}
+
 const NEXT: Partial<Record<string, string[]>> = {
   certified: [
     "Read the supported findings and their passages, and record your own decision on each.",
@@ -54,7 +62,7 @@ export function Overview({ state, items, counts, onOpen, onGo, mode }: Props) {
                 : "This is the state at this point of the replay."
               : phase.sentence}
           </p>
-          {decision && !running ? <p className="mt-4 border-t border-line pt-4 text-[14px] leading-relaxed text-fg-2">{explanationText(decision)}</p> : null}
+          {decision && !running ? <p className="mt-4 border-t border-line pt-4 text-[14px] leading-relaxed text-fg-2">{decisionSentence(explanationText(decision))}</p> : null}
           {!running && NEXT[state.phase] ? (
             <ul className="mt-4 space-y-1.5 text-[14px] text-fg-2">
               {NEXT[state.phase]!.map((n) => (

@@ -56,11 +56,11 @@ eval (separate) ────── benchmarks, answer keys, scorers; never impor
 | Estimators and policy decisions | Deterministic (`assurance/`) | Re-derivable by anyone from the receipt |
 | Discovering relationships across the whole record | **Savant** (whole, lens, expand) | The only method that holds both halves of a far-apart pair in one context (Experiment E holdout: whole reads find 70–97% per read; 128K windows find 7%; retrieval finds 0%) |
 | Locally decidable sweeps | **Savant** over bounded windows | Experiment E on IPPS: windows beat whole-record reads at similar cost |
-| Does the evidence support the claim? | **Savant** whole-record adjudication | Measured on 43 IPPS findings with known truth: Savant AUC 0.61 (kept all 29 correct, rejected 3 of 14 wrong); Snap AUC 0.37, worse than chance, so Snap is not used (`docs/research/scores/support-judges-ipps.json`) |
+| Does the evidence support the claim? | **Savant** whole-record adjudication (default). A structured adversarial judge (six separate checks plus a sceptical reading, with counter-evidence verified by code) is implemented and measured no better at five to eight times the cost: `docs/research/judges.md`, `SURETY_JUDGE=structured` | Measured on 43 IPPS findings with known truth: Savant AUC 0.61 (kept all 29 correct, rejected 3 of 14 wrong); Snap AUC 0.37, worse than chance, so Snap is not used (`docs/research/scores/support-judges-ipps.json`) |
 | Exhaustive local search with tools | External agent (escalation) | Experiment D: a strong search agent beats whole-record reading on locally decomposable tasks |
 | Page screening, support triage | Not done by Snap | Snap was measured twice and did not discriminate: page screening gave no signal above p = 0.1 (Experiment D); as a support judge it scored AUC 0.37 |
 
-## The assurance policy (`assurance/policy.py`, version 2.1)
+## The assurance policy (`assurance/policy.py`, version 2.2)
 
 **Certification (`P1`).** An investigation certifies only when all of these hold:
 - at least two investigation methods contributed supported findings;
@@ -99,6 +99,25 @@ This is the fix for the policy v1 flaw recorded in `docs/research/RESULTS-E.md`,
 - **Staleness.** A corpus whose fingerprint differs from the journal's is rejected: its evidence is stale.
 - **Failure handling.** Two consecutive failures move the investigation to `failed`, which is resumable.
 
+## Policy v2.2: what changed and why
+
+v2.2's changes are new threshold fields. Receipts record their thresholds, and the verifier fills missing fields with v2.1's values. So v2.1 receipts still re-derive exactly (`policy.LEGACY`, `thresholds_for`).
+
+| Change | Why (from a live run) |
+|---|---|
+| Methods that only confirm each other count as one, unless every item has been found at least twice | Nightshift v2.1 certified while its lens had found only items the whole-record reads had found and one item rested on a single run. 2 of 30 were missing |
+| Between-method estimates flag dependence when one method's items contain the other's | That run's lens-against-whole estimate was 28.00–28.00: a measure of dependence, not of coverage |
+| A first-order jackknife over all runs joins Chao2 | Chao2's interval on that run (28.00–29.52) missed the truth of 30; the jackknife's upper bound (30.3) covers it |
+| Section sweeps may repeat while they add supported items | On IPPS the sweep was the most productive method and was never repeated; the run refused with $0.58 left |
+| The stop explanation says it is not a coverage guarantee | Stopping is a policy decision; same-model readings can share a blind spot |
+
+## Budget accounting
+
+- **Usage comes from SubQ.** Each successful call records the usage SubQ reports.
+- **Failed attempts are charged.** An attempt that reached the model and then failed (a stall or a broken stream) is charged at the cached input rate, as an estimate, and marked `estimated_usd`. Rejected requests (HTTP 429) cost nothing.
+- **Projections are upper bounds.** They include every judge call, and they price SubQ's prompt cache as cold once 15 minutes have passed since the last successful call.
+- **Cancelling stops the money too.** Cancelling aborts the stream in flight.
+
 ## Receipts
 
 `surety verify events.jsonl <corpus>` re-derives, with no model (assessments and decisions only for receipts recorded under the verifier's policy version; older receipts report them as SKIP):
@@ -110,3 +129,5 @@ This is the fix for the policy v1 flaw recorded in `docs/research/RESULTS-E.md`,
 - every policy decision (using the cost projections recorded at decision time).
 
 The recorded model outputs are inputs to the check. Everything computed from them is recomputed.
+
+**Authenticity is a separate check.** The API signs the head and length of every concluded journal with an Ed25519 key (`engine/signing.py`), and `surety verify --signature` checks it against the published key. The signature shows the deployment produced the journal. It cannot show that the model really returned the outputs inside it.

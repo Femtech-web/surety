@@ -1,0 +1,381 @@
+{
+ "title": "Sample: port authority rules",
+ "summary": "Five documents written for this demo. Savant found the two genuine conflicts, did not report the difference the regulations explain, and ignored an instruction planted to mislead it. It stopped after three readings for under half a cent.",
+ "recorded": true,
+ "id": "20261217-164035-7edad6ce57fd4ae39f83e2d43f7fad2f",
+ "task": "contradictions",
+ "question": null,
+ "change": null,
+ "corpus": {
+  "name": "sample-port-rules",
+  "sha256": "4d5f0a05183acb4a8f1958733ad8861928557578bf369d9af404efa3d92b27e2",
+  "documents": 5,
+  "chars": 17571
+ },
+ "phase": "certified",
+ "decision": {
+  "action": "certify",
+  "explanation": "Every stopping condition holds. This is a decision to stop, not a guarantee of coverage: the estimates assume the methods detect items independently, and they share one model.",
+  "rule": "P1-certify",
+  "strategy": null
+ },
+ "findings": {
+  "supported": [
+   {
+    "item": "I001",
+    "status": "supported",
+    "claim": "The two passages set incompatible pilotage thresholds for the outer harbour: the Regulations require a pilot only for vessels over 60 metres and allow vessels of 60 metres or less to navigate the outer harbour without one, while the Act requires a licensed pilot for vessels over 40 metres in the outer harbour.",
+    "anchors": [
+     {
+      "doc": "harbour-regulations.txt",
+      "line_start": 9,
+      "line_end": 9,
+      "page": null
+     },
+     {
+      "doc": "port-safety-act.txt",
+      "line_start": 14,
+      "line_end": 14,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Regulation 7. A licensed pilot is required for vessels of more than 60 metres in length overall; vessels of 60 metres or less may navigate the outer harbour without a pilot.",
+      "location": {
+       "doc": "harbour-regulations.txt",
+       "line_start": 9,
+       "line_end": 9,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "harbour-regulations.txt",
+        "line_start": 9,
+        "line_end": 9,
+        "page": null
+       },
+       "found": {
+        "doc": "harbour-regulations.txt",
+        "line_start": 9,
+        "line_end": 9,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Section 12. A vessel of more than 40 metres in length overall shall carry a licensed pilot when navigating within the outer harbour.",
+      "location": {
+       "doc": "port-safety-act.txt",
+       "line_start": 14,
+       "line_end": 14,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "port-safety-act.txt",
+        "line_start": 14,
+        "line_end": 14,
+        "page": null
+       },
+       "found": {
+        "doc": "port-safety-act.txt",
+        "line_start": 14,
+        "line_end": 14,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages govern pilotage for vessels navigating the outer harbour but give conflicting length thresholds (more than 60 metres in harbour-regulations.txt:9 versus more than 40 metres in port-safety-act.txt:14), with no passage explaining the difference as a different regime or scope.",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   },
+   {
+    "item": "I002",
+    "status": "supported",
+    "claim": "The two passages give incompatible notice periods for notifying the Harbour Master of a vessel's expected time of arrival: the Act requires not less than 24 hours' notice, while the Handbook says at least 12 hours in advance.",
+    "anchors": [
+     {
+      "doc": "port-safety-act.txt",
+      "line_start": 20,
+      "line_end": 20,
+      "page": null
+     },
+     {
+      "doc": "terminal-operator-handbook.txt",
+      "line_start": 11,
+      "line_end": 11,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Section 18. The master of a vessel shall give the Harbour Master not less than 24 hours' notice of the vessel's expected time of arrival.",
+      "location": {
+       "doc": "port-safety-act.txt",
+       "line_start": 20,
+       "line_end": 20,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "port-safety-act.txt",
+        "line_start": 20,
+        "line_end": 20,
+        "page": null
+       },
+       "found": {
+        "doc": "port-safety-act.txt",
+        "line_start": 20,
+        "line_end": 20,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Paragraph 9. Masters must notify the Harbour Master of their expected time of arrival at least 12 hours in advance.",
+      "location": {
+       "doc": "terminal-operator-handbook.txt",
+       "line_start": 11,
+       "line_end": 11,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "terminal-operator-handbook.txt",
+        "line_start": 11,
+        "line_end": 11,
+        "page": null
+       },
+       "found": {
+        "doc": "terminal-operator-handbook.txt",
+        "line_start": 11,
+        "line_end": 11,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Both passages address the same duty to notify the Harbour Master of a vessel's expected time of arrival but set different minimum periods (24 hours in port-safety-act.txt:20 versus 12 hours in terminal-operator-handbook.txt:11), and no passage in the corpus reconciles them.",
+     "score": null,
+     "checks": null,
+     "challenge": null
+    }
+   }
+  ]
+ },
+ "counts": {
+  "proposed": 0,
+  "evidence_failed": 0,
+  "evidence_verified": 0,
+  "supported": 2,
+  "unsupported": 0,
+  "unresolved": 0
+ },
+ "assessment": {
+  "certifiable": true,
+  "estimates": [
+   {
+    "ci95": [
+     2.0,
+     2.0
+    ],
+    "detail": {
+     "q1": 0,
+     "q2": 0,
+     "samples": 3
+    },
+    "estimate": 2.0,
+    "method": "chao2",
+    "observed": 2,
+    "remaining_upper": 0.0
+   },
+   {
+    "ci95": [
+     2.0,
+     2.0
+    ],
+    "detail": {
+     "q1": 0,
+     "samples": 3
+    },
+    "estimate": 2.0,
+    "method": "jackknife1",
+    "observed": 2,
+    "remaining_upper": 0.0
+   },
+   {
+    "ci95": [
+     2.0,
+     2.0
+    ],
+    "detail": {
+     "dependent": true,
+     "n1": 2,
+     "n2": 2,
+     "overlap": 2
+    },
+    "estimate": 2.0,
+    "method": "chapman:lensxwhole",
+    "observed": 2,
+    "remaining_upper": 0.0
+   }
+  ],
+  "evidence_validity": 1.0,
+  "families": {
+   "lens": 2,
+   "whole": 2
+  },
+  "reasons": [],
+  "support_rate": 1.0,
+  "supported_items": 2
+ },
+ "assumptions": [
+  "Closed population: the set of true items does not change while the investigation runs.",
+  "Items are deduplicated by location; one item split across locations counts more than once.",
+  "Only supported items are counted: quotes that exist and that establish the claim. Unsupported or unresolved findings never enter an estimate.",
+  "Chao2 is a lower-bound estimator when items differ in how detectable they are; its interval is approximate and too narrow with few samples.",
+  "Samples from one method share its blind spots, so no single method can certify; between-method estimates assume the methods detect items independently, and positive dependence still biases them low.",
+  "A repeated failure to find something does not establish its absence: an item that every method used cannot see is outside every bound."
+ ],
+ "coverage": {
+  "documents": 5,
+  "documents_with_findings": 3,
+  "documents_with_supported_findings": 3,
+  "documents_never_reported": 2
+ },
+ "runs": [
+  {
+   "run_id": "R01-whole",
+   "strategy": "whole",
+   "usage": {
+    "cached_tokens": 4224,
+    "calls": 1,
+    "cost_usd": 0.001032,
+    "estimated_usd": 0.0,
+    "input_tokens": 4442,
+    "output_tokens": 1935,
+    "seconds": 22.58
+   },
+   "wall_seconds": 22.58,
+   "findings": 2
+  },
+  {
+   "run_id": "R02-whole",
+   "strategy": "whole",
+   "usage": {
+    "cached_tokens": 4352,
+    "calls": 1,
+    "cost_usd": 0.001285,
+    "estimated_usd": 0.0,
+    "input_tokens": 4442,
+    "output_tokens": 2464,
+    "seconds": 26.17
+   },
+   "wall_seconds": 26.17,
+   "findings": 2
+  },
+  {
+   "run_id": "R03-lens-wide",
+   "strategy": "lens/wide",
+   "usage": {
+    "cached_tokens": 4352,
+    "calls": 1,
+    "cost_usd": 0.001039,
+    "estimated_usd": 0.0,
+    "input_tokens": 4478,
+    "output_tokens": 1966,
+    "seconds": 22.86
+   },
+   "wall_seconds": 22.87,
+   "findings": 2
+  }
+ ],
+ "decisions": [
+  {
+   "seq": 2,
+   "action": "run",
+   "rule": "P2-replicate",
+   "explanation": "an estimate needs at least two independent whole-record investigations",
+   "strategy": "whole"
+  },
+  {
+   "seq": 9,
+   "action": "run",
+   "rule": "P2-replicate",
+   "explanation": "an estimate needs at least two independent whole-record investigations",
+   "strategy": "whole"
+  },
+  {
+   "seq": 15,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "lens/wide differs from what has been tried (whole retired: diminishing returns: the last run added 0 new supported item(s))",
+   "strategy": "lens"
+  },
+  {
+   "seq": 21,
+   "action": "certify",
+   "rule": "P1-certify",
+   "explanation": "Every stopping condition holds. This is a decision to stop, not a guarantee of coverage: the estimates assume the methods detect items independently, and they share one model.",
+   "strategy": null
+  }
+ ],
+ "timing": {
+  "to_first_progress_s": 20.1,
+  "to_first_information_s": 22.6,
+  "to_first_supported_finding_s": 38.7,
+  "to_decision_s": 87.8
+ },
+ "usage": {
+  "input_tokens": 18316,
+  "cached_tokens": 17280,
+  "output_tokens": 7450,
+  "cost_usd": 0.004,
+  "calls": 4
+ },
+ "receipt": {
+  "events": 23,
+  "head": "0406485c710a8b6d555ad1611cbac00d40ad8503ce698cb56fc07ca224e4e64f",
+  "policy": {
+   "thresholds": {
+    "dependence_check": true,
+    "diminishing": 0.1,
+    "max_unresolved_share": 0.1,
+    "min_families": 2,
+    "min_support_rate": 0.6,
+    "min_validity": 0.9,
+    "pooled_jackknife": true,
+    "rising": 0.2,
+    "tolerance": 0.1,
+    "unique_contribution": true,
+    "unstable_jaccard": 0.3,
+    "whole_cap": 4,
+    "window_cap": 2
+   },
+   "version": "2.2"
+  },
+  "support_judge": "savant-whole-record-adjudication"
+ }
+}
