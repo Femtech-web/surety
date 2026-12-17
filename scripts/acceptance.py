@@ -9,6 +9,7 @@ with the repository's verifier against the published key.
 import http.client
 import json
 import os
+import ssl
 import sys
 import time
 import urllib.error
@@ -21,6 +22,8 @@ from surety.engine import signing  # noqa: E402
 API, WEB = (u.rstrip("/") for u in sys.argv[1:3])
 OUT = sys.argv[3] if len(sys.argv) > 3 else "acceptance-evidence.json"
 RECORD = "eval/data/injection-probe/record"
+# python.org builds on macOS ship without root certificates; use the system bundle where there is one, as the engine does
+CTX = ssl.create_default_context(cafile="/etc/ssl/cert.pem" if os.path.exists("/etc/ssl/cert.pem") else None)
 results: list[dict] = []
 
 
@@ -28,7 +31,7 @@ def call(method: str, url: str, body=None, headers=None, raw: bytes | None = Non
     data = raw if raw is not None else (json.dumps(body).encode() if body is not None else None)
     req = urllib.request.Request(url, data=data, method=method, headers={"Content-Type": "application/json", **(headers or {})})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=60, context=CTX) as r:
             return r.status, r.headers, r.read()
     except urllib.error.HTTPError as e:
         return e.code, e.headers, e.read()
@@ -37,7 +40,7 @@ def call(method: str, url: str, body=None, headers=None, raw: bytes | None = Non
 def declared_oversize(url: str) -> int:
     """Announce a body over the limit and read the answer without sending it, as the server rejects on the header."""
     u = urllib.parse.urlsplit(url)
-    conn = (http.client.HTTPSConnection if u.scheme == "https" else http.client.HTTPConnection)(u.netloc, timeout=60)
+    conn = http.client.HTTPSConnection(u.netloc, timeout=60, context=CTX) if u.scheme == "https" else http.client.HTTPConnection(u.netloc, timeout=60)
     conn.putrequest("POST", u.path)
     conn.putheader("Content-Type", "application/json")
     conn.putheader("Content-Length", str(41 * 1024 * 1024))
@@ -58,7 +61,7 @@ def follow(inv_id: str, limit: float = 900) -> list[dict]:
     events, after, t0 = [], -1, time.time()
     while time.time() - t0 < limit:
         req = urllib.request.Request(f"{API}/api/investigations/{inv_id}/events?after={after}")
-        with urllib.request.urlopen(req, timeout=700) as r:
+        with urllib.request.urlopen(req, timeout=700, context=CTX) as r:
             kind = None
             for line in r:
                 line = line.decode().rstrip("\n")

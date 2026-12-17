@@ -15,7 +15,7 @@ export default function Limits() {
       </List>
       <H2>Rate limits and capacity</H2>
       <Table head={["Limit", "Value"]} rows={[
-        ["Investigations started", "6 per hour per client"], ["Uploads", "20 per hour per client"], ["Receipt verifications", "60 per hour per client"],
+        ["Investigations started", "20 per hour per client"], ["Uploads", "20 per hour per client"], ["Receipt verifications", "60 per hour per client"],
         ["Live investigations of large records", "1 at a time"], ["Live investigations of small records (such as the sample)", "3 at a time, separately"],
         ["Open event streams", "200; each closes after 10 minutes"], ["Request body", "40 MB"], ["Record size", "about 13M characters (3.5M tokens)"],
       ]} />

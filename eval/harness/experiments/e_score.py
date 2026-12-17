@@ -1,7 +1,8 @@
 """Score Experiment E after unsealing. Usage: python3 -I e_score.py <exp-e dir> <exp-d dir> <holdout run dir> <ipps key.json> <out.json>"""
 import glob, json, os, sys
-sys.path.insert(0, "/Users/mac/work/web3/savant/cascade")
-sys.path.insert(0, "/private/tmp/claude-501/-Users-mac-work-web3/e46ce14a-f824-4c07-813f-09f54c403ff8/scratchpad/holdout/tools")
+# Historical experiment code, kept as run. It imports the earlier prototype (CASCADE_DIR) and a tools folder (HOLDOUT_TOOLS).
+sys.path.insert(0, os.environ.get("CASCADE_DIR", "../cascade"))
+sys.path.insert(0, os.environ.get("HOLDOUT_TOOLS", "eval/harness/holdout"))
 from cascade.assure import certify, chao2, naive_stable  # noqa: E402
 from cascade.corpus import Corpus  # noqa: E402
 from cascade.evidence import QuoteIndex  # noqa: E402

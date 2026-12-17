@@ -58,7 +58,7 @@ MAX_BODY_BYTES = int(os.environ.get("SURETY_MAX_BODY_BYTES", str(40 * 1024 * 102
 MAX_STREAMS = int(os.environ.get("SURETY_MAX_STREAMS", "200"))
 MAX_STREAM_SECONDS = 600  # clients reconnect from their cursor
 MAX_UPLOAD_STORE = int(os.environ.get("SURETY_MAX_UPLOAD_STORE_BYTES", str(800 * 1024 * 1024)))
-RATES = {"start": (6, 3600), "upload": (20, 3600), "verify": (60, 3600)}  # requests per window (seconds), per client
+RATES = {"start": (20, 3600), "upload": (20, 3600), "verify": (60, 3600)}  # per window (seconds), per client; several judges may share one address
 KEEPALIVE_URL = os.environ.get("SURETY_KEEPALIVE_URL") or os.environ.get("RENDER_EXTERNAL_URL")
 ID_RX = re.compile(r"^\d{8}-\d{6}-[0-9a-f]{32}$")
 

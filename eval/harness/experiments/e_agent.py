@@ -4,8 +4,9 @@
 The agent never sees answer keys; scoring is separate (e_score.py).
 """
 import json, os, re, sys
-sys.path.insert(0, "/Users/mac/work/web3/savant/cascade")
-sys.path.insert(0, "/private/tmp/claude-501/-Users-mac-work-web3/e46ce14a-f824-4c07-813f-09f54c403ff8/scratchpad/holdout/tools")
+# Historical experiment code, kept as run. It imports the earlier prototype (CASCADE_DIR) and a tools folder (HOLDOUT_TOOLS).
+sys.path.insert(0, os.environ.get("CASCADE_DIR", "../cascade"))
+sys.path.insert(0, os.environ.get("HOLDOUT_TOOLS", "eval/harness/holdout"))
 from cascade import subq  # noqa: E402
 from cascade.assure_agent import Adapter, AssuranceAgent  # noqa: E402
 from cascade.corpus import Corpus  # noqa: E402

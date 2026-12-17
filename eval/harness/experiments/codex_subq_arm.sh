@@ -15,7 +15,7 @@ for n in $(seq "$A" "$B"); do
     if [ -f "$EXP/inventory.json" ]; then echo "inventory.json:"; cat "$EXP/inventory.json"; fi
   } > "$P"
   t0=$(date +%s)
-  ( cd "$EXP/record" && codex exec --sandbox read-only --skip-git-repo-check --ephemeral -c model=\"subq-savant-1.4\" -c model_provider=\"subq\" -c model_catalog_json=\"/private/tmp/claude-501/-Users-mac-work-web3/e46ce14a-f824-4c07-813f-09f54c403ff8/scratchpad/exp-d/codex-subq/subq-models.json\" -c model_reasoning_effort=\"high\" -c model_providers.subq.name=\"SubQ\" -c model_providers.subq.base_url=\"https://api.subq.ai/v1\" -c model_providers.subq.env_key=\"SUBQ_API_KEY\" -c model_providers.subq.wire_api=\"responses\" -o "$EXP/runs/codex-subq-$n.raw" - < "$P" > "$EXP/runs/codex-subq-$n.log" 2>&1 )
+  ( cd "$EXP/record" && codex exec --sandbox read-only --skip-git-repo-check --ephemeral -c model=\"subq-savant-1.4\" -c model_provider=\"subq\" -c model_catalog_json=\"${MODEL_CATALOG:-$EXP/subq-models.json}\" -c model_reasoning_effort=\"high\" -c model_providers.subq.name=\"SubQ\" -c model_providers.subq.base_url=\"https://api.subq.ai/v1\" -c model_providers.subq.env_key=\"SUBQ_API_KEY\" -c model_providers.subq.wire_api=\"responses\" -o "$EXP/runs/codex-subq-$n.raw" - < "$P" > "$EXP/runs/codex-subq-$n.log" 2>&1 )
   t1=$(date +%s)
   python3 -I - "$EXP/runs/codex-subq-$n.raw" "$EXP/runs/codex-subq-$n.json" <<'PY'
 import json, re, sys

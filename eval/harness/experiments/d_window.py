@@ -1,7 +1,8 @@
 """Restricted-context sweep: the same open-ended task run inside each ~130K-token window of the record; one sweep is the
 union over windows. Usage: python3 -I d_window.py --exp <dir> --sweep <n> [--window-chars 500000] [--concurrency 2]"""
 import argparse, concurrent.futures as cf, json, os, re, sys, time
-sys.path.insert(0, "/Users/mac/work/web3/savant/cascade")
+# Historical experiment code, kept as run. It imports the earlier prototype (CASCADE_DIR) and a tools folder (HOLDOUT_TOOLS).
+sys.path.insert(0, os.environ.get("CASCADE_DIR", "../cascade"))
 from cascade import subq  # noqa: E402
 
 SYSTEM = "You are evaluating the downstream impact of a change in a large regulatory record. Follow the task exactly and output only the JSON object."

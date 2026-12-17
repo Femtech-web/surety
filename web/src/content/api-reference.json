@@ -30,7 +30,7 @@
     {
       "id": "start", "method": "POST", "path": "/api/investigations", "group": "Investigations",
       "summary": "Start an investigation. It runs in the background on SubQ Savant; follow it with the events stream.",
-      "access": "Public, rate-limited (6 starts per hour per client). Runs on the shared budget unless you send your own SubQ key.",
+      "access": "Public, rate-limited (20 starts per hour per client). Runs on the shared budget unless you send your own SubQ key.",
       "params": [{"name": "X-SubQ-Key", "in": "header", "required": false, "description": "Your own SubQ API key. The run is billed to you and bypasses the shared daily budget. Used for this run only; never written to disk, logs or receipts. A run on your own key cannot be resumed after a restart."}],
       "body": {"corpus": "sample-port-rules", "task": "contradictions", "question": null, "change": null, "budget_usd": 0.05},
       "bodyNotes": "task: contradictions or change_impact. question: optional, up to 4,000 characters. change: required for change_impact, up to 8,000. budget_usd: up to the per-run cap in /api/health.",

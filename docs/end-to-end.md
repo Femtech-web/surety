@@ -118,7 +118,7 @@ The id is a read capability (128 random bits); the control token is the only way
 - a shared daily budget (`SURETY_DAILY_BUDGET_USD`), bypassed by sending your own key, and recomputed from the journals so a restart does not reset it;
 - separate live slots: one investigation of a large record at a time (`SURETY_MAX_LIVE`), and three of small records such as the sample (`SURETY_MAX_LIVE_SMALL`), so a long run never blocks the sample;
 - 7-day retention of uploads and journals (`SURETY_RETENTION_DAYS`);
-- per-client rate limits: 6 starts, 20 uploads and 60 verifications per hour, kept in SQLite so a restart does not reset them;
+- per-client rate limits: 20 starts, 20 uploads and 60 verifications per hour, kept in SQLite so a restart does not reset them;
 - a 40 MB request limit and an upload storage cap;
 - after a restart, interrupted shared-budget runs resume from their journals without paying twice.
 
