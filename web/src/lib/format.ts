@@ -5,13 +5,6 @@ export function formatInt(n: number): string {
   return integer.format(n);
 }
 
-/** A count rounded the way the engine's messages round it (Python's half-to-even), so "up to 2" agrees everywhere. */
-export function formatCount(x: number): string {
-  const r = Math.round(x);
-  const even = Math.abs(x % 1) === 0.5 && r % 2 !== 0 ? r - 1 : r;
-  return integer.format(even);
-}
-
 /** Costs exactly as recorded, to at most four decimal places. */
 export function formatUsd(n: number): string {
   return usd.format(n);
@@ -22,10 +15,6 @@ export function formatTokens(n: number): string {
   if (n >= 10_000) return `${trim(n / 1_000, 0)}K`;
   if (n >= 1_000) return `${trim(n / 1_000, 1)}K`;
   return integer.format(n);
-}
-
-export function formatDecimal(n: number, digits = 1): string {
-  return trim(n, digits);
 }
 
 function trim(n: number, digits: number): string {

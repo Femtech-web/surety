@@ -27,7 +27,6 @@ import sqlite3
 import tempfile
 import threading
 import time
-import urllib.request
 import uuid
 
 from fastapi import FastAPI, Header, HTTPException, Request
@@ -59,7 +58,6 @@ MAX_STREAMS = int(os.environ.get("SURETY_MAX_STREAMS", "200"))
 MAX_STREAM_SECONDS = 600  # clients reconnect from their cursor
 MAX_UPLOAD_STORE = int(os.environ.get("SURETY_MAX_UPLOAD_STORE_BYTES", str(800 * 1024 * 1024)))
 RATES = {"start": (20, 3600), "upload": (20, 3600), "verify": (60, 3600)}  # per window (seconds), per client; several judges may share one address
-KEEPALIVE_URL = os.environ.get("SURETY_KEEPALIVE_URL") or os.environ.get("RENDER_EXTERNAL_URL")
 ID_RX = re.compile(r"^\d{8}-\d{6}-[0-9a-f]{32}$")
 
 
@@ -351,18 +349,6 @@ class Manager:
             raise HTTPException(403, "this action needs the investigation's control token")
 
 
-def keep_awake(m: Manager, url: str, every: float = 240) -> None:
-    """Hosts that sleep when no requests arrive (Render's free tier) would kill a run in progress, so while one runs,
-    request our own public URL."""
-    while True:
-        time.sleep(every)
-        if m.running():
-            try:
-                urllib.request.urlopen(url.rstrip("/") + "/api/health", timeout=30).close()
-            except OSError:
-                pass
-
-
 class BodyLimit:
     """ASGI middleware: refuse request bodies over the limit, whether or not a Content-Length was sent."""
 
@@ -403,8 +389,6 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
     rl = limiter or RateLimiter(RATES, path=os.path.join(VAR, "limits.sqlite"))
     m.purge()
     m.recover()
-    if KEEPALIVE_URL:
-        threading.Thread(target=keep_awake, args=(m, KEEPALIVE_URL), name="keep-awake", daemon=True).start()
 
     @api.middleware("http")
     async def headers(request: Request, call_next):

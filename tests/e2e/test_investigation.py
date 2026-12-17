@@ -94,7 +94,6 @@ def test_interrupted_run_resumes_from_the_response_cache(var, corpus):
     cut = next(i for i, l in enumerate(lines) if json.loads(l)["type"] == "run_completed")
     with open(os.path.join(inv.root, "events.jsonl"), "w") as f:
         f.write("\n".join(lines[:cut]) + "\n")
-    calls = model.calls
     again = Investigation(inv.root, corpus, model, WholeRecordJudge(model))
     assert again.run() == Phase.certified
     first = again.journal.of("run_completed")[0].payload["calls"][0]

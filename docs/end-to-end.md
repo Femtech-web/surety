@@ -196,76 +196,59 @@ The method page covers:
 - receipts (integrity and authenticity, with the signing key);
 - the limits.
 
-## 9. Deployment (performed by the maintainer)
+## 9. Deployment
 
-There are two pieces, and they deploy independently. `scripts/deploy.sh` does both in order: API, web, then the API's CORS. The manual steps follow.
+There are two pieces, and they deploy independently.
 
-**The web workspace.** A static Next.js export: Vercel, project root `web/`.
+**The API.**
+- **Platform:** a container on Fly.io (`Dockerfile`, `fly.toml`), with a persistent volume for journals, uploads and rate limits.
+- **Deploying:** `scripts/deploy.sh` does the first-time setup and every redeploy.
 
-**The API.** A container: Fly.io, configured by `Dockerfile` and `fly.toml`. It needs a persistent volume for the investigation journals.
+**The web app.**
+- **Platform:** a static Next.js export on Vercel, deployed by Vercel's Git integration on every push to `main`. The project root is `web/`.
 
 ### 9.1 API (Fly.io)
 
 ```bash
-cd surety
-fly launch --no-deploy --copy-config --name surety-api          # uses fly.toml
-fly volumes create surety_data --size 1 --region iad           # journals and uploaded records persist here
-fly secrets set SUBQ_API_KEY=...                               # the shared demo key
-fly secrets set SURETY_CORS=https://<your-web-domain>          # restrict browsers to the workspace's origin
-fly deploy                                                     # builds the image; rebuilds the Nightshift corpus from its pinned commit
+SUBQ_API_KEY=... SURETY_SIGNING_KEY="$(cat .secrets/surety-signing.key)" WEB_ORIGIN=https://surety-seven.vercel.app ./scripts/deploy.sh
 ```
 
-Spend and concurrency limits, set as `[env]` in `fly.toml`:
+The script:
+- runs the tests;
+- creates the app and the volume if missing;
+- stages the secrets from standard input, so they never appear as command arguments;
+- deploys;
+- prints the build fingerprint from `/api/health`.
 
-| Variable | Default | Meaning |
+| Setting | Value | Meaning |
 |---|---|---|
-| `SURETY_MAX_BUDGET_USD` | 1.0 | Most a single investigation may spend |
-| `SURETY_DAILY_BUDGET_USD` | 5 | Shared daily demo budget; requests carrying their own `X-SubQ-Key` bypass it |
-| `SURETY_MAX_LIVE` | 1 | Live investigations at once (SubQ allows about 5M input tokens per minute per account) |
-| `SURETY_MAX_UPLOAD_CHARS` | 13000000 | Upload limit, about 3.5M tokens |
-| `SURETY_MAX_UPLOAD_STORE_BYTES` | 300000000 | Total stored uploads; further uploads get 507 |
-| `SURETY_CORS` | `*` | Allowed browser origins; set it to the web domain |
+| `SUBQ_API_KEY` (secret) | | The shared key for runs without a visitor key |
+| `SURETY_SIGNING_KEY` (secret) | | Ed25519 private key; its public half is `docs/release/receipt-signing-key.json` |
+| `SURETY_CORS` (secret) | the web origin | Allowed browser origins |
+| `SURETY_MAX_BUDGET_USD` | 1.0 | Most one investigation may spend |
+| `SURETY_DAILY_BUDGET_USD` | 5 | Shared daily budget; runs on a visitor's own key bypass it |
+| `SURETY_MAX_LIVE` / `SURETY_MAX_LIVE_SMALL` | 1 / 3 | Live investigations of large and of small records |
+| `SURETY_MAX_UPLOAD_STORE_BYTES` | 300000000 | Total stored uploads |
+| `SURETY_RETENTION_DAYS` | 7 | Uploads, journals and cached responses are deleted after this |
 
-Smoke test:
+The machine never auto-stops, so live runs are not interrupted. If it restarts, interrupted shared-budget runs resume from their journals.
 
-```bash
-API=https://surety-api.fly.dev
-curl -s $API/api/health                      # {"ok": true, "build": "<16 hex>", "model": "subq-savant-1.4", ... "shared_budget_left_usd": 5.0}
-curl -s $API/api/corpora | head -c 300       # nightshift-eu, ipps-fy2027 (never uploads)
-# a real, cheap end-to-end run (about $0.01, about 3 minutes):
-curl -s -X POST $API/api/corpora -H 'content-type: application/json' \
-  -d '{"name":"smoke","files":[{"path":"a.txt","text":"Claims must be filed within 30 days."},{"path":"b.txt","text":"Claims are accepted within 60 days."}]}'
-curl -s -X POST $API/api/investigations -H 'content-type: application/json' -d '{"corpus":"upload-<from above>","task":"contradictions","budget_usd":0.1}'
-curl -N $API/api/investigations/<id>/events  # streams until "event: end"
-curl -s -X POST $API/api/investigations/<id>/cancel -H 'X-Control-Token: <control_token from the start response>'
-```
-
-### 9.1b API on Render (alternative)
-
-`render.yaml` is a Blueprint: in Render, choose **New → Blueprint**, pick this repository, then set `SUBQ_API_KEY` and `SURETY_CORS` (the web origin) when asked.
-
-Render's free plan behaves differently from Fly.io:
-- **It sleeps after 15 minutes without requests.** While an investigation runs, the API requests its own public URL every 4 minutes (`RENDER_EXTERNAL_URL`), so a run is never cut off. Once idle, it sleeps, and the next visitor waits about a minute for it to wake.
-- **Its disk resets when it sleeps.** Live investigations, their receipts and uploaded records last only until then. The live page says so when a link has expired. Replays are static files on the web host and never expire.
-- **The daily shared-budget count resets with the disk.** The per-run cap and the single-live-run limit still hold.
-
-### 9.2 Web workspace (Vercel)
+### 9.2 Web app (Vercel)
 
 | Setting | Value |
 |---|---|
 | Root directory | `web` |
-| Install command | `pnpm install --frozen-lockfile` |
-| Build command | `pnpm build` (static export to `web/out`) |
-| Environment | `NEXT_PUBLIC_SURETY_API=https://surety-api.fly.dev` (enables `/live`; replays work without it) |
+| Install / build | `pnpm install --frozen-lockfile` / `pnpm build` (static export) |
+| Environment | `NEXT_PUBLIC_SURETY_API=https://surety-api.fly.dev` |
 
-After deploying, check:
-- `/` shows the latest verdict.
-- `/investigations/nightshift-eu/` and `/investigations/ipps-fy2027/` replay to the end.
-- `/live/` lists the corpora and shows the per-run cap.
-- `/method/` shows the results table with sources.
+The site's security headers come from `web/vercel.json`. The footer shows the web build fingerprint, a hash of the web source and published recordings.
 
-### 9.3 Before pointing judges at it
+### 9.3 Release acceptance
 
-- Run `make test` and `make verify` locally; both pass.
-- Confirm the shared budget and per-run cap.
-- Note the `build` value from `/api/health`. It must equal the build recorded in `RELEASE-CHECKLIST.md`, where the public deployment is acceptance-tested: the submitted build is the build that passed.
+Run against the exact deployed builds:
+
+```bash
+uv run python scripts/acceptance.py https://surety-api.fly.dev https://surety-seven.vercel.app docs/release/acceptance.json
+```
+
+`docs/release/checklist.md` records the API and web build fingerprints that passed, and the evidence behind each requirement. The submitted builds must be the builds that passed.

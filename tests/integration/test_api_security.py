@@ -8,8 +8,7 @@ import pytest
 from surety import app as composition
 from surety.api import server
 from surety.engine.investigation import Spec
-from surety.models.fakes import ScriptedModel, answer
-from surety.verify.support import WholeRecordJudge
+from surety.models.fakes import answer
 from tests.conftest import PAIRS
 
 
@@ -208,17 +207,6 @@ def test_s14_stream_slots_are_released(make_client, monkeypatch):
     assert manager.streams == 0
     monkeypatch.setattr(server, "MAX_STREAMS", 0)
     assert client.get(f"/api/investigations/{inv_id}/events").status_code == 429
-
-
-def test_s15_keep_awake_pings_only_while_a_run_is_live(monkeypatch):
-    pings, manager = [], server.Manager()
-    monkeypatch.setattr(server.urllib.request, "urlopen", lambda url, timeout: pings.append(url) or open(os.devnull))
-    monkeypatch.setattr(server.time, "sleep", lambda s: None)
-    states = iter([0, 1, 0])
-    monkeypatch.setattr(manager, "running", lambda: next(states))
-    with pytest.raises(StopIteration):
-        server.keep_awake(manager, "https://surety.example/")
-    assert pings == ["https://surety.example/api/health"]
 
 
 def test_s16_a_large_investigation_does_not_block_the_sample(make_client, monkeypatch):

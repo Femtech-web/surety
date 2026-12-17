@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 from dataclasses import dataclass
 
-from ..assurance.policy import POLICY_VERSION, SUPPORTED_VERSIONS, Thresholds, assess, decide, thresholds_for
+from ..assurance.policy import SUPPORTED_VERSIONS, Thresholds, assess, decide, thresholds_for
 from ..corpus.corpus import Corpus
 from ..domain.models import Finding, QuoteStatus
 from ..findings.items import ItemRegistry

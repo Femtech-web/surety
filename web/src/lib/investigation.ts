@@ -15,7 +15,6 @@ import type {
   SupportCheck,
   Usage,
 } from "./contract";
-import { describeEstimator } from "./vocabulary";
 
 /*
  * Investigation state is a fold over the journal, exactly as in surety/engine/investigation.py. Replay folds a prefix of
@@ -315,12 +314,6 @@ export function runContributions(s: InvestigationState): Map<string, Contributio
   return out;
 }
 
-export function unresolvedCount(s: InvestigationState): number {
-  return Object.values(s.verdictOfItem).filter((v) => v.verdict === "uncertain").length;
-}
-
-export const PENDING: readonly FindingStatus[] = ["proposed", "evidence_verified"];
-
 export function countByStatus(items: readonly Item[]): Record<FindingStatus, number> {
   const out: Record<FindingStatus, number> = {
     proposed: 0, evidence_failed: 0, evidence_verified: 0, supported: 0, unsupported: 0, unresolved: 0,
@@ -329,65 +322,8 @@ export function countByStatus(items: readonly Item[]): Record<FindingStatus, num
   return out;
 }
 
-export type Condition = { name: string; met: boolean; detail: string };
-
-/** The certification conditions of assess() in surety/assurance/policy.py, laid out one by one. */
-export function conditionsOf(a: Assessment, policy: Policy, runs: number, unresolved: number): Condition[] {
-  const th = policy.thresholds;
-  const methods = Object.values(a.families).filter((n) => n > 0).length;
-  const families = Object.entries(a.families).map(([f, n]) => `${f} ${n}`).join(", ");
-  const pct = (x: number) => `${Math.round(x * 1000) / 10}%`;
-  const allowedUnresolved = Math.max(1, th.max_unresolved_share * a.supported_items);
-  const methodReason = a.reasons.find((r) => r.includes("method(s)"));
-  const out: Condition[] = [
-    { name: "Supported findings exist", met: a.supported_items > 0, detail: `${a.supported_items} supported item${a.supported_items === 1 ? "" : "s"}` },
-    {
-      name: "Independent methods",
-      met: !methodReason,
-      detail: methodReason ?? `${methods} methods contributed supported items${families ? ` (${families})` : ""}`,
-    },
-    { name: "Enough investigations to estimate", met: runs >= 2, detail: `${runs} completed run${runs === 1 ? "" : "s"}; 2 needed` },
-  ];
-  if (a.estimates.length === 0) {
-    out.push({ name: "Few items likely remain unfound", met: false, detail: "no estimate yet" });
-  } else {
-    const over = a.estimates.filter((e) => e.remaining_upper > Math.max(1, th.tolerance * e.estimate));
-    out.push({
-      name: "Few items likely remain unfound",
-      met: over.length === 0,
-      detail: a.estimates
-        .map((e) => `${describeEstimator(e.method)}: up to ${e.remaining_upper.toFixed(2)} (allowed ${Math.max(1, th.tolerance * e.estimate).toFixed(2)})${e.detail.dependent ? ", dependent, so no evidence of coverage" : ""}`)
-        .join("; "),
-    });
-  }
-  out.push(
-    { name: "Quoted passages exist", met: a.evidence_validity >= th.min_validity, detail: `${pct(a.evidence_validity)} of quotes found (need ${pct(th.min_validity)})` },
-    { name: "Evidence establishes the claims", met: a.support_rate >= th.min_support_rate, detail: `${pct(a.support_rate)} supported (need ${pct(th.min_support_rate)})` },
-    {
-      name: "Little left unresolved",
-      met: a.supported_items === 0 || unresolved <= allowedUnresolved,
-      detail: `${unresolved} unresolved (allowed ${Math.floor(allowedUnresolved)})`,
-    },
-  );
-  return out;
-}
-
 /** Engine explanations sometimes repeat the rule name as a prefix ("P2-replicate: ..."); the rule is shown separately. */
 export function explanationText(d: { rule: string; explanation: string }): string {
   const prefix = `${d.rule}: `;
   return d.explanation.startsWith(prefix) ? d.explanation.slice(prefix.length) : d.explanation;
-}
-
-/** Retired families named in a P3 explanation: "x differs from what has been tried (whole retired: why; lens retired: why)". */
-export function retiredFamilies(explanation: string): { family: string; why: string }[] {
-  const m = /\(([^()]*retired:.*)\)\s*$/.exec(explanation);
-  if (!m) return [];
-  return m[1]!.split("; ").flatMap((part) => {
-    const r = /^(\S+) retired: (.*)$/.exec(part);
-    return r ? [{ family: r[1]!, why: r[2]! }] : [];
-  });
-}
-
-export function withoutRetired(explanation: string): string {
-  return explanation.replace(/\s*\([^()]*retired:.*\)\s*$/, "");
 }

@@ -10,7 +10,6 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from surety.corpus.corpus import Corpus  # noqa: E402
-from surety.engine import signing  # noqa: E402
 from surety.engine.journal import GENESIS, seal  # noqa: E402
 from surety.engine.verify import verify_receipt, verify_signature  # noqa: E402
 

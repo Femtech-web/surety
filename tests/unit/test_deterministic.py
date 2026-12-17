@@ -1,7 +1,7 @@
 import random
 
 from surety.assurance.estimators import chao2, chapman, jackknife1, jaccard
-from surety.corpus.corpus import Corpus, Document
+from surety.corpus.corpus import Corpus
 from surety.domain.models import Location, Quote, QuoteStatus
 from surety.findings.items import ItemRegistry
 from surety.tasks.tasks import contradictions, extract_json

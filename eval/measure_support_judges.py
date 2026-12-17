@@ -13,7 +13,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from surety.corpus.corpus import Corpus  # noqa: E402
-from surety.domain.models import Finding, Location, Quote, Support  # noqa: E402
+from surety.domain.models import Finding, Location, Quote  # noqa: E402
 from surety.models.subq import RateLimiter, Savant, Snap  # noqa: E402
 from surety.tasks.tasks import change_impact  # noqa: E402
 from surety.verify.quotes import QuoteVerifier  # noqa: E402
@@ -70,7 +70,7 @@ sample = pos + neg[:max(len(pos), 20)]
 print(f"sample: {len(pos)} correct, {len(sample) - len(pos)} wrong (unique pages)")
 
 limiter = RateLimiter()
-partial = OUT + ".partial.json"
+partial = OUT.replace(".json", ".raw.json")  # the raw judge outputs, kept as evidence
 cache = json.load(open(partial)) if os.path.exists(partial) else {}
 if "snap" not in cache:
     p, u = SnapJudge(Snap(limiter)).scores(task, sample)

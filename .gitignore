@@ -1,13 +1,30 @@
+# secrets and local configuration
 .env
+.env.*
 .secrets/
+
+# runtime state: journals, uploads, caches and logs from local runs
+var/
+var-*/
+*.log
+
+# generated: rebuilt by `make corpora` from the benchmark's pinned public source
+corpora/nightshift-eu/
+
+# Python
 __pycache__/
 *.pyc
 .venv/
 .pytest_cache/
-var/
+.ruff_cache/
+
+# web
 node_modules/
 .next/
 web/out/
-var-*/
-var-*.log
-corpora/nightshift-eu/
+*.tsbuildinfo
+
+# editors and OS
+.DS_Store
+.idea/
+.vscode/

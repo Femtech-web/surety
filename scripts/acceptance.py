@@ -157,7 +157,8 @@ check("budget enforced with a reasoned refusal", rep["phase"] == "refused" and "
 
 # -- 5. the public web app: every route, the replays, its build and headers ---------------------------------------------
 index = json.loads(call("GET", f"{WEB}/recordings/index.json")[2])
-for path in ["/", "/new/", "/investigations/", "/run/", "/live/", "/method/", "/results.json"] + [f"/investigations/{c['slug']}/" for c in index] + \
+for path in ["/", "/new/", "/investigations/", "/run/", "/verify/", "/docs/", "/docs/quickstart/", "/docs/api/", "/docs/design/", "/docs/evaluation/",
+             "/results.json", "/challenges/sample-port-rules/index.json"] + [f"/investigations/{c['slug']}/" for c in index] + \
         [f"/recordings/{c['slug']}/{f}" for c in index for f in ("events.jsonl", "report.json", "corpus-map.json", "excerpts.json", "signature.json")]:
     status, headers, body = call("GET", WEB + path)
     check(f"web {path}", status == 200, {"status": status, "bytes": len(body)})

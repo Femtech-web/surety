@@ -1,4 +1,4 @@
-.PHONY: setup test verify corpora sample serve web
+.PHONY: setup test verify corpora serve web
 
 setup:            ## install the engine and its test dependencies
 	uv sync --extra dev
@@ -12,8 +12,6 @@ corpora:          ## rebuild the Nightshift holdout corpus from its pinned publi
 verify:           ## re-derive every recorded investigation from its receipt, with no model
 	uv run python scripts/verify_recordings.py
 
-sample:           ## regenerate the synthetic sample recording (scripted models)
-	uv run python scripts/make_sample_recording.py web/public/recordings/sample
 
 serve:            ## run the API locally (needs SUBQ_API_KEY for live investigations)
 	uv run uvicorn surety.api.server:app --reload --port 8080

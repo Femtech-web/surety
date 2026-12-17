@@ -111,7 +111,7 @@ if "--dry" in sys.argv:
         print(name, len(s), "correct", sum(x.anchors[0].page in truth for x in s))
     sys.exit(0)
 
-partial = OUT + ".partial.json"
+partial = OUT.replace(".json", ".raw.json")  # the raw judge outputs, kept as evidence
 cache = json.load(open(partial)) if os.path.exists(partial) else {}
 splits = {"dev": dev_split()}
 splits["test"] = test_split(set())
@@ -141,8 +141,8 @@ jobs = [("dev", "adversarial"), ("test", "adversarial"), ("test", "whole_record"
 with ThreadPoolExecutor(2) as pool:
     list(pool.map(run, jobs))
 
-old_dev = json.load(open(os.path.join(os.path.dirname(OUT), "support-judges-ipps.json.partial.json")))["savant"]["verdicts"] \
-    if os.path.exists(os.path.join(os.path.dirname(OUT), "support-judges-ipps.json.partial.json")) else None
+old_dev = json.load(open(os.path.join(os.path.dirname(OUT), "support-judges-ipps.raw.json")))["savant"]["verdicts"] \
+    if os.path.exists(os.path.join(os.path.dirname(OUT), "support-judges-ipps.raw.json")) else None
 grade = {"supported": 1.0, "uncertain": 0.5, "unsupported": 0.0}
 result = {"truth": "page among the 33 CMS corrected (plus p. 50393)", "splits": {}}
 splits["test_new_pages"] = [x for x in splits["test"] if x.anchors[0].page not in dev_pages]

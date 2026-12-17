@@ -122,7 +122,6 @@ On 17 December 2026, both audits reported no known vulnerabilities:
 ## Known limitations
 
 - **Readable by link.** Anyone who holds an investigation link can read its report and receipt, including quotes from an uploaded record. Share links deliberately.
-- **On a host without persistent disk** (Render's free plan), the daily shared-budget count and every live journal are lost when the service sleeps after 15 idle minutes. The per-run cap and the single-live-run limit still bound spend.
 - **Rate limits key on `Fly-Client-IP`,** the header Fly's proxy sets. Another host must supply its own trustworthy client address. The spend caps do not depend on this.
 - **Signatures attest the deployment, not the model.** A signed receipt shows this deployment's key holder produced the journal. It cannot prove the model really returned the outputs recorded in it. The private key lives only in a Fly secret and the maintainer's `.secrets/`. If it leaks, rotate it and republish the public key.
 - **Passage context is readable by link.** `/api/investigations/{id}/excerpts` returns a few lines around each cited passage, under the same id capability as the report.

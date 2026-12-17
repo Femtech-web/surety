@@ -1,7 +1,12 @@
+# The API image needs only the engine, the registered records and the corpus preparation script (see Dockerfile).
+.git
+.github
 .venv
 .pytest_cache
+.ruff_cache
 **/__pycache__
 .env
+.env.*
 .secrets
 var
 var-*

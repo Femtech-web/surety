@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 from enum import Enum
-from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -16,9 +15,6 @@ class Location(Frozen):
     line_start: int = Field(ge=1)
     line_end: int = Field(ge=1)
     page: int | None = None
-
-    def near(self, other: "Location", tolerance: int) -> bool:
-        return self.doc == other.doc and abs(self.line_start - other.line_start) <= tolerance
 
     def label(self) -> str:
         span = f"{self.line_start}" if self.line_start == self.line_end else f"{self.line_start}-{self.line_end}"
@@ -81,14 +77,6 @@ class Finding(Frozen):
     detail: dict = Field(default_factory=dict)
 
 
-class AssessedFinding(Frozen):
-    finding: Finding
-    item: str                              # deduplicated item this finding belongs to
-    quote_checks: tuple[QuoteCheck, ...]
-    support: SupportCheck | None = None
-    status: FindingStatus
-
-
 class Family(str, Enum):
     whole = "whole"          # Savant over the entire record
     lens = "lens"            # Savant over the entire record, attention redirected
@@ -119,15 +107,6 @@ class Usage(Frozen):
 
     def __add__(self, other: "Usage") -> "Usage":
         return Usage(**{k: getattr(self, k) + getattr(other, k) for k in Usage.model_fields})
-
-
-class RunRecord(Frozen):
-    id: str
-    seq: int
-    strategy: Strategy
-    usage: Usage
-    findings: tuple[str, ...]
-    error: str | None = None
 
 
 class Action(str, Enum):
@@ -175,6 +154,3 @@ class Phase(str, Enum):
     @property
     def terminal(self) -> bool:
         return self in (Phase.certified, Phase.refused, Phase.escalated, Phase.cancelled)
-
-
-TaskKind = Literal["contradictions", "change_impact"]
