@@ -1,6 +1,6 @@
 # Security
 
-**This is an internal review by the project's authors, in two rounds on 17 December 2026. It is not an external security audit.** Nobody outside the project has assessed this code.
+**This is an internal review by the project's authors, in three rounds on 17 December 2026. It is not an external security audit.** Nobody outside the project has assessed this code.
 
 Two rules shaped every decision:
 - **Documents are untrusted data.** That covers every registered record, every upload and every question.
@@ -61,6 +61,7 @@ This round targeted the final code and deployment.
 | Rate-limit storage | Growth of the SQLite table | Rows from clients who never return were never deleted. They are now pruned on every check (`test_s6d`). |
 | Dependencies | `pip-audit` (locked Python requirements), `pnpm audit` (web) | No known vulnerabilities (17 December 2026, evening). |
 | Browser security | Production response headers | CSP, HSTS, `nosniff`, framing denied, permissions policy. Checked by the acceptance script. |
+| Model-call liveness | A stream the provider keeps alive without sending tokens (seen live: one IPPS reading stalled for about 100 minutes, because the read timeout never fired) | Every attempt now has deadlines, 15 minutes to the first token and 40 in total; it is then aborted and retried or failed, and charged as an estimate (`test_a_stream_kept_alive_without_an_answer_is_abandoned`). |
 
 ## Review by area
 

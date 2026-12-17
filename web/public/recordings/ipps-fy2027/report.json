@@ -1,6 +1,6 @@
 {
  "title": "Change impact in a 1.85M-token Medicare rule",
- "summary": "Savant searched the FY 2027 Medicare IPPS final rule for every location affected by two data errors that CMS later corrected. Seven readings over five methods found 19 of the 33 pages CMS corrected. Methods that added nothing, or whose quotes failed, were retired; estimates still said up to 42 more might remain, so the investigation refused to sign off and said why.",
+ "summary": "Savant searched the FY 2027 Medicare IPPS final rule for every location affected by two data errors that CMS later corrected. Seven readings over five methods found 19 of the 33 pages CMS corrected. Methods that added nothing, or whose quotes failed, were retired; estimates still said up to 83 more might remain, so the investigation refused to sign off and said why.",
  "recorded": true,
  "id": "20261217-163105-c8f54b9518b24898b66ebe3b26b8a1bd",
  "task": "change_impact",

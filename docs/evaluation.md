@@ -125,7 +125,7 @@ Receipts recorded under policy v2.0 re-check their hash chain, fingerprint, quot
 **IPPS v2.2 refused too, after repeating the window sweep.**
 - **v2.1's weakness, addressed.** v2.2 allows a second window sweep while sweeps are still adding supported items (P4). After both lenses added nothing, it repeated the sweep, which took the supported items from 39 to 47.
 - **Whole-record reads were retired** because most of their quotes failed verification (13 of 21).
-- **The refusal named its blocker.** Every method had been tried or retired, and the estimators still put up to 42 items unfound against about 6 allowed. It refused with $0.32 of its $1.50 budget left.
+- **The refusal named its blocker.** Every method had been tried or retired, and every estimator still exceeded what the stopping rule allows: up to 83 items unfound by the largest (Chao2: 42), against 6–9 allowed. It refused with $0.32 of its $1.50 budget left.
 - **Against CMS's correction:** 19 of 33 corrected pages and 16 of 24 groups, against 18 and 14 under v2.1. Its 38 supported pages include 19 the notice does not list: the support judge's weakness on change impact (Claim 4) remains.
 - **A stalled call, recorded.**
   - R04's first attempt hung for about 100 minutes: the connection stayed alive but no token arrived, so the read timeout never fired.

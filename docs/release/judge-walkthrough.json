@@ -1,0 +1,316 @@
+{
+ "app": "https://surety-seven.vercel.app",
+ "at": "2026-12-17T20:50:26.572Z",
+ "results": [
+  {
+   "env": "desktop-light",
+   "task": "1 purpose",
+   "ok": true,
+   "detail": "h1 \"Find what doesn't agree. Know when to keep looking.\", both CTAs, body bg rgb(250, 250, 249), overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "2 explore",
+   "ok": true,
+   "detail": "Replay, recorded 17 December 2026 at 16:30 UTC · Conflicting statements · 77 documents · 2.89M tokens per read; overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "3 distant evidence",
+   "ok": true,
+   "detail": "These passages are 2.57M tokens apart in the record too far apart for a 128K-token AI window; 2 exact-match chips; overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "4 decisions",
+   "ok": true,
+   "detail": "8 decisions; last: 8. Stopped: not enough evidence; outcome \"Not enough evidence\"; overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "5 live run",
+   "ok": true,
+   "detail": "\"Enough evidence to stop\" after 82 s; Live on SubQ Savant · 5 documents · 20261217-204631-a2d53edc8ea24e9fa8"
+  },
+  {
+   "env": "desktop-light",
+   "task": "6 review + export",
+   "ok": true,
+   "detail": "surety-report-20261217-204631-a2d53edc8ea24e9fa82a7d1c5a24e9a4.md 3869 bytes, contains the decision and an accepted review"
+  },
+  {
+   "env": "desktop-light",
+   "task": "7 verify receipt",
+   "ok": true,
+   "detail": "6 integrity checks PASS (API re-derivation); signature checked in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-17T20:47:54Z, covering all 23 events.",
+   "note": "The first pass expected a seventh PASS row; the Report shows the signature as a sentence, so it was re-checked on the same runs"
+  },
+  {
+   "env": "desktop-light",
+   "task": "7b tamper challenge",
+   "ok": true,
+   "detail": "reworded claim: 6 PASS, 1 FAIL; overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "8 docs /docs/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "8 docs /docs/quickstart/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "8 docs /docs/api/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "8 docs /docs/evaluation/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "8 docs /docs/design/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-light",
+   "task": "no page errors",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "1 purpose",
+   "ok": true,
+   "detail": "h1 \"Find what doesn't agree. Know when to keep looking.\", both CTAs, body bg rgb(13, 14, 16), overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "2 explore",
+   "ok": true,
+   "detail": "Replay, recorded 17 December 2026 at 16:30 UTC · Conflicting statements · 77 documents · 2.89M tokens per read; overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "3 distant evidence",
+   "ok": true,
+   "detail": "These passages are 2.57M tokens apart in the record too far apart for a 128K-token AI window; 2 exact-match chips; overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "4 decisions",
+   "ok": true,
+   "detail": "8 decisions; last: 8. Stopped: not enough evidence; outcome \"Not enough evidence\"; overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "7b tamper challenge",
+   "ok": true,
+   "detail": "reworded claim: 6 PASS, 1 FAIL; overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "8 docs /docs/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "8 docs /docs/quickstart/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "8 docs /docs/api/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "8 docs /docs/evaluation/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "8 docs /docs/design/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "desktop-dark",
+   "task": "no page errors",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "env": "mobile-light",
+   "task": "1 purpose",
+   "ok": true,
+   "detail": "h1 \"Find what doesn't agree. Know when to keep looking.\", both CTAs, body bg rgb(250, 250, 249), overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "2 explore",
+   "ok": true,
+   "detail": "Replay, recorded 17 December 2026 at 16:30 UTC · Conflicting statements · 77 documents · 2.89M tokens per read; overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "3 distant evidence",
+   "ok": true,
+   "detail": "These passages are 2.57M tokens apart in the record too far apart for a 128K-token AI window; 2 exact-match chips; overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "4 decisions",
+   "ok": true,
+   "detail": "8 decisions; last: 8. Stopped: not enough evidence; outcome \"Not enough evidence\"; overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "7b tamper challenge",
+   "ok": true,
+   "detail": "reworded claim: 6 PASS, 1 FAIL; overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "8 docs /docs/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "8 docs /docs/quickstart/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "8 docs /docs/api/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "8 docs /docs/evaluation/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "8 docs /docs/design/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-light",
+   "task": "no page errors",
+   "ok": true,
+   "detail": "none"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "1 purpose",
+   "ok": true,
+   "detail": "h1 \"Find what doesn't agree. Know when to keep looking.\", both CTAs, body bg rgb(13, 14, 16), overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "2 explore",
+   "ok": true,
+   "detail": "Replay, recorded 17 December 2026 at 16:30 UTC · Conflicting statements · 77 documents · 2.89M tokens per read; overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "3 distant evidence",
+   "ok": true,
+   "detail": "These passages are 2.57M tokens apart in the record too far apart for a 128K-token AI window; 2 exact-match chips; overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "4 decisions",
+   "ok": true,
+   "detail": "8 decisions; last: 8. Stopped: not enough evidence; outcome \"Not enough evidence\"; overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "5 live run",
+   "ok": true,
+   "detail": "\"Enough evidence to stop\" after 60 s; Live on SubQ Savant · 5 documents · 20261217-204909-63e25b2143c04b73b1"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "6 review + export",
+   "ok": true,
+   "detail": "surety-report-20261217-204909-63e25b2143c04b73b15093721818b87c.md 3673 bytes, contains the decision and an accepted review"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "7 verify receipt",
+   "ok": true,
+   "detail": "6 integrity checks PASS (API re-derivation); signature checked in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-17T20:50:09Z, covering all 23 events.",
+   "note": "The first pass expected a seventh PASS row; the Report shows the signature as a sentence, so it was re-checked on the same runs"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "7b tamper challenge",
+   "ok": true,
+   "detail": "reworded claim: 6 PASS, 1 FAIL; overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "8 docs /docs/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "8 docs /docs/quickstart/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "8 docs /docs/api/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "8 docs /docs/evaluation/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "8 docs /docs/design/",
+   "ok": true,
+   "detail": "status 200, overflow 0px"
+  },
+  {
+   "env": "mobile-dark",
+   "task": "no page errors",
+   "ok": true,
+   "detail": "none"
+  }
+ ],
+ "browser": "Chrome for Testing 152, fresh context per environment (no cookies or storage)",
+ "environments": {
+  "desktop-light": "1440×900, light, tasks 1–8 including a live run",
+  "desktop-dark": "1440×900, dark, tasks 1–4, 7b, 8",
+  "mobile-light": "390×844 touch, light, tasks 1–4, 7b, 8",
+  "mobile-dark": "390×844 touch, dark, tasks 1–8 including a live run"
+ },
+ "quickstart": "docs/examples/quickstart.sh against production: certified, 2 supported conflicts, $0.0052; its receipt re-derived offline with `surety verify --signature`: 7 PASS"
+}
