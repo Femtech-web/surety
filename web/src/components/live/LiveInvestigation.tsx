@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useReducer, useState, useSyncExternalStore } from "react";
-import { api, controlToken, followEvents, type StreamStatus } from "@/lib/api";
+import { api, ApiError, controlToken, followEvents, type StreamStatus } from "@/lib/api";
 import { layoutFromManifest } from "@/lib/corpus";
 import { applyEvent } from "@/lib/investigation";
 import { PHASE } from "@/lib/vocabulary";
@@ -23,16 +23,27 @@ export function LiveInvestigation({ base, id, onNew }: { base: string; id: strin
   const [problem, setProblem] = useState<string | null>(null);
   const [assumptions, setAssumptions] = useState<string[] | null>(null);
   const [cancelling, setCancelling] = useState(false);
+  const [gone, setGone] = useState(false);
   const layout = useMemo(() => (state ? layoutFromManifest(state.manifest) : null), [state]);
 
-  useEffect(() => followEvents(base, id, { onEvent: dispatch, onStatus: setStatus, onError: setProblem }), [base, id]);
+  useEffect(
+    () => (gone ? undefined : followEvents(base, id, { onEvent: dispatch, onStatus: setStatus, onError: setProblem })),
+    [base, id, gone],
+  );
   const canCancel = useSyncExternalStore(noChanges, () => controlToken(id) !== null, () => false);
 
   useEffect(() => {
     let live = true;
     api.assumptions(base, id).then(
       (a) => live && setAssumptions(a),
-      (e: unknown) => live && setProblem(e instanceof Error ? e.message : String(e)),
+      (e: unknown) => {
+        if (!live) return;
+        if (e instanceof ApiError && e.status === 404) {
+          setGone(true);
+          setStatus("ended");
+        }
+        else setProblem(e instanceof Error ? e.message : String(e));
+      },
     );
     return () => {
       live = false;
@@ -79,7 +90,16 @@ export function LiveInvestigation({ base, id, onNew }: { base: string; id: strin
           Live investigation <span className="ml-2 font-mono normal-case tracking-normal text-ink-2">{id}</span>
         </p>
         {problem ? <p className="mt-3 border-l-2 border-refused pl-3 text-sm text-ink">{problem}</p> : null}
-        {state && layout ? (
+        {gone ? (
+          <div className="mt-8 max-w-2xl border-t border-ink pt-6">
+            <h2 className="font-serif text-[1.75rem]">The server no longer holds this investigation.</h2>
+            <p className="mt-3 text-ink-2">
+              The demonstration API keeps live investigations only while it is running, and it restarts after a period without
+              visitors. Start a new investigation, or open a replay: replays are recorded journals and never expire. A receipt you
+              downloaded still verifies offline with <code className="font-mono">surety verify</code>.
+            </p>
+          </div>
+        ) : state && layout ? (
           <div className="mt-8">
             <Workspace
               state={state}

@@ -41,6 +41,12 @@ export type StartRequest = {
   budget_usd: number;
 };
 
+export class ApiError extends Error {
+  constructor(message: string, readonly status: number) {
+    super(message);
+  }
+}
+
 async function request<T>(base: string, path: string, schema: z.ZodType<T>, init?: RequestInit): Promise<T> {
   let res: Response;
   try {
@@ -49,7 +55,7 @@ async function request<T>(base: string, path: string, schema: z.ZodType<T>, init
     throw new Error(`The API at ${base} could not be reached.`);
   }
   const body: unknown = await res.json().catch(() => null);
-  if (!res.ok) throw new Error(errorMessage(body) ?? `The API answered ${res.status} ${res.statusText}.`);
+  if (!res.ok) throw new ApiError(errorMessage(body) ?? `The API answered ${res.status} ${res.statusText}.`, res.status);
   const parsed = schema.safeParse(body);
   if (!parsed.success) throw new Error(`The API returned an unexpected response for ${path}.`);
   return parsed.data;

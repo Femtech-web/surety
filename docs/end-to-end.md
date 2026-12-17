@@ -277,6 +277,15 @@ curl -N $API/api/investigations/<id>/events  # streams until "event: end"
 curl -s -X POST $API/api/investigations/<id>/cancel -H 'X-Control-Token: <control_token from the start response>'
 ```
 
+### 9.1b API on Render (alternative)
+
+`render.yaml` is a Blueprint: in Render, choose **New → Blueprint**, pick this repository, then set `SUBQ_API_KEY` and `SURETY_CORS` (the web origin) when asked.
+
+Render's free plan behaves differently from Fly.io:
+- **It sleeps after 15 minutes without requests.** While an investigation runs, the API requests its own public URL every 4 minutes (`RENDER_EXTERNAL_URL`), so a run is never cut off. Once idle, it sleeps, and the next visitor waits about a minute for it to wake.
+- **Its disk resets when it sleeps.** Live investigations, their receipts and uploaded records last only until then. The live page says so when a link has expired. Replays are static files on the web host and never expire.
+- **The daily shared-budget count resets with the disk.** The per-run cap and the single-live-run limit still hold.
+
 ### 9.2 Web workspace (Vercel)
 
 | Setting | Value |

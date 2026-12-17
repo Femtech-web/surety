@@ -10,3 +10,4 @@ node_modules/
 web/out/
 var-*/
 var-*.log
+corpora/nightshift-eu/

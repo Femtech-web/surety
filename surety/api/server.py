@@ -24,6 +24,7 @@ import shutil
 import tempfile
 import threading
 import time
+import urllib.request
 import uuid
 from collections import defaultdict, deque
 
@@ -50,6 +51,7 @@ MAX_STREAMS = int(os.environ.get("SURETY_MAX_STREAMS", "200"))
 MAX_STREAM_SECONDS = 600  # clients reconnect from their cursor
 MAX_UPLOAD_STORE = int(os.environ.get("SURETY_MAX_UPLOAD_STORE_BYTES", str(800 * 1024 * 1024)))
 RATES = {"start": (6, 3600), "upload": (20, 3600), "verify": (60, 3600)}  # requests per window (seconds), per client
+KEEPALIVE_URL = os.environ.get("SURETY_KEEPALIVE_URL") or os.environ.get("RENDER_EXTERNAL_URL")
 ID_RX = re.compile(r"^\d{8}-\d{6}-[0-9a-f]{32}$")
 
 
@@ -200,6 +202,9 @@ class Manager:
         self.streams = 0
         self.lock = threading.Lock()
 
+    def running(self) -> int:
+        return sum(1 for i in list(self.live.values()) if not i.fold().phase.terminal and i.fold().phase.value != "failed")
+
     def corpus_dir(self, name: str) -> str:
         c = registered().get(name) or uploaded().get(name)
         if not c:
@@ -227,7 +232,7 @@ class Manager:
         with self.lock:
             if not api_key and self.spent_today() + req.budget_usd > DAILY_BUDGET:
                 raise HTTPException(429, "today's shared demo budget is used up; send your own SubQ key in the X-SubQ-Key header, or watch a replay")
-            if sum(1 for i in self.live.values() if not i.fold().phase.terminal and i.fold().phase.value != "failed") >= MAX_LIVE:
+            if self.running() >= MAX_LIVE:
                 raise HTTPException(429, "the maximum number of live investigations is running; try again shortly")
             spec = Spec(kind=req.task, question=req.question, change=req.change, budget_usd=req.budget_usd)
             try:
@@ -288,6 +293,18 @@ class Manager:
             raise HTTPException(403, "this action needs the investigation's control token")
 
 
+def keep_awake(m: Manager, url: str, every: float = 240) -> None:
+    """Hosts that sleep when no requests arrive (Render's free tier) would kill a run in progress, so while one runs,
+    request our own public URL."""
+    while True:
+        time.sleep(every)
+        if m.running():
+            try:
+                urllib.request.urlopen(url.rstrip("/") + "/api/health", timeout=30).close()
+            except OSError:
+                pass
+
+
 class BodyLimit:
     """ASGI middleware: refuse request bodies over the limit, whether or not a Content-Length was sent."""
 
@@ -326,6 +343,8 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
     m = manager or Manager()
     rl = limiter or RateLimiter(RATES)
     m.recover()
+    if KEEPALIVE_URL:
+        threading.Thread(target=keep_awake, args=(m, KEEPALIVE_URL), name="keep-awake", daemon=True).start()
 
     @api.middleware("http")
     async def headers(request: Request, call_next):
@@ -336,8 +355,7 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
 
     @api.get("/api/health")
     def health():
-        running = sum(1 for i in list(m.live.values()) if not i.fold().phase.terminal and i.fold().phase.value != "failed")
-        return {"ok": True, "version": __version__, "build": BUILD, "model": "subq-savant-1.4", "live": running,
+        return {"ok": True, "version": __version__, "build": BUILD, "model": "subq-savant-1.4", "live": m.running(),
                 "max_budget_usd": MAX_BUDGET, "shared_budget_left_usd": round(max(0.0, DAILY_BUDGET - m.spent_today()), 2)}
 
     @api.get("/api/corpora")

@@ -93,6 +93,7 @@ On 17 December 2026, both audits reported no known vulnerabilities:
 ## Known limitations
 
 - **Readable by link.** Anyone who holds an investigation link can read its report and receipt, including quotes from an uploaded record. Share links deliberately.
+- **On a host without persistent disk** (Render's free plan), the daily shared-budget count and every live journal are lost when the service sleeps after 15 idle minutes. The per-run cap and the single-live-run limit still bound spend.
 - **Rate limits reset on restart.** They are kept in memory per process and use the `Fly-Client-IP` header set by Fly's proxy. Another host must supply its own trustworthy client address. The spend caps do not depend on this.
 - **Receipts are tamper-evident, not signed.** Verification proves a journal is internally consistent and that its quotes exist in the record. It does not prove who produced the journal. Someone could fabricate a self-consistent journal with model verdicts that were never issued. The published recordings can be checked against their head hashes in `web/public/recordings/index.json`.
 - **Semantic manipulation.** Prompt injection that steers the model's judgement, rather than fabricating evidence, is mitigated but not prevented (see above).

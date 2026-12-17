@@ -8,7 +8,8 @@ The submitted build must be the build that passed acceptance. Two fingerprints i
 |---|---|---|---|---|
 | Local acceptance | `e2183adc4fa4c40f` | `6513cf1a71d3d36f` | localhost (API on 8765, static export on 3334) | 29 of 31; the 2 failures are production-only settings, see below |
 | Deploy image | `2acc5ddd17718cf8` | `6513cf1a71d3d36f` | the Fly image (`Dockerfile`, linux/amd64) run locally, with CORS set to the web origin | 30 of 31; only the Vercel-supplied web headers are absent (`docs/release/acceptance-container.json`) |
-| **Public acceptance** | _pending deployment_ | _pending deployment_ | _URLs to be filled_ | _pending_ |
+| Public API, pre-final web | `3b6b94d45a531e12` | `6513cf1a71d3d36f` (web not yet connected to the API) | `https://surety-api.fly.dev`, `https://surety-seven.vercel.app` | 31 of 31 (`docs/release/acceptance-public-api.json`); restart recovery passed (`docs/release/recovery-public.md`) |
+| **Public acceptance, final** | _pending_ | _pending web redeploy_ | same | _pending_ |
 
 The acceptance script runs real investigations against a deployment and writes its evidence:
 - `uv run python scripts/acceptance.py <api-url> <web-url> docs/release/acceptance-public.json`

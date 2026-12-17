@@ -7,6 +7,7 @@ primary_region = "iad"
   SURETY_MAX_BUDGET_USD = "1.0"
   SURETY_DAILY_BUDGET_USD = "5"
   SURETY_MAX_LIVE = "1"
+  PORT = "8080"
   SURETY_MAX_UPLOAD_STORE_BYTES = "300000000"
 
 [[mounts]]
@@ -20,5 +21,5 @@ primary_region = "iad"
   min_machines_running = 1
 
 [[vm]]
-  memory = "1gb"
+  memory = "512mb"
   cpus = 1
