@@ -103,3 +103,41 @@ def test_cancel_aborts_a_call_still_waiting_for_its_first_token(monkeypatch):
     server.shutdown()
     server.server_close()
     assert "cancelled" in outcome["error"] and outcome["seconds"] < 3
+
+
+def test_a_stream_kept_alive_without_an_answer_is_abandoned(monkeypatch):
+    import http.server
+    import threading
+    import time
+
+    from surety.models import subq
+
+    class KeepAlive(http.server.BaseHTTPRequestHandler):
+        def do_POST(self):
+            self.rfile.read(int(self.headers["Content-Length"]))
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream")
+            self.end_headers()
+            for _ in range(40):
+                try:
+                    self.wfile.write(b": keep-alive\n\n")
+                    self.wfile.flush()
+                except OSError:
+                    return
+                time.sleep(0.1)
+
+        def log_message(self, *a):
+            pass
+
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), KeepAlive)
+    server.daemon_threads = True
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    monkeypatch.setattr(subq, "BASE_URL", f"http://127.0.0.1:{server.server_address[1]}")
+    s = Savant(RateLimiter(), attempts=2, api_key="test", sleep=lambda _: None, first_token_deadline=0.5)
+    t0 = time.monotonic()
+    with pytest.raises(ModelError) as failed:
+        s.complete("s", "u" * 38_000, cache_key="k")
+    server.shutdown()
+    server.server_close()
+    assert "no first token" in str(failed.value) and time.monotonic() - t0 < 5
+    assert failed.value.estimated_cost_usd > 0

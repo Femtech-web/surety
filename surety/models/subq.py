@@ -80,8 +80,10 @@ class Savant:
     name = "subq-savant-1.4"
 
     def __init__(self, limiter: RateLimiter, *, attempts: int = 4, read_timeout: float = 420, api_key: str | None = None,
-                 bytes_per_token: float = 3.8, sleep=time.sleep):
+                 bytes_per_token: float = 3.8, sleep=time.sleep, first_token_deadline: float = 900, total_deadline: float = 2400):
+        """read_timeout bounds silence; the deadlines bound a stream kept alive by keep-alive bytes but never answering."""
         self.limiter, self.attempts, self.read_timeout = limiter, attempts, read_timeout
+        self.first_token_deadline, self.total_deadline = first_token_deadline, total_deadline
         self.api_key, self.bpt, self.sleep = api_key, bytes_per_token, sleep
         self._aborted = threading.Event()
         self._open: set = set()
@@ -146,6 +148,11 @@ class Savant:
                 if self._aborted.is_set():
                     raise ModelError("cancelled", retryable=False, sent=True)
                 for raw in r:
+                    waited = time.monotonic() - t0
+                    if first is None and waited > self.first_token_deadline:
+                        raise ModelError(f"no first token after {int(waited)} s", sent=True)
+                    if waited > self.total_deadline:
+                        raise ModelError(f"no complete answer after {int(waited)} s", sent=True)
                     line = raw.decode("utf-8", "replace").strip()
                     if not line.startswith("data:"):
                         continue
