@@ -41,7 +41,7 @@ export default async function InvestigationPage({ params }: Params) {
 
         <dl className="mt-7 grid gap-x-8 gap-y-3 border-t border-rule pt-4 text-sm sm:grid-cols-2 lg:grid-cols-4">
           <Meta label="Task" value={TASK[report.task].label} />
-          <Meta label="Record" value={`${report.corpus.name} · ${formatInt(report.corpus.documents)} documents · ${formatInt(rec.corpusMap.tokens)} tokens`} />
+          <Meta label="Record" value={`${report.corpus.name} · ${formatInt(report.corpus.documents)} documents · ${formatInt(rec.corpusMap.tokens)} tokens per whole-record read, line numbers included`} />
           <Meta label="Budget" value={spec ? formatUsd(spec.budget_usd) : "—"} />
           <Meta label="Investigation" value={report.id} mono />
         </dl>

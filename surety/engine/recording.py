@@ -29,7 +29,7 @@ def corpus_map(corpus: Corpus, ratio: float = 1 / CHARS_PER_TOKEN) -> dict:
         chars = sum(len(l) + 1 for l in d.lines)
         docs.append({"path": d.path, "lines": len(d.lines), "start_token": round(offset * ratio),
                      "tokens": round(chars * ratio),
-                     "pages": [d.page_at(1), d.page_at(len(d.lines))] if d.page_at(len(d.lines)) else None})
+                     "pages": list(d.page_range) if d.page_range else None})
         offset += chars
     return {"name": corpus.name, "sha256": corpus.sha256, "tokens": round(offset * ratio), "documents": docs,
             "tokens_measured": ratio != 1 / CHARS_PER_TOKEN}

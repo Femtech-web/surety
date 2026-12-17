@@ -3,7 +3,8 @@ import os
 
 from surety.domain.models import Finding, Location, Phase, Quote, Support, Usage
 from surety.engine.investigation import Investigation, Spec
-from surety.engine.recording import export
+from surety.corpus.corpus import Corpus
+from surety.engine.recording import corpus_map, export
 from surety.engine.verify import verify_receipt
 from surety.models.fakes import ScriptedModel
 from surety.tasks.tasks import contradictions
@@ -49,3 +50,10 @@ def test_recording_export_is_self_contained_and_verifiable(var, corpus, tmp_path
     assert cited <= set(excerpts)
     assert len(cmap["documents"]) == len(corpus.documents)
     assert all(c.ok for c in verify_receipt(os.path.join(out, "events.jsonl"), corpus))
+
+
+def test_corpus_map_page_range_when_the_first_marker_is_not_on_line_one(tmp_path):
+    (tmp_path / "rule.txt").write_text("Preamble\n[[Page 101]]\ntext\n[[Page 102]]\nmore\n")
+    (tmp_path / "notes.txt").write_text("no page markers\n")
+    docs = {d["path"]: d for d in corpus_map(Corpus.load(str(tmp_path), "r"))["documents"]}
+    assert docs["rule.txt"]["pages"] == [101, 102] and docs["notes.txt"]["pages"] is None

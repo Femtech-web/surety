@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T09:49:44+00:00",
+ "generated": "2026-12-17T12:21:24+00:00",
  "rows": [
   {
    "measure": "Nightshift EU: planted contradictions found and supported (of 30)",
@@ -32,6 +32,21 @@
    "source": "eval/compare_with_merging.py over eval/data/exp-e/nightshift"
   },
   {
+   "measure": "IPPS FY2027: supported locations that CMS corrected",
+   "value": "18 of 33 pages; 14/24 groups",
+   "source": "web/public/recordings/ipps-fy2027/events.jsonl scored by eval/score_investigation.py"
+  },
+  {
+   "measure": "IPPS FY2027: supported locations CMS did not correct",
+   "value": "21",
+   "source": "web/public/recordings/ipps-fy2027/events.jsonl scored by eval/score_investigation.py"
+  },
+  {
+   "measure": "IPPS FY2027: outcome, rule and cost",
+   "value": "refused by P6-refuse, $0.92 (its first read hit SubQ's prompt cache from an earlier run; from a cold start add $0.17)",
+   "source": "web/public/recordings/ipps-fy2027/events.jsonl"
+  },
+  {
    "measure": "IPPS: merging whole-record reads, stop when nothing new: stopped with locations still missing",
    "value": "87% of 5,040 orderings (mean recall 0.45)",
    "source": "eval/compare_with_merging.py over eval/data/exp-e/ipps-orig"
@@ -43,7 +58,7 @@
   },
   {
    "measure": "Quotes that exist where cited, across recorded runs",
-   "value": "157 of 164 (96%)",
+   "value": "426 of 463 (92%)",
    "source": "evidence_checked events in the recorded journals"
   },
   {

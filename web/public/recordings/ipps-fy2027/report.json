@@ -1,0 +1,5362 @@
+{
+ "title": "Change impact in a 1.55M-token Medicare rule",
+ "summary": "Savant searched the FY 2027 Medicare IPPS final rule for every location affected by two data errors that CMS later corrected. Seven runs over four methods found 18 of the 33 pages CMS corrected. Its estimators said up to 70 more might remain, so the investigation refused to certify and listed why.",
+ "recorded": true,
+ "id": "20261217-104839-c4099f",
+ "task": "change_impact",
+ "question": null,
+ "change": "After publication of the FY 2027 IPPS/LTCH PPS final rule (FR Doc. 2026-15833), CMS learned that two inputs to FY 2027 ratesetting were wrong:\n1. CCN 250078 was treated as a hospital that had converted to a Rural Emergency Hospital (REH). It is in fact a current IPPS hospital and should not have been excluded. It has an MGCRB reclassification to CBSA 25060 for FY 2027.\n2. CCN 360068 was treated as reclassified as rural under \u00a7412.103. It had timely canceled that reclassification, so for FY 2027 it is not reclassified as rural.\nCMS will correct the inputs and redo the ratesetting under the methodologies the rule finalized. No policy or methodology changes.\n",
+ "corpus": {
+  "name": "ipps-fy2027",
+  "sha256": "806e36c6744f3a6c73cf7e6f5a011ea04977874f9abfff124bae8e5bac901b7c",
+  "documents": 13,
+  "chars": 6350319
+ },
+ "phase": "refused",
+ "decision": {
+  "action": "refuse",
+  "explanation": "Coverage cannot be shown with the methods and budget available: chao2: up to 70.0 items may remain unfound (allowed 7.5); chapman:expandxlens: up to 185.2 items may remain unfound (allowed 10.7); chapman:expandxwhole: up to 74.6 items may remain unfound (allowed 6.2); chapman:expandxwindow: up to 60.3 items may remain unfound (allowed 6.7); chapman:lensxwhole: up to 11.0 items may remain unfound (allowed 3.1); chapman:lensxwindow: up to 30.8 items may remain unfound (allowed 5.5); chapman:wholexwindow: up to 33.5 items may remain unfound (allowed 5.9); 5 findings remain unresolved",
+  "rule": "P6-refuse",
+  "strategy": null
+ },
+ "findings": {
+  "evidence_failed": [
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The fixed-loss amount for LTCH site neutral payment rate cases must change because it is set equal to the FY 2027 IPPS fixed-loss amount, which changes when the IPPS outlier threshold is recalculated with corrected wage-index inputs.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 86803,
+      "line_end": 86805,
+      "page": 50406
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "That is, we are establishing a fixed-loss amount for site neutral payment rate cases of $49,346, which is the same FY 2027 IPPS fixed-loss amount discussed in section II.A.4.i.(2). of the Addendum of this final rule.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 86803,
+       "line_end": 86805,
+       "page": 50406
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 86803,
+        "line_end": 86805,
+        "page": 50406
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Mississippi urban/rural LTCH statewide average total CCR must be recalculated because CCN 250078 was wrongly removed from the IPPS CCR data as an REH.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_8C.txt",
+      "line_start": 27,
+      "line_end": 27,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "Mississippi\t0.219\t0.303",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_8C.txt",
+       "line_start": 27,
+       "line_end": 27,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_8C.txt",
+        "line_start": 27,
+        "line_end": 27,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_8C.txt",
+        "line_start": 27,
+        "line_end": 27,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Consistent with our historical practice of using the best available data, in this final rule, as we proposed, we are using our established methodology for determining the LTCH PPS statewide average CCRs, based on the most recent complete IPPS \"total CCR\" data from the March 2026 update of the PSF.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 86107,
+       "line_end": 86114,
+       "page": 50401
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 86107,
+        "line_end": 86114,
+        "page": 50401
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "Table 1A's national adjusted operating standardized amounts must be recalculated because the wage-index, reclassification, rural-floor, cap, and low-wage transition budget neutrality factors change when the two inputs are corrected.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 6,
+      "line_end": 6,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "\"$4,520.33 \"\t\"$2,328.65 \"\t\"$4,414.28 \"\t\"$2,274.02 \"\t\"$4,484.98 \"\t\"$2,310.44 \"\t\"$4,378.93 \"\t\"$2,255.81 \"",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 6,
+       "line_end": 6,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 6,
+        "line_end": 6,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 6,
+        "line_end": 6,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "An adjustment to ensure the wage index and labor-related share changes (depending on the fiscal year) are budget neutral, as provided for under section 1886(d)(3)(E)(i) of the Act",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81410,
+       "line_end": 81430,
+       "page": 50369
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81410,
+        "line_end": 81430,
+        "page": 50369
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The final MS-DRG 018 median standardized drug charge ($24,863), average costs ($64,963 and $410,125), and 0.16 adjustor must be recalculated from the corrected MedPAR data and wage-standardized charges.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 9062,
+      "line_end": 9084,
+      "page": 49676
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "For this final rule, based on the March 2026 update of the FY 2025 MedPAR file, we estimated that the median standardized drug charge of claims identified as clinical trials in MS-DRG 018 (that is, claims that (a) contain ICD-10-CM diagnosis code Z00.6 and do not include payer-only code ``ZC'' or (b) contain condition code ``90'') is $24,863. Applying this finalized methodology, based on the March 2026 update of the FY 2025 MedPAR file used for this final rule, we estimated that the average costs of cases assigned to MS-DRG 018 that are identified as clinical trial cases ($64,963) were 16 percent of the average costs of the cases assigned to MS-DRG 018 that are identified as nonclinical trial cases ($410,125).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9065,
+       "line_end": 9075,
+       "page": 49676
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9065,
+        "line_end": 9075,
+        "page": 49676
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "Therefore, in calculating the national average cost per case for purposes of this final rule, each case identified as an applicable clinical trial or expanded access use immunotherapy case, and other cases where immunotherapy product is not purchased in the usual manner, such as obtained at no cost, was adjusted by 0.16.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9080,
+       "line_end": 9084,
+       "page": 49676
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9080,
+        "line_end": 9084,
+        "page": 49676
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9080,
+        "line_end": 9084,
+        "page": 49676
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The normalization adjustment factor 1.945743 must be recalculated after the corrected relative weights are produced.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 9140,
+      "line_end": 9142,
+      "page": 49677
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The final FY 2027 cost-based relative weights were then normalized by an adjustment factor of 1.945743 so that the average case weight after recalibration was equal to the average case weight before recalibration.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9140,
+       "line_end": 9142,
+       "page": 49677
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9140,
+        "line_end": 9142,
+        "page": 49677
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "Table 5 (FY 2027 relative weights) must be republished with recalculated weights after applying the permanent 10-percent cap.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 9151,
+      "line_end": 9154,
+      "page": 49677
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The relative weights for FY 2027 as set forth in Table 5 associated with this final rule and available on the CMS website at https://www.cms.gov/Medicare/Medicare-Fee-for-Service-Payment/AcuteInpatientPPS reflect the application of this cap.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9151,
+       "line_end": 9154,
+       "page": 49677
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9151,
+        "line_end": 9154,
+        "page": 49677
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "OACT's FY 2027 Medicare DSH estimates (about $15.767 billion without section 1886(r)(1) and about $3.94175 billion empirically justified), the FY 2023 baseline of $12.898 billion, and the final Factor 1 of $11,825,250,000 must all be recomputed. CCN 250078 is now a current IPPS hospital and enters the aggregate estimates, which exclude only Maryland hospitals, Rural Community Hospital Demonstration participants, and SCHs paid on hospital-specific rates.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 22501,
+      "line_end": 22515,
+      "page": 49818
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "This estimate excluded Maryland hospitals, which participate in the Maryland Total Cost of Care Model and are not paid under the IPPS, hospitals participating in the Rural Community Hospital Demonstration, and SCHs paid under their hospital-specific payment rate.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22503,
+       "line_end": 22507,
+       "page": 49818
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22503,
+        "line_end": 22507,
+        "page": 49818
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "The June 2026 OACT estimate for Medicare DSH payments for FY 2027, without regard to application of section 1886(r)(1) of the Act, is approximately $15.767 billion.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22501,
+       "line_end": 22502,
+       "page": 49818
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22501,
+        "line_end": 22502,
+        "page": 49818
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22501,
+        "line_end": 22502,
+        "page": 49818
+       }
+      }
+     },
+     {
+      "quote": "Therefore, the final Factor 1 for FY 2027 is $11,825,250,000, which is equal to 75 percent of the total amount of estimated Medicare DSH payments for FY 2027 ($15,767,000,000 minus $3,941,750,000).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22512,
+       "line_end": 22515,
+       "page": 49818
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22512,
+        "line_end": 22515,
+        "page": 49818
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22512,
+        "line_end": 22515,
+        "page": 49818
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The scaling factor (1 divided by the actual sum of DSH-eligible hospitals' Factor 3 values) and every DSH-eligible hospital's scaled uncompensated care payment must be recomputed, because the corrected IPPS hospital set changes which hospitals are projected DSH-eligible and what their Factor 3 values are.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 23018,
+      "line_end": 23022,
+      "page": 49822
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "by applying a scaling factor to the Factor 3 values calculated for all DSH-eligible hospitals. As a result, the total uncompensated care payments to hospitals that are projected to be DSH-eligible for a fiscal year will be consistent with the estimated amount available to make uncompensated care payments for that fiscal year. Pursuant to that policy, we divide 1 (the expected sum of all DSH-eligible hospitals' Factor 3 values) by the actual sum of all DSH-eligible hospitals' Factor 3 values and then multiply the quotient by the uncompensated care payment determined for each DSH-eligible hospital to obtain a scaled uncompensated care payment amount for each hospital.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 23013,
+       "line_end": 23022,
+       "page": 49822
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 23013,
+        "line_end": 23022,
+        "page": 49822
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The wage index and labor-related share budget neutrality factor must be recomputed, because the pre-reclassified wage indexes used in the simulation change: 360068 is no longer a \u00a7412.103 rural hospital and 250078's wage data is now included.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 81952,
+      "line_end": 81977,
+      "page": 50372
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "Aggregate payments using the FY 2027 relative weights and the FY 2027 pre-reclassified wage indexes, applied the labor-related share for FY 2027 of 66.0 percent to all hospitals (regardless of whether the hospital's wage index was above or below 1.0000), and applied the same proxy FY 2027 hospital readmissions payment adjustments and proxy FY 2027 hospital VBP payment adjustments applied previously.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81961,
+       "line_end": 81967,
+       "page": 50372
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81961,
+        "line_end": 81967,
+        "page": 50372
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "we finalized a policy beginning with FY 2025 to include hospitals with Sec.  412.103 reclassification along with geographically rural hospitals in all rural wage index calculations",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81991,
+       "line_end": 81994,
+       "page": 50372
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81991,
+        "line_end": 81994,
+        "page": 50372
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81991,
+        "line_end": 81994,
+        "page": 50372
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "Every provider's Factor 3 value must be recomputed. Factor 3 is each DSH-eligible hospital's share of the aggregate uncompensated care of all DSH-eligible hospitals; including 250078 in that universe changes the denominator, so all shares (and the UCP amounts derived from them) change, not only 250078's row.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1840-FR_Table_18_.txt",
+      "line_start": 4,
+      "line_end": 2726,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "Each hospital that is eligible for Medicare DSH payments will receive an additional payment based on its estimated share of the total amount of uncompensated care for all hospitals eligible for Medicare DSH payments. The uncompensated care payment methodology has redistributive effects based on the proportion of a hospital's amount of uncompensated care relative to the aggregate amount of uncompensated care of all hospitals eligible for Medicare DSH payments (Factor 3).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88372,
+       "line_end": 88379,
+       "page": 50423
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88372,
+        "line_end": 88379,
+        "page": 50423
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88372,
+        "line_end": 88379,
+        "page": 50423
+       }
+      }
+     },
+     {
+      "quote": "using 3 years of data on uncompensated care costs from Worksheet S-10 of the FYs 2021, 2022, and 2023 cost reports to calculate Factor 3 for all DSH-eligible hospitals, including IHS/Tribal hospitals and Puerto Rico hospitals.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88404,
+       "line_end": 88406,
+       "page": 50423
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88404,
+        "line_end": 88406,
+        "page": 50423
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The reclassification budget neutrality adjustment must be recalculated: 250078 has an MGCRB reclassification (section 1886(d)(10)) to CBSA 25060 and 360068 no longer has an urban-to-rural reclassification under section 1886(d)(8)(E)/\u00a7412.103, both of which enter the budget-neutral reclassification calculation.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88129,
+      "line_end": 88139,
+      "page": 50417
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "Column 6 reflects the impact of MGCRB reclassification decisions under section 1886(d)(10) of the Act, urban to rural reclassifications under section 1886(d)(8)(E) of the Act, and Lugar status redesignations under section 1886(d)(8)(B) of the Act on the wage index for FY 2027 relative to FY 2026. The overall effect of geographic reclassification is required by section 1886(d)(8)(D) of the Act to be budget neutral.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88129,
+       "line_end": 88139,
+       "page": 50417
+      },
+      "check": {
+       "status": "elsewhere",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88129,
+        "line_end": 88139,
+        "page": 50417
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88123,
+        "line_end": 88123,
+        "page": 50417
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The RFA discussion of impacts (majority of the 3,005 hospitals at ~1.7 percent; range from +2.7 percent for urban Middle Atlantic to -6.8 percent for MDHs) must be restated for the corrected 3,006-hospital universe and recomputed impacts.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 91807,
+      "line_end": 91817,
+      "page": 50457
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "For example, we estimate that a majority of the 3,005 IPPS hospitals included in the impact analysis presented in ``Table I.--Impact Analysis of Changes to the IPPS for Operating Costs for FY 2027'' will experience average payment increases of approximately 1.7 percent.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 91807,
+       "line_end": 91817,
+       "page": 50457
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 91807,
+        "line_end": 91817,
+        "page": 50457
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The estimate that 54 hospitals will receive FY 2027 transitional exception payments must be re-determined because eligibility depends on the FY 2027 wage index relative to FY 2024, and wage-index values for affected hospitals are being corrected.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 21497,
+      "line_end": 21499,
+      "page": 49808
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "we estimate only 54 hospitals, out of the over 3,000 hospitals paid under the IPPS will receive FY 2027 transitional exception payments.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 21497,
+       "line_end": 21499,
+       "page": 49808
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21497,
+        "line_end": 21499,
+        "page": 49808
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21497,
+        "line_end": 21499,
+        "page": 49808
+       }
+      }
+     },
+     {
+      "quote": "meaning the hospital's proposed FY 2027 wage index is decreasing by more than 14.2625 percent from the hospital's FY 2024 wage index",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 21438,
+       "line_end": 21444,
+       "page": 49808
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21438,
+        "line_end": 21444,
+        "page": 49808
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The LTCH site-neutral fixed-loss amount must be updated from $49,346 to the recomputed FY 2027 IPPS fixed-loss amount, since the rule sets it equal to the IPPS amount.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 86802,
+      "line_end": 86811,
+      "page": 50406
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "we are establishing a fixed-loss amount for site neutral payment rate cases of $49,346, which is the same FY 2027 IPPS fixed-loss amount discussed in section II.A.4.i.(2). of the Addendum of this final rule.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 86802,
+       "line_end": 86805,
+       "page": 50406
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 86802,
+        "line_end": 86805,
+        "page": 50406
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The relative-weight normalization adjustment factor of 1.945743 must be recomputed because it is derived from the recalibrated MS-DRG relative weights, which change when the CCRs are corrected.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 9139,
+      "line_end": 9142,
+      "page": 49677
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "The final FY 2027 cost-based relative weights were then normalized by an adjustment factor of 1.945743 so that the average case weight after recalibration was equal to the average case weight before recalibration.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9139,
+       "line_end": 9142,
+       "page": 49677
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9139,
+        "line_end": 9142,
+        "page": 49677
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "These charges were then adjusted to cost by applying the national average CCRs developed from the FY 2024 cost report data.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 8713,
+       "line_end": 8715,
+       "page": 49673
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8713,
+        "line_end": 8715,
+        "page": 49673
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8713,
+        "line_end": 8715,
+        "page": 49673
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Mississippi urban and rural LTCH statewide average total CCRs must be recalculated because CCN 250078's cost report is restored to the IPPS total-CCR data after being wrongly excluded as an REH.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_8C.txt",
+      "line_start": 28,
+      "line_end": 28,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Mississippi\t0.219\t0.303",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_8C.txt",
+       "line_start": 28,
+       "line_end": 28,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_8C.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_8C.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "we are using our established methodology for determining the LTCH PPS statewide average CCRs, based on the most recent complete IPPS ``total CCR'' data from the March 2026 update of the PSF.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 86106,
+       "line_end": 86109,
+       "page": 50401
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 86106,
+        "line_end": 86109,
+        "page": 50401
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The capital MS-DRG budget neutrality factors (0.9987 before the 10-percent cap, 0.9997 for the cap, and the combined 0.9984) must be recomputed because the MS-DRG relative weights are being recalibrated.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 84947,
+      "line_end": 84978,
+      "page": 50393
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Therefore, to achieve budget neutrality for the FY 2027 MS-DRG reclassification and recalibration (including the 10-percent cap), based on the calculations described previously, we applied an incremental budget neutrality adjustment factor of 0.9984 (0.9987 x 0.9997) for FY 2027 to the capital Federal rate.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 84969,
+       "line_end": 84978,
+       "page": 50393
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 84969,
+        "line_end": 84978,
+        "page": 50393
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The LTCH standard Federal payment rates in Table 1E must be replaced with the revised rates after the LTCH area wage level budget neutrality factor is recomputed.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 28,
+      "line_end": 28,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "52,132.76",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 28,
+       "line_end": 28,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "51,113.55",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 28,
+       "line_end": 28,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "area wage level budget neutrality factor to the FY 2027 LTCH PPS standard Federal payment rate of 1.002679",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85280,
+       "line_end": 85282,
+       "page": 50396
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85280,
+        "line_end": 85282,
+        "page": 50396
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85280,
+        "line_end": 85282,
+        "page": 50396
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Table 1A national adjusted operating standardized amounts must be recalculated because the wage-index budget-neutrality adjustment changes when the wage index inputs are corrected.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 6,
+      "line_end": 6,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "\"$4,520.33 \"",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 6,
+       "line_end": 6,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 6,
+        "line_end": 6,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "we computed a budget neutrality adjustment factor and applied this factor to the standardized amount for changes to the wage index.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81973,
+       "line_end": 81975,
+       "page": 50372
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81973,
+        "line_end": 81975,
+        "page": 50372
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81973,
+        "line_end": 81975,
+        "page": 50372
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Table 1B national adjusted operating standardized amounts (62 percent labor share) must be recalculated because the wage-index budget-neutrality adjustment changes when the wage index inputs are corrected.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 12,
+      "line_end": 12,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "\"$4,246.37 \"",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 12,
+       "line_end": 12,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 12,
+        "line_end": 12,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "we computed a budget neutrality adjustment factor and applied this factor to the standardized amount for changes to the wage index.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81973,
+       "line_end": 81975,
+       "page": 50372
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81973,
+        "line_end": 81975,
+        "page": 50372
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81973,
+        "line_end": 81975,
+        "page": 50372
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The LTCH PPS standard Federal payment rate must be recalculated because the LTCH area wage-level budget-neutrality factor is derived from LTCH wage index values, which use the same acute-care hospital wage data as the corrected IPPS wage index.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 28,
+      "line_end": 28,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "\"$52,132.76 \"",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 28,
+       "line_end": 28,
+       "page": null
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "page": null
+       },
+       "found": null
+      }
+     },
+     {
+      "quote": "we are continuing to employ our historical practice of using the same data we used to compute the FY 2027 acute care hospital inpatient wage index",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85494,
+       "line_end": 85496,
+       "page": 50397
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85494,
+        "line_end": 85496,
+        "page": 50397
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85494,
+        "line_end": 85496,
+        "page": 50397
+       }
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Table 1A national adjusted operating standardized amounts must be recalculated because the wage-index, reclassification, rural-floor, and cap/transition budget neutrality adjustments to the standardized amount change with the corrected inputs.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 5,
+      "line_end": 6,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "TABLE 1A.  NATIONAL ADJUSTED OPERATING STANDARDIZED AMOUNTS",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 2,
+       "line_end": 2,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "An adjustment to ensure the wage index and labor-related share changes (depending on the fiscal year) are budget neutral",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81410,
+       "line_end": 81413,
+       "page": 50369
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81410,
+        "line_end": 81413,
+        "page": 50369
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Table 1B national adjusted operating standardized amounts (62 percent labor share) must be recalculated for the same budget-neutrality reasons as Table 1A.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 11,
+      "line_end": 12,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "TABLE 1B.  NATIONAL ADJUSTED OPERATING STANDARDIZED AMOUNTS",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 8,
+       "line_end": 8,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 8,
+        "line_end": 8,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 8,
+        "line_end": 8,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "An adjustment to ensure the wage index and labor-related share changes (depending on the fiscal year) are budget neutral",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81410,
+       "line_end": 81413,
+       "page": 50369
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81410,
+        "line_end": 81413,
+        "page": 50369
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Table 1C Puerto Rico adjusted operating standardized amounts must be recalculated because they are derived from the same national standardized amount and wage-index budget-neutrality adjustments.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 17,
+      "line_end": 17,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "TABLE 1C.  ADJUSTED OPERATING STANDARDIZED AMOUNTS FOR HOSPITALS IN PUERTO RICO",
+      "location": {
+       "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+       "line_start": 14,
+       "line_end": 14,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 14,
+        "line_end": 14,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+        "line_start": 14,
+        "line_end": 14,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "An adjustment to ensure the wage index and labor-related share changes (depending on the fiscal year) are budget neutral",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81410,
+       "line_end": 81413,
+       "page": 50369
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81410,
+        "line_end": 81413,
+        "page": 50369
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   },
+   {
+    "item": null,
+    "status": "evidence_failed",
+    "claim": "The Mississippi statewide average total CCRs for LTCHs must be recalculated because they are based on IPPS total CCR data, and CCN 250078's cost report was excluded as an REH but must now be included.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_8C.txt",
+      "line_start": 28,
+      "line_end": 28,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Mississippi\t0.219\t0.303",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_8C.txt",
+       "line_start": 28,
+       "line_end": 28,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_8C.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_8C.txt",
+        "line_start": 28,
+        "line_end": 28,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "we are using our established methodology for determining the LTCH PPS statewide average CCRs, based on the most recent complete IPPS ``total CCR'' data from the March 2026 update of the PSF.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 86106,
+       "line_end": 86109,
+       "page": 50401
+      },
+      "check": {
+       "status": "missing",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 86106,
+        "line_end": 86109,
+        "page": 50401
+       },
+       "found": null
+      }
+     }
+    ],
+    "verdict": null
+   }
+  ],
+  "supported": [
+   {
+    "item": "I001",
+    "status": "supported",
+    "claim": "The hospital counts in the FY 2027 wage-index discussion must change. CCN 250078 is a current IPPS hospital, not a hospital converted to REH status, so it may no longer be counted among the hospitals removed from the wage index, and the total number of hospitals whose Worksheet S-3 wage data enter the FY 2027 wage index changes from 3,006.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 19526,
+      "line_end": 19540,
+      "page": 49791
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "lens/gaps",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "For the proposed FY 2027 wage index, we removed 7 hospitals that converted to CAH status and 2 hospitals that converted to REH status on or after January 24, 2025",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 19526,
+       "line_end": 19528,
+       "page": 49791
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19526,
+        "line_end": 19528,
+        "page": 49791
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19526,
+        "line_end": 19528,
+        "page": 49791
+       }
+      }
+     },
+     {
+      "quote": "In summary, we calculated the FY 2027 wage index using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 19539,
+       "line_end": 19540,
+       "page": 49791
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19539,
+        "line_end": 19540,
+        "page": 49791
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19539,
+        "line_end": 19540,
+        "page": 49791
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The rule says hospitals converted to REH status were removed and that 3,006 hospitals entered the FY 2027 wage index, so treating CCN 250078 as IPPS rather than REH changes the removal count and total."
+    }
+   },
+   {
+    "item": "I002",
+    "status": "supported",
+    "claim": "The occupational-mix response-rate figures must be recalculated because they are expressed over the same 3,006 hospitals: adding CCN 250078 to the wage-index data changes the denominator (and the reported 97 percent response rate).",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 20348,
+      "line_end": 20351,
+      "page": 49799
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "For the final FY 2027 wage index, we are using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals and the occupational mix surveys of 2,921 hospitals of those hospitals for which we also had Worksheet S-3 wage data, or 97 percent (2,921/3,006).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 20348,
+       "line_end": 20351,
+       "page": 49799
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20348,
+        "line_end": 20351,
+        "page": 49799
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20348,
+        "line_end": 20351,
+        "page": 49799
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The occupational-mix response rate is stated over the same 3,006-hospital denominator, so the corrected hospital count changes the denominator and the reported calculation."
+    }
+   },
+   {
+    "item": "I004",
+    "status": "supported",
+    "claim": "The estimated number of hospitals receiving the rural floor must be recalculated. Because hospitals with \u00a7412.103 rural reclassification are included with geographically rural hospitals in all rural wage-index calculations and in the rural floor, CCN 360068 ceasing to be rural-reclassified changes the rural wage index and the rural floor applied to its State, which can change both the value and the count of hospitals receiving the rural floor.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 20990,
+      "line_end": 20996,
+      "page": 49804
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Based on the FY 2027 wage index associated with this final rule (which is available on the CMS website), and based on the calculation of the rural floor including the wage data of hospitals that have reclassified as rural under Sec.  412.103, we estimate that 991 hospitals would receive the rural floor in FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 20990,
+       "line_end": 20994,
+       "page": 49804
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20990,
+        "line_end": 20994,
+        "page": 49804
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20990,
+        "line_end": 20994,
+        "page": 49804
+       }
+      }
+     },
+     {
+      "quote": "Accordingly, in the FY 2024 IPPS/LTCH PPS final rule, we finalized a policy to include hospitals with Sec.  412.103 reclassification along with geographically rural hospitals in all rural wage index calculations",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 21024,
+       "line_end": 21026,
+       "page": 49805
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21024,
+        "line_end": 21026,
+        "page": 49805
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21024,
+        "line_end": 21026,
+        "page": 49805
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The 991-hospital rural-floor estimate expressly depends on including \u00a7412.103 hospitals in the rural-floor calculation, so the corrected rural data requires recalculation of that estimate."
+    }
+   },
+   {
+    "item": "I005",
+    "status": "supported",
+    "claim": "The FY 2027 IPPS outlier fixed-loss cost threshold must be recalculated. The threshold is derived from a simulation that uses the FY 2027 wage index (including the rural floor, the 5-percent cap and the low-wage-index transition), which changes with the corrected CCN 250078 and CCN 360068 data; the published threshold of $49,346 is therefore not final.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 83750,
+      "line_end": 83750,
+      "page": 50384
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "lens/gaps",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "As discussed previously, for purposes of estimating the final outlier threshold for FY 2027, we used a wage index that reflects the policies discussed in this final rule.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 83697,
+       "line_end": 83699,
+       "page": 50383
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 83697,
+        "line_end": 83699,
+        "page": 50383
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 83697,
+        "line_end": 83699,
+        "page": 50383
+       }
+      }
+     },
+     {
+      "quote": "Under this approach, we determined a threshold of $49,346 and calculated total outlier payments of $ 4,660,920,375 and total operating Federal payments of $86,015,121,737.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 83750,
+       "line_end": 83750,
+       "page": 50384
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 83750,
+        "line_end": 83750,
+        "page": 50384
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 83750,
+        "line_end": 83750,
+        "page": 50384
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The outlier threshold is set by simulating payments with the FY 2027 wage index and its floor/cap/transition policies, so corrected wage-index inputs require a new threshold."
+    }
+   },
+   {
+    "item": "I006",
+    "status": "supported",
+    "claim": "The FY 2027 LTCH PPS standard Federal payment rate must change. The LTCH PPS rate is built with an area wage level adjustment budget neutrality factor (1.002679) computed from the same IPPS wage-index data, so correcting the IPPS wage index changes the factor and the resulting rate ($52,132.76 and $51,113.55).",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 85289,
+      "line_end": 85295,
+      "page": 50396
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Accordingly, we are establishing an LTCH PPS standard Federal payment rate of $52,132.76 (calculated as $50,824.51 x 1.023 x 1.002679) for FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85289,
+       "line_end": 85290,
+       "page": 50396
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85289,
+        "line_end": 85290,
+        "page": 50396
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85289,
+        "line_end": 85290,
+        "page": 50396
+       }
+      }
+     },
+     {
+      "quote": "we are continuing to employ our historical practice of using the same data we used to compute the FY 2027 acute care hospital inpatient wage index",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85494,
+       "line_end": 85496,
+       "page": 50397
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85494,
+        "line_end": 85496,
+        "page": 50397
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85494,
+        "line_end": 85496,
+        "page": 50397
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The LTCH rate formula uses the 1.002679 area-wage-level budget-neutrality factor, and the rule says the LTCH wage index uses the same IPPS wage data, so the correction changes the factor and rate."
+    }
+   },
+   {
+    "item": "I007",
+    "status": "supported",
+    "claim": "The national adjusted operating standardized amounts in Tables 1A, 1B and 1C must change. The wage-index, geographic-reclassification and rural-floor budget neutrality factors that are applied to the standardized amount are recalculated from the corrected wage index and reclassification data.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Tables_1A_-_1E.txt",
+      "line_start": 2,
+      "line_end": 2,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "To compute a budget neutrality adjustment factor for wage index and labor-related share percentage changes, we used FY 2025 discharge data to simulate payments and compared the following:",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81952,
+       "line_end": 81954,
+       "page": 50372
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81952,
+        "line_end": 81954,
+        "page": 50372
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81952,
+        "line_end": 81954,
+        "page": 50372
+       }
+      }
+     },
+     {
+      "quote": "Based on this comparison, we computed a budget neutrality adjustment factor and applied this factor to the standardized amount for changes to the wage index.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81973,
+       "line_end": 81976,
+       "page": 50372
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81973,
+        "line_end": 81976,
+        "page": 50372
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81973,
+        "line_end": 81976,
+        "page": 50372
+       }
+      }
+     },
+     {
+      "quote": "Based on this comparison, we determined a national rural floor budget neutrality adjustment factor.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 82092,
+       "line_end": 82094,
+       "page": 50373
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82092,
+        "line_end": 82094,
+        "page": 50373
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82092,
+        "line_end": 82094,
+        "page": 50373
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The capital Federal rate is built with the GAF/DRG budget-neutrality factor, which the rule computes from FY 2027 GAFs, wage indexes, and reclassifications, so corrected wage data changes the factor and rate."
+    }
+   },
+   {
+    "item": "I008",
+    "status": "supported",
+    "claim": "The Table 2 row for CCN 360068 must change: because its \u00a7412.103 rural reclassification was cancelled, its wage-index payment CBSA is no longer the rural Ohio area (36), the rural-reclassification column no longer applies, and its FY 2027 wage index must be recomputed with the corrected Ohio rural and geographic wage data.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_2.txt",
+      "line_start": 2090,
+      "line_end": 2090,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Geographic CBSA\t7Wage Index Payment CBSA\tLugar/ NECMA\tMGCRB Reclass\tRural CBSA if Hospital is Reclassified Under Section 1886(d)(8)(E)of the Act (412.103)",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_2.txt",
+       "line_start": 2,
+       "line_end": 2,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_2.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_2.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "360068\t2.2975\t0.9181\t\t0.8812\t0.8812\t\t44.9248\t51.0644\t50.7445\t48.9595\t45780\t36",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_2.txt",
+       "line_start": 2090,
+       "line_end": 2090,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_2.txt",
+        "line_start": 2090,
+        "line_end": 2090,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_2.txt",
+        "line_start": 2090,
+        "line_end": 2090,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The Table 2 row shows CCN 360068 paid in rural Ohio CBSA 36, and the rule includes \u00a7412.103 hospitals in rural wage-index calculations, so cancellation removes that payment CBSA and changes its wage index."
+    }
+   },
+   {
+    "item": "I009",
+    "status": "supported",
+    "claim": "Table 2 must add a row for CCN 250078. Because 250078 was wrongly excluded as an REH, it has no row in the published wage-index-by-CCN table; with the correction it must appear with its case-mix index, FY 2027 wage index, average hourly wage, geographic CBSA, MGCRB reclassification to CBSA 25060, and payment CBSA.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_2.txt",
+      "line_start": 2,
+      "line_end": 2,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "1CCN\t2Case-Mix Indexes for  Discharges Occurring in Federal Fiscal Year 2025\tFY 2026 Wage Index",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_2.txt",
+       "line_start": 2,
+       "line_end": 2,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_2.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_2.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "In summary, we calculated the FY 2027 wage index using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 19539,
+       "line_end": 19540,
+       "page": 49791
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19539,
+        "line_end": 19540,
+        "page": 49791
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19539,
+        "line_end": 19540,
+        "page": 49791
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Table 2 is the CCN-level wage-index table and CCN 250078 is absent from it, so treating 250078 as a current IPPS hospital requires adding its row with wage and reclassification data."
+    }
+   },
+   {
+    "item": "I010",
+    "status": "supported",
+    "claim": "The Ohio rural row of Table 3 must be recalculated. CCN 360068 was included in the rural wage-index calculation as a \u00a7412.103 hospital, so removing it changes the Ohio rural average hourly wage and wage index (currently 48.8740 / 0.8812), and, through the rural floor, the wage index of Ohio urban areas that are floored.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_3.txt",
+      "line_start": 69,
+      "line_end": 69,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/gaps",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "36\tOHIO\tOH\t36\t48.8740\t46.7508\t0.8812\t0.9170\t0.8812\t0.9170",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 69,
+       "line_end": 69,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Accordingly, in the FY 2024 IPPS/LTCH PPS final rule, we finalized a policy to include hospitals with Sec.  412.103 reclassification along with geographically rural hospitals in all rural wage index calculations",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 21024,
+       "line_end": 21026,
+       "page": 49805
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21024,
+        "line_end": 21026,
+        "page": 49805
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21024,
+        "line_end": 21026,
+        "page": 49805
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The Table 3 Ohio rural row and the policy including \u00a7412.103 hospitals in rural wage-index calculations establish that removing CCN 360068 changes that row and, through the rural floor, affected urban Ohio wage indexes."
+    }
+   },
+   {
+    "item": "I014",
+    "status": "supported",
+    "claim": "The Mississippi urban/rural statewide average operating CCR must be recalculated because CCN 250078's cost report was excluded as an REH but must be included.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_8A.txt",
+      "line_start": 27,
+      "line_end": 27,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Mississippi\t0.207\t0.282",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_8A.txt",
+       "line_start": 27,
+       "line_end": 27,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_8A.txt",
+        "line_start": 27,
+        "line_end": 27,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_8A.txt",
+        "line_start": 27,
+        "line_end": 27,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Using the FY 2024 cost report data, we removed CAHs, REHs, Indian Health Service hospitals, all inclusive rate hospitals, and cost reports that represented time periods of less than 1 year (365 days).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9105,
+       "line_end": 9108,
+       "page": 49676
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9105,
+        "line_end": 9108,
+        "page": 49676
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9105,
+        "line_end": 9108,
+        "page": 49676
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The Mississippi urban/rural operating CCRs come from the same cost-report data set that excludes REHs, so restoring CCN 250078 as an IPPS hospital requires recalculating Table 8A."
+    }
+   },
+   {
+    "item": "I015",
+    "status": "supported",
+    "claim": "The Mississippi statewide average capital CCR must be recalculated if CCN 250078's cost report is restored to the CCR data set after being excluded as an REH.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_8B.txt",
+      "line_start": 27,
+      "line_end": 27,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Mississippi\t0.017",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_8B.txt",
+       "line_start": 27,
+       "line_end": 27,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_8B.txt",
+        "line_start": 27,
+        "line_end": 27,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_8B.txt",
+        "line_start": 27,
+        "line_end": 27,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Using the FY 2024 cost report data, we removed CAHs, REHs, Indian Health Service hospitals, all inclusive rate hospitals, and cost reports that represented time periods of less than 1 year (365 days).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9105,
+       "line_end": 9108,
+       "page": 49676
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9105,
+        "line_end": 9108,
+        "page": 49676
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9105,
+        "line_end": 9108,
+        "page": 49676
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The statewide average capital CCR is computed from IPPS hospital cost reports after removing CAHs and REHs, so if CCN 250078 is not an REH its cost report returns to the calculation and the Mississippi value must be recomputed."
+    }
+   },
+   {
+    "item": "I016",
+    "status": "supported",
+    "claim": "The stated 0.0 percent overall wage-index impact in Table I must be recalculated after the two wage-index inputs are corrected.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88072,
+      "line_end": 88075,
+      "page": 50417
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Column 6 shows the impact of the changes to hospitals' FY 2027 wage index as compared to hospitals' FY 2026 wage index. Overall, the FY 2027 wage index changes are expected to lead to a 0.0 percent change for all hospitals, as shown in Column 6.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88072,
+       "line_end": 88075,
+       "page": 50417
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88072,
+        "line_end": 88075,
+        "page": 50417
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88072,
+        "line_end": 88075,
+        "page": 50417
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Table I Column 6 is explicitly the simulated impact of the FY 2027 wage index versus FY 2026, so correcting wage-index inputs (CCN 250078 restored, CCN 360068 no longer rural) forces that column to be recalculated."
+    }
+   },
+   {
+    "item": "I017",
+    "status": "supported",
+    "claim": "The estimated 1.7 percent average IPPS payment increase for all hospitals must be recalculated because it depends on the wage-index and reclassification budget neutrality factors.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88188,
+      "line_end": 88190,
+      "page": 50418
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "The average increase in payments under the IPPS for all hospitals is approximately 1.7 percent for FY 2027 relative to FY 2026, which is primarily driven by the changes reflected in Column 1 (outlier payments), Column 2 (hospital update) and Column 4 (uncompensated care payments).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88188,
+       "line_end": 88190,
+       "page": 50418
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88188,
+        "line_end": 88190,
+        "page": 50418
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88188,
+        "line_end": 88190,
+        "page": 50418
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The 1.7 percent figure comes from the payment simulation that applies the wage-index, reclassification and other budget neutrality factors to the standardized amount, all of which change when the wage-index inputs are corrected."
+    }
+   },
+   {
+    "item": "I018",
+    "status": "supported",
+    "claim": "The estimated 3.0 percent increase in capital IPPS payments per case must be recalculated because the GAF budget neutrality factor changes.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 90752,
+      "line_end": 90754,
+      "page": 50446
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The simulation results show that, on average, capital payments per case in FY 2027 are expected to increase 3.0 percent compared to capital payments per case in FY 2026. This expected increase is primarily due to the 3.4 percent update to the capital Federal rate being partially offset by a projected decrease in capital outlier payments.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 90752,
+       "line_end": 90754,
+       "page": 50446
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 90752,
+        "line_end": 90754,
+        "page": 50446
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 90752,
+        "line_end": 90754,
+        "page": 50446
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Capital payments per case are simulated with the FY 2027 capital Federal rate, which is built from the GAF/DRG budget neutrality factor (0.9901) derived from wage-index-driven GAF changes, so corrected wage data changes the estimate."
+    }
+   },
+   {
+    "item": "I019",
+    "status": "supported",
+    "claim": "The estimated 2.2 percent increase in LTCH PPS payments per discharge must be recalculated because the LTCH standard Federal rate changes with the area wage level budget neutrality factor.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 91068,
+      "line_end": 91072,
+      "page": 50451
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "The impact analysis in Table IV shows that estimated payments per discharge for LTCH PPS standard Federal payment rate cases are projected to increase 2.2 percent, on average, for all LTCHs from FY 2026 to FY 2027, as a result of the payment rate and policy changes applicable to LTCH PPS standard Federal payment rate cases presented in this finale rule.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 91068,
+       "line_end": 91072,
+       "page": 50451
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 91068,
+        "line_end": 91072,
+        "page": 50451
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 91068,
+        "line_end": 91072,
+        "page": 50451
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The LTCH wage index is computed from the same IPPS wage data (so restoring CCN 250078 changes it), and the resulting area wage level budget neutrality factor is applied to the LTCH standard Federal payment rate used in the per-discharge impact estimate."
+    }
+   },
+   {
+    "item": "I020",
+    "status": "supported",
+    "claim": "The estimated $2.9 billion increase in acute care hospital payments for FY 2027 must be recalculated because it aggregates the changed operating, capital, and other effects.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 91606,
+      "line_end": 91608,
+      "page": 50455
+     }
+    ],
+    "found_by": [
+     "whole",
+     "window",
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Acute care hospitals are estimated to experience an increase of approximately $2.9 billion in FY 2027, including operating, capital, and the effects of: (1) new technology add-on payment changes; (2) the changes to estimated uncompensated care payments; and (3) the statutory expiration of the MDH program and the temporary changes to the low-volume hospital payment adjustment on January 1, 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 91606,
+       "line_end": 91608,
+       "page": 50455
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 91606,
+        "line_end": 91608,
+        "page": 50455
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 91606,
+        "line_end": 91608,
+        "page": 50455
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The $54 million aggregate LTCH figure derives from the LTCH standard Federal payment rate, which incorporates the area wage level budget neutrality factor calculated from IPPS wage data affected by the corrections."
+    }
+   },
+   {
+    "item": "I021",
+    "status": "supported",
+    "claim": "The MedPAR discharge count (approximately 6,961,093) must be recalculated because CCN 250078 was wrongly excluded as a converted REH and is an IPPS hospital for FY 2027.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 8566,
+      "line_end": 8568,
+      "page": 49672
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The FY 2025 MedPAR file used in calculating the relative weights includes data for approximately 6,961,093 Medicare discharges from IPPS providers.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 8566,
+       "line_end": 8568,
+       "page": 49672
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8566,
+        "line_end": 8568,
+        "page": 49672
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8566,
+        "line_end": 8568,
+        "page": 49672
+       }
+      }
+     },
+     {
+      "quote": "The data exclude CAHs, including hospitals that subsequently became CAHs after the period from which the data were taken. In addition, the data exclude Rural Emergency Hospitals (REHs), including hospitals that subsequently became REHs after the period from which the data were taken.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 8584,
+       "line_end": 8588,
+       "page": 49672
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8584,
+        "line_end": 8588,
+        "page": 49672
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8584,
+        "line_end": 8588,
+        "page": 49672
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The 92.7 percent statistic is a provider-level coverage result from the MedPAR set that excluded REHs, so adding 250078 requires recomputation."
+    }
+   },
+   {
+    "item": "I022",
+    "status": "supported",
+    "claim": "The list of MS-DRGs addressed for non-monotonicity (217/218, 504/505, 582/583) and the AOR/BOR File must be recalculated from the corrected relative weights.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 8728,
+      "line_end": 8745,
+      "page": 49673
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "For this FY 2027 final rule, this calculation was applied to address non-monotonicity for cases that grouped to the following: MS-DRG 217 and MS-DRG 218, MS-DRG 504 and MS-DRG 505, and MS-DRG 582 and MS-DRG 583. In the supplemental file titled AOR/BOR File, we include statistics for the affected MS-DRGs both separately and with cases combined.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 8740,
+       "line_end": 8745,
+       "page": 49673
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8740,
+        "line_end": 8745,
+        "page": 49673
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8740,
+        "line_end": 8745,
+        "page": 49673
+       }
+      }
+     },
+     {
+      "quote": "The charges for each of the 19 cost groups for each claim were standardized to remove the effects of differences in area wage levels, IME and DSH payments, and for hospitals located in Alaska and Hawaii, the applicable cost-of-living adjustment.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 8704,
+       "line_end": 8715,
+       "page": 49673
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8704,
+        "line_end": 8715,
+        "page": 49673
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8704,
+        "line_end": 8715,
+        "page": 49673
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Nonmonotonicity and the AOR/BOR file are derived after relative-weight recalibration, and the corrected CCR and claims inputs change those weights."
+    }
+   },
+   {
+    "item": "I023",
+    "status": "supported",
+    "claim": "The budget neutrality adjustment for reclassification and recalibration, the supplemental 10-percent-cap file, and the Addendum adjustment must be recomputed because the reclassification inputs (CCN 250078's MGCRB reclassification to CBSA 25060 and CCN 360068's canceled rural reclassification) and relative weights are corrected.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 9096,
+      "line_end": 9103,
+      "page": 49676
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "In the Addendum to this IPPS/LTCH PPS final rule, we present the budget neutrality adjustment for reclassification and recalibration of the FY 2027 MS-DRG relative weights with application of this cap. We are also making available on the CMS website a supplemental file demonstrating the application of the permanent 10 percent cap for FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9096,
+       "line_end": 9103,
+       "page": 49676
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9096,
+        "line_end": 9103,
+        "page": 49676
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9096,
+        "line_end": 9103,
+        "page": 49676
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The budget-neutrality adjustment for reclassification and recalibration and the 10-percent-cap supplemental file are derived from the corrected reclassification and relative-weight inputs."
+    }
+   },
+   {
+    "item": "I024",
+    "status": "supported",
+    "claim": "The 19 national average CCRs must be recalculated because CCN 250078's cost report is no longer excluded as an REH.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 9155,
+      "line_end": 9156,
+      "page": 49677
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The 19 national average CCRs for FY 2027 are as follows:",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9155,
+       "line_end": 9155,
+       "page": 49677
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9155,
+        "line_end": 9155,
+        "page": 49677
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9155,
+        "line_end": 9155,
+        "page": 49677
+       }
+      }
+     },
+     {
+      "quote": "Using the FY 2024 cost report data, we removed CAHs, REHs, Indian Health Service hospitals, all inclusive rate hospitals, and cost reports that represented time periods of less than 1 year (365 days).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 9107,
+       "line_end": 9109,
+       "page": 49676
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9107,
+        "line_end": 9109,
+        "page": 49676
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9107,
+        "line_end": 9109,
+        "page": 49676
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The CCR methodology excludes REHs, so 250078's cost report must now enter the calculation of the national average CCRs."
+    }
+   },
+   {
+    "item": "I025",
+    "status": "supported",
+    "claim": "The final FY 2027 unadjusted national average hourly wage must be recomputed because the national average is built from all hospitals' adjusted salaries and hours, and CCN 250078's wage data must now be included.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 20248,
+      "line_end": 20250,
+      "page": 49798
+     }
+    ],
+    "found_by": [
+     "window",
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "We add the total adjusted salaries plus wage-related costs obtained in Step 5 for all hospitals in the Nation and then divide the sum by the national sum of total hours from Step 4 to arrive at a national average hourly wage.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 20138,
+       "line_end": 20141,
+       "page": 49796
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20138,
+        "line_end": 20141,
+        "page": 49796
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20138,
+        "line_end": 20141,
+        "page": 49796
+       }
+      }
+     },
+     {
+      "quote": "Based on the previously described methodology, the final FY 2027 unadjusted national average hourly wage is the following:",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 20248,
+       "line_end": 20249,
+       "page": 49798
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20248,
+        "line_end": 20249,
+        "page": 49798
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20248,
+        "line_end": 20249,
+        "page": 49798
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The national average hourly wage is the sum of all hospitals' adjusted salaries and hours, and 250078's wage data was excluded as an REH, so including it changes the average."
+    }
+   },
+   {
+    "item": "I026",
+    "status": "supported",
+    "claim": "The estimate that only 54 hospitals (out of the over 3,000 IPPS hospitals) will receive FY 2027 transitional exception payments must be recomputed. Eligibility is decided by comparing each hospital's FY 2027 wage index to its FY 2024 wage index: CCN 250078 was excluded and must now be evaluated, and CCN 360068's FY 2027 wage index changes because its \u00a7412.103 rural reclassification is canceled.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 21498,
+      "line_end": 21499,
+      "page": 49808
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "If the hospital is significantly impacted by the discontinuation of the low wage index hospital policy, meaning the hospital's proposed FY 2027 wage index is decreasing by more than 14.2625 percent \\145\\ from the hospital's FY 2024 wage index, then the transitional payment exception for FY 2027 for that hospital would be equal to the additional FY 2027 amount the hospital would be paid under the IPPS if its FY 2027 wage index were equal to 85.7375 percent \\146\\ of its FY 2024 wage index.\\147\\",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 21438,
+       "line_end": 21444,
+       "page": 49808
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21438,
+        "line_end": 21444,
+        "page": 49808
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21438,
+        "line_end": 21444,
+        "page": 49808
+       }
+      }
+     },
+     {
+      "quote": "we estimate only 54 hospitals, out of the over 3,000 hospitals paid under the IPPS will receive FY 2027 transitional exception payments.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 21498,
+       "line_end": 21499,
+       "page": 49808
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21498,
+        "line_end": 21499,
+        "page": 49808
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21498,
+        "line_end": 21499,
+        "page": 49808
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The rule states that the capital local-cost adjustment is based on the operating-IPPS wage index and that capital rate effects are budget neutralized, so corrected wage indexes change the GAFs and capital rate."
+    }
+   },
+   {
+    "item": "I027",
+    "status": "supported",
+    "claim": "The base year amount used to calculate FY 2027 supplemental payments for IHS/Tribal and Puerto Rico hospitals must be recalculated, because it uses the percent change in the total uncompensated care amount, which is the product of Factor 1 and Factor 2, and Factor 1 changes with the corrected hospital set.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 22073,
+      "line_end": 22078,
+      "page": 49814
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The base year amount is the hospital's FY 2022 uncompensated care payment adjusted by one plus the percent change in the total uncompensated care amount between the applicable fiscal year (that is, FY 2027 for purposes of this rulemaking) and FY 2022, where the total uncompensated care amount for a fiscal year is the product of Factor 1 and Factor 2 for that year.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22073,
+       "line_end": 22078,
+       "page": 49814
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22073,
+        "line_end": 22078,
+        "page": 49814
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22073,
+        "line_end": 22078,
+        "page": 49814
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The base-year amount for supplemental payments uses the percent change in total UCP, which is Factor 1 times Factor 2, and Factor 1 changes with the corrected ratesetting."
+    }
+   },
+   {
+    "item": "I028",
+    "status": "supported",
+    "claim": "The final FY 2027 uncompensated care amount of $7,939,472,850 must be recalculated because it is Factor 1 multiplied by Factor 2 and Factor 1 changes.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 22871,
+      "line_end": 22872,
+      "page": 49821
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The final FY 2027 uncompensated care amount is equivalent to Factor 1 multiplied by Factor 2, which is $7,939,472,850.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22871,
+       "line_end": 22872,
+       "page": 49821
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22871,
+        "line_end": 22872,
+        "page": 49821
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22871,
+        "line_end": 22872,
+        "page": 49821
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The final UCP amount is expressly Factor 1 times Factor 2, and Factor 1 changes with the corrected ratesetting."
+    }
+   },
+   {
+    "item": "I029",
+    "status": "supported",
+    "claim": "Table I, \"Impact Analysis of Changes to the IPPS for Operating Costs for FY 2027,\" in Appendix A must be regenerated from corrected provider data: CCN 250078 must be included as a paid IPPS hospital and CCN 360068 must no longer be modeled as a \u00a7412.103 rural hospital, which shifts the table's rows (including the special hospital type lines) and its estimated payment impacts.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 25770,
+      "line_end": 25773,
+      "page": 49849
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "the provider data used in creating Table I--Impact Analysis of Changes to the IPPS for Operating Costs for FY 2027, in Appendix A of this final rule and posted on the web which can be used to estimate individual hospital's payments for FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 25770,
+       "line_end": 25773,
+       "page": 49849
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 25770,
+        "line_end": 25773,
+        "page": 49849
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 25770,
+        "line_end": 25773,
+        "page": 49849
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Table I is built from provider data and payment simulations, so adding 250078 and removing 360068's rural reclassification changes its rows and estimated impacts."
+    }
+   },
+   {
+    "item": "I031",
+    "status": "supported",
+    "claim": "The standardized amount calculation must be redone with CCN 250078 treated as a current IPPS hospital instead of being excluded as a Rural Emergency Hospital, so its discharges and wage data enter the simulation.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 81571,
+      "line_end": 81583,
+      "page": 50370
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "the following inclusion and exclusion criteria: include hospitals whose last four digits fall between 0001 and 0879",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81573,
+       "line_end": 81574,
+       "page": 50370
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81573,
+        "line_end": 81574,
+        "page": 50370
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81573,
+        "line_end": 81574,
+        "page": 50370
+       }
+      }
+     },
+     {
+      "quote": "exclude CAHs and Rural Emergency Hospitals (REHs) at the time of this final rule",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81576,
+       "line_end": 81577,
+       "page": 50370
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81576,
+        "line_end": 81577,
+        "page": 50370
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81576,
+        "line_end": 81577,
+        "page": 50370
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The standardized-amount methodology expressly excludes REHs, so a hospital wrongly treated as an REH must be included in that calculation."
+    }
+   },
+   {
+    "item": "I032",
+    "status": "supported",
+    "claim": "The reclassified hospitals budget neutrality adjustment must be recomputed: 250078 now enters the simulation as an IPPS hospital with an MGCRB reclassification to CBSA 25060, and 360068 is no longer reclassified as rural under \u00a7412.103.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 81979,
+      "line_end": 82046,
+      "page": 50372
+     }
+    ],
+    "found_by": [
+     "window",
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Aggregate payments using the FY 2027 labor-related share percentage, the FY 2027 relative weights, and the FY 2027 wage data prior to any reclassifications under sections 1886(d)(8)(B) and (C) and 1886(d)(10) of the Act, and applied the proxy hospital readmissions payment adjustments and the proxy hospital VBP payment adjustments (as described previously).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 82015,
+       "line_end": 82020,
+       "page": 50372
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82015,
+        "line_end": 82020,
+        "page": 50372
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82015,
+        "line_end": 82020,
+        "page": 50372
+       }
+      }
+     },
+     {
+      "quote": "we note that the FY 2027 budget neutrality adjustment reflects FY 2027 wage index reclassifications approved by the MGCRB or the Administrator at the time of development of this final rule.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 82043,
+       "line_end": 82046,
+       "page": 50373
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82043,
+        "line_end": 82046,
+        "page": 50373
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82043,
+        "line_end": 82046,
+        "page": 50373
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The reclassification budget-neutrality simulation compares payments before and after reclassifications, and the rule says it reflects FY 2027 MGCRB reclassifications, so 250078's MGCRB reclass and 360068's canceled rural reclass change those inputs."
+    }
+   },
+   {
+    "item": "I033",
+    "status": "supported",
+    "claim": "The national rural floor budget neutrality adjustment factor must be recomputed, because 360068's data is no longer included in the rural floor calculation as a \u00a7412.103 hospital while 250078's is now included in the rural wage index calculations.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 82048,
+      "line_end": 82097,
+      "page": 50373
+     }
+    ],
+    "found_by": [
+     "window",
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Consistent with the previous policy, beginning with FY 2024, we include the data of all Sec.  412.103 hospitals (including those that have an MGCRB reclassification) in the calculation of the rural floor.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 82083,
+       "line_end": 82086,
+       "page": 50373
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82083,
+        "line_end": 82086,
+        "page": 50373
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82083,
+        "line_end": 82086,
+        "page": 50373
+       }
+      }
+     },
+     {
+      "quote": "To calculate the national rural floor budget neutrality adjustment factor, we used FY 2025 discharge data to simulate payments, and the post-reclassified national wage indexes and compared the following: National simulated payments without the rural floor. National simulated payments with the rural floor. Based on this comparison, we determined a national rural floor budget neutrality adjustment factor.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 82087,
+       "line_end": 82093,
+       "page": 50373
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82087,
+        "line_end": 82093,
+        "page": 50373
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82087,
+        "line_end": 82093,
+        "page": 50373
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The cap budget-neutrality factor is computed from aggregate payments with and without the 5-percent cap, so changed wage-index values for the affected hospitals require recomputation."
+    }
+   },
+   {
+    "item": "I034",
+    "status": "supported",
+    "claim": "Table 2 (wage index by provider before and after the 5-percent cap and the transition) must be regenerated for the affected providers and CBSAs, including 250078 (CBSA 25060) and the rural area affected by 360068.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 82227,
+      "line_end": 82230,
+      "page": 50374
+     }
+    ],
+    "found_by": [
+     "window",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "We note, Table 2 associated with this final rule contains the wage index by provider before and after applying the 5 percent cap and the transition for the discontinuation of the low wage index hospital policy.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 82227,
+       "line_end": 82230,
+       "page": 50374
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82227,
+        "line_end": 82230,
+        "page": 50374
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 82227,
+        "line_end": 82230,
+        "page": 50374
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Table 2 contains each provider's wage index before and after the cap and transition, so adding 250078 and changing 360068's reclassification requires regenerating the affected rows and CBSAs."
+    }
+   },
+   {
+    "item": "I035",
+    "status": "supported",
+    "claim": "The table showing the changes from the FY 2026 to the FY 2027 national standardized amounts must be recomputed, because it applies the restored/reinstated offsets and the cumulative budget neutrality factors that change with the corrected wage index and reclassification inputs.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 83918,
+      "line_end": 83936,
+      "page": 50385
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "The following table illustrates the changes from the FY 2026 national standardized amounts to the FY 2027 national standardized amounts. The second through fifth columns display the changes from the FY 2026 standardized amounts for each applicable FY 2027 standardized amount. The first row of the table shows the updated (through FY 2026) average standardized amount after restoring the FY 2026 offsets for outlier payments, geographic reclassification, rural demonstration, transition for the discontinuation of the low wage index hospital policy and wage index cap policy.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 83918,
+       "line_end": 83926,
+       "page": 50385
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 83918,
+        "line_end": 83926,
+        "page": 50385
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 83918,
+        "line_end": 83926,
+        "page": 50385
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The table showing FY 2026-to-FY 2027 standardized amounts applies the restored offsets and cumulative budget-neutrality factors that change with the corrected wage-index and reclassification inputs."
+    }
+   },
+   {
+    "item": "I036",
+    "status": "supported",
+    "claim": "The capital outlier adjustment factor (0.9677), the estimated 3.23 percent of capital payments paid as outliers, and the resulting net change from FY 2026 (1.0063) must be recomputed, since they are derived from the shared operating/capital outlier threshold.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 84750,
+      "line_end": 84779,
+      "page": 50392
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "the estimated outlier payments for capital-related PPS payments will equal 3.23 percent (3.26 percent--0.03 percent) of inpatient capital-related payments based on the capital Federal rate in FY 2027. Accordingly, we applied an outlier adjustment factor of 0.9677 in determining the capital Federal rate for FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 84763,
+       "line_end": 84767,
+       "page": 50392
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 84763,
+        "line_end": 84767,
+        "page": 50392
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 84763,
+        "line_end": 84767,
+        "page": 50392
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The capital outlier adjustment factor and estimated capital outlier percentage are derived from the shared outlier threshold, which changes when the operating IPPS outlier threshold is recomputed."
+    }
+   },
+   {
+    "item": "I037",
+    "status": "supported",
+    "claim": "The capital GAF budget neutrality factors (0.9916 for wage data/reclassification/rural floor changes and 0.9990 for the cap and transition) must be recomputed, because the FY 2027 GAFs are built from the corrected wage index values.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 84888,
+      "line_end": 84926,
+      "page": 50393
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "We discuss our 2-step calculation of the GAF budget neutrality factors for FY 2027 as follows. To determine the GAF budget neutrality factors for FY 2027, we first compared estimated aggregate capital Federal rate payments based on the FY 2026 MS-DRG classifications and relative weights and the FY 2026 GAFs to estimated aggregate capital Federal rate payments based on the FY 2026 MS-DRG classifications and relative weights and the FY 2027 GAFs without incorporating the 5-percent cap on wage index decreases policy and the transition for the discontinuation of the low wage index hospital policy. To achieve budget neutrality for these changes in the GAFs, we calculated an incremental GAF budget neutrality adjustment factor of 0.9916 for FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 84888,
+       "line_end": 84899,
+       "page": 50393
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 84888,
+        "line_end": 84899,
+        "page": 50393
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 84888,
+        "line_end": 84899,
+        "page": 50393
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The GAF budget-neutrality factors are computed from FY 2027 GAFs, which in turn depend on the corrected wage-index values."
+    }
+   },
+   {
+    "item": "I038",
+    "status": "supported",
+    "claim": "The combined incremental GAF/DRG adjustment factor of 0.9901 must be recomputed from the revised GAF factor, since it explicitly accounts for FY 2027 reclassification decisions and the rural floor policy.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 85016,
+      "line_end": 85027,
+      "page": 50394
+     }
+    ],
+    "found_by": [
+     "window",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "The incremental GAF/DRG adjustment factor of 0.9901 accounts for the MS-DRG reclassifications and recalibration (including application of the 10-percent cap on relative weight decreases) and for changes in the GAFs that result from updates to the wage data, the effects on the GAFs of FY 2027 geographic reclassification decisions made by the MGCRB compared to FY 2026 decisions, and the application of the rural floor policy.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85016,
+       "line_end": 85022,
+       "page": 50394
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85016,
+        "line_end": 85022,
+        "page": 50394
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85016,
+        "line_end": 85022,
+        "page": 50394
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The capital Federal rate is explicitly built from the update and the GAF/DRG, cap/transition, and outlier adjustments, all of which depend on corrected wage-index/reclassification and shared outlier inputs."
+    }
+   },
+   {
+    "item": "I039",
+    "status": "supported",
+    "claim": "The fixed-loss amount of $49,346 applied in the capital IPPS payment description must be updated to the recomputed shared outlier threshold.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 85088,
+      "line_end": 85095,
+      "page": 50395
+     }
+    ],
+    "found_by": [
+     "window",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "For FY 2027, a case will qualify as a cost outlier if the cost for the case is greater than the prospective payment rates for the MS-DRG plus IME and DSH payments (including the empirically justified Medicare DSH payment and the estimated uncompensated care payment), estimated supplemental payment for eligible IHS/Tribal hospitals and Puerto Rico hospitals, and any add-on payments for new technology, plus the fixed-loss amount of $49,346.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85088,
+       "line_end": 85095,
+       "page": 50395
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85088,
+        "line_end": 85095,
+        "page": 50395
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85088,
+        "line_end": 85095,
+        "page": 50395
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The fixed-loss amount is the shared operating and capital outlier threshold, so recomputation of the IPPS outlier threshold changes the amount used in the capital payment description."
+    }
+   },
+   {
+    "item": "I040",
+    "status": "supported",
+    "claim": "The statement that approximately 32 LTCHs are expected to receive the 5-percent wage index cap in FY 2027 must be re-determined, because the capped/uncapped LTCH wage index values change.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 85632,
+      "line_end": 85634,
+      "page": 50398
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "We note that approximately 32 LTCHs are expected to receive the 5-percent cap on wage index decreases in FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85632,
+       "line_end": 85634,
+       "page": 50398
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85632,
+        "line_end": 85634,
+        "page": 50398
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85632,
+        "line_end": 85634,
+        "page": 50398
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The LTCH cap count depends on LTCH wage-index values, which are computed from the same corrected acute-care wage data."
+    }
+   },
+   {
+    "item": "I041",
+    "status": "supported",
+    "claim": "The FY 2027 LTCH PPS area wage level adjustment budget neutrality factor of 1.002679 must be recomputed from the revised LTCH wage index values and their cap.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 85770,
+      "line_end": 85776,
+      "page": 50399
+     }
+    ],
+    "found_by": [
+     "window",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "For this final rule, using the steps in the methodology previously described, we determined a FY 2027 LTCH PPS standard Federal payment rate area wage level adjustment budget neutrality factor of 1.002679. Accordingly, in section V.A. of this Addendum, we applied the area wage level adjustment budget neutrality factor of 1.002679 to determine the FY 2027 LTCH PPS standard Federal payment rate, in accordance with Sec.  412.523(d)(4).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 85770,
+       "line_end": 85776,
+       "page": 50399
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85770,
+        "line_end": 85776,
+        "page": 50399
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 85770,
+        "line_end": 85776,
+        "page": 50399
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The LTCH area-wage budget-neutrality factor is calculated from LTCH wage-index values and the cap, both of which depend on the corrected IPPS wage data."
+    }
+   },
+   {
+    "item": "I043",
+    "status": "supported",
+    "claim": "The count of IPPS acute care hospitals in the analysis (and the resulting ~51 percent of Medicare-participating hospitals) must be increased by one, because 250078 was excluded as an REH conversion but is a current IPPS hospital.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 87734,
+      "line_end": 87736,
+      "page": 50413
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "As of March 2026, there were 3,005 IPPS acute care hospitals included in our analysis. This represents approximately 51 percent of all Medicare-participating hospitals.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 87734,
+       "line_end": 87736,
+       "page": 50413
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 87734,
+        "line_end": 87736,
+        "page": 50413
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 87734,
+        "line_end": 87736,
+        "page": 50413
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The 3,005 count is the IPPS acute-care hospital set used in the analysis, and 250078 was wrongly excluded as an REH, so the count increases by one."
+    }
+   },
+   {
+    "item": "I045",
+    "status": "supported",
+    "claim": "The comparison of the FY 2027 DSH-eligible count (2,277) with the FY 2026 count (2,364) must be restated, since 250078 must be added to the FY 2027 universe.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88466,
+      "line_end": 88469,
+      "page": 50425
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "In addition, we note that there is a slight decrease in the number of projected DSH-eligible hospitals to 2,277 at the time of the development of this final rule compared to the 2,364 DSHs at the time of development of the FY 2026 IPPS/LTCH PPS final rule (90 FR 36536).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88466,
+       "line_end": 88469,
+       "page": 50425
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88466,
+        "line_end": 88469,
+        "page": 50425
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88466,
+        "line_end": 88469,
+        "page": 50425
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The quoted 2.9 percent is a comparison of the FY 2027 total to the fixed FY 2026 total, so any change in FY 2027 UCP requires restating the percentage."
+    }
+   },
+   {
+    "item": "I046",
+    "status": "supported",
+    "claim": "The capital payment changes by reclassification status must be recomputed: 360068 moves from the rural-reclassified group to the non-reclassified group (its \u00a7412.103 reclassification was canceled) and 250078 is an urban MGCRB-reclassified hospital that was omitted.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 90800,
+      "line_end": 90806,
+      "page": 50447
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "Urban reclassified hospitals are expected to experience an increase in capital payments per case of 3.2 percent; urban non-reclassified hospitals are expected to experience an increase in capital payments of 2.4 percent. Rural reclassified hospitals are expected to experience an increase in capital payments per case of 3.0 percent; rural non-reclassified hospitals are expected to experience an increase in capital payments per case of 3.0 percent.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 90800,
+       "line_end": 90806,
+       "page": 50447
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 90800,
+        "line_end": 90806,
+        "page": 50447
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 90800,
+        "line_end": 90806,
+        "page": 50447
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The capital impact analysis groups hospitals by reclassification status, and 360068 moves out of rural-reclassified status while 250078 is an omitted urban MGCRB-reclassified hospital."
+    }
+   },
+   {
+    "item": "I048",
+    "status": "supported",
+    "claim": "The MS-DRG relative-weight columns in Table 5 must be regenerated from the corrected CCRs; individual MS-DRG weights may change.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-FR_Table_5.txt",
+      "line_start": 4,
+      "line_end": 770,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "expand",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "Weights - Before Cap",
+      "location": {
+       "doc": "tables/CMS-1849-FR_Table_5.txt",
+       "line_start": 3,
+       "line_end": 3,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-FR_Table_5.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-FR_Table_5.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "After we multiplied the total charges for each MS-DRG in each of the 19 cost centers by the corresponding national average CCR, we summed the 19 ``costs'' across each MS-DRG to produce a total standardized cost for the MS-DRG.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 8704,
+       "line_end": 8711,
+       "page": 49673
+      },
+      "check": {
+       "status": "elsewhere",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 8704,
+        "line_end": 8711,
+        "page": 49673
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 9127,
+        "line_end": 9127,
+        "page": 49676
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Table 5 weights are built from the 19 national average CCRs, and the CCR calculation removes REHs, so correcting CCN 250078's REH status changes the CCR inputs and requires regenerating the weight columns."
+    }
+   },
+   {
+    "item": "I049",
+    "status": "supported",
+    "claim": "Factor 1 and the underlying Medicare DSH estimates ($15.767 billion, $3.94 billion, and $11,825,250,000) must be recalculated using corrected IPPS payment parameters.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 22501,
+      "line_end": 22515,
+      "page": 49818
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "The June 2026 OACT estimate for Medicare DSH payments for FY 2027, without regard to application of section 1886(r)(1) of the Act, is approximately $15.767 billion.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22501,
+       "line_end": 22503,
+       "page": 49818
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22501,
+        "line_end": 22503,
+        "page": 49818
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22501,
+        "line_end": 22503,
+        "page": 49818
+       }
+      }
+     },
+     {
+      "quote": "Therefore, the final Factor 1 for FY 2027 is $11,825,250,000, which is equal to 75 percent of the total amount of estimated Medicare DSH payments for FY 2027 ($15,767,000,000 minus $3,941,750,000).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22512,
+       "line_end": 22515,
+       "page": 49818
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22512,
+        "line_end": 22515,
+        "page": 49818
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22512,
+        "line_end": 22515,
+        "page": 49818
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Factor 1 is 75% of estimated Medicare DSH payments, and DSH is a percentage add-on to IPPS DRG payments, so correcting the IPPS wage/reclassification inputs changes the aggregate DSH estimate."
+    }
+   },
+   {
+    "item": "I050",
+    "status": "supported",
+    "claim": "The estimated $258 million decrease in aggregate low-volume hospital payments must be re-estimated because the payment adjustment is based on per-discharge IPPS payments, which change with the corrected wage index and rates.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88596,
+      "line_end": 88600,
+      "page": 50426
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "we estimate the expiration of the temporary changes to the low-volume hospital payment policy effective for discharges occurring on or after January 1, 2027, and subsequent years would decrease aggregate low-volume hospital payments by $258 million in FY 2027 as compared to FY 2026.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88596,
+       "line_end": 88600,
+       "page": 50426
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88596,
+        "line_end": 88600,
+        "page": 50426
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88596,
+        "line_end": 88600,
+        "page": 50426
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The low-volume hospital adjustment is based on total per-discharge IPPS payments, so the $258 million aggregate estimate must be re-run when the corrected wage index and rates change those per-discharge amounts."
+    }
+   },
+   {
+    "item": "I051",
+    "status": "supported",
+    "claim": "Both the $418 million alternative-pathway and $481 million traditional-pathway NTAP totals must be re-estimated because NTAP is limited by the standard MS-DRG payment, which changes with the corrected rates and weights.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88331,
+      "line_end": 88345,
+      "page": 50422
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Based on preliminary information from the applicants at the time of this final rule, we estimate that total payments for the technologies approved under the alternative pathway will be approximately $418 million for FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88331,
+       "line_end": 88333,
+       "page": 50422
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88331,
+        "line_end": 88333,
+        "page": 50422
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88331,
+        "line_end": 88333,
+        "page": 50422
+       }
+      }
+     },
+     {
+      "quote": "Based on information from the applicants at the time of rulemaking, we estimate that total payments for the technologies for which we are making new technology add-on payment is approximately $481 million for FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88343,
+       "line_end": 88345,
+       "page": 50422
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88343,
+        "line_end": 88345,
+        "page": 50422
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88343,
+        "line_end": 88345,
+        "page": 50422
+       }
+      }
+     },
+     {
+      "quote": "65 percent of the amount by which the costs of the case exceed the standard MS-DRG payment for the case",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88277,
+       "line_end": 88279,
+       "page": 50420
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88277,
+        "line_end": 88279,
+        "page": 50420
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88277,
+        "line_end": 88279,
+        "page": 50420
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "NTAP is capped at 65% of the excess over the standard MS-DRG payment, so the corrected rates and weights require re-estimating both the $418 million and $481 million totals."
+    }
+   },
+   {
+    "item": "I052",
+    "status": "supported",
+    "claim": "The estimated $1.9 billion available for FY 2027 Hospital VBP incentive payments must be recalculated because it is based on the applicable percent of base operating DRG payments, which change with the standardized amount.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 31518,
+      "line_end": 31523,
+      "page": 49901
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Under section 1886(o)(7)(C)(v) of the Act, the applicable percent for the FY 2027 program year is 2.00 percent. Using the methodology we adopted in the FY 2013 IPPS/LTCH PPS final rule (77 FR 53571 through 53573), we estimate that the total amount available for value-based incentive payments for FY 2027 is approximately $1.9 billion, based on the December 2025 update of the FY 2025 MedPAR file.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 31518,
+       "line_end": 31523,
+       "page": 49901
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 31518,
+        "line_end": 31523,
+        "page": 49901
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 31518,
+        "line_end": 31523,
+        "page": 49901
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The VBP pool is the 2.00 percent applicable percent of base operating DRG payments, so the $1.9 billion estimate must be recalculated when those payments change."
+    }
+   },
+   {
+    "item": "I053",
+    "status": "supported",
+    "claim": "The $170 million sepsis-related penalty estimate and the $361 million total estimated Medicare savings under the Hospital Readmissions Reduction Program must be recalculated because the program reduces base operating DRG payments, which change with the corrected rates.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88720,
+      "line_end": 88752,
+      "page": 50427
+     }
+    ],
+    "found_by": [
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "predicted to be $170 million as reported in Table V.I.-05.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88720,
+       "line_end": 88721,
+       "page": 50427
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88720,
+        "line_end": 88721,
+        "page": 50427
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88720,
+        "line_end": 88721,
+        "page": 50427
+       }
+      }
+     },
+     {
+      "quote": "The total estimated Medicare savings for all hospitals is about $361 million.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88750,
+       "line_end": 88752,
+       "page": 50427
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88750,
+        "line_end": 88752,
+        "page": 50427
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88750,
+        "line_end": 88752,
+        "page": 50427
+       }
+      }
+     },
+     {
+      "quote": "The Hospital Readmissions Reduction Program requires a reduction to a hospital's base operating diagnosis-related group (DRG) payments to account for excess readmissions of selected applicable conditions and procedures.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88725,
+       "line_end": 88728,
+       "page": 50427
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88725,
+        "line_end": 88728,
+        "page": 50427
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88725,
+        "line_end": 88728,
+        "page": 50427
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The HRRP penalty is a reduction of base operating DRG payments, so correcting those payments changes the $170 million sepsis penalty and $361 million total savings estimates."
+    }
+   },
+   {
+    "item": "I054",
+    "status": "supported",
+    "claim": "The rural floor budget neutrality adjustment applied to the FY 2027 wage index must be recalculated because the set of \u00a7412.103 hospitals included in the rural floor changes when CCN 360068's rural reclassification is canceled.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 81449,
+      "line_end": 81455,
+      "page": 50369
+     }
+    ],
+    "found_by": [
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "For FY 2027, consistent with current law, we are applying the rural floor budget neutrality adjustment to hospital wage indexes.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 81449,
+       "line_end": 81455,
+       "page": 50369
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81449,
+        "line_end": 81455,
+        "page": 50369
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 81449,
+        "line_end": 81455,
+        "page": 50369
+       }
+      }
+     },
+     {
+      "quote": "we would include the wage data of Sec.  412.103 hospitals that have no Medicare Geographic Classification Review Board (MGCRB) or Lugar reclassification in the calculation of the rural floor",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 21001,
+       "line_end": 21004,
+       "page": 49804
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21001,
+        "line_end": 21004,
+        "page": 49804
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 21001,
+        "line_end": 21004,
+        "page": 49804
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The rule applies a rural floor budget neutrality adjustment to FY 2027 wage indexes (rule_FY2027_IPPS_final_2026-15833.txt:81449-81455), and the rural floor calculation includes wage data of \u00a7412.103 hospitals (rule_FY2027_IPPS_final_2026-15833.txt:21001-21004), so removing CCN 360068 from \u00a7412.103 rural reclassification changes that calculation and its budget neutrality adjustment."
+    }
+   },
+   {
+    "item": "I055",
+    "status": "supported",
+    "claim": "The Canton-Massillon, OH wage-index row must be recalculated because its final wage index is the Ohio rural floor, which changes when CCN 360068 is removed from the rural-floor calculation.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_3.txt",
+      "line_start": 170,
+      "line_end": 170,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "15940\t\"Canton-Massillon, OH\"\tOH\t36\t47.6501\t45.3887\t0.8812\t0.9170\t\t\t\t\tY\t\t0.7885",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 170,
+       "line_end": 170,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 170,
+        "line_end": 170,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 170,
+        "line_end": 170,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "36\tOHIO\tOH\t36\t48.8740\t46.7508\t0.8812\t0.9170\t0.8812\t0.9170",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 69,
+       "line_end": 69,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The Cleveland row's final index (0.8812) equals the Ohio rural wage index and is flagged rural-floor eligible with a pre-floor value of 0.8782, so it too depends on the Ohio rural floor calculation affected by CCN 360068."
+    }
+   },
+   {
+    "item": "I056",
+    "status": "supported",
+    "claim": "The Lima, OH wage-index row must be recalculated because its final wage index is the Ohio rural floor, which changes when CCN 360068 is removed from the rural-floor calculation.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_3.txt",
+      "line_start": 371,
+      "line_end": 371,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "30620\t\"Lima, OH\"\tOH\t36\t52.4178\t51.9824\t0.8812\t0.9170\t0.8812\t0.9170\t\t\tY\t\t0.8674\t\tY\t\t0.8458",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 371,
+       "line_end": 371,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 371,
+        "line_end": 371,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 371,
+        "line_end": 371,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "36\tOHIO\tOH\t36\t48.8740\t46.7508\t0.8812\t0.9170\t0.8812\t0.9170",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 69,
+       "line_end": 69,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The Lima row's final index (0.8812) equals the Ohio rural wage index and is flagged rural-floor eligible with a pre-floor value of 0.8674, so it depends on the Ohio rural floor that CCN 360068's removal would alter."
+    }
+   },
+   {
+    "item": "I057",
+    "status": "supported",
+    "claim": "The Youngstown-Warren, OH wage-index row must be recalculated because its final wage index is the Ohio rural floor, which changes when CCN 360068 is removed from the rural-floor calculation.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_3.txt",
+      "line_start": 616,
+      "line_end": 616,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole"
+    ],
+    "evidence": [
+     {
+      "quote": "49660\t\"Youngstown-Warren, OH\"\tOH\t36\t46.1074\t47.2200\t0.8812\t0.9170\t0.8812\t0.9170\t\t\tY\t\t0.7630\t\tY\t\t0.7630",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 616,
+       "line_end": 616,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 616,
+        "line_end": 616,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 616,
+        "line_end": 616,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "36\tOHIO\tOH\t36\t48.8740\t46.7508\t0.8812\t0.9170\t0.8812\t0.9170",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 69,
+       "line_end": 69,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 69,
+        "line_end": 69,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "supported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The Youngstown-Warren row's final index (0.8812) equals the Ohio rural wage index and is flagged rural-floor eligible with a pre-floor value of 0.7630, so a change to the Ohio rural floor (driven by removing CCN 360068's \u00a7412.103 rural wage data) changes this row."
+    }
+   }
+  ],
+  "unsupported": [
+   {
+    "item": "I011",
+    "status": "unsupported",
+    "claim": "Table 18 must change for CCN 250078 and for every hospital's Factor 3. Once 250078 is treated as an IPPS hospital it must be listed with its own Factor 3 (computed from its Worksheet S-10 uncompensated care) and its DSH projection, and because Factor 3 is each hospital's share of the aggregate uncompensated care of all DSH-receiving hospitals, adding it to that aggregate changes all other Factor 3 values.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1840-FR_Table_18_.txt",
+      "line_start": 3,
+      "line_end": 3,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "PROV\tFactor 3\tProjected to Receive DSH in FY 2027*",
+      "location": {
+       "doc": "tables/CMS-1840-FR_Table_18_.txt",
+       "line_start": 3,
+       "line_end": 3,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1840-FR_Table_18_.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1840-FR_Table_18_.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Section 1886(r)(2)(C) of the Act states that Factor 3 is equal to the percent, for each subsection (d) hospital, that represents the quotient of: (1) the amount of uncompensated care for such hospital for a period selected by the Secretary (as estimated by the Secretary, based on appropriate data",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 22877,
+       "line_end": 22887,
+       "page": 49821
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22877,
+        "line_end": 22887,
+        "page": 49821
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 22877,
+        "line_end": 22887,
+        "page": 49821
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "unsupported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Table 18 already lists CCN 250078 with Factor 3 0.000996049 and projected DSH status 'NO', and the correction does not establish that it becomes DSH-eligible or enters the denominator."
+    }
+   },
+   {
+    "item": "I012",
+    "status": "unsupported",
+    "claim": "The Toledo CBSA average hourly wage and wage index must be recalculated after CCN 360068's wage data is attributed to its geographic CBSA 45780 rather than rural Ohio.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_3.txt",
+      "line_start": 560,
+      "line_end": 560,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/wide"
+    ],
+    "evidence": [
+     {
+      "quote": "45780\t\"Toledo, OH\"\tOH\t36\t52.5105\t50.5240\t0.8812\t0.9170\t0.8812\t0.9170",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 560,
+       "line_end": 560,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 560,
+        "line_end": 560,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 560,
+        "line_end": 560,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Each hospital is assigned to its appropriate urban or rural labor market area before any reclassifications under section 1886(d)(8)(B), 1886(d)(8)(E), or 1886(d)(10) of the Act. Within each urban or rural labor market area, we add the total adjusted salaries plus wage-related costs obtained in Step 5 for all hospitals in that area to determine the total adjusted salaries plus wage-related costs for the labor market area.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 20127,
+       "line_end": 20137,
+       "page": 49796
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20127,
+        "line_end": 20137,
+        "page": 49796
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20127,
+        "line_end": 20137,
+        "page": 49796
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "unsupported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The rule states hospitals are assigned to their labor market area before reclassifications, and \u00a7412.103 hospitals' wage data are added to rural-floor/rural wage-index calculations rather than removed from their geographic CBSA, so cancelling 360068's rural reclassification does not establish a change to Toledo's CBSA wage index computation."
+    }
+   },
+   {
+    "item": "I042",
+    "status": "unsupported",
+    "claim": "Row for CCN 250078 shows a Factor 3 value but 'NO' for projected DSH receipt. Because 250078 is a current IPPS hospital that should not have been excluded from ratesetting, this row must be recomputed (DSH projection and Factor 3 share) and the hospital treated as part of the DSH-eligible universe.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1840-FR_Table_18_.txt",
+      "line_start": 1467,
+      "line_end": 1467,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "250078\t0.000996049\tNO",
+      "location": {
+       "doc": "tables/CMS-1840-FR_Table_18_.txt",
+       "line_start": 1467,
+       "line_end": 1467,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1840-FR_Table_18_.txt",
+        "line_start": 1467,
+        "line_end": 1467,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1840-FR_Table_18_.txt",
+        "line_start": 1467,
+        "line_end": 1467,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "PROV\tFactor 3\tProjected to Receive DSH in FY 2027*",
+      "location": {
+       "doc": "tables/CMS-1840-FR_Table_18_.txt",
+       "line_start": 3,
+       "line_end": 3,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1840-FR_Table_18_.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1840-FR_Table_18_.txt",
+        "line_start": 3,
+        "line_end": 3,
+        "page": null
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "unsupported",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The cited row shows Factor 3 with 'NO' projected DSH receipt, and no passage establishes that correcting REH status makes 250078 DSH-eligible or changes that projection."
+    }
+   }
+  ],
+  "unresolved": [
+   {
+    "item": "I003",
+    "status": "unresolved",
+    "claim": "The MGCRB reclassification counts must change. CCN 250078 has an MGCRB reclassification to CBSA 25060 for FY 2027 and was wrongly left out of the wage-index calculation, so it must be counted among hospitals approved for MGCRB wage-index reclassification in FY 2027 and among all hospitals in MGCRB reclassification status for FY 2027.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 20597,
+      "line_end": 20608,
+      "page": 49801
+     }
+    ],
+    "found_by": [
+     "whole",
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "There are 501 hospitals approved for wage index reclassifications by the MGCRB starting in FY 2027.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 20597,
+       "line_end": 20598,
+       "page": 49801
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20597,
+        "line_end": 20598,
+        "page": 49801
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20597,
+        "line_end": 20598,
+        "page": 49801
+       }
+      }
+     },
+     {
+      "quote": "Of all the hospitals approved for reclassification for FY 2025, FY 2026, and FY 2027, 1,118 hospitals (approximately 35 percent of IPPS hospitals) are in a MGCRB reclassification status for FY 2027 (with 302 of these hospitals reclassified back to their urban geographic location).",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 20606,
+       "line_end": 20608,
+       "page": 49801
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20606,
+        "line_end": 20608,
+        "page": 49801
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 20606,
+        "line_end": 20608,
+        "page": 49801
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "uncertain",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The MGCRB counts are stated, but the corpus does not show whether CCN 250078 was omitted from them or that those counts are derived from wage-index inclusion."
+    }
+   },
+   {
+    "item": "I013",
+    "status": "unresolved",
+    "claim": "The Gulfport-Biloxi CBSA row must be recalculated/updated because CCN 250078 is an IPPS hospital with an MGCRB reclassification to CBSA 25060 and was wrongly excluded as an REH.",
+    "anchors": [
+     {
+      "doc": "tables/CMS-1849-F_Table_3.txt",
+      "line_start": 289,
+      "line_end": 289,
+      "page": null
+     }
+    ],
+    "found_by": [
+     "whole",
+     "lens/gaps"
+    ],
+    "evidence": [
+     {
+      "quote": "25060\t\"Gulfport-Biloxi, MS\"\tMS\t25\t43.9571\t43.1138\t0.7274\t0.8042\t0.7274\t0.8042",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 289,
+       "line_end": 289,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 289,
+        "line_end": 289,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 289,
+        "line_end": 289,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "Wage Index\tGAF\tReclassified Wage Index\tReclassified GAF",
+      "location": {
+       "doc": "tables/CMS-1849-F_Table_3.txt",
+       "line_start": 2,
+       "line_end": 2,
+       "page": null
+      },
+      "check": {
+       "status": "exact",
+       "cited": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       },
+       "found": {
+        "doc": "tables/CMS-1849-F_Table_3.txt",
+        "line_start": 2,
+        "line_end": 2,
+        "page": null
+       }
+      }
+     },
+     {
+      "quote": "any hospital that is designated as a CAH or REH by 7 days prior to the publication of the preliminary wage index public use file (PUF) is excluded from the calculation of the wage index.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 19521,
+       "line_end": 19525,
+       "page": 49791
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19521,
+        "line_end": 19525,
+        "page": 49791
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 19521,
+        "line_end": 19525,
+        "page": 49791
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "uncertain",
+     "method": "savant-whole-record-adjudication",
+     "reason": "Restoring an excluded hospital's wage data would change the CBSA in which it is geographically located, but the corpus does not show CCN 250078's geographic CBSA, and an MGCRB reclassification to CBSA 25060 by itself does not affect that CBSA's average hourly wage or wage index computation."
+    }
+   },
+   {
+    "item": "I030",
+    "status": "unresolved",
+    "claim": "CCN 360068 must be treated as an urban teaching hospital for IME/DGME cap-building purposes, since its \u00a7412.103 rural reclassification is no longer in effect for FY 2027: it gets a single five-year cap-building window instead of a separate cap adjustment each time it starts a new program, so its cap adjustment must be recalculated.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 26129,
+      "line_end": 26133,
+      "page": 49852
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "Rather, a new urban teaching hospital receives a single five-year cap-building window to start new residency programs and grow those new residency programs, after which point its IME and DGME caps are permanently set. However, a rural teaching hospital may receive a separate cap adjustment each time it starts a new program.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 26129,
+       "line_end": 26133,
+       "page": 49852
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 26129,
+        "line_end": 26133,
+        "page": 49852
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 26129,
+        "line_end": 26133,
+        "page": 49852
+       }
+      }
+     },
+     {
+      "quote": "in light of the ability of urban hospitals to reclassify as rural under 42 CFR 412.103 for IME payment purposes and thus to receive additional IME cap slots for any new program started",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 26175,
+       "line_end": 26178,
+       "page": 49853
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 26175,
+        "line_end": 26178,
+        "page": 49853
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 26175,
+        "line_end": 26178,
+        "page": 49853
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "uncertain",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The GME passages establish rural-reclassification cap-building rules, but the corpus does not show that 360068 trains residents or has an IME/DGME cap-building period."
+    }
+   },
+   {
+    "item": "I044",
+    "status": "unresolved",
+    "claim": "The stated number of hospitals projected to be DSH-eligible in FY 2027 (2,277) must be recomputed to include 250078, which was wrongly excluded from the IPPS/DSH analysis.",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 88432,
+      "line_end": 88436,
+      "page": 50423
+     }
+    ],
+    "found_by": [
+     "window"
+    ],
+    "evidence": [
+     {
+      "quote": "Our analysis included 2,277 hospitals that are projected to be DSH-eligible in FY 2027. Our analysis did not include hospitals that had terminated their participation in the Medicare program as of June 10, 2026, Maryland hospitals, new hospitals, and SCHs that are expected to be paid based on their hospital-specific rates.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 88432,
+       "line_end": 88436,
+       "page": 50423
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88432,
+        "line_end": 88436,
+        "page": 50423
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 88432,
+        "line_end": 88436,
+        "page": 50423
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "uncertain",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The passage supports that supplemental payments depend on FY 2027 UCP, but it does not establish the asserted Factor 3 renormalization to include 250078."
+    }
+   },
+   {
+    "item": "I047",
+    "status": "unresolved",
+    "claim": "The small-entity counts (approximately 1,385 of 3,005 IPPS hospitals) must be recomputed because 250078 is added to the IPPS hospital universe (the 319 LTCH count is unaffected).",
+    "anchors": [
+     {
+      "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+      "line_start": 91852,
+      "line_end": 91854,
+      "page": 50458
+     }
+    ],
+    "found_by": [
+     "window",
+     "expand"
+    ],
+    "evidence": [
+     {
+      "quote": "Using these assumptions, we estimate that of the 3,005 IPPS hospitals, approximately 1,385 are small entities, and of the 319 LTCHs, approximately 147 are small entities.",
+      "location": {
+       "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+       "line_start": 91851,
+       "line_end": 91854,
+       "page": 50458
+      },
+      "check": {
+       "status": "normalized",
+       "cited": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 91851,
+        "line_end": 91854,
+        "page": 50458
+       },
+       "found": {
+        "doc": "rule_FY2027_IPPS_final_2026-15833.txt",
+        "line_start": 91851,
+        "line_end": 91854,
+        "page": 50458
+       }
+      }
+     }
+    ],
+    "verdict": {
+     "verdict": "uncertain",
+     "method": "savant-whole-record-adjudication",
+     "reason": "The IPPS hospital universe changes, but the corpus does not show whether 250078 is a small entity, so the 1,385 small-entity count may or may not change."
+    }
+   }
+  ]
+ },
+ "counts": {
+  "proposed": 0,
+  "evidence_failed": 25,
+  "evidence_verified": 0,
+  "supported": 49,
+  "unsupported": 3,
+  "unresolved": 5
+ },
+ "assessment": {
+  "certifiable": false,
+  "estimates": [
+   {
+    "ci95": [
+     58.9,
+     119.04
+    ],
+    "detail": {
+     "q1": 26,
+     "q2": 11,
+     "samples": 7
+    },
+    "estimate": 75.34,
+    "method": "chao2",
+    "observed": 49,
+    "remaining_upper": 70.04
+   },
+   {
+    "ci95": [
+     27.0,
+     212.18
+    ],
+    "detail": {
+     "n1": 11,
+     "n2": 17,
+     "overlap": 1
+    },
+    "estimate": 107.0,
+    "method": "chapman:expandxlens",
+    "observed": 27,
+    "remaining_upper": 185.18
+   },
+   {
+    "ci95": [
+     28.0,
+     102.57
+    ],
+    "detail": {
+     "n1": 11,
+     "n2": 20,
+     "overlap": 3
+    },
+    "estimate": 62.0,
+    "method": "chapman:expandxwhole",
+    "observed": 28,
+    "remaining_upper": 74.57
+   },
+   {
+    "ci95": [
+     39.0,
+     99.33
+    ],
+    "detail": {
+     "n1": 11,
+     "n2": 33,
+     "overlap": 5
+    },
+    "estimate": 67.0,
+    "method": "chapman:expandxwindow",
+    "observed": 39,
+    "remaining_upper": 60.33
+   },
+   {
+    "ci95": [
+     26.0,
+     36.97
+    ],
+    "detail": {
+     "n1": 17,
+     "n2": 20,
+     "overlap": 11
+    },
+    "estimate": 30.5,
+    "method": "chapman:lensxwhole",
+    "observed": 26,
+    "remaining_upper": 10.97
+   },
+   {
+    "ci95": [
+     40.0,
+     70.78
+    ],
+    "detail": {
+     "n1": 17,
+     "n2": 33,
+     "overlap": 10
+    },
+    "estimate": 54.64,
+    "method": "chapman:lensxwindow",
+    "observed": 40,
+    "remaining_upper": 30.78
+   },
+   {
+    "ci95": [
+     42.0,
+     75.53
+    ],
+    "detail": {
+     "n1": 20,
+     "n2": 33,
+     "overlap": 11
+    },
+    "estimate": 58.5,
+    "method": "chapman:wholexwindow",
+    "observed": 42,
+    "remaining_upper": 33.53
+   }
+  ],
+  "evidence_validity": 0.916,
+  "families": {
+   "expand": 11,
+   "lens": 17,
+   "whole": 20,
+   "window": 33
+  },
+  "reasons": [
+   "chao2: up to 70.0 items may remain unfound (allowed 7.5)",
+   "chapman:expandxlens: up to 185.2 items may remain unfound (allowed 10.7)",
+   "chapman:expandxwhole: up to 74.6 items may remain unfound (allowed 6.2)",
+   "chapman:expandxwindow: up to 60.3 items may remain unfound (allowed 6.7)",
+   "chapman:lensxwhole: up to 11.0 items may remain unfound (allowed 3.1)",
+   "chapman:lensxwindow: up to 30.8 items may remain unfound (allowed 5.5)",
+   "chapman:wholexwindow: up to 33.5 items may remain unfound (allowed 5.9)",
+   "5 findings remain unresolved"
+  ],
+  "support_rate": 0.873,
+  "supported_items": 49
+ },
+ "assumptions": [
+  "Closed population: the set of true items does not change while the investigation runs.",
+  "Items are deduplicated by location; one item split across locations counts more than once.",
+  "Only supported items are counted: quotes that exist and that establish the claim. Unsupported or unresolved findings never enter an estimate.",
+  "Chao2 is a lower-bound estimator when items differ in how detectable they are; its interval is approximate and too narrow with few samples.",
+  "Samples from one method share its blind spots, so no single method can certify; between-method estimates assume the methods detect items independently, and positive dependence still biases them low.",
+  "A repeated failure to find something does not establish its absence: an item that every method used cannot see is outside every bound."
+ ],
+ "coverage": {
+  "documents": 13,
+  "documents_with_findings": 9,
+  "documents_with_supported_findings": 7,
+  "documents_never_reported": 4
+ },
+ "runs": [
+  {
+   "run_id": "R01-whole",
+   "strategy": "whole",
+   "usage": {
+    "cached_tokens": 1844736,
+    "calls": 1,
+    "cost_usd": 0.032772,
+    "input_tokens": 1844773,
+    "output_tokens": 28641,
+    "seconds": 487.38
+   },
+   "wall_seconds": 487.44,
+   "findings": 14
+  },
+  {
+   "run_id": "R02-whole",
+   "strategy": "whole",
+   "usage": {
+    "cached_tokens": 1844736,
+    "calls": 1,
+    "cost_usd": 0.033696,
+    "input_tokens": 1844773,
+    "output_tokens": 30489,
+    "seconds": 545.16
+   },
+   "wall_seconds": 545.28,
+   "findings": 24
+  },
+  {
+   "run_id": "R03-window",
+   "strategy": "window",
+   "usage": {
+    "cached_tokens": 0,
+    "calls": 15,
+    "cost_usd": 0.250286,
+    "input_tokens": 1851103,
+    "output_tokens": 130353,
+    "seconds": 2316.18
+   },
+   "wall_seconds": 789.67,
+   "findings": 65
+  },
+  {
+   "run_id": "R04-expand",
+   "strategy": "expand",
+   "usage": {
+    "cached_tokens": 1847040,
+    "calls": 1,
+    "cost_usd": 0.033372,
+    "input_tokens": 1847159,
+    "output_tokens": 29779,
+    "seconds": 531.9
+   },
+   "wall_seconds": 2136.23,
+   "findings": 20
+  },
+  {
+   "run_id": "R05-lens-gaps",
+   "strategy": "lens/gaps",
+   "usage": {
+    "cached_tokens": 1844736,
+    "calls": 1,
+    "cost_usd": 0.033517,
+    "input_tokens": 1844902,
+    "output_tokens": 30106,
+    "seconds": 579.81
+   },
+   "wall_seconds": 579.91,
+   "findings": 8
+  },
+  {
+   "run_id": "R06-lens-wide",
+   "strategy": "lens/wide",
+   "usage": {
+    "cached_tokens": 1844736,
+    "calls": 1,
+    "cost_usd": 0.029895,
+    "input_tokens": 1844809,
+    "output_tokens": 22880,
+    "seconds": 486.71
+   },
+   "wall_seconds": 486.77,
+   "findings": 24
+  },
+  {
+   "run_id": "R07-whole",
+   "strategy": "whole",
+   "usage": {
+    "cached_tokens": 1844352,
+    "calls": 1,
+    "cost_usd": 0.031628,
+    "input_tokens": 1844773,
+    "output_tokens": 26285,
+    "seconds": 562.83
+   },
+   "wall_seconds": 562.88,
+   "findings": 20
+  }
+ ],
+ "decisions": [
+  {
+   "seq": 2,
+   "action": "run",
+   "rule": "P2-replicate",
+   "explanation": "an estimate needs at least two independent whole-record investigations",
+   "strategy": "whole"
+  },
+  {
+   "seq": 9,
+   "action": "run",
+   "rule": "P2-replicate",
+   "explanation": "an estimate needs at least two independent whole-record investigations",
+   "strategy": "whole"
+  },
+  {
+   "seq": 16,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "window differs from what has been tried",
+   "strategy": "window"
+  },
+  {
+   "seq": 37,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "expand differs from what has been tried",
+   "strategy": "expand"
+  },
+  {
+   "seq": 44,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "lens/gaps differs from what has been tried",
+   "strategy": "lens"
+  },
+  {
+   "seq": 50,
+   "action": "run",
+   "rule": "P3-complement",
+   "explanation": "lens/wide differs from what has been tried (lens/gaps retired: it added nothing new)",
+   "strategy": "lens"
+  },
+  {
+   "seq": 57,
+   "action": "run",
+   "rule": "P4-resample",
+   "explanation": "whole-record reads are still adding supported items",
+   "strategy": "whole"
+  },
+  {
+   "seq": 64,
+   "action": "refuse",
+   "rule": "P6-refuse",
+   "explanation": "Coverage cannot be shown with the methods and budget available: chao2: up to 70.0 items may remain unfound (allowed 7.5); chapman:expandxlens: up to 185.2 items may remain unfound (allowed 10.7); chapman:expandxwhole: up to 74.6 items may remain unfound (allowed 6.2); chapman:expandxwindow: up to 60.3 items may remain unfound (allowed 6.7); chapman:lensxwhole: up to 11.0 items may remain unfound (allowed 3.1); chapman:lensxwindow: up to 30.8 items may remain unfound (allowed 5.5); chapman:wholexwindow: up to 33.5 items may remain unfound (allowed 5.9); 5 findings remain unresolved",
+   "strategy": null
+  }
+ ],
+ "timing": {
+  "to_first_progress_s": 433.0,
+  "to_first_information_s": 487.5,
+  "to_first_supported_finding_s": 717.1,
+  "to_decision_s": 9120.8
+ },
+ "usage": {
+  "input_tokens": 24006548,
+  "cached_tokens": 18449280,
+  "output_tokens": 361615,
+  "cost_usd": 0.921,
+  "calls": 27
+ },
+ "receipt": {
+  "events": 66,
+  "head": "1eeb756789f1e3d191c65119868891c3a34e97eb198bebf1e718df21eff26714",
+  "policy": {
+   "thresholds": {
+    "diminishing": 0.1,
+    "max_unresolved_share": 0.1,
+    "min_families": 2,
+    "min_support_rate": 0.6,
+    "min_validity": 0.9,
+    "rising": 0.2,
+    "tolerance": 0.1,
+    "unstable_jaccard": 0.3,
+    "whole_cap": 4
+   },
+   "version": "2.1"
+  },
+  "support_judge": "savant-whole-record-adjudication"
+ }
+}

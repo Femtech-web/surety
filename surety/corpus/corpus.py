@@ -32,6 +32,10 @@ class Document:
         return cls(path, lines, hashlib.sha256(text.encode("utf-8")).hexdigest(),
                    tuple(n for n, _ in marks), tuple(p for _, p in marks))
 
+    @property
+    def page_range(self) -> tuple[int, int] | None:
+        return (self._page_numbers[0], self._page_numbers[-1]) if self._page_numbers else None
+
     def page_at(self, line: int) -> int | None:
         i = bisect.bisect_right(self._page_lines, line) - 1
         return self._page_numbers[i] if i >= 0 else None

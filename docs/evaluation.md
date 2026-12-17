@@ -74,12 +74,19 @@ Receipts recorded under policy v2.0 re-check their hash chain, fingerprint, quot
 | Nightshift | v2.0 | whole, whole, lens/wide, expand, whole | refused | 29 of 30 found; 0 supported findings wrong | $0.51 | 29 min |
 | Nightshift | v2.1 | whole, whole, lens/wide | **certified** | 28 of 30 found; 0 wrong; 1 unsupported finding excluded. The certified bound ("up to 2.8 may remain") held: 2 were missing | $0.18 (+$0.26 from a cold start) | 18 min |
 | IPPS | v2.0 | whole, whole, window, expand, lens/gaps, whole | refused | 14 of 24 groups (11 of 21 keyword-free); 15 of 33 true pages among 27 supported pages | $0.89 | 86 min |
-| IPPS | v2.1 | IPPS_V21_PATH | IPPS_V21_OUTCOME | IPPS_V21_TRUTH | IPPS_V21_COST | IPPS_V21_TIME |
+| IPPS | v2.1 | whole, whole, window, expand, lens/gaps, lens/wide, whole | refused | 14 of 24 groups (11 of 21 keyword-free); 18 of 33 true pages among 39 supported pages | $0.92 | 152 min |
 
 **What changed between v2.0 and v2.1, and why.**
 - **The flaw.** On Nightshift, v2.0 refused with two thirds of its budget left. One unproductive lens had retired every lens.
 - **The fix.** v2.1 retires each lens separately (`tests/regression/test_policy_lens_retirement.py`), and the rerun certified.
 - **The trade-off.** v2.0 found one more planted contradiction (29 vs 28), but it could not show that it had found enough. v2.1's certified bound held.
+
+**IPPS v2.1 also refused, and its receipt shows why.**
+- **The window sweep did most of the work.** Whole-record reads found 9, then 16 supported items. The complementary window sweep raised that to 39. Expansion and the lenses added the rest.
+- **Lenses retired one at a time.** `lens/gaps` added nothing new and was retired alone, so `lens/wide` still ran. That is v2.1's fix at work on a live record.
+- **The refusal named its blocker.** Every method in the change-impact set had been tried, and whole-record reads were retired for diminishing returns. Estimators still put up to 70 items unfound. So it refused with $0.58 of its budget left.
+- **A weakness it exposed.** The window sweep was the most productive method, and the policy never repeats it. Allowing a second sweep before refusing is the clearest next improvement.
+- **Merging, for comparison.** Merging whole-record reads stops early in 87% of orderings (Claim 2).
 
 **IPPS v2.0 refused, which is the right outcome.** Its supported findings covered 14 of 24 groups. Its estimators said up to 127 items might remain, so it did not certify. Of its 27 supported pages:
 - 15 are true pages;

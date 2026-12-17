@@ -5,5 +5,12 @@
   "summary": "Savant read 2.89M tokens of EU law, the Nightshift benchmark with 30 contradictions planted by its authors. Two whole-record reads and a complementary lens agreed, so the investigation certified with a stated bound on what may remain.",
   "outcome": "certified",
   "receipt_head": "8cae69f43ff3201802135d1f5111828118a303e3095119a996c63397c66e4d62"
+ },
+ {
+  "slug": "ipps-fy2027",
+  "title": "Change impact in a 1.55M-token Medicare rule",
+  "summary": "Savant searched the FY 2027 Medicare IPPS final rule for every location affected by two data errors that CMS later corrected. Seven runs over four methods found 18 of the 33 pages CMS corrected. Its estimators said up to 70 more might remain, so the investigation refused to certify and listed why.",
+  "outcome": "refused",
+  "receipt_head": "1eeb756789f1e3d191c65119868891c3a34e97eb198bebf1e718df21eff26714"
  }
 ]
