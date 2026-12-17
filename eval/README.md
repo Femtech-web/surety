@@ -11,6 +11,7 @@ Everything here measures Surety from outside. The engine (`surety/`) never impor
 | `data/live/` | Receipts of every live investigation, including the refused and the discarded runs; `make verify` re-derives them |
 | `data/exp-e/` | Recorded outputs of Experiment E (single whole-record reads, window sweeps) |
 | `data/injection-probe/` | The prompt-injection probe's record and receipt |
+| `data/sample-record-v1/` | The demo record as it was before its 17 December correction, so receipts made on it still re-derive |
 | `harness/holdout/` | Clean-room reimplementation of the Nightshift benchmark's preparation and scoring |
 | `harness/experiments/` | Experiment code from the research phase, kept exactly as run (it imports the earlier prototype; see `docs/research/`) |
 

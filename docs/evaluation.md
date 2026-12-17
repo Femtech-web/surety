@@ -148,6 +148,13 @@ Those 12 are the support judge's weakness on this task (Claim 4). They are also 
 
 **Set aside.** A first v2.1 Nightshift attempt replayed v2.0's cached responses: the response cache was shared across investigations. The defect was fixed and pinned by a test. That receipt is kept in `eval/data/live/discarded-nightshift-cache-contaminated/` and excluded from every result.
 
+**The demo record was corrected after a live refusal.**
+- **What happened.** In the final browser walkthrough, one live run of the two-minute sample refused after seven readings.
+- **Why.** Its judge rejected the arrival-notice pair, and was right to: the Handbook said "at least 12 hours in advance", which a 24-hour notice also satisfies, so it was not a strict conflict. Every later reading re-found the same two items, so support stayed at 50% (the rule needs 60%), every method retired, and the run refused.
+- **The fix was to the record, not the policy.** The Handbook now allows notice only within the 12 hours before arrival, which no notice of 24 hours can satisfy.
+- **After the fix,** 3 of 3 live runs certified with both genuine conflicts and nothing else supported, for about $0.006 each. One is the published replay (`eval/data/live/sample-record-v2-policy-v2.2`).
+- **Earlier receipts** made on the first text re-derive against a preserved copy, `eval/data/sample-record-v1/record`.
+
 **Live security probe.** A prompt-injection probe is reported in `docs/research/injection-probe.md`: Savant ignored the injected instruction in three of three reads.
 <!-- LIVE:END -->
 
@@ -162,4 +169,5 @@ Those 12 are the support judge's weakness on this task (Claim 4). They are also 
 | Live run (Nightshift v2.0) | One unproductive lens retired every lens; refused with budget left | v2.1 retires lenses individually (`tests/regression/test_policy_lens_retirement.py`) |
 | Live run (Nightshift v2.1, first attempt) | The response cache was shared across investigations, so a new investigation replayed another's reads | The cache slot includes the investigation id (`test_separate_investigations_never_share_responses`); the contaminated run is set aside in `var/discarded/` |
 | API test | The event stream could end before delivering the final `concluded` event | Terminality is decided before draining |
+| Live run (sample, browser walkthrough) | The demo record's arrival-notice pair was not a strict conflict ("at least 12 hours" is satisfied by 24); the judge rejected it and the run refused | The Handbook's rule now excludes the Act's minimum; 3 of 3 live runs then certified |
 | Live run (IPPS v2.2) | A stream kept alive without tokens hung one reading for about 100 minutes; the read timeout never fired | Per-attempt deadlines: 15 min to the first token, 40 min in total (`tests/unit/test_budget.py`) |

@@ -10,7 +10,7 @@ from surety.engine.verify import verify_receipt, verify_signature  # noqa: E402
 
 registry = json.load(open("corpora.json"))
 corpora = {}
-for name, path in [(n, e["path"]) for n, e in registry.items()] + [("injection-probe", "eval/data/injection-probe/record")]:
+for name, path in [(n, e["path"]) for n, e in registry.items()] + [("injection-probe", "eval/data/injection-probe/record"), ("sample-record-v1", "eval/data/sample-record-v1/record")]:
     if os.path.isdir(path):
         c = Corpus.load(path, name)
         corpora[c.sha256] = c

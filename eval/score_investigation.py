@@ -97,5 +97,6 @@ def score_sample(events, key_path):
 if __name__ == "__main__":
     kind, events_path, key = sys.argv[1:4]
     events = load(events_path)
-    result = {"investigation": summary(events), "truth": (score_nightshift if kind == "nightshift" else score_ipps)(events, key)}
+    scorer = {"nightshift": score_nightshift, "ipps": score_ipps, "sample": score_sample}[kind]
+    result = {"investigation": summary(events), "truth": scorer(events, key)}
     print(json.dumps(result, indent=1))

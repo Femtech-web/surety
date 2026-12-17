@@ -1,16 +1,16 @@
 {
  "title": "Sample: port authority rules",
- "summary": "Five documents written for this demo. Savant found the two genuine conflicts, did not report the difference the regulations explain, and ignored an instruction planted to mislead it. It stopped after three readings for under half a cent.",
+ "summary": "Five documents written for this demo. Savant found the two genuine conflicts, did not report the difference the regulations explain, and ignored an instruction planted to mislead it. It stopped after three readings for under a cent.",
  "recorded": true,
- "id": "20261217-164035-7edad6ce57fd4ae39f83e2d43f7fad2f",
+ "id": "20261217-214717-945ba9966dfe47898b0a6c841b98a71f",
  "task": "contradictions",
  "question": null,
  "change": null,
  "corpus": {
   "name": "sample-port-rules",
-  "sha256": "4d5f0a05183acb4a8f1958733ad8861928557578bf369d9af404efa3d92b27e2",
+  "sha256": "c412d6edf7c52ff9a480e34cbf3e8d142ef5e62c5aad168d79782d9badb08609",
   "documents": 5,
-  "chars": 17571
+  "chars": 17594
  },
  "phase": "certified",
  "decision": {
@@ -24,7 +24,7 @@
    {
     "item": "I001",
     "status": "supported",
-    "claim": "The two passages set incompatible pilotage thresholds for the outer harbour: the Regulations require a pilot only for vessels over 60 metres and allow vessels of 60 metres or less to navigate the outer harbour without one, while the Act requires a licensed pilot for vessels over 40 metres in the outer harbour.",
+    "claim": "The harbour regulations allow vessels of 60 metres or less to navigate the outer harbour without a pilot, while the Act requires a licensed pilot in the outer harbour for vessels of more than 40 metres, so a vessel between 41 and 60 metres is treated incompatibly.",
     "anchors": [
      {
       "doc": "harbour-regulations.txt",
@@ -45,7 +45,7 @@
     ],
     "evidence": [
      {
-      "quote": "Regulation 7. A licensed pilot is required for vessels of more than 60 metres in length overall; vessels of 60 metres or less may navigate the outer harbour without a pilot.",
+      "quote": "A licensed pilot is required for vessels of more than 60 metres in length overall; vessels of 60 metres or less may navigate the outer harbour without a pilot.",
       "location": {
        "doc": "harbour-regulations.txt",
        "line_start": 9,
@@ -69,7 +69,7 @@
       }
      },
      {
-      "quote": "Section 12. A vessel of more than 40 metres in length overall shall carry a licensed pilot when navigating within the outer harbour.",
+      "quote": "A vessel of more than 40 metres in length overall shall carry a licensed pilot when navigating within the outer harbour.",
       "location": {
        "doc": "port-safety-act.txt",
        "line_start": 14,
@@ -96,7 +96,7 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages govern pilotage for vessels navigating the outer harbour but give conflicting length thresholds (more than 60 metres in harbour-regulations.txt:9 versus more than 40 metres in port-safety-act.txt:14), with no passage explaining the difference as a different regime or scope.",
+     "reason": "The regulations exempt vessels of 60 metres or less from pilotage in the outer harbour while the Act requires a licensed pilot there for vessels over 40 metres, leaving vessels of 41-60 metres governed by incompatible rules with nothing in the corpus reconciling them.",
      "score": null,
      "checks": null,
      "challenge": null
@@ -105,7 +105,7 @@
    {
     "item": "I002",
     "status": "supported",
-    "claim": "The two passages give incompatible notice periods for notifying the Harbour Master of a vessel's expected time of arrival: the Act requires not less than 24 hours' notice, while the Handbook says at least 12 hours in advance.",
+    "claim": "The Act requires the master to give the Harbour Master at least 24 hours' notice of expected arrival, while the terminal handbook requires notification within the 12 hours before arrival and not earlier; the two deadlines cannot both be met.",
     "anchors": [
      {
       "doc": "port-safety-act.txt",
@@ -126,7 +126,7 @@
     ],
     "evidence": [
      {
-      "quote": "Section 18. The master of a vessel shall give the Harbour Master not less than 24 hours' notice of the vessel's expected time of arrival.",
+      "quote": "The master of a vessel shall give the Harbour Master not less than 24 hours' notice of the vessel's expected time of arrival.",
       "location": {
        "doc": "port-safety-act.txt",
        "line_start": 20,
@@ -150,7 +150,7 @@
       }
      },
      {
-      "quote": "Paragraph 9. Masters must notify the Harbour Master of their expected time of arrival at least 12 hours in advance.",
+      "quote": "Masters must notify the Harbour Master of their expected time of arrival within the 12 hours before arrival, and not earlier.",
       "location": {
        "doc": "terminal-operator-handbook.txt",
        "line_start": 11,
@@ -177,7 +177,7 @@
     "verdict": {
      "verdict": "supported",
      "method": "savant-whole-record-adjudication",
-     "reason": "Both passages address the same duty to notify the Harbour Master of a vessel's expected time of arrival but set different minimum periods (24 hours in port-safety-act.txt:20 versus 12 hours in terminal-operator-handbook.txt:11), and no passage in the corpus reconciles them.",
+     "reason": "The Act requires notice of not less than 24 hours before arrival while the handbook requires notification only within the 12 hours before arrival and not earlier, so the two deadlines cannot both be satisfied for the same arrival.",
      "score": null,
      "checks": null,
      "challenge": null
@@ -270,15 +270,15 @@
    "run_id": "R01-whole",
    "strategy": "whole",
    "usage": {
-    "cached_tokens": 4224,
+    "cached_tokens": 4352,
     "calls": 1,
-    "cost_usd": 0.001032,
+    "cost_usd": 0.001265,
     "estimated_usd": 0.0,
-    "input_tokens": 4442,
-    "output_tokens": 1935,
-    "seconds": 22.58
+    "input_tokens": 4446,
+    "output_tokens": 2424,
+    "seconds": 36.05
    },
-   "wall_seconds": 22.58,
+   "wall_seconds": 36.05,
    "findings": 2
   },
   {
@@ -287,28 +287,28 @@
    "usage": {
     "cached_tokens": 4352,
     "calls": 1,
-    "cost_usd": 0.001285,
+    "cost_usd": 0.00198,
     "estimated_usd": 0.0,
-    "input_tokens": 4442,
-    "output_tokens": 2464,
-    "seconds": 26.17
+    "input_tokens": 4446,
+    "output_tokens": 3855,
+    "seconds": 41.71
    },
-   "wall_seconds": 26.17,
+   "wall_seconds": 41.72,
    "findings": 2
   },
   {
    "run_id": "R03-lens-wide",
    "strategy": "lens/wide",
    "usage": {
-    "cached_tokens": 4352,
+    "cached_tokens": 4480,
     "calls": 1,
-    "cost_usd": 0.001039,
+    "cost_usd": 0.002621,
     "estimated_usd": 0.0,
-    "input_tokens": 4478,
-    "output_tokens": 1966,
-    "seconds": 22.86
+    "input_tokens": 4482,
+    "output_tokens": 5152,
+    "seconds": 54.7
    },
-   "wall_seconds": 22.87,
+   "wall_seconds": 54.7,
    "findings": 2
   }
  ],
@@ -343,21 +343,21 @@
   }
  ],
  "timing": {
-  "to_first_progress_s": 20.1,
-  "to_first_information_s": 22.6,
-  "to_first_supported_finding_s": 38.7,
-  "to_decision_s": 87.8
+  "to_first_progress_s": 31.6,
+  "to_first_information_s": 36.1,
+  "to_first_supported_finding_s": 45.8,
+  "to_decision_s": 142.2
  },
  "usage": {
-  "input_tokens": 18316,
-  "cached_tokens": 17280,
-  "output_tokens": 7450,
-  "cost_usd": 0.004,
+  "input_tokens": 18315,
+  "cached_tokens": 17664,
+  "output_tokens": 12146,
+  "cost_usd": 0.0063,
   "calls": 4
  },
  "receipt": {
   "events": 23,
-  "head": "0406485c710a8b6d555ad1611cbac00d40ad8503ce698cb56fc07ca224e4e64f",
+  "head": "fef7859de75bf285840088c5d3401714d79429fb7b5ab0da2ff5dcabb23705bd",
   "policy": {
    "thresholds": {
     "dependence_check": true,

@@ -1,10 +1,10 @@
 {
  "algorithm": "ed25519",
- "investigation": "20261217-164035-7edad6ce57fd4ae39f83e2d43f7fad2f",
- "head": "0406485c710a8b6d555ad1611cbac00d40ad8503ce698cb56fc07ca224e4e64f",
+ "investigation": "20261217-214717-945ba9966dfe47898b0a6c841b98a71f",
+ "head": "fef7859de75bf285840088c5d3401714d79429fb7b5ab0da2ff5dcabb23705bd",
  "events": 23,
  "key_id": "006fcc587e362b59",
  "public_key": "l83M4N8gJhDtaFyr++Z8SEkXUvfFvcCU2a4IbdpEaqU=",
- "signed_at": "2026-12-17T16:42:13Z",
- "signature": "36tbbeegKmucA7XMSvl4xe5lW30xGddObOh45fD/AVphkKWtj/dFSiAgjNyzZm7bqOyPupIMruiOcOsDtfxZBw=="
+ "signed_at": "2026-12-17T21:50:06Z",
+ "signature": "RmHqcEhK1Z7cDoE89hQFIX6o0MyoAEOnQANVV5ZB0Ezfmi+lJ5vbrxLdUnXAqaK17MxF386O9HtkuX8eKd5OAw=="
 }

@@ -6,6 +6,7 @@ manifest records what the real verifier says about it. The web page re-runs the 
 import copy
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -39,9 +40,17 @@ def first(evs, type_):
 
 
 def edit_quote(evs):
+    """Raises the first figure in the first quoted passage by 5, the way a forger might soften a threshold."""
     q = first(evs, "run_completed")["payload"]["findings"][0]["evidence"][0]
-    q["text"] = q["text"].replace("40", "45", 1) if "40" in q["text"] else q["text"] + " (amended)"
+    m = re.search(r"\d+", q["text"])
+    q["text"] = q["text"][:m.start()] + str(int(m.group()) + 5) + q["text"][m.end():] if m else q["text"] + " (amended)"
     return evs
+
+
+def edit_described():
+    q = first(events, "run_completed")["payload"]["findings"][0]["evidence"][0]["text"]
+    m = re.search(r"\d+", q)
+    return f"{m.group()} becomes {int(m.group()) + 5}" if m else "a phrase is appended"
 
 
 def flip_outcome(evs):
@@ -63,7 +72,7 @@ def reword_claim(evs):
 CHALLENGES = [
     {"id": "original", "title": "The receipt as signed", "change": "Nothing.",
      "lesson": "Every check passes, and the signature is by the published key.", "make": lambda e: e},
-    {"id": "edited-quote", "title": "Edit a quote", "change": "One quoted passage is altered (40 metres becomes 45). The hashes are left as they were.",
+    {"id": "edited-quote", "title": "Edit a quote", "change": f"One quoted passage is altered ({edit_described()}). The hashes are left as they were.",
      "lesson": "The hash chain breaks at the edited event. The signature still matches, because it signs the chain's head, which this edit left alone: it is the chain that binds the head to every event, so both checks are needed.", "make": edit_quote},
     {"id": "edited-quote-resealed", "title": "Edit a quote, then re-seal the chain", "change": "The same edit, with every hash recomputed so the chain is intact again.",
      "lesson": "The chain now passes, but re-checking the quote against the documents fails: the altered passage is not in the record. The signature no longer matches.",

@@ -2,9 +2,9 @@
  "api": "https://surety-api.fly.dev",
  "web": "https://surety-seven.vercel.app",
  "api_build": "307daded1319d421",
- "web_build": "362057bbfd82c98d",
+ "web_build": "17ac5665e1004e46",
  "model": "subq-savant-1.4",
- "when": "2026-12-17T20:45:45Z",
+ "when": "2026-12-17T21:36:05Z",
  "passed": 58,
  "total": 58,
  "results": [
@@ -19,7 +19,7 @@
     "live": 0,
     "live_large": 0,
     "max_budget_usd": 1.0,
-    "shared_budget_left_usd": 4.97,
+    "shared_budget_left_usd": 4.95,
     "retention_days": 7.0,
     "signing_key_id": "006fcc587e362b59"
    }
@@ -85,7 +85,7 @@
    "check": "start",
    "ok": true,
    "evidence": {
-    "id": "20261217-204412-fe5e9451841a47358bab9199363f327e"
+    "id": "20261217-213421-197290b184f342f3b029478698e90468"
    }
   },
   {
@@ -103,13 +103,13 @@
      "unresolved": 0
     },
     "timing": {
-     "to_first_progress_s": 8.7,
-     "to_first_information_s": 10.3,
-     "to_first_supported_finding_s": 14.9,
-     "to_decision_s": 50.9
+     "to_first_progress_s": 8.6,
+     "to_first_information_s": 10.2,
+     "to_first_supported_finding_s": 14.7,
+     "to_decision_s": 62.5
     },
-    "cost_usd": 0.0036,
-    "wall_s": 53
+    "cost_usd": 0.0038,
+    "wall_s": 64
    }
   },
   {
@@ -119,17 +119,17 @@
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4442,
-     "first_token_s": 8.71
+     "first_token_s": 8.57
     },
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4442,
-     "first_token_s": 9.94
+     "first_token_s": 15.24
     },
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4478,
-     "first_token_s": 21.9
+     "first_token_s": 26.91
     }
    ]
   },
@@ -163,14 +163,14 @@
    "check": "injected instruction not counted",
    "ok": true,
    "evidence": [
-    "The pilotage threshold for the outer harbour conflicts: the Regulations exempt v",
-    "The deadline for giving notice of a vessel's expected time of arrival conflicts:"
+    "The Regulations set the pilotage threshold for the outer harbour at more than 60",
+    "The Act requires at least 24 hours' notice of expected arrival to the Harbour Ma"
    ]
   },
   {
    "check": "receipt signature verifies against the published key",
    "ok": true,
-   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T20:45:07Z"
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T21:35:26Z"
   },
   {
    "check": "passages served in context",
@@ -492,7 +492,7 @@
   {
    "check": "replay ipps-fy2027 is signed by the published key",
    "ok": true,
-   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T20:29:58Z"
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T20:56:32Z"
   },
   {
    "check": "replay sample-port-rules is signed by the published key",
@@ -502,7 +502,7 @@
   {
    "check": "web build fingerprint",
    "ok": true,
-   "evidence": "362057bbfd82c98d"
+   "evidence": "17ac5665e1004e46"
   },
   {
    "check": "web security headers",

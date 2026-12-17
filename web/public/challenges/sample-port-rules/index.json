@@ -21,7 +21,7 @@
   {
    "id": "edited-quote",
    "title": "Edit a quote",
-   "change": "One quoted passage is altered (40 metres becomes 45). The hashes are left as they were.",
+   "change": "One quoted passage is altered (60 becomes 65). The hashes are left as they were.",
    "lesson": "The hash chain breaks at the edited event. The signature still matches, because it signs the chain's head, which this edit left alone: it is the chain that binds the head to every event, so both checks are needed.",
    "file": "/challenges/sample-port-rules/edited-quote.jsonl",
    "expected": {

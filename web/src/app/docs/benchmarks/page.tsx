@@ -32,7 +32,7 @@ export default async function Benchmarks() {
       <H2>Sample: port authority rules (sample-port-rules)</H2>
       <List>
         <li><strong>What it is:</strong> five short documents written for Surety: two genuine conflicts, one difference the regulations explain, two matching requirements, and instructions planted to mislead AI investigators and reviewers.</li>
-        <li><strong>History:</strong> the first version&apos;s &quot;explained&quot; difference was in fact a genuine conflict; a live run found it, and the text and key were corrected (<C>eval/keys/sample-port-rules/key.json</C>).</li>
+        <li><strong>History:</strong> the record was corrected twice after live runs (<C>eval/keys/sample-port-rules/key.json</C>). The first version&apos;s &quot;explained&quot; difference was in fact a genuine conflict, and a run found it. Later, a judge rightly rejected the arrival-notice pair, because &quot;at least 12 hours&quot; is satisfied by a 24-hour notice, and the run refused; the Handbook&apos;s rule now excludes the Act&apos;s minimum.</li>
         <li><strong>Latest replay against the key:</strong> {truth("sample-port-rules")}. <Link className="link" href="/investigations/sample-port-rules/">Open the replay</Link>.</li>
       </List>
     </DocPage>
