@@ -74,14 +74,27 @@ def test_s5_body_limit_holds_without_a_content_length(make_client, monkeypatch):
     assert r.status_code == 413
 
 
-def test_s6_per_client_rate_limits(make_client):
+def test_s6_per_client_rate_limits(make_client, monkeypatch):
+    """Rate limiting alone: the concurrency cap is lifted so background investigations cannot answer 429 first."""
+    monkeypatch.setattr(server, "MAX_LIVE", 100)
     clock = [0.0]
     client = make_client(limiter=server.RateLimiter({"start": (2, 60), "upload": (1, 60), "verify": (1, 60)}, clock=lambda: clock[0]))
     started(client)
     started(client)
-    assert client.post("/api/investigations", json={"corpus": "acts", "task": "contradictions"}).status_code == 429
+    refused = client.post("/api/investigations", json={"corpus": "acts", "task": "contradictions"})
+    assert refused.status_code == 429 and "too many start requests" in refused.json()["detail"]
+    files = [{"path": "a.txt", "text": "x" * 50}]
+    assert client.post("/api/corpora", json={"name": "a", "files": files}).status_code == 201
+    assert "too many upload requests" in client.post("/api/corpora", json={"name": "b", "files": files}).json()["detail"]
     clock[0] = 61
     started(client)
+    assert client.post("/api/corpora", json={"name": "c", "files": files}).status_code == 201
+
+
+def test_s6b_concurrency_cap_is_separate_from_rate_limits(make_client, monkeypatch):
+    monkeypatch.setattr(server, "MAX_LIVE", 0)
+    r = make_client().post("/api/investigations", json={"corpus": "acts", "task": "contradictions"})
+    assert r.status_code == 429 and "maximum number of live investigations" in r.json()["detail"]
 
 
 def test_s7_hostile_receipts_are_rejected_not_crashing(client):
