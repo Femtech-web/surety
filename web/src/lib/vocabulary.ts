@@ -1,10 +1,11 @@
 import type { FindingStatus, Phase, QuoteStatus } from "./contract";
 
-/** How each finding status is drawn. Colour is never the only cue: each status also has its own stroke pattern and label. */
+/** How each finding status reads and is drawn. Colour is never the only cue: each also has a label and a stroke pattern. */
 export type StatusStyle = {
   label: string;
   meaning: string;
   color: string;
+  wash: string;
   dash: string | undefined;
   width: number;
   opacity: number;
@@ -13,56 +14,61 @@ export type StatusStyle = {
 
 export const STATUS: Record<FindingStatus, StatusStyle> = {
   supported: {
-    label: "Supported", meaning: "The quoted passages exist and establish the claim.",
-    color: "var(--supported)", dash: undefined, width: 2.25, opacity: 1, linecap: "butt",
-  },
-  unsupported: {
-    label: "Unsupported", meaning: "The passages exist but do not establish the claim.",
-    color: "var(--refused)", dash: "7 4", width: 1.75, opacity: 1, linecap: "butt",
+    label: "Supported", meaning: "The quoted passages exist where cited, and the judge found they establish the claim.",
+    color: "var(--ok)", wash: "var(--ok-wash)", dash: undefined, width: 2, opacity: 1, linecap: "round",
   },
   unresolved: {
-    label: "Unresolved", meaning: "The record does not settle it either way.",
-    color: "var(--unresolved)", dash: "0.1 4.5", width: 2.5, opacity: 1, linecap: "round",
+    label: "Needs review", meaning: "The passages exist, but the judge could not settle whether they establish the claim.",
+    color: "var(--warn)", wash: "var(--warn-wash)", dash: "0.1 4", width: 2.5, opacity: 1, linecap: "round",
+  },
+  unsupported: {
+    label: "Rejected", meaning: "The passages exist but do not establish the claim, so it never counts.",
+    color: "var(--bad)", wash: "var(--bad-wash)", dash: "6 4", width: 1.5, opacity: 0.9, linecap: "butt",
   },
   evidence_failed: {
-    label: "Evidence failed", meaning: "A quoted passage is not in the record where it was cited.",
-    color: "var(--ink-3)", dash: "2 3", width: 1.25, opacity: 0.6, linecap: "butt",
+    label: "Quote not found", meaning: "A quoted passage is not in the record where it was cited, so the finding never counts.",
+    color: "var(--muted)", wash: "var(--surface-2)", dash: "2 3", width: 1.25, opacity: 0.7, linecap: "butt",
   },
   evidence_verified: {
-    label: "Awaiting judgement", meaning: "The quotes exist; whether they establish the claim is not yet judged.",
-    color: "var(--ink-2)", dash: undefined, width: 1, opacity: 0.7, linecap: "butt",
+    label: "Being judged", meaning: "The quotes exist; whether they establish the claim is being judged.",
+    color: "var(--fg-3)", wash: "var(--surface-2)", dash: undefined, width: 1, opacity: 0.7, linecap: "butt",
   },
   proposed: {
-    label: "Proposed", meaning: "Reported by a run; the quotes are not yet checked.",
-    color: "var(--ink-3)", dash: undefined, width: 1, opacity: 0.6, linecap: "butt",
+    label: "Being checked", meaning: "Reported by a reading; its quotes are being checked against the record.",
+    color: "var(--fg-3)", wash: "var(--surface-2)", dash: undefined, width: 1, opacity: 0.6, linecap: "butt",
   },
 };
 
-/** Display order: what was established first, what is still open last. */
 export const STATUS_ORDER: readonly FindingStatus[] = [
   "supported", "unresolved", "unsupported", "evidence_failed", "evidence_verified", "proposed",
 ];
 
-export const PHASE: Record<Phase, { label: string; tone: string; sentence: string }> = {
-  created: { label: "Created", tone: "var(--ink-2)", sentence: "The investigation has been set up." },
-  investigating: { label: "Investigating", tone: "var(--ink-2)", sentence: "No decision yet." },
-  certified: { label: "Certified", tone: "var(--supported)", sentence: "Every assurance condition held, so the investigation stopped." },
-  refused: { label: "Refused", tone: "var(--refused)", sentence: "Coverage could not be shown with the methods and budget available." },
-  escalated: { label: "Escalated", tone: "var(--estimated)", sentence: "No affordable method could close the gap, so it was handed on." },
-  cancelled: { label: "Cancelled", tone: "var(--ink-2)", sentence: "Stopped by the user before a decision." },
-  failed: { label: "Failed", tone: "var(--refused)", sentence: "The model failed repeatedly; the investigation can be resumed." },
+export const PHASE: Record<Phase, { label: string; tone: string; wash: string; sentence: string }> = {
+  created: { label: "Starting", tone: "var(--fg-2)", wash: "var(--surface-2)", sentence: "The investigation has been set up." },
+  investigating: { label: "Investigating", tone: "var(--accent)", wash: "var(--accent-wash)", sentence: "Reading, checking and deciding what to do next." },
+  certified: {
+    label: "Stopping criteria met", tone: "var(--ok)", wash: "var(--ok-wash)",
+    sentence: "Every stopping condition held. This is a decision to stop, not a guarantee that nothing was missed.",
+  },
+  refused: {
+    label: "Not enough evidence", tone: "var(--bad)", wash: "var(--bad-wash)",
+    sentence: "Surety could not show that the investigation was thorough enough, so it did not sign it off.",
+  },
+  escalated: { label: "Escalated", tone: "var(--warn)", wash: "var(--warn-wash)", sentence: "No affordable method could close the gap, so it was handed on." },
+  cancelled: { label: "Cancelled", tone: "var(--fg-2)", wash: "var(--surface-2)", sentence: "Stopped before a decision." },
+  failed: { label: "Interrupted", tone: "var(--warn)", wash: "var(--warn-wash)", sentence: "The model failed repeatedly; the investigation can resume from its journal." },
 };
 
 const STRATEGIES: Record<string, string> = {
-  whole: "Read the entire record in one pass",
-  "lens/wide": "Read the entire record, asked to be exhaustive, secondary findings included",
-  "lens/gaps": "Read the entire record, attention on places where nothing is established yet",
-  "lens/front": "Read the entire record, attention on its first half",
-  "lens/back": "Read the entire record, attention on its second half",
-  expand: "Read the entire record, starting from what is already known",
-  window: "Sweep the record in consecutive bounded windows",
-  retrieval: "Read keyword-retrieved excerpts",
-  agent: "Hand over to an external search agent",
+  whole: "Whole-record reading",
+  "lens/wide": "Whole record, exhaustive pass",
+  "lens/gaps": "Whole record, focused on unexplored areas",
+  "lens/front": "Whole record, focused on the first half",
+  "lens/back": "Whole record, focused on the second half",
+  expand: "Whole record, following up known findings",
+  window: "Section-by-section sweep",
+  retrieval: "Keyword retrieval",
+  agent: "External search agent",
 };
 
 export function describeStrategy(name: string | null): string {
@@ -71,12 +77,12 @@ export function describeStrategy(name: string | null): string {
 }
 
 const RULES: Record<string, string> = {
-  "P1-certify": "Certify: every assurance condition holds",
-  "P2-replicate": "Replicate: an estimate needs two independent whole-record reads",
-  "P3-complement": "Complement: try a method unlike those already tried",
-  "P4-resample": "Resample: whole-record reads are still adding items",
-  "P5-escalate": "Escalate: no affordable method left can close the gap",
-  "P6-refuse": "Refuse: coverage cannot be shown within the methods and budget",
+  "P1-certify": "Stop: every stopping condition holds",
+  "P2-replicate": "Read again: one reading cannot estimate what it missed",
+  "P3-complement": "Change method: try a reading unlike those already tried",
+  "P4-resample": "Repeat a method that is still finding new evidence",
+  "P5-escalate": "Escalate: nothing affordable can close the gap",
+  "P6-refuse": "Refuse: the evidence is not enough to stop",
 };
 
 export function describeRule(rule: string): string {
@@ -84,22 +90,32 @@ export function describeRule(rule: string): string {
 }
 
 export const QUOTE_CHECK: Record<QuoteStatus, { label: string; meaning: string; ok: boolean }> = {
-  exact: { label: "Exact", meaning: "Verbatim at the cited lines.", ok: true },
-  normalized: { label: "Normalised", meaning: "Verbatim at the cited lines once whitespace and quote marks are normalised.", ok: true },
+  exact: { label: "Exact match", meaning: "Verbatim at the cited lines.", ok: true },
+  normalized: { label: "Match", meaning: "Verbatim at the cited lines once spacing and quote marks are normalised.", ok: true },
   elsewhere: { label: "Elsewhere", meaning: "Verbatim in the document, but not at the cited lines.", ok: false },
-  missing: { label: "Missing", meaning: "Not in the document.", ok: false },
+  missing: { label: "Not found", meaning: "Not in the document.", ok: false },
 };
 
-export const TASK: Record<"contradictions" | "change_impact", { label: string; unit: string }> = {
-  contradictions: { label: "Cross-document contradictions", unit: "contradiction" },
-  change_impact: { label: "Change impact", unit: "affected location" },
+export const TASK: Record<"contradictions" | "change_impact", { label: string; short: string; unit: string; units: string }> = {
+  contradictions: { label: "Conflicting statements", short: "Conflicts", unit: "conflict", units: "conflicts" },
+  change_impact: { label: "Impact of a change", short: "Change impact", unit: "affected location", units: "affected locations" },
 };
+
+/** The judge's separate questions, in the order it answers them. */
+export const JUDGE_CHECKS: { key: string; label: string; question: string }[] = [
+  { key: "subject", label: "Same subject", question: "Do the passages and the claim concern the same specific thing?" },
+  { key: "scope", label: "Same scope", question: "Does the claim apply to what the passages actually cover?" },
+  { key: "temporal", label: "Same period", question: "Do they refer to the same period or version, not superseded?" },
+  { key: "numbers", label: "Figures match", question: "Does every figure in the claim match the passages?" },
+  { key: "qualifications", label: "No exception", question: "Does no exception or explanation elsewhere remove it?" },
+  { key: "entailment", label: "Establishes the claim", question: "Do the passages establish the claim, not just its topic?" },
+];
 
 const FAMILIES = ["whole", "lens", "expand", "window", "retrieval", "agent"];
 
-/** "chapman:lensxwhole" pairs two family names joined by "x"; family names can contain "x" themselves. */
 export function describeEstimator(method: string): string {
-  if (method === "chao2") return "Chao2, across every run";
+  if (method === "chao2") return "Chao2 across every reading";
+  if (method === "jackknife1") return "Jackknife across every reading";
   if (method.startsWith("chapman:")) {
     const pair = method.slice("chapman:".length);
     for (let i = pair.indexOf("x"); i >= 0; i = pair.indexOf("x", i + 1)) {
@@ -109,4 +125,10 @@ export function describeEstimator(method: string): string {
     }
   }
   return method;
+}
+
+/** Interval ends exactly as the receipt records them (two decimals). Rounding either way could make an interval look as
+ * if it covered a value it does not, or failed to cover one it does. */
+export function interval(lo: number, hi: number): string {
+  return `${lo.toFixed(2)}–${hi.toFixed(2)}`;
 }

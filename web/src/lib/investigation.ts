@@ -15,7 +15,6 @@ import type {
   SupportCheck,
   Usage,
 } from "./contract";
-import { formatCount } from "./format";
 import { describeEstimator } from "./vocabulary";
 
 /*
@@ -84,7 +83,7 @@ export type InvestigationState = {
   concludedT: number | null;
 };
 
-const ZERO_USAGE: Usage = { input_tokens: 0, cached_tokens: 0, output_tokens: 0, cost_usd: 0, calls: 0 };
+const ZERO_USAGE: Usage = { input_tokens: 0, cached_tokens: 0, output_tokens: 0, cost_usd: 0, calls: 0, estimated_usd: 0 };
 
 function addUsage(a: Usage, b: Usage): Usage {
   return {
@@ -93,6 +92,7 @@ function addUsage(a: Usage, b: Usage): Usage {
     output_tokens: a.output_tokens + b.output_tokens,
     cost_usd: a.cost_usd + b.cost_usd,
     calls: a.calls + b.calls,
+    estimated_usd: a.estimated_usd + b.estimated_usd,
   };
 }
 
@@ -276,7 +276,8 @@ export function itemsOf(s: InvestigationState): Item[] {
       const v = item ? s.verdictOfItem[item] : undefined;
       entry = {
         key, item, status: statusOf(s, fid), claim: f.claim, anchors: f.anchors, foundBy: [], evidence: [],
-        verdict: v ? { verdict: v.verdict, method: v.method, reason: v.reason } : null, firstSeq: f.seq, firstFinding: fid,
+        verdict: v ? { verdict: v.verdict, method: v.method, reason: v.reason, score: v.score, checks: v.checks, challenge: v.challenge } : null,
+        firstSeq: f.seq, firstFinding: fid,
       };
       byKey.set(key, entry);
     }
@@ -336,12 +337,13 @@ export function conditionsOf(a: Assessment, policy: Policy, runs: number, unreso
   const families = Object.entries(a.families).map(([f, n]) => `${f} ${n}`).join(", ");
   const pct = (x: number) => `${Math.round(x * 1000) / 10}%`;
   const allowedUnresolved = Math.max(1, th.max_unresolved_share * a.supported_items);
+  const methodReason = a.reasons.find((r) => r.includes("method(s)"));
   const out: Condition[] = [
     { name: "Supported findings exist", met: a.supported_items > 0, detail: `${a.supported_items} supported item${a.supported_items === 1 ? "" : "s"}` },
     {
-      name: "Independent methods agree on coverage",
-      met: methods >= th.min_families,
-      detail: `${methods} of ${th.min_families} required methods contributed supported items${families ? ` (${families})` : ""}`,
+      name: "Independent methods",
+      met: !methodReason,
+      detail: methodReason ?? `${methods} methods contributed supported items${families ? ` (${families})` : ""}`,
     },
     { name: "Enough investigations to estimate", met: runs >= 2, detail: `${runs} completed run${runs === 1 ? "" : "s"}; 2 needed` },
   ];
@@ -353,7 +355,7 @@ export function conditionsOf(a: Assessment, policy: Policy, runs: number, unreso
       name: "Few items likely remain unfound",
       met: over.length === 0,
       detail: a.estimates
-        .map((e) => `${describeEstimator(e.method)}: up to ${formatCount(e.remaining_upper)} (allowed ${formatCount(Math.max(1, th.tolerance * e.estimate))})`)
+        .map((e) => `${describeEstimator(e.method)}: up to ${e.remaining_upper.toFixed(2)} (allowed ${Math.max(1, th.tolerance * e.estimate).toFixed(2)})${e.detail.dependent ? ", dependent, so no evidence of coverage" : ""}`)
         .join("; "),
     });
   }

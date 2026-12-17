@@ -1,36 +1,34 @@
 import type { JournalEvent } from "./contract";
 import { strategyName } from "./investigation";
-import { PHASE } from "./vocabulary";
+import { PHASE, describeStrategy } from "./vocabulary";
 
-/** One plain line per journal event, for the playback readout and screen-reader announcements. */
+/** One plain line per journal event, for the activity readout and screen-reader announcements. */
 export function describeEvent(ev: JournalEvent): string {
   switch (ev.type) {
     case "created":
-      return "Investigation created";
+      return "Investigation started";
     case "assessed":
       return ev.payload.certifiable
-        ? `Assessed: ${ev.payload.supported_items} supported, every condition holds`
-        : `Assessed: ${ev.payload.supported_items} supported, ${ev.payload.reasons.length} condition${ev.payload.reasons.length === 1 ? "" : "s"} open`;
+        ? "Every stopping condition holds"
+        : `${ev.payload.supported_items} supported so far; ${ev.payload.reasons.length} condition${ev.payload.reasons.length === 1 ? "" : "s"} still open`;
     case "decided":
-      return ev.payload.action === "run"
-        ? `Decided ${ev.payload.rule}: run ${strategyName(ev.payload.strategy)}`
-        : `Decided ${ev.payload.rule}: ${ev.payload.action}`;
+      return ev.payload.action === "run" ? `Next: ${describeStrategy(strategyName(ev.payload.strategy))}` : `Decided: ${ev.payload.action}`;
     case "run_started":
-      return `Run ${ev.payload.run_id} started`;
+      return `${describeStrategy(strategyName(ev.payload.strategy))} in progress`;
     case "run_progress":
-      return `Run ${ev.payload.run_id}: input read in ${Math.round(ev.payload.first_token_seconds)} s, now writing`;
+      return `Savant read the input in ${Math.round(ev.payload.first_token_seconds)} s and is writing its findings`;
     case "run_completed":
-      return `Run ${ev.payload.run_id} reported ${ev.payload.findings.length} finding${ev.payload.findings.length === 1 ? "" : "s"}`;
+      return `${ev.payload.findings.length} finding${ev.payload.findings.length === 1 ? "" : "s"} reported`;
     case "run_failed":
-      return `Run ${ev.payload.run_id} failed`;
+      return "A reading failed; the policy decides what to do next";
     case "evidence_checked": {
       const n = Object.keys(ev.payload.checks).length;
       const ok = Object.keys(ev.payload.items).length;
-      return `Quotes checked: ${ok} of ${n} findings have evidence that exists`;
+      return `Quotes checked: ${ok} of ${n} findings cite passages that exist`;
     }
     case "support_judged": {
       const v = Object.values(ev.payload.verdicts);
-      return `Support judged: ${v.filter((x) => x.verdict === "supported").length} of ${v.length} supported`;
+      return `Judged: ${v.filter((x) => x.verdict === "supported").length} of ${v.length} supported`;
     }
     case "support_failed":
       return "The support judge failed";
@@ -39,9 +37,9 @@ export function describeEvent(ev: JournalEvent): string {
     case "cancelled":
       return "Cancelled";
     case "failed":
-      return "Failed";
+      return "Interrupted";
     case "resumed":
-      return "Resumed";
+      return "Resumed from the journal";
   }
 }
 

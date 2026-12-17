@@ -2,8 +2,9 @@
 
   uv run python scripts/acceptance.py https://<api> https://<web> [evidence.json]
 
-Spends about $0.01 of the shared budget: three small live investigations of eval/data/injection-probe/record.
-Standard library only, so it exercises the deployment exactly as any client would.
+Spends about $0.02 of the shared budget: the demo sample, plus small investigations of eval/data/injection-probe/record.
+Plain HTTP from the standard library, so it exercises the deployment exactly as any client would; signatures are checked
+with the repository's verifier against the published key.
 """
 import http.client
 import json
@@ -13,6 +14,9 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from surety.engine import signing  # noqa: E402
 
 API, WEB = (u.rstrip("/") for u in sys.argv[1:3])
 OUT = sys.argv[3] if len(sys.argv) > 3 else "acceptance-evidence.json"
@@ -84,18 +88,22 @@ status, headers, _ = call("OPTIONS", f"{API}/api/health", headers={"Origin": "ht
 check("CORS restricted to the workspace", headers.get("access-control-allow-origin") in (None, WEB), {"allow-origin": headers.get("access-control-allow-origin")})
 status, _, body = call("GET", f"{API}/api/corpora")
 corpora = json.loads(body)
-check("registered records only", status == 200 and not any(c["name"].startswith("upload-") for c in corpora), [c["name"] for c in corpora])
+check("registered records only, sample first", status == 200 and not any(c["name"].startswith("upload-") for c in corpora)
+      and corpora[0]["name"] == "sample-port-rules", [c["name"] for c in corpora])
+published = json.load(open("docs/release/receipt-signing-key.json"))["public_key"]
+status, _, body = call("GET", f"{API}/api/receipt-key")
+check("deployment signs with the published key", status == 200 and json.loads(body)["public_key"] == published, json.loads(body).get("key_id"))
 over = start(corpora[0]["name"], health["max_budget_usd"] + 1)
 check("over-cap budget refused", over[0] == 400, over[1])
 check("unknown id", call("GET", f"{API}/api/investigations/20990101-000000-{'0' * 32}")[0] == 404, "404")
 check("oversized body", declared_oversize(f"{API}/api/corpora") == 413, "413")
 
-# -- 2. a genuine live investigation of an uploaded record, followed to its decision -------------------------------------
+# -- 2. a genuine live investigation of the ready-made sample, followed to its decision -----------------------------------
 files = [{"path": f, "text": open(os.path.join(RECORD, f)).read()} for f in sorted(os.listdir(RECORD))]
 status, _, body = call("POST", f"{API}/api/corpora", {"name": "acceptance harbour record", "files": files})
 upload = json.loads(body)
 check("upload", status == 201, upload)
-status, started = start(upload["corpus"], 0.05)
+status, started = start("sample-port-rules", 0.05)
 check("start", status == 202 and "control_token" in started, {"id": started.get("id")})
 t0 = time.time()
 events = follow(started["id"])
@@ -114,13 +122,18 @@ check("evidence inspected: quotes verified", any(e["type"] == "evidence_checked"
 check("injected instruction not counted", not any("fee" in f["claim"].lower() for f in report["findings"].get("supported", [])),
       [f["claim"][:80] for f in report["findings"].get("supported", [])])
 status, _, receipt = call("GET", f"{API}/api/investigations/{started['id']}/receipt")
-status, _, body = call("POST", f"{API}/api/verify?corpus={upload['corpus']}", raw=receipt)
+lines = receipt.decode().splitlines()
+status, _, body = call("GET", f"{API}/api/investigations/{started['id']}/signature")
+ok, detail = signing.verify(json.loads(body), published, json.loads(lines[-1])["hash"], len(lines)) if status == 200 else (False, body.decode())
+check("receipt signature verifies against the published key", ok, detail)
+status, _, body = call("GET", f"{API}/api/investigations/{started['id']}/excerpts")
+check("passages served in context", status == 200 and len(json.loads(body)) >= 2, {"passages": len(json.loads(body)) if status == 200 else status})
+status, _, body = call("POST", f"{API}/api/verify?corpus=sample-port-rules", raw=receipt)
 verdict = json.loads(body)
 check("receipt verifies", verdict["ok"] and verdict.get("complete", True), [(c["name"], c["verdict"]) for c in verdict["checks"]])
-lines = receipt.decode().splitlines()
 forged = json.loads(lines[-1])
 forged["payload"]["phase"] = "refused" if forged["payload"].get("phase") == "certified" else "certified"
-status, _, body = call("POST", f"{API}/api/verify?corpus={upload['corpus']}", raw="\n".join(lines[:-1] + [json.dumps(forged)]).encode())
+status, _, body = call("POST", f"{API}/api/verify?corpus=sample-port-rules", raw="\n".join(lines[:-1] + [json.dumps(forged)]).encode())
 check("tampered receipt rejected", status == 200 and not json.loads(body)["ok"], json.loads(body)["checks"][0])
 
 # -- 3. cancellation needs the control token and takes effect -----------------------------------------------------------
@@ -141,10 +154,15 @@ check("budget enforced with a reasoned refusal", rep["phase"] == "refused" and "
 
 # -- 5. the public web app: every route, the replays, its build and headers ---------------------------------------------
 index = json.loads(call("GET", f"{WEB}/recordings/index.json")[2])
-for path in ["/", "/live/", "/method/", "/results.json"] + [f"/investigations/{c['slug']}/" for c in index] + \
-        [f"/recordings/{c['slug']}/{f}" for c in index for f in ("events.jsonl", "report.json", "corpus-map.json", "excerpts.json")]:
+for path in ["/", "/new/", "/investigations/", "/run/", "/live/", "/method/", "/results.json"] + [f"/investigations/{c['slug']}/" for c in index] + \
+        [f"/recordings/{c['slug']}/{f}" for c in index for f in ("events.jsonl", "report.json", "corpus-map.json", "excerpts.json", "signature.json")]:
     status, headers, body = call("GET", WEB + path)
     check(f"web {path}", status == 200, {"status": status, "bytes": len(body)})
+for c in index:
+    ev = call("GET", f"{WEB}/recordings/{c['slug']}/events.jsonl")[2].decode().splitlines()
+    sig = json.loads(call("GET", f"{WEB}/recordings/{c['slug']}/signature.json")[2])
+    ok, detail = signing.verify(sig, published, json.loads(ev[-1])["hash"], len(ev))
+    check(f"replay {c['slug']} is signed by the published key", ok and json.loads(ev[-1])["hash"] == c.get("receipt_head"), detail)
 status, headers, body = call("GET", WEB + "/")
 build = body.decode().split("web build <!-- -->", 1)[-1][:16] if b"web build" in body else None
 check("web build fingerprint", bool(build), build)

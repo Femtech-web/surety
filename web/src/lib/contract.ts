@@ -30,6 +30,9 @@ export const SupportCheck = z.object({
   verdict: z.enum(["supported", "unsupported", "uncertain"]),
   method: z.string(),
   reason: z.string().default(""),
+  score: z.number().nullable().default(null),
+  checks: z.record(z.string(), z.string()).nullable().default(null),
+  challenge: z.string().nullable().default(null),
 });
 export type SupportCheck = z.infer<typeof SupportCheck>;
 
@@ -51,6 +54,7 @@ export const Usage = z.object({
   output_tokens: count.default(0),
   cost_usd: count.default(0),
   calls: count.default(0),
+  estimated_usd: count.default(0),
 });
 export type Usage = z.infer<typeof Usage>;
 
@@ -60,6 +64,7 @@ export const Estimate = z.object({
   estimate: count,
   ci95: z.tuple([count, count]),
   remaining_upper: count,
+  detail: z.record(z.string(), z.union([z.number(), z.boolean()])).default({}),
 });
 export type Estimate = z.infer<typeof Estimate>;
 
@@ -82,7 +87,7 @@ export const Thresholds = z
     min_support_rate: count,
     max_unresolved_share: count,
   })
-  .catchall(count);
+  .catchall(z.union([count, z.boolean()]));
 export type Thresholds = z.infer<typeof Thresholds>;
 
 export const Policy = z.object({ version: z.string(), thresholds: Thresholds });

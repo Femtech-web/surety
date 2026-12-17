@@ -40,6 +40,7 @@ from .. import app as composition
 from ..corpus.corpus import Corpus
 from ..engine.investigation import Investigation, Spec
 from ..engine import signing
+from ..engine.recording import excerpts, measured_ratio
 from ..engine.report import build_report
 from ..engine.verify import verify_receipt
 
@@ -277,6 +278,7 @@ class Manager:
             raise HTTPException(400, f"budget is capped at ${MAX_BUDGET:.2f} per investigation")
         if req.task == "change_impact" and not req.change:
             raise HTTPException(400, "a change_impact investigation needs a change description")
+        self.purge()
         with self.lock:
             if not api_key and self.spent_today() + req.budget_usd > DAILY_BUDGET:
                 raise HTTPException(429, "today's shared demo budget is used up; send your own SubQ key in the X-SubQ-Key header, or watch a replay")
@@ -462,6 +464,12 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
     @api.get("/api/investigations/{inv_id}")
     def report(inv_id: str):
         return build_report(m.get(inv_id))
+
+    @api.get("/api/investigations/{inv_id}/excerpts")
+    def passages(inv_id: str):
+        """The lines around every cited passage, so a reviewer can read each quote in its context."""
+        inv = m.get(inv_id)
+        return excerpts(inv, measured_ratio(inv))
 
     @api.post("/api/investigations/{inv_id}/cancel")
     def cancel(inv_id: str, x_control_token: str | None = Header(default=None)):

@@ -56,3 +56,12 @@ def test_journal_summary_matches_the_fold(client):
     summary = server.journal_summary(os.path.join(server.VAR, "investigations", inv_id, "events.jsonl"))
     assert summary["phase"] == report["phase"] and summary["corpus"] == "acts"
     assert summary["spent"] == pytest.approx(report["usage"]["cost_usd"], abs=1e-6)
+
+
+def test_passages_are_served_in_context(client):
+    inv_id = client.post("/api/investigations", json={"corpus": "acts", "task": "contradictions"}).json()["id"]
+    with client.stream("GET", f"/api/investigations/{inv_id}/events") as s:
+        for _ in s.iter_lines():
+            pass
+    passages = client.get(f"/api/investigations/{inv_id}/excerpts").json()
+    assert passages and all(len(p["lines"]) >= 1 and p["token"] >= 0 for p in passages.values())

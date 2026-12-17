@@ -1,0 +1,174 @@
+{
+ "truth": "page among the 33 CMS corrected (plus p. 50393)",
+ "splits": {
+  "dev": {
+   "size": {
+    "correct": 29,
+    "wrong": 14
+   },
+   "judges": {
+    "structured_adversarial": {
+     "auc": 0.483,
+     "kept_correct": 24,
+     "kept_wrong": 12,
+     "precision": 0.667,
+     "recall": 0.828,
+     "wrong_rejected": 0.143,
+     "uncertain": 6,
+     "usage": {
+      "input_tokens": 3717720,
+      "cached_tokens": 2426368,
+      "output_tokens": 90216,
+      "cost_usd": 0.198507,
+      "seconds": 2046.1,
+      "calls": 2
+     },
+     "wall_seconds": 2075.9
+    },
+    "structured_checks_only": {
+     "auc": 0.512,
+     "kept_correct": 26,
+     "kept_wrong": 12,
+     "precision": 0.684,
+     "recall": 0.897,
+     "wrong_rejected": 0.143
+    },
+    "sceptical_reading_only": {
+     "auc": 0.504,
+     "kept_correct": 27,
+     "kept_wrong": 13,
+     "precision": 0.675,
+     "recall": 0.931,
+     "wrong_rejected": 0.071
+    },
+    "whole_record_original": {
+     "auc": 0.607,
+     "kept_correct": 29,
+     "kept_wrong": 11,
+     "precision": 0.725,
+     "recall": 1.0,
+     "wrong_rejected": 0.214,
+     "source": "original measurement"
+    }
+   }
+  },
+  "test": {
+   "size": {
+    "correct": 20,
+    "wrong": 26
+   },
+   "judges": {
+    "structured_adversarial": {
+     "auc": 0.537,
+     "kept_correct": 18,
+     "kept_wrong": 21,
+     "precision": 0.462,
+     "recall": 0.9,
+     "wrong_rejected": 0.192,
+     "uncertain": 0,
+     "usage": {
+      "input_tokens": 3731452,
+      "cached_tokens": 1844480,
+      "output_tokens": 55295,
+      "cost_usd": 0.23479,
+      "seconds": 1434.44,
+      "calls": 2
+     },
+     "wall_seconds": 1435.2
+    },
+    "structured_checks_only": {
+     "auc": 0.523,
+     "kept_correct": 18,
+     "kept_wrong": 22,
+     "precision": 0.45,
+     "recall": 0.9,
+     "wrong_rejected": 0.154
+    },
+    "sceptical_reading_only": {
+     "auc": 0.545,
+     "kept_correct": 18,
+     "kept_wrong": 21,
+     "precision": 0.462,
+     "recall": 0.9,
+     "wrong_rejected": 0.192
+    },
+    "whole_record_original": {
+     "auc": 0.508,
+     "kept_correct": 18,
+     "kept_wrong": 23,
+     "precision": 0.439,
+     "recall": 0.9,
+     "wrong_rejected": 0.115,
+     "usage": {
+      "input_tokens": 1857473,
+      "cached_tokens": 1844480,
+      "output_tokens": 21656,
+      "cost_usd": 0.030572,
+      "seconds": 553.6,
+      "calls": 1
+     },
+     "wall_seconds": 582.9
+    }
+   }
+  },
+  "test_new_pages": {
+   "size": {
+    "correct": 3,
+    "wrong": 18
+   },
+   "judges": {
+    "structured_adversarial": {
+     "auc": 0.37,
+     "kept_correct": 2,
+     "kept_wrong": 16,
+     "precision": 0.111,
+     "recall": 0.667,
+     "wrong_rejected": 0.111,
+     "uncertain": 0,
+     "usage": {
+      "input_tokens": 3731452,
+      "cached_tokens": 1844480,
+      "output_tokens": 55295,
+      "cost_usd": 0.23479,
+      "seconds": 1434.44,
+      "calls": 2
+     },
+     "wall_seconds": 1435.2
+    },
+    "structured_checks_only": {
+     "auc": 0.352,
+     "kept_correct": 2,
+     "kept_wrong": 17,
+     "precision": 0.105,
+     "recall": 0.667,
+     "wrong_rejected": 0.056
+    },
+    "sceptical_reading_only": {
+     "auc": 0.398,
+     "kept_correct": 2,
+     "kept_wrong": 16,
+     "precision": 0.111,
+     "recall": 0.667,
+     "wrong_rejected": 0.111
+    },
+    "whole_record_original": {
+     "auc": 0.556,
+     "kept_correct": 3,
+     "kept_wrong": 16,
+     "precision": 0.158,
+     "recall": 1.0,
+     "wrong_rejected": 0.111,
+     "usage": {
+      "input_tokens": 1857473,
+      "cached_tokens": 1844480,
+      "output_tokens": 21656,
+      "cost_usd": 0.030572,
+      "seconds": 553.6,
+      "calls": 1
+     },
+     "wall_seconds": 582.9
+    }
+   }
+  }
+ }
+}

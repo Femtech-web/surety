@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { parseEvent, type EventType, type JournalEvent } from "./contract";
+import { Excerpts, parseEvent, type EventType, type JournalEvent } from "./contract";
 
 /* Client for the Surety API (surety/api/server.py). Every response is validated before it reaches the workspace. */
 
@@ -11,6 +11,9 @@ const Health = z.object({
   shared_budget_left_usd: z.number().nullable().default(null),
   build: z.string().nullable().default(null),
   model: z.string().nullable().default(null),
+  retention_days: z.number().nullable().default(null),
+  signing_key_id: z.string().nullable().default(null),
+  live_large: z.number().nullable().default(null),
 });
 export type Health = z.infer<typeof Health>;
 
@@ -23,6 +26,8 @@ const CorpusOption = z.object({
   documents: z.number().nullable().default(null),
   tokens: z.number().nullable().default(null),
   uploaded: z.boolean().nullable().default(false),
+  kind: z.enum(["sample", "benchmark", "case"]).nullable().default(null),
+  minutes: z.number().nullable().default(null),
 });
 export type CorpusOption = z.infer<typeof CorpusOption>;
 
@@ -32,6 +37,8 @@ export type Uploaded = z.infer<typeof Uploaded>;
 
 export type UploadRequest = { name: string; description: string; files: { path: string; text: string }[] };
 const LiveReport = z.object({ assumptions: z.array(z.string()) });
+const Signature = z.object({ key_id: z.string(), head: z.string(), events: z.number(), signed_at: z.string(), signature: z.string() });
+export type Signature = z.infer<typeof Signature>;
 
 export type StartRequest = {
   corpus: string;
@@ -91,6 +98,11 @@ export const api = {
       headers: { "X-Control-Token": controlToken(id) ?? "" },
     }),
   receiptUrl: (base: string, id: string) => `${base}/api/investigations/${encodeURIComponent(id)}/receipt`,
+  signatureUrl: (base: string, id: string) => `${base}/api/investigations/${encodeURIComponent(id)}/signature`,
+  excerpts: (base: string, id: string) => request(base, `/api/investigations/${encodeURIComponent(id)}/excerpts`, Excerpts),
+  signature: (base: string, id: string) => request(base, `/api/investigations/${encodeURIComponent(id)}/signature`, Signature),
+  phase: async (base: string, id: string) =>
+    (await request(base, `/api/investigations/${encodeURIComponent(id)}`, z.object({ phase: z.string() }))).phase,
 };
 
 /* Only the browser tab that started an investigation holds its control token, so only it can cancel. */

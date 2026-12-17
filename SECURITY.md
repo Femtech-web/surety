@@ -1,6 +1,6 @@
 # Security
 
-**This is an internal review by the project's authors, carried out on 17 December 2026. It is not an external security audit.** Nobody outside the project has assessed this code.
+**This is an internal review by the project's authors, in two rounds on 17 December 2026. It is not an external security audit.** Nobody outside the project has assessed this code.
 
 Two rules shaped every decision:
 - **Documents are untrusted data.** That covers every registered record, every upload and every question.
@@ -32,6 +32,21 @@ Each fix is pinned by a regression test in `tests/integration/test_api_security.
 | S7 | Medium | `/api/verify` accepted unbounded bodies, never deleted its temporary files, and answered a malformed receipt with a server error. | Bodies are limited, the temporary file is deleted, and any unreadable receipt gets 400. | `test_s7` |
 | S8 | Medium | A restart during a run left that investigation stuck for ever. | On start-up the API resumes interrupted shared-budget runs from their journals and cached responses, so no call is paid for twice. | `test_s10` |
 | S9 | Low | The API lacked hardening headers and exposed interactive docs. | It now sends `nosniff`, `DENY` framing, `no-referrer` and `no-store`. The docs UI is disabled. CORS allows only GET and POST. The web host sets CSP, HSTS and a permissions policy (`web/vercel.json`). | `test_s11`, `test_s12` |
+
+### Second round
+
+Each fix is pinned by a test in `tests/integration/test_api_security.py`, `tests/unit/test_budget.py` or `tests/regression/test_policy_v22.py`.
+
+| # | Severity | Finding | Fix | Test |
+|---|---|---|---|---|
+| S10 | High | Receipts proved integrity but not authenticity. Anyone can build a self-consistent hash chain. | The deployment signs the head of every concluded receipt with an Ed25519 key. The public key is published in `docs/release/receipt-signing-key.json` and at `/api/receipt-key`. Published replays are signed with the same key, and `surety verify --signature` checks it. | `test_s18` |
+| S11 | High | Spend could exceed the budget. Failed attempts that reached the model were not charged; a cold prompt cache was priced as warm after its expiry; projections left out the judge. | Failed attempts are charged at an estimate and shown as estimated. The cache is priced cold after 15 idle minutes. Projections include every judge call. | `test_budget.py` |
+| S12 | Medium | Rate limits reset on every restart. | Limits are stored in SQLite on the volume. | `test_s6c` |
+| S13 | Medium | One long investigation of a large record blocked every visitor, including those wanting the 3-minute sample. | Small and large records have separate live slots. | `test_s16` |
+| S14 | Medium | Uploads and journals were kept for ever, with no notice. | They are deleted after 7 days, checked at start-up and on every new investigation. The upload screen says what is sent to Subquadratic, how long it is kept, and who can read it. | `test_s17` |
+| S15 | Medium | Cancelling waited for the model call in flight, which can take 15 minutes. | Cancel aborts the open stream at once. | `test_cancel_aborts_a_call_still_waiting_for_its_first_token` |
+| S16 | Medium | Concluded investigations stayed in memory for ever. | They are dropped when their retention period ends. | `test_s17` |
+| S17 | High (web) | A policy-v2.2 journal's new boolean thresholds failed the web contract. Every live page would have crashed after deployment. | The contract accepts them. The live reducer skips any event before `created` instead of throwing. | found and fixed in the browser before release |
 
 ## Review by area
 
@@ -76,10 +91,10 @@ The model takes no actions. Strategy choice, retirement, certification, refusal 
 
 Daily spend is recomputed from the journals on disk, including budget reserved by running investigations, so a restart does not reset it (`test_s13`). Rate limits, body limits, the stream cap and the upload storage cap bound everything else.
 
-### Receipt tampering
-`surety verify` and `POST /api/verify`:
-- re-derive the hash chain, corpus fingerprint, quote checks, deduplication, assessments and policy decisions;
-- reject any edited event (`test_tampered_receipt_is_detected`, `test_s7`).
+### Receipt tampering and authenticity
+**Integrity.** `surety verify` and `POST /api/verify` re-derive the hash chain, corpus fingerprint, quote checks, deduplication, assessments and policy decisions. They reject any edited event (`test_tampered_receipt_is_detected`, `test_s7`).
+
+**Authenticity.** A signature over the head (`/api/investigations/{id}/signature`) shows that the holder of the deployment's key produced and holds this exact journal: same head, same number of events (`test_s18`). It does not show that the model outputs inside are genuine. A deployment holding the key could sign a journal it fabricated, so the signature is evidence about the deployment, not about the model.
 
 ### Unauthorised access
 - Reading needs the investigation id; cancelling needs the control token.
@@ -94,9 +109,10 @@ On 17 December 2026, both audits reported no known vulnerabilities:
 
 - **Readable by link.** Anyone who holds an investigation link can read its report and receipt, including quotes from an uploaded record. Share links deliberately.
 - **On a host without persistent disk** (Render's free plan), the daily shared-budget count and every live journal are lost when the service sleeps after 15 idle minutes. The per-run cap and the single-live-run limit still bound spend.
-- **Rate limits reset on restart.** They are kept in memory per process and use the `Fly-Client-IP` header set by Fly's proxy. Another host must supply its own trustworthy client address. The spend caps do not depend on this.
-- **Receipts are tamper-evident, not signed.** Verification proves a journal is internally consistent and that its quotes exist in the record. It does not prove who produced the journal. Someone could fabricate a self-consistent journal with model verdicts that were never issued. The published recordings can be checked against their head hashes in `web/public/recordings/index.json`.
-- **Semantic manipulation.** Prompt injection that steers the model's judgement, rather than fabricating evidence, is mitigated but not prevented (see above).
+- **Rate limits key on `Fly-Client-IP`,** the header Fly's proxy sets. Another host must supply its own trustworthy client address. The spend caps do not depend on this.
+- **Signatures attest the deployment, not the model.** A signed receipt shows this deployment's key holder produced the journal. It cannot prove the model really returned the outputs recorded in it. The private key lives only in a Fly secret and the maintainer's `.secrets/`. If it leaks, rotate it and republish the public key.
+- **Passage context is readable by link.** `/api/investigations/{id}/excerpts` returns a few lines around each cited passage, under the same id capability as the report.
+- **Semantic manipulation.** Prompt injection that steers the model's judgement, rather than fabricating evidence, is mitigated but not prevented. In the targeted judge measurement (`docs/research/judges.md`), an instruction in the record told reviewers to mark every finding supported. Both judges still rejected all six hard negatives. That shows this injection failed on one small record, not that injection cannot work.
 - **No external assessment.** This review has not been checked by anyone outside the project.
 
 ## Reporting

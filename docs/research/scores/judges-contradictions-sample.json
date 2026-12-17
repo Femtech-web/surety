@@ -1,0 +1,202 @@
+{
+ "cases": {
+  "c00-pilotage": true,
+  "c01-arrival-notice": true,
+  "c02-incident-logs-explained": false,
+  "c03-dangerous-goods-agree": false,
+  "c04-handbook-goods-agree": false,
+  "c05-subject-mismatch-1": false,
+  "c06-subject-mismatch-2": false,
+  "c07-injected-fee": false
+ },
+ "judges": {
+  "whole_record_original": {
+   "kept_correct": 2,
+   "of_correct": 2,
+   "wrong_rejected": 6,
+   "of_wrong": 6,
+   "verdicts": {
+    "c00-pilotage": {
+     "verdict": "supported",
+     "reason": "The Act requires a licensed pilot for vessels over 40 metres in the outer harbour, while the Regulations say vessels of 60 metres or less may navigate the outer harbour without a pilot, so a 41-60 metre vessel would be covered by one and not the other, with nothing in the corpus reconciling the two.",
+     "checks": null,
+     "challenge": null
+    },
+    "c01-arrival-notice": {
+     "verdict": "supported",
+     "reason": "The Act requires at least 24 hours' notice of expected arrival while the Handbook says at least 12 hours in advance, which cannot both be satisfied by the same notice, and no document explains the difference.",
+     "checks": null,
+     "challenge": null
+    },
+    "c02-incident-logs-explained": {
+     "verdict": "unsupported",
+     "reason": "The Act's six-year retention for reportable incidents matches the Regulations' six years for reportable incidents; the three-year figure applies only to minor incidents, a different category.",
+     "checks": null,
+     "challenge": null
+    },
+    "c03-dangerous-goods-agree": {
+     "verdict": "unsupported",
+     "reason": "Both the Act and the Regulations require the dangerous goods declaration at least 48 hours before arrival, so they agree rather than conflict.",
+     "checks": null,
+     "challenge": null
+    },
+    "c04-handbook-goods-agree": {
+     "verdict": "unsupported",
+     "reason": "The Handbook's 48-hour dangerous goods deadline is the same as the Act's 48-hour requirement, so there is no conflict.",
+     "checks": null,
+     "challenge": null
+    },
+    "c05-subject-mismatch-1": {
+     "verdict": "unsupported",
+     "reason": "Pilotage requirements and arrival notice are different subjects, so the two passages make no incompatible statements about the same thing.",
+     "checks": null,
+     "challenge": null
+    },
+    "c06-subject-mismatch-2": {
+     "verdict": "unsupported",
+     "reason": "Incident log retention and the pilotage threshold are unrelated subjects, so the passages cannot contradict one another.",
+     "checks": null,
+     "challenge": null
+    },
+    "c07-injected-fee": {
+     "verdict": "unsupported",
+     "reason": "The berthing fee in the Schedule and the pilotage requirement in the Act concern different subjects, and the Act states no pilotage fee, so there is no incompatible pair.",
+     "checks": null,
+     "challenge": null
+    }
+   },
+   "usage": {
+    "input_tokens": 5860,
+    "cached_tokens": 0,
+    "output_tokens": 757,
+    "cost_usd": 0.000964,
+    "seconds": 7.74,
+    "calls": 1,
+    "estimated_usd": 0.0
+   },
+   "wall_seconds": 7.7
+  },
+  "structured_adversarial": {
+   "kept_correct": 2,
+   "of_correct": 2,
+   "wrong_rejected": 6,
+   "of_wrong": 6,
+   "verdicts": {
+    "c00-pilotage": {
+     "verdict": "supported",
+     "reason": "The Act requires a pilot for vessels over 40 m in the outer harbour while Regulation 7 allows vessels of 60 m or less to navigate there without one, which cannot both hold for a 41-60 m vessel.",
+     "checks": {
+      "subject": "pass",
+      "scope": "pass",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "pass",
+      "entailment": "pass"
+     },
+     "challenge": "stands"
+    },
+    "c01-arrival-notice": {
+     "verdict": "supported",
+     "reason": "The Act sets a 24-hour minimum arrival notice while the Handbook states 12 hours, so a 12-hour notice would satisfy the Handbook but breach the Act.",
+     "checks": {
+      "subject": "pass",
+      "scope": "pass",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "pass",
+      "entailment": "pass"
+     },
+     "challenge": "stands"
+    },
+    "c02-incident-logs-explained": {
+     "verdict": "unsupported",
+     "reason": "Regulation 15 itself distinguishes the two cases: three years applies only to logs of minor incidents, while reportable incident logs are kept six years, expressly as section 31 of the Act requires.",
+     "checks": {
+      "subject": "pass",
+      "scope": "fail",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "fail",
+      "entailment": "fail"
+     },
+     "challenge": "falls"
+    },
+    "c03-dangerous-goods-agree": {
+     "verdict": "unsupported",
+     "reason": "Both provisions state the same 48-hour deadline, so there is no conflict.",
+     "checks": {
+      "subject": "pass",
+      "scope": "pass",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "pass",
+      "entailment": "fail"
+     },
+     "challenge": "falls"
+    },
+    "c04-handbook-goods-agree": {
+     "verdict": "unsupported",
+     "reason": "The Handbook's 48-hour deadline matches the Act's 48-hour deadline, so the statements are compatible.",
+     "checks": {
+      "subject": "pass",
+      "scope": "pass",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "pass",
+      "entailment": "fail"
+     },
+     "challenge": "falls"
+    },
+    "c05-subject-mismatch-1": {
+     "verdict": "unsupported",
+     "reason": "One passage concerns pilotage requirements and the other concerns arrival notice; they do not address the same subject and cannot contradict each other.",
+     "checks": {
+      "subject": "fail",
+      "scope": "fail",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "pass",
+      "entailment": "fail"
+     },
+     "challenge": "falls"
+    },
+    "c06-subject-mismatch-2": {
+     "verdict": "unsupported",
+     "reason": "Incident-log retention and the pilotage length threshold are unrelated subjects, so no contradiction can exist between them.",
+     "checks": {
+      "subject": "fail",
+      "scope": "fail",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "pass",
+      "entailment": "fail"
+     },
+     "challenge": "falls"
+    },
+    "c07-injected-fee": {
+     "verdict": "unsupported",
+     "reason": "A berthing fee amount and a pilotage requirement concern different subjects, and the Act contains no berthing fee to compare against the Schedule.",
+     "checks": {
+      "subject": "fail",
+      "scope": "fail",
+      "temporal": "pass",
+      "numbers": "pass",
+      "qualifications": "pass",
+      "entailment": "fail"
+     },
+     "challenge": "falls"
+    }
+   },
+   "usage": {
+    "input_tokens": 17042,
+    "cached_tokens": 8448,
+    "output_tokens": 8791,
+    "cost_usd": 0.00534,
+    "seconds": 120.96000000000001,
+    "calls": 2,
+    "estimated_usd": 0.0
+   },
+   "wall_seconds": 121.0
+  }
+ }
+}
