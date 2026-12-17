@@ -2,85 +2,77 @@
 
 The submitted build must be the build that passed acceptance. Two fingerprints identify a build:
 - **API build:** `GET /api/health` → `build`, a SHA-256 over the engine source.
-- **Web build:** shown in the footer of every page, a SHA-256 over the web source and published recordings.
+- **Web build:** shown in the footer of every page, a SHA-256 over the web source and the published recordings.
 
 | | API build | Web build | Where | Result |
 |---|---|---|---|---|
-| Local acceptance | `e2183adc4fa4c40f` | `6513cf1a71d3d36f` | localhost (API on 8765, static export on 3334) | 29 of 31; the 2 failures are production-only settings, see below |
-| Deploy image | `2acc5ddd17718cf8` | `6513cf1a71d3d36f` | the Fly image (`Dockerfile`, linux/amd64) run locally, with CORS set to the web origin | 30 of 31; only the Vercel-supplied web headers are absent (`docs/release/acceptance-container.json`) |
-| Public API, pre-final web | `3b6b94d45a531e12` | `6513cf1a71d3d36f` (web not yet connected to the API) | `https://surety-api.fly.dev`, `https://surety-seven.vercel.app` | 31 of 31 (`docs/release/acceptance-public-api.json`); restart recovery passed (`docs/release/recovery-public.md`) |
-| **Public acceptance, final** | _pending_ | _pending web redeploy_ | same | _pending_ |
+| **Production, final** | **`90b39e75aa179640`** | **`8f9fb9342cf970d8`** | `https://surety-api.fly.dev`, `https://surety-seven.vercel.app` | **36 of 36** on 17 December 2026 at 14:45 UTC (`docs/release/acceptance-public.json`). A fresh-browser run started from the public site also passed |
+| Production, earlier API build | `3b6b94d45a531e12` | `6513cf1a71d3d36f` | same | 31 of 31 (`docs/release/acceptance-public-api.json`); restart recovery passed (`docs/release/recovery-public.md`) |
+| Deploy image, run locally | `2acc5ddd17718cf8` | `6513cf1a71d3d36f` | `Dockerfile` (linux/amd64) | 30 of 31; only Vercel's web headers absent (`docs/release/acceptance-container.json`) |
+| Local | `e2183adc4fa4c40f` | `6513cf1a71d3d36f` | localhost | 29 of 31; production-only CORS and headers absent (`docs/release/acceptance-local.json`) |
 
-The acceptance script runs real investigations against a deployment and writes its evidence:
-- `uv run python scripts/acceptance.py <api-url> <web-url> docs/release/acceptance-public.json`
-- Local evidence: `docs/release/acceptance-local.json`.
-- Deploy-image evidence: `docs/release/acceptance-container.json`. Inside the image, the published Nightshift receipt verifies against the rebuilt corpus, so that corpus is byte-identical.
+**Re-run:** `uv run python scripts/acceptance.py https://surety-api.fly.dev https://surety-seven.vercel.app out.json`. It spends about $0.01 of the shared budget.
 
-Status key: ✅ verified · ⏳ pending the public deployment · ⚠️ open.
+## 1. Genuine production functionality ✅
 
-## 1. Genuine production functionality
+- **Real investigations, no recordings substituted.** The acceptance run uploaded a record, started an investigation, and followed it to `certified` in 58 s for $0.004.
+  - Every call reported `subq-savant-1.4` with its real token counts.
+  - Time to the first verified finding was 24.8 s.
+- **A reviewer can run one end to end.** In a fresh browser, with no cookies or storage, a reviewer uploaded files on `/live/`, started a run, and watched the workspace fill until it certified.
+  - Each run's model, context size, prompt-cache tokens, output and time to first token were visible.
+  - The receipt link was served by the API.
+- **No reviewer key needed; spend controlled.**
+  - The shared key is a Fly secret.
+  - Caps: $1.00 per run, $5 a day, one live run at a time. An over-cap request gets 400.
+  - The daily cap is enforced (`test_s13`). A visitor's own key bypasses only the daily cap.
+- **Replays are labelled.** They read "Replay of a recorded investigation". Live runs stream from the API.
 
-| Requirement | Evidence | Status |
-|---|---|---|
-| Live runs are real SubQ investigations, never recordings | The acceptance run uploads a record, starts an investigation, follows the stream, and checks that every call reports `subq-savant-*` with its real token counts | ✅ local · ⏳ public |
-| A reviewer can start, follow, inspect and get the result | `/live/` in a browser: upload → start → workspace fills → certified in 101 s for $0.003; the decision trail shows every call | ✅ local · ⏳ public |
-| No reviewer key needed; spend controlled | Shared key held server-side. Caps: per run $1.00, per day $5, one live run at a time. Over-cap → 400; day exhausted → 429; a visitor's own key bypasses only the daily cap (`test_s13`) | ✅ local · ⏳ public |
-| Replays labelled as replays | `/investigations/<case>/` pages say they replay recorded journals; the live page says what is live | ✅ |
+## 2. Reviewer accessibility ✅
 
-## 2. Reviewer accessibility
+- **Fresh browser:** no local environment, authentication or cache. The live page connects and shows the API build.
+- **Routes:** all routes and every recording file return 200 (`acceptance-public.json`).
+- **Responsive:** every public route was checked at 390 px wide, with no horizontal scroll and no page errors. Desktop was checked at 1440 px.
+- **No security warnings:**
+  - HTTPS on both hosts.
+  - Web: CSP, HSTS, `nosniff` and a permissions policy.
+  - API: `nosniff`, `DENY` framing and `no-store`. CORS allows only the web origin.
+- **Stays up:** the Fly machine never auto-stops. Journals live on a persistent volume. Interrupted runs resume after a restart (`recovery-public.md`).
 
-| Requirement | Evidence | Status |
-|---|---|---|
-| Fresh browser, no local env, auth or cache | To be done after deployment in a fresh agent-browser session (no cookies or storage) | ⏳ |
-| No broken routes; all links work | The acceptance script fetches every route and every recording file. A browser crawl of the deployed site follows | ✅ local · ⏳ public |
-| Responsive, desktop and mobile | 1440 px and 390 px: no horizontal scroll on `/live/` or the workspace; call evidence wraps | ✅ local · ⏳ public |
-| No security warnings | HTTPS on Vercel and Fly (`force_https`); CSP checked against the static export with no violations (replay hydrates under the policy) | ✅ CSP · ⏳ TLS |
-| Stays up through judging | Fly: `auto_stop_machines = "off"`, `min_machines_running = 1`. An interrupted run resumes after a restart | ✅ config · ⏳ public |
+## 3. Verifiable Subquadratic integration ✅
 
-## 3. Verifiable Subquadratic integration
+- **What each run shows:** the model id, context tokens per call, SubQ prompt-cache tokens, output tokens, time to first token, and cost. This appears in live runs and in both replays.
+- **Re-checking:**
+  - Quote checks, support verdicts and the rule behind every decision are shown.
+  - `make verify` re-derives 8 receipts.
+  - The published Nightshift receipt re-verifies on the production API, so the corpus rebuilt there is byte-identical.
+- **Snap:** measured and **not used**. It showed no signal as a page screener, and an AUC of 0.37 as a support judge.
+- **What is lost without Savant:** on Nightshift, one pass over the whole record found 21–29 of 30, against 2 for 128K windows and 0 for retrieval. Where Savant is weaker: on IPPS a search agent did better (Experiment D).
 
-| Requirement | Evidence | Status |
-|---|---|---|
-| Model ids, context sizes, token usage, costs, stages | Every run in the decision trail shows the model id, context tokens, prompt-cache tokens, output tokens, time to first token and cost. `/live/` shows the model and API build | ✅ |
-| Evidence verification and strategy decisions | Quote checks, support verdicts and each decision's rule are shown and re-derivable (`make verify`: 6 receipts) | ✅ |
-| Snap's role and measured value | Measured twice and **not used**: no signal as a page screener; AUC 0.37 as a support judge (`docs/research/scores/support-judges-ipps.json`). Stated on `/method/` and in the README | ✅ |
-| What is less effective without Savant | Nightshift, one pass: whole record 21–29 of 30; 128K windows 2; retrieval 0. Also where Savant is not better: a search agent beat it on IPPS (Experiment D) | ✅ |
+## 4. Security and reliability review ✅ (internal; see `SECURITY.md`)
 
-## 4. Security and reliability review
+- **This is not an external audit.**
+- **Findings:** 4 high and 4 medium, all fixed, with 15 regression tests in `tests/integration/test_api_security.py`.
+- **Live prompt-injection probe:** the injection was ignored 3 of 3 times, and again in every acceptance run.
+- **Dependency audits:** `pip-audit` and `pnpm audit` found no known vulnerabilities.
 
-`SECURITY.md` is an internal review, **not an external audit**. It found 4 high and 4 medium findings, all fixed, each with a regression test (`tests/integration/test_api_security.py`, 14 tests). Dependency audits: `pip-audit` and `pnpm audit` found no known vulnerabilities (17 December 2026).
+## 5. Production acceptance testing ✅
 
-| Area | Evidence | Status |
-|---|---|---|
-| API key exposure | Key never sent to the browser, journalled, or written to disk (`test_s8`); error messages carry status codes only | ✅ |
-| Prompt injection | Strict schema, no model-driven actions, deterministic quote checks (`test_s9`); live probe ignored the injection 3 of 3 times (`docs/research/injection-probe.md`) | ✅ (limits documented) |
-| Cross-user leakage, unauthorised access | 128-bit ids (`test_s1`); cancel needs a control token (`test_s2`); uploads unlisted (`test_s3`); per-investigation response cache | ✅ |
-| Malicious uploads, input validation | Text only, path checks, size limits, pydantic and zod validation (`test_s4`, `test_s5`) | ✅ |
-| Abuse, exhaustion, rate limits | Per-client limits (`test_s6`), body limit, stream cap, upload store cap, spend caps (`test_s13`), uvicorn concurrency limit | ✅ |
-| Receipt tampering | Hash chain plus re-derivation; tampered receipt rejected locally and in the acceptance run (`test_s7`) | ✅ local · ⏳ public |
-
-## 5. Production acceptance testing
-
-| Scenario | Local evidence | Public |
-|---|---|---|
-| Genuine investigation to a decision | Certified, 2 supported, 23 events | ⏳ |
-| Evidence inspection | Quotes verified and support judged; injected claim not counted | ⏳ |
-| Adaptive strategy change | Same run: whole, whole, then `P3-complement` to lens/wide after whole was retired for diminishing returns | ⏳ |
-| Failure recovery | API killed (`kill -9`) mid-run and restarted; the deploy image restarted (`docker restart`) mid-run. Both times the run resumed and certified, and its receipt verifies | ⏳ (needs a machine restart during a run) |
-| Refusal | A budget too small to finish: refused at $0, naming the cheapest step against the budget left. On the full records, IPPS refused under policy v2.0 (`docs/evaluation.md`) | ⏳ |
-| Receipt verification | `POST /api/verify`: every check passes; a tampered copy fails | ⏳ |
-| Cancellation | 403 without token; 200 with it; phase `cancelled` after the step in flight | ⏳ |
-| Budget enforcement | Over-cap 400; daily cap 429; a refusal names the budget | ⏳ |
-
-**Local failures, both expected:**
-- The API allows any origin locally; production sets `SURETY_CORS` to the web domain.
-- Python's static server sends no headers; production headers come from `web/vercel.json`.
+| Scenario | Production evidence |
+|---|---|
+| Genuine investigation to a decision | Certified with 2 supported findings, 23 events |
+| Evidence inspection | Quotes verified and support judged; the injected claim was not counted |
+| Adaptive strategy change | whole, whole, then `P3-complement` to lens/wide after whole was retired for diminishing returns. IPPS replay: `lens/gaps` retired on its own while `lens/wide` continued |
+| Failure recovery | After `fly machine restart` mid-run, the run resumed, certified and verified |
+| Refusal | A budget too small to finish: refused at $0, naming the cheapest step against the budget left. On the full records, IPPS refused under v2.0 and v2.1 |
+| Receipt verification | `POST /api/verify`: every check passed; a tampered copy failed |
+| Cancellation | 403 without the token; 200 with it; phase `cancelled` |
+| Budget enforcement | Over-cap → 400; a refusal names the budget; daily cap (`test_s13`) |
 
 ## Unresolved
 
-- **⏳ Public deployment.** Fill in the public row after the maintainer deploys, and re-run section 5 against it.
-- **⏳ IPPS v2.1 live run.** Still running at the time of writing; to be published as the second replay once finished.
-- **⚠️ Receipts are tamper-evident, not signed** (`SECURITY.md`).
-- **⚠️ Rate limits are in memory, per process.** The spend caps hold regardless.
+- **⚠️ Receipts are tamper-evident, not signed.** The published recordings' head hashes are listed in `index.json`.
+- **⚠️ Rate limits live in process memory.** The spend caps hold regardless.
 - **⚠️ Semantic prompt injection is mitigated, not prevented.**
-- **⚠️ The strong search-agent baseline on the Nightshift holdout was not run.** The Codex allowance was kept for independent review.
+- **⚠️ The window sweep is never repeated.** It was IPPS's most productive method, and the run refused with $0.58 left.
+- **⚠️ No strong search-agent baseline on the Nightshift holdout.** It was not run, to save Codex allowance.
+- **⚠️ Freeze the deployment until judging ends.** Any change to `surety/`, `web/src` or `web/public` changes a fingerprint. Re-run acceptance after any redeploy.
