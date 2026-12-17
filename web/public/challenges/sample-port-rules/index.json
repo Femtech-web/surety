@@ -1,0 +1,81 @@
+{
+ "record": "sample-port-rules",
+ "signature": "/recordings/sample-port-rules/signature.json",
+ "challenges": [
+  {
+   "id": "original",
+   "title": "The receipt as signed",
+   "change": "Nothing.",
+   "lesson": "Every check passes, and the signature is by the published key.",
+   "file": "/challenges/sample-port-rules/original.jsonl",
+   "expected": {
+    "hash chain": "PASS",
+    "corpus fingerprint": "PASS",
+    "quote checks": "PASS",
+    "deduplication": "PASS",
+    "assessments": "PASS",
+    "policy decisions": "PASS",
+    "signature": "PASS"
+   }
+  },
+  {
+   "id": "edited-quote",
+   "title": "Edit a quote",
+   "change": "One quoted passage is altered (40 metres becomes 45). The hashes are left as they were.",
+   "lesson": "The hash chain breaks at the edited event. The signature still matches, because it signs the chain's head, which this edit left alone: it is the chain that binds the head to every event, so both checks are needed.",
+   "file": "/challenges/sample-port-rules/edited-quote.jsonl",
+   "expected": {
+    "hash chain": "FAIL",
+    "signature": "PASS"
+   }
+  },
+  {
+   "id": "edited-quote-resealed",
+   "title": "Edit a quote, then re-seal the chain",
+   "change": "The same edit, with every hash recomputed so the chain is intact again.",
+   "lesson": "The chain now passes, but re-checking the quote against the documents fails: the altered passage is not in the record. The signature no longer matches.",
+   "file": "/challenges/sample-port-rules/edited-quote-resealed.jsonl",
+   "expected": {
+    "hash chain": "PASS",
+    "corpus fingerprint": "PASS",
+    "quote checks": "FAIL",
+    "deduplication": "FAIL",
+    "assessments": "PASS",
+    "policy decisions": "PASS",
+    "signature": "FAIL"
+   }
+  },
+  {
+   "id": "flipped-outcome",
+   "title": "Flip the outcome, then re-seal",
+   "change": "The final decision is changed to the opposite outcome, and the chain re-sealed.",
+   "lesson": "Re-deriving the decision from the recorded evidence gives the original outcome, so the decision check fails. The signature no longer matches.",
+   "file": "/challenges/sample-port-rules/flipped-outcome.jsonl",
+   "expected": {
+    "hash chain": "PASS",
+    "corpus fingerprint": "PASS",
+    "quote checks": "PASS",
+    "deduplication": "PASS",
+    "assessments": "PASS",
+    "policy decisions": "FAIL",
+    "signature": "FAIL"
+   }
+  },
+  {
+   "id": "reworded-claim",
+   "title": "Reword what the model claimed, then re-seal",
+   "change": "A finding's claim is rewritten to say the opposite. Its quotes are untouched, and the chain re-sealed.",
+   "lesson": "Every integrity check passes: claims are model output, recorded as given, and not re-derivable. Only the signature reveals the forgery. And no check of any kind can tell whether a claim was true when the model wrote it: that is what the judge and your review are for.",
+   "file": "/challenges/sample-port-rules/reworded-claim.jsonl",
+   "expected": {
+    "hash chain": "PASS",
+    "corpus fingerprint": "PASS",
+    "quote checks": "PASS",
+    "deduplication": "PASS",
+    "assessments": "PASS",
+    "policy decisions": "PASS",
+    "signature": "FAIL"
+   }
+  }
+ ]
+}

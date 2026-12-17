@@ -8,3 +8,4 @@ render() { "$CHROME" --headless=new --disable-gpu --hide-scrollbars --force-devi
 render how-it-works 1400 700
 render system-design 1400 900
 render distant-evidence 1400 600
+render trust-boundary 1400 760

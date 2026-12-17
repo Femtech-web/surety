@@ -8,6 +8,7 @@ Surety investigates large document collections with SubQ Savant. It finds statem
 - **Try it in two minutes:** [the live sample](https://surety-seven.vercel.app/new/?sample=1) runs on Savant, with no key or files needed.
 - **Documentation:** [quickstart](https://surety-seven.vercel.app/docs/quickstart/) · [API reference](https://surety-seven.vercel.app/docs/api/) · [evaluation](https://surety-seven.vercel.app/docs/evaluation/)
 - **API:** https://surety-api.fly.dev/api/health, which reports the build fingerprint of what is running.
+- **Verify:** https://surety-seven.vercel.app/verify/. Check a real investigation's receipt, then try to break one.
 
 `#BuiltWithSavant` · built for the Subquadratic Contextmaxxing Competition
 
@@ -29,6 +30,24 @@ An AI that reads such a collection returns a different subset of findings each t
 5. **Leaves a receipt.** Every step goes into a hash-chained journal, signed by the deployment, that anyone can re-check offline without a model.
 
 ![How Surety works](docs/images/how-it-works.png)
+
+## What Surety demonstrates
+
+![Savant reads and judges. Everything else can be re-derived.](docs/images/trust-boundary.png)
+
+Surety splits an investigation along one line. **Savant does what needs a model**: reading millions of tokens at once, proposing findings with quoted passages, and judging whether the passages establish them. **Everything else is deterministic**: quote checks, merging, estimates, decisions and the signed receipt. All of it is recomputed from the receipt by anyone, offline, without a model. Three things follow from that split.
+
+1. **Distant relations become visible.** A conflict is a relation between two places. Savant holds both in one request when they are millions of tokens apart, which windows and retrieval cannot (below).
+2. **Repeated readings become a measure of what may be missing.**
+   - Savant's prompt cache makes another full reading cheap: about $0.04 against $0.30 for the first, on 2.9M tokens.
+   - Surety treats each reading as a sample and applies capture–recapture estimation, as ecologists use to count unseen species, to estimate what no reading has found.
+   - It states the assumptions, and reports when they fail. In the final Nightshift run, all four readings missed the same item.
+3. **Model output becomes an auditable decision.**
+   - Code checks every quote word for word, and fixed rules decide whether to keep looking.
+   - Every step is hash-chained and signed.
+   - The [Verify page](https://surety-seven.vercel.app/verify/) lets anyone tamper with a real receipt and watch which checks catch it. It also shows the one thing no check can catch: whether a claim was true.
+
+The reasoning behind each design choice, its evidence and its limits: [design decisions](https://surety-seven.vercel.app/docs/design/).
 
 ## How Surety uses Savant
 

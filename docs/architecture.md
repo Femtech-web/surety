@@ -28,6 +28,21 @@ assessed → decided → run_started → run_completed | run_failed → evidence
 - **The receipt** is the journal itself.
 - **Every decision is re-derivable**, because the policy is a pure function of the folded state.
 
+## The trust boundary
+
+![Savant reads and judges. Everything else can be re-derived.](images/trust-boundary.png)
+
+**The model side.** Savant reads, proposes findings and judges support. Its outputs are recorded in the journal as inputs.
+
+**The deterministic side.** Everything downstream is a pure function of those inputs and the documents, so `surety verify` can recompute it without a model:
+- quote checks;
+- merging into items;
+- estimates;
+- decisions;
+- the receipt's chain and signature.
+
+**Where it stops.** The verifier cannot check what is model-given, such as a claim's wording or a verdict's correctness. The Verify page demonstrates both sides with tampered copies of a real receipt. The reasoning behind each design decision is in the web documentation, under "Design decisions".
+
 ## Layers
 
 ```

@@ -16,6 +16,7 @@ export const DOCS_NAV: { title: string; pages: { href: string; label: string }[]
     { href: "/docs/receipts/", label: "Receipts and signatures" },
   ] },
   { title: "Under the hood", pages: [
+    { href: "/docs/design/", label: "Design decisions" },
     { href: "/docs/architecture/", label: "Architecture and policy" },
     { href: "/docs/evaluation/", label: "Evaluation" },
     { href: "/docs/benchmarks/", label: "Records and benchmarks" },

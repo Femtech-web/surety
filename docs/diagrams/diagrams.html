@@ -22,6 +22,7 @@
         'how-it-works': { width: 1400, height: 700, draw: howItWorks },
         'system-design': { width: 1400, height: 900, draw: systemDesign },
         'distant-evidence': { width: 1400, height: 600, draw: distantEvidence },
+        'trust-boundary': { width: 1400, height: 760, draw: trustBoundary },
       };
 
       function canvas(width, height) {
@@ -95,6 +96,24 @@
         arrow(c, 190, 690, 250, 770);
         box(c, 860, 770, 500, 100, 'eval/ (isolated)', ['benchmarks · answer keys · scorers'], { dashed: true });
         text(svg, 710, 830, 'never imported by the engine', { size: 18, color: MUTED });
+      }
+
+      function trustBoundary(c) {
+        const { svg } = c;
+        text(svg, 700, 52, 'Savant reads and judges. Everything else can be re-derived.', { size: 32, weight: 700 });
+        text(svg, 330, 112, 'SubQ Savant: probabilistic', { size: 22, weight: 700, color: MUTED });
+        text(svg, 1030, 112, 'Surety engine: deterministic', { size: 22, weight: 700, color: MUTED });
+        box(c, 60, 140, 540, 120, 'Reads the whole record', ['millions of tokens in one request', 'again, and differently'], { fill: '#cfe8d8' });
+        box(c, 60, 300, 540, 120, 'Proposes findings', ['claims with quoted passages'], { fill: '#cfe8d8' });
+        box(c, 60, 460, 540, 120, 'Judges support', ['do the passages establish the claim?'], { fill: '#cfe8d8' });
+        c.svg.appendChild(c.rc.line(700, 130, 700, 610, { stroke: INK, strokeWidth: 2, strokeLineDash: [12, 10], roughness: 1 }));
+        text(svg, 700, 640, 'outputs recorded as inputs', { size: 18, color: MUTED });
+        box(c, 800, 140, 540, 90, 'Checks every quote', ['word for word, at the cited lines'], { fill: '#f6e3b3', titleSize: 24 });
+        box(c, 800, 250, 540, 90, 'Estimates what may be missing', ['from how readings overlap, assumptions stated'], { fill: '#f6e3b3', titleSize: 24 });
+        box(c, 800, 360, 540, 90, 'Decides by fixed rules', ['continue, change method, stop or refuse'], { fill: '#f6e3b3', titleSize: 24 });
+        box(c, 800, 470, 540, 110, 'Seals and signs the receipt', ['hash chain (integrity)', 'Ed25519 signature (authenticity)'], { fill: '#e3e3e3', titleSize: 24 });
+        arrow(c, 600, 360, 800, 190); arrow(c, 600, 520, 800, 300);
+        text(svg, 700, 712, 'Anyone can re-run the right-hand side from the receipt, offline, with no model and no key. Nothing on either side proves the findings are true or complete.', { size: 18, color: MUTED });
       }
 
       function distantEvidence(c) {

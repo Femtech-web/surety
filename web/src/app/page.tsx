@@ -104,15 +104,24 @@ export default async function Home() {
         <p className="mt-4 text-[13px] text-fg-3">Every figure comes from receipts and scorers in the repository. <Link className="link" href="/docs/evaluation/">Evaluation</Link></p>
       </section>
 
-      <section className="wrap pt-16">
-        <div className="card flex flex-col items-start justify-between gap-6 p-6 sm:flex-row sm:items-center sm:p-8">
+      <section className="wrap grid gap-3 pt-16 md:grid-cols-2">
+        <div className="card flex flex-col justify-between gap-5 p-6">
           <div>
-            <h2 className="text-[20px] font-medium tracking-tight">Integrate it into your own workflow.</h2>
-            <p className="mt-1 text-[14px] text-fg-2">A documented HTTP API with streaming, a CLI, and receipts anyone can verify offline.</p>
+            <h2 className="text-[19px] font-medium tracking-tight">Don&apos;t take our word for it.</h2>
+            <p className="mt-1 text-[14px] leading-relaxed text-fg-2">
+              Savant reads and judges; everything else is recomputed from a signed receipt, with no model. Check a real one, then try to break it.
+            </p>
           </div>
-          <div className="flex shrink-0 gap-2">
-            <Link href="/docs/quickstart/" className="btn h-11 px-5">Quickstart</Link>
-            <Link href="/docs/api/" className="btn h-11 px-5">API reference</Link>
+          <Link href="/verify/" className="btn self-start">Verify an investigation</Link>
+        </div>
+        <div className="card flex flex-col justify-between gap-5 p-6">
+          <div>
+            <h2 className="text-[19px] font-medium tracking-tight">Build it into your own workflow.</h2>
+            <p className="mt-1 text-[14px] leading-relaxed text-fg-2">An HTTP API with streaming, a CLI and a Python library, documented and checked against the implementation.</p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <Link href="/docs/quickstart/" className="btn">Quickstart</Link>
+            <Link href="/docs/api/" className="btn">API reference</Link>
           </div>
         </div>
       </section>
