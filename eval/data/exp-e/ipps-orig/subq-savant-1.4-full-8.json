@@ -1,0 +1,476 @@
+{
+ "affected": [
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "Stated count of hospitals used to calculate the FY 2027 wage index (3,006)",
+   "what_changes": "The count increases by one (to 3,007): CCN 250078 is a current IPPS hospital and must not be excluded as a hospital that converted to an REH.",
+   "scope": "The single stated count; the national average hourly wage and every area average hourly wage derived from the same hospital set are also recomputed with the restored wages and hours.",
+   "dependency_path": [
+    "250078 was treated as converted to an REH",
+    "hospitals designated CAH/REH are excluded from the wage index calculation",
+    "correction: 250078 is a current IPPS hospital",
+    "its Worksheet S-3 wages and hours re-enter the wage index",
+    "hospital count 3,006 -> 3,007"
+   ],
+   "evidence": [
+    {
+     "page": 49791,
+     "quote": "any hospital that is designated as a CAH or REH by 7 days prior to the publication of the preliminary wage index public use file (PUF) is excluded from the calculation of the wage index."
+    },
+    {
+     "page": 49791,
+     "quote": "In summary, we calculated the FY 2027 wage index using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 49798,
+    "table_file": null
+   },
+   "artifact": "Occupational mix survey counts and response percentage (2,921 of 3,006 hospitals, 97 percent)",
+   "what_changes": "The denominator becomes 3,007 and, if 250078 submitted a 2022 occupational mix survey, the numerator becomes 2,922; the 97 percent figure and the occupational-mix-adjusted national average hourly wage are recomputed.",
+   "scope": "The stated counts and percentage, and the occupational mix adjustment factors of the CBSAs whose pools receive 250078 data.",
+   "dependency_path": [
+    "250078 restored to the wage index",
+    "the occupational mix data set for the same hospitals changes",
+    "2,921/3,006 is restated",
+    "occupational-mix-adjusted national average hourly wage changes"
+   ],
+   "evidence": [
+    {
+     "page": 49798,
+     "quote": "For the final FY 2027 wage index, we are using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals and the occupational mix surveys of 2,921 hospitals of those hospitals for which we also had Worksheet S-3 wage data, or 97 percent (2,921/3,006)."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/CMS-1849-F_Table_2.txt"
+   },
+   "artifact": "Table 2, Case-Mix Index and Wage Index Table by CCN (wage-index, CBSA, reclassification, out-migration and cap columns)",
+   "what_changes": "For CCN 250078 the row is restored/added with its average hourly wages, geographic CBSA, MGCRB reclassification to CBSA 25060, FY 2027 wage index before and after the cap. For CCN 360068 the Section 1886(d)(8)(E) rural CBSA column and any dual-status entry are cleared and its payment CBSA becomes its geographic CBSA with the corresponding wage index. Other hospitals' capped wage index entries may also change through the Ohio rural floor, the 5-percent cap and the changed national average hourly wage.",
+   "scope": "Only the wage-index-related columns (FY 2027 wage index prior to cap, capped wage index, payment CBSA, reclassification/Lugar/rural fields, out-migration adjustment, transition column). Case-mix index and average hourly wage columns of unaffected CCNs are unchanged.",
+   "dependency_path": [
+    "corrected hospital set and \u00a7412.103 status",
+    "area average hourly wages and national average hourly wage change",
+    "each hospital wage index = area wage / national wage",
+    "rural floor (Ohio) and 5-percent cap applied",
+    "Table 2 values change"
+   ],
+   "evidence": [
+    {
+     "page": 49801,
+     "quote": "when there is both a Sec. 412.103 reclassification and an MGCRB reclassification, the MGCRB reclassification controls for wage index calculation and payment purposes."
+    },
+    {
+     "page": 49805,
+     "quote": "we finalized a policy to include hospitals with Sec. 412.103 reclassification along with geographically rural hospitals in all rural wage index calculations"
+    },
+    {
+     "page": 49807,
+     "quote": "we apply a 5-percent cap on any decrease to a hospital's wage index from its wage index in the prior FY, regardless of the circumstances causing the decline."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "We divide the total adjusted salaries plus wage-related costs obtained under Step 6 by the sum of the corresponding total hours (from Step 4) for all hospitals in each labor market area to determine an average hourly wage for the area.",
+    "page": 49796
+   },
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/CMS-1849-F_Table_3.txt"
+   },
+   "artifact": "Table 3, Wage Index Table by CBSA (average hourly wage, wage index, GAF, reclassified wage index and pre-floor values)",
+   "what_changes": "Wage indexes and GAFs are recomputed: every row is computed against a changed national average hourly wage; the CBSA 25060 row and the row for 250078's geographic CBSA change because its wages and hours re-enter those pools; the Ohio rural row (CBSA 36) and the Ohio urban rows that receive the rural floor change because 360068's data leave the rural Ohio pool; rows whose 5-percent cap or frontier floor status changes also change.",
+   "scope": "Potentially all wage index and GAF values (common national denominator); material changes in the CBSAs named above.",
+   "dependency_path": [
+    "corrected hospital set and \u00a7412.103 status",
+    "Step 6/7 area averages change",
+    "Step 8/9 wage index = area average / national average",
+    "rural floor and cap applied",
+    "Table 3 wage index and GAF values change"
+   ],
+   "evidence": [
+    {
+     "page": 49796,
+     "quote": "Within each urban or rural labor market area, we add the total adjusted salaries plus wage-related costs obtained in Step 5 for all hospitals in that area to determine the total adjusted salaries plus wage-related costs for the labor market area."
+    },
+    {
+     "page": 49796,
+     "quote": "For each urban or rural labor market area, we calculate the hospital wage index value, unadjusted for occupational mix, by dividing the area average hourly wage obtained in Step 7 by the national average hourly wage computed in Step 8."
+    },
+    {
+     "page": 49805,
+     "quote": "we finalized a policy to include hospitals with Sec. 412.103 reclassification along with geographically rural hospitals in all rural wage index calculations"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "For each urban or rural labor market area, we calculate the hospital wage index value, unadjusted for occupational mix, by dividing the area average hourly wage obtained in Step 7 by the national average hourly wage computed in Step 8.",
+    "page": 49796
+   },
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/CMS-1849-F_Tables_1A_-_1E.txt"
+   },
+   "artifact": "Tables 1A, 1B and 1C, national adjusted operating standardized amounts (labor and nonlabor portions for the four update scenarios)",
+   "what_changes": "All labor-related and nonlabor-related standardized amounts change because the wage index, geographic reclassification, rural floor, 5-percent cap and low-wage transition budget-neutrality adjustments applied to the standardized amount are recomputed.",
+   "scope": "All entries of Tables 1A-1C.",
+   "dependency_path": [
+    "corrected wage data and reclassification",
+    "budget neutrality factors recomputed",
+    "standardized amount adjusted",
+    "Tables 1A-1C values change"
+   ],
+   "evidence": [
+    {
+     "page": 50372,
+     "quote": "Under section 1886(d)(8)(D) of the Act, the Secretary is required to adjust the standardized amount to ensure that aggregate payments under the IPPS after implementation of the provisions of sections 1886(d)(8)(B) and (C) and 1886(d)(10) of the Act are equal to the aggregate prospective payments that would have been made absent these provisions."
+    },
+    {
+     "page": 50372,
+     "quote": "To compute a budget neutrality adjustment factor for wage index and labor-related share percentage changes, we used FY 2025 discharge data to simulate payments and compared the following:"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50374,
+    "table_file": null
+   },
+   "artifact": "Summary table of FY 2027 budget neutrality factors",
+   "what_changes": "The wage-index, geographic-reclassification, rural-floor, 5-percent-cap and low-wage-index transition factors are recomputed and their published values change.",
+   "scope": "Only the factors whose calculation depends on the corrected wage data; factors that do not use the wage index are unchanged.",
+   "dependency_path": [
+    "corrected wage data and reclassification",
+    "each budget neutrality simulation is redone",
+    "summary factor values change"
+   ],
+   "evidence": [
+    {
+     "page": 50374,
+     "quote": "The following table is a summary of the FY 2027 budget neutrality factors, as discussed in the previous sections."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "IPPS outlier fixed-loss cost threshold ($49,346, and $49,728 without the outlier reconciliation adjustment)",
+   "what_changes": "The fixed-loss amount is re-derived by simulation with the corrected wage indexes; the stated $49,346 and the alternative $49,728 are restated (the 5.14 percent target itself is unchanged).",
+   "scope": "The threshold values; the target percentage is unchanged.",
+   "dependency_path": [
+    "wage index values change",
+    "simulated Federal payments and outlier payments change",
+    "threshold that meets the 5.14 percent target changes"
+   ],
+   "evidence": [
+    {
+     "page": 50383,
+     "quote": "for purposes of estimating the final outlier threshold for FY 2027, we used a wage index that reflects the policies discussed in this final rule."
+    },
+    {
+     "page": 50384,
+     "quote": "we determined a threshold of $49,346"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50393,
+    "table_file": null
+   },
+   "artifact": "Capital IPPS GAF budget neutrality factors (0.9916 for GAF changes and 0.9990 for the cap/transition)",
+   "what_changes": "Both factors are recomputed because the GAFs are constructed from the corrected wage indexes.",
+   "scope": "The two stated factors.",
+   "dependency_path": [
+    "wage index changes",
+    "GAFs change",
+    "capital GAF budget neutrality simulations change",
+    "factors 0.9916 and 0.9990 change"
+   ],
+   "evidence": [
+    {
+     "page": 50393,
+     "quote": "To achieve budget neutrality for these changes in the GAFs, we calculated an incremental GAF budget neutrality adjustment factor of 0.9916 for FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": null
+   },
+   "artifact": "National capital Federal rate ($540.03) and combined GAF/DRG budget neutrality adjustment (0.9901)",
+   "what_changes": "The GAF/DRG budget neutrality factor and the resulting capital Federal rate change; the rate is also restated in Table 1D.",
+   "scope": "The capital Federal rate and the GAF/DRG adjustment.",
+   "dependency_path": [
+    "GAF changes",
+    "GAF/DRG budget neutrality factor changes",
+    "capital Federal rate changes"
+   ],
+   "evidence": [
+    {
+     "page": 50394,
+     "quote": "we are establishing a national capital Federal rate of $540.03 for FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50396,
+    "table_file": null
+   },
+   "artifact": "LTCH PPS standard Federal payment rate ($52,132.76, and $51,113.55 for LTCHs failing the LTCH QRP), also in Table 1E",
+   "what_changes": "The rate changes because it is the prior-year rate multiplied by the annual update and by the recomputed area wage level budget neutrality factor.",
+   "scope": "Both LTCH standard Federal payment rates.",
+   "dependency_path": [
+    "corrected IPPS wage data",
+    "LTCH area wage level budget neutrality factor changes",
+    "LTCH standard Federal payment rate changes"
+   ],
+   "evidence": [
+    {
+     "page": 50396,
+     "quote": "Accordingly, we are establishing an LTCH PPS standard Federal payment rate of $52,132.76 (calculated as $50,824.51 x 1.023 x 1.002679) for FY 2027."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "calculated as $50,824.51 x 1.023 x 1.002679",
+    "page": 50396
+   },
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50396,
+    "table_file": null
+   },
+   "artifact": "LTCH PPS area wage index values (Tables 12A and 12B)",
+   "what_changes": "The wage index applied to the labor-related share of the LTCH standard Federal payment rate is recomputed from the corrected IPPS wage data; the impacted CBSA values change.",
+   "scope": "The LTCH wage index values of CBSAs whose IPPS wage data change (at least the CBSAs of CCN 250078); all values can move with the national average.",
+   "dependency_path": [
+    "250078 restored to the IPPS wage data",
+    "LTCH wage index (computed from acute care hospital wage data) changes",
+    "LTCH area wage adjustment changes"
+   ],
+   "evidence": [
+    {
+     "page": 50396,
+     "quote": "The applicable LTCH PPS wage index is computed using wage data from inpatient acute care hospitals without regard to reclassification under section 1886(d)(8) or section 1886(d)(10) of the Act."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50399,
+    "table_file": null
+   },
+   "artifact": "LTCH PPS standard Federal payment rate area wage level budget neutrality factor (1.002679)",
+   "what_changes": "The factor is recomputed from the corrected FY 2026 and FY 2027 LTCH wage indexes and labor-related share.",
+   "scope": "The single stated factor.",
+   "dependency_path": [
+    "IPPS wage data change",
+    "LTCH wage index changes",
+    "area wage level budget neutrality simulation changes",
+    "1.002679 changes"
+   ],
+   "evidence": [
+    {
+     "page": 50399,
+     "quote": "we determined a FY 2027 LTCH PPS standard Federal payment rate area wage level adjustment budget neutrality factor of 1.002679."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50406,
+    "table_file": null
+   },
+   "artifact": "Fixed-loss amount for LTCH site neutral payment rate cases ($49,346)",
+   "what_changes": "The amount changes because it is set equal to the recomputed IPPS fixed-loss amount.",
+   "scope": "The single stated amount.",
+   "dependency_path": [
+    "wage index changes",
+    "IPPS fixed-loss amount changes",
+    "site neutral LTCH fixed-loss amount changes"
+   ],
+   "evidence": [
+    {
+     "page": 50406,
+     "quote": "we are establishing a fixed-loss amount for site neutral payment rate cases of $49,346, which is the same FY 2027 IPPS fixed-loss amount discussed in section II.A.4.i.(2). of the Addendum of this final rule."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  }
+ ],
+ "unaffected_checked": [
+  {
+   "artifact": "National labor-related share (66.0 percent)",
+   "location": {
+    "page": 49810,
+    "table_file": null
+   },
+   "reason": "The labor-related share is estimated from the market basket cost weights, not from individual hospital wage data, so the hospital-set correction does not change it.",
+   "evidence": [
+    {
+     "page": 49810,
+     "quote": "for FY 2027, we are continuing to use a labor-related share of 66.0 percent for discharges occurring on or after October 1, 2026."
+    }
+   ]
+  },
+  {
+   "artifact": "IPPS applicable percentage increase (2.3 percent = market basket 3.2 percent less productivity 0.9)",
+   "location": {
+    "page": 49839,
+    "table_file": null
+   },
+   "reason": "The update is the statutory market basket increase less the statutory productivity adjustment; neither depends on the wage index.",
+   "evidence": [
+    {
+     "page": 49839,
+     "quote": "we estimate that the FY 2027 market basket update used to determine the applicable percentage increase for the IPPS is 3.2 percent."
+    }
+   ]
+  },
+  {
+   "artifact": "Outlier target percentage (5.1 percent) and outlier offset to the standardized amount (0.949)",
+   "location": {
+    "page": 50377,
+    "table_file": null
+   },
+   "reason": "The target is a fixed statutory policy; only the fixed-loss threshold needed to hit it changes, not the target or the offset factor.",
+   "evidence": [
+    {
+     "page": 50377,
+     "quote": "we would continue to use a 5.1 percent target (or an outlier offset factor of 0.949) in calculating the outlier offset to the standardized amount."
+    }
+   ]
+  },
+  {
+   "artifact": "LTCH PPS standard-rate high-cost outlier fixed-loss amount ($78,936)",
+   "location": {
+    "page": 50405,
+    "table_file": null
+   },
+   "reason": "It is maintained at the FY 2026 level rather than calculated for FY 2027, so it does not change with the wage data.",
+   "evidence": [
+    {
+     "page": 50405,
+     "quote": "we are finalizing our proposal to maintain the FY 2027 LTCH PPS high-cost outlier fixed-loss amount at its FY 2026 level of $78,936."
+    }
+   ]
+  },
+  {
+   "artifact": "Statewide average operating, capital and total cost-to-charge ratios (Tables 8A, 8B, 8C)",
+   "location": {
+    "page": null,
+    "table_file": "tables/CMS-1849-F_Table_8A.txt"
+   },
+   "reason": "These are computed from hospital cost report CCR data, not from the wage index, so the hospital-set correction does not change them.",
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "Using the FY 2024 cost report data, we removed CAHs, REHs, Indian Health Service hospitals, all inclusive rate hospitals, and cost reports that represented time periods of less than 1 year (365 days)."
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/CMS-1849-F_Table_4A.txt"
+   },
+   "artifact": "Out-migration adjustments and eligible counties (Table 4A)",
+   "why": "Eligibility requires the county average hourly wage to be at least the labor-market average; adding 250078 or removing 360068 from a county could flip a marginal county, but their counties are not identifiable from the record."
+  },
+  {
+   "location": {
+    "page": 49801,
+    "table_file": null
+   },
+   "artifact": "MGCRB reclassification counts (501 hospitals approved for FY 2027; 1,118 hospitals in reclassification status)",
+   "why": "The record does not show whether 250078 was counted while it was excluded from the wage index, so the counts may or may not change."
+  },
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "Counts of hospitals removed after conversion to CAH/REH status (2 REH conversions plus 7 later conversions)",
+   "why": "If 250078 was among those counted as converted to REH, the count decreases by one, but the record does not list the hospitals."
+  },
+  {
+   "location": {
+    "page": 49804,
+    "table_file": null
+   },
+   "artifact": "Count of hospitals estimated to receive the rural floor (991)",
+   "why": "The rural floor value changes for at least Ohio, so the number of hospitals above the floor could change, but per-hospital values are not in the record."
+  },
+  {
+   "location": {
+    "page": 49806,
+    "table_file": null
+   },
+   "artifact": "Count of hospitals receiving the frontier floor (31)",
+   "why": "A hospital could cross the 1.00 threshold if the corrected wage index changes, but the record does not provide per-hospital values."
+  },
+  {
+   "location": {
+    "page": 49797,
+    "table_file": null
+   },
+   "artifact": "Statement that there is one urban CBSA without IPPS hospital wage data",
+   "why": "If 250078 is located in that CBSA, the statement and the imputed statewide average would change; the CBSA is not named."
+  },
+  {
+   "location": {
+    "page": 49808,
+    "table_file": null
+   },
+   "artifact": "Count of hospitals receiving FY 2027 transitional exception payments (54)",
+   "why": "Eligibility depends on each hospital's FY 2027 wage index relative to its FY 2024 index, which cannot be assessed from the record."
+  },
+  {
+   "location": {
+    "page": 49818,
+    "table_file": null
+   },
+   "artifact": "Medicare DSH Factor 1 estimate and uncompensated care amounts",
+   "why": "The OACT projection relies on IPPS Impact File and standardized amounts and could shift with the corrected payments, but the record does not establish that it would be revised for this correction."
+  }
+ ],
+ "notes": "CCN 250078 is a Mississippi hospital (CCN prefix 25; e.g., Table 2 row 250001 is in Hinds County, FIPS 28049) and CCN 360068 is an Ohio hospital (prefix 36; e.g., row 360001 is in Hamilton County, FIPS 39061). Table 2 in the record does not display rows for these CCNs, so their geographic CBSAs and counties could not be identified and exact new values could not be computed; many rate values in the record are images. Because every wage index is the area average hourly wage divided by a national average computed from the same hospital set, both corrections can move every published wage index at the margin; material effects are in CBSA 25060, the geographic CBSA of 250078, rural Ohio and Ohio urban hospitals subject to the rural floor, plus any hospital whose 5-percent cap or low-wage transition status changes. The downstream chain is: wage index -> rural floor, cap, transition, reclassification -> budget neutrality factors -> standardized amounts and capital Federal rate -> outlier thresholds; the LTCH PPS wage index and its area wage level budget neutrality factor -> LTCH standard Federal payment rate -> site-neutral fixed loss. No policy or methodology text changes; only summarized values change."
+}

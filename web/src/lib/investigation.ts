@@ -14,6 +14,8 @@ import type {
   SupportCheck,
   Usage,
 } from "./contract";
+import { formatCount } from "./format";
+import { describeEstimator } from "./vocabulary";
 
 /*
  * Investigation state is a fold over the journal, exactly as in surety/engine/investigation.py. Replay folds a prefix of
@@ -339,7 +341,7 @@ export function conditionsOf(a: Assessment, policy: Policy, runs: number, unreso
       name: "Few items likely remain unfound",
       met: over.length === 0,
       detail: a.estimates
-        .map((e) => `${e.method}: up to ${Math.round(e.remaining_upper)} (allowed ${Math.round(Math.max(1, th.tolerance * e.estimate))})`)
+        .map((e) => `${describeEstimator(e.method)}: up to ${formatCount(e.remaining_upper)} (allowed ${formatCount(Math.max(1, th.tolerance * e.estimate))})`)
         .join("; "),
     });
   }

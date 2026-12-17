@@ -2,7 +2,7 @@
 
 import { useId } from "react";
 import type { Estimate, Policy } from "@/lib/contract";
-import { formatDecimal, formatInt, plural } from "@/lib/format";
+import { formatCount, formatDecimal, formatInt, plural } from "@/lib/format";
 import type { AssessmentEntry } from "@/lib/investigation";
 import { useElementWidth } from "@/lib/use-element-width";
 import { describeEstimator } from "@/lib/vocabulary";
@@ -35,7 +35,7 @@ export function CoveragePanel({ assessment, policy, unresolved, documents, assum
     <div>
       <p className="text-[1.0625rem] font-medium text-ink">
         {widest
-          ? `Up to ${formatInt(Math.round(widest.remaining_upper))} more may remain unfound`
+          ? `Up to ${formatCount(widest.remaining_upper)} more may remain unfound`
           : "Not enough runs to estimate what remains"}
       </p>
       <p className="mt-1 text-sm text-ink-3">
@@ -64,7 +64,7 @@ export function CoveragePanel({ assessment, policy, unresolved, documents, assum
               value={`${formatDecimal(e.estimate)} (95%: ${formatDecimal(e.ci95[0])}–${formatDecimal(e.ci95[1])})`}
               note={
                 <>
-                  Up to {formatInt(Math.round(e.remaining_upper))} may remain unfound; the policy allows {formatInt(Math.round(allowed(e, policy)))}.{" "}
+                  Up to {formatCount(e.remaining_upper)} may remain unfound; the policy allows {formatCount(allowed(e, policy))}.{" "}
                   <span className={over ? "text-refused" : "text-supported"}>{over ? "Over the limit." : "Within the limit."}</span>
                 </>
               }

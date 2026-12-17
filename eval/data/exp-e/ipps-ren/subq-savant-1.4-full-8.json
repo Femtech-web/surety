@@ -1,0 +1,692 @@
+{
+ "affected": [
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "Labor cost factor data-set facility count (3,006 facilities)",
+   "what_changes": "The count of facilities whose Worksheet S-3 wage data are used must increase by one, from 3,006 to 3,007, because CCN 250078 is no longer excluded as an SBC.",
+   "scope": "Only the facility count. The SBC exclusion policy text itself does not change.",
+   "dependency_path": [
+    "CCN 250078 was wrongly treated as converted to SBC",
+    "SBC facilities are excluded from the labor cost factor calculation",
+    "250078 must now be included",
+    "the 3,006-facility count becomes 3,007"
+   ],
+   "evidence": [
+    {
+     "page": 49791,
+     "quote": "any facility that is designated as a CAH or SBC by 7 days prior to the publication of the preliminary labor cost factor public use file (PUF) is excluded from the calculation of the labor cost factor."
+    },
+    {
+     "page": 49791,
+     "quote": "In summary, we calculated the FY 2027 labor cost factor using the Worksheet S-3, Parts II and III wage data of 3,006 facilities."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.95
+  },
+  {
+   "location": {
+    "page": 49798,
+    "table_file": null
+   },
+   "artifact": "Staffing-mix survey count and response-rate expression",
+   "what_changes": "The denominator 3,006 must become 3,007, and the expression '97 percent (2,921/3,006)' must be recalculated. The 2,921 numerator changes only if CCN 250078 submitted a staffing-mix survey.",
+   "scope": "The 3,006 denominator and the parenthetical ratio. The 2,921 numerator is affected only if 250078 has survey data.",
+   "dependency_path": [
+    "250078 must be included in the labor cost factor data",
+    "the staffing-mix response-rate denominator increases",
+    "the published ratio expression must be recomputed"
+   ],
+   "evidence": [
+    {
+     "page": 49798,
+     "quote": "For the final FY 2027 labor cost factor, we are using the Worksheet S-3, Parts II and III wage data of 3,006 facilities and the staffing mix surveys of 2,921 facilities of those facilities for which we also had Worksheet S-3 wage data, or 97 percent (2,921/3,006)."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "97 percent (2,921/3,006)",
+    "page": 49798
+   },
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Table_2.txt"
+   },
+   "artifact": "Table 2 row for CCN 250078",
+   "what_changes": "A new Table 2 row for CCN 250078 must be published. It was omitted because the facility was treated as an SBC. The row will show its case-mix index, FY 2026 and FY 2027 labor cost factor values, average hourly wages, geographic LMA, payment LMA 25060 under its LAB reassignment, county/FIPS data, and related flags.",
+   "scope": "One new row. Other facilities' facility-specific non-LCF columns are not changed by this correction.",
+   "dependency_path": [
+    "250078 wrongly treated as SBC",
+    "SBC exclusion removed it from Table 2",
+    "250078 must be restored",
+    "new row with LAB reassignment to LMA 25060"
+   ],
+   "evidence": [
+    {
+     "page": 49791,
+     "quote": "any facility that is designated as a CAH or SBC by 7 days prior to the publication of the preliminary labor cost factor public use file (PUF) is excluded from the calculation of the labor cost factor."
+    },
+    {
+     "page": 49791,
+     "quote": "In summary, we calculated the FY 2027 labor cost factor using the Worksheet S-3, Parts II and III wage data of 3,006 facilities."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Table_2.txt"
+   },
+   "artifact": "Table 2 row for CCN 360068 (712.103 reassignment and labor cost factor fields)",
+   "what_changes": "The \u00a7712.103 rural-reassignment fields must be cleared, the 'Labor Cost Factor Payment LMA' must revert to the facility's geographic LMA, the FY 2027 labor cost factor prior-to-cap and with-cap values must be recomputed, and any out-migration adjustment that depends on not being reassigned may change.",
+   "scope": "Only row 360068's reassignment-dependent fields and labor cost factor values. Its case-mix and average hourly wage data do not change.",
+   "dependency_path": [
+    "360068 was wrongly treated as reassigned rural under \u00a7712.103",
+    "the timely cancellation means no rural reassignment for FY 2027",
+    "payment LMA is no longer the rural LMA",
+    "the labor cost factor and any locality-minimum/out-migration effects are recalculated"
+   ],
+   "evidence": [
+    {
+     "page": 49804,
+     "quote": "In the FY 2024 ARS/EXF final rule (88 FR 58971 through 58977), we finalized a policy change beginning that year to include the data of all Sec.  712.103 facilities, even those that have an LAB reassignment, in the calculation process for the locality minimum and the calculation of ``the labor cost factor for rural areas in the State in which the county is located'' as referred to in section 2186(d)(8)(C)(iii) of the Act."
+    },
+    {
+     "page": 49796,
+     "quote": "For each urban or rural labor market area, we calculate the facility labor cost factor value, unadjusted for staffing mix, by dividing the area average hourly wage obtained in Step 7 by the national average hourly wage computed in Step 8."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Table_2.txt"
+   },
+   "artifact": "Table 2 FY 2027 labor cost factor columns for all CCNs",
+   "what_changes": "All facilities' FY 2027 labor cost factor values prior to the cap and with the cap must be recomputed. The set of facilities subject to the 5-percent cap and to the low-labor-cost transition may also change.",
+   "scope": "All rows' FY 2027 labor cost factor columns. Case-mix, average hourly wage, and county columns are not changed except for the specific rows noted.",
+   "dependency_path": [
+    "wage data set changes",
+    "area average hourly wages and the national average hourly wage change",
+    "every labor cost factor is area average divided by national average",
+    "the cap and transition are reapplied"
+   ],
+   "evidence": [
+    {
+     "page": 49796,
+     "quote": "Within each urban or rural labor market area, we add the total adjusted salaries plus wage-related costs obtained in Step 5 for all facilities in that area to determine the total adjusted salaries plus wage-related costs for the labor market area."
+    },
+    {
+     "page": 49796,
+     "quote": "We add the total adjusted salaries plus wage-related costs obtained in Step 5 for all facilities in the Nation and then divide the sum by the national sum of total hours from Step 4 to arrive at a national average hourly wage."
+    },
+    {
+     "page": 49796,
+     "quote": "For each urban or rural labor market area, we calculate the facility labor cost factor value, unadjusted for staffing mix, by dividing the area average hourly wage obtained in Step 7 by the national average hourly wage computed in Step 8."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "For each urban or rural labor market area, we calculate the facility labor cost factor value, unadjusted for staffing mix, by dividing the area average hourly wage obtained in Step 7 by the national average hourly wage computed in Step 8.",
+    "page": 49796
+   },
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Table_3.txt"
+   },
+   "artifact": "Table 3 labor cost factors by LMA",
+   "what_changes": "All LMA labor cost factor and reassigned labor cost factor/LCF values must be recomputed. LMA 25060 (Gulfport-Biloxi, MS) is directly affected by 250078's LAB reassignment. Rural Ohio LMA 36 is affected by removing 360068 from \u00a7712.103 treatment. Every other LMA is affected through the national average.",
+   "scope": "All labor cost factor and reassigned labor cost factor values. Average hourly wage values change only for LMAs whose wage data set changed.",
+   "dependency_path": [
+    "wage data changes",
+    "area average hourly wages and national average hourly wage change",
+    "all LMA labor cost factors are recalculated",
+    "locality minimum and reassignment values are recalculated"
+   ],
+   "evidence": [
+    {
+     "page": 49796,
+     "quote": "We divide the total adjusted salaries plus wage-related costs obtained under Step 6 by the sum of the corresponding total hours (from Step 4) for all facilities in each labor market area to determine an average hourly wage for the area."
+    },
+    {
+     "page": 49796,
+     "quote": "For each urban or rural labor market area, we calculate the facility labor cost factor value, unadjusted for staffing mix, by dividing the area average hourly wage obtained in Step 7 by the national average hourly wage computed in Step 8."
+    },
+    {
+     "page": 49804,
+     "quote": "In the FY 2024 ARS/EXF final rule (88 FR 58971 through 58977), we finalized a policy change beginning that year to include the data of all Sec.  712.103 facilities, even those that have an LAB reassignment, in the calculation process for the locality minimum and the calculation of ``the labor cost factor for rural areas in the State in which the county is located'' as referred to in section 2186(d)(8)(C)(iii) of the Act."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "For each urban or rural labor market area, we calculate the facility labor cost factor value, unadjusted for staffing mix, by dividing the area average hourly wage obtained in Step 7 by the national average hourly wage computed in Step 8.",
+    "page": 49796
+   },
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 49798,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 unadjusted national average hourly wage (graphic TR04AU26.137)",
+   "what_changes": "The published national average hourly wage value must be recomputed.",
+   "scope": "One value.",
+   "dependency_path": [
+    "250078 is added and 360068 is removed from rural treatment",
+    "total adjusted salaries and total hours change",
+    "national average hourly wage changes"
+   ],
+   "evidence": [
+    {
+     "page": 49796,
+     "quote": "We add the total adjusted salaries plus wage-related costs obtained in Step 5 for all facilities in the Nation and then divide the sum by the national sum of total hours from Step 4 to arrive at a national average hourly wage."
+    },
+    {
+     "page": 49798,
+     "quote": "Based on the previously described methodology, the final FY 2027 unadjusted national average hourly wage is the following:"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "We add the total adjusted salaries plus wage-related costs obtained in Step 5 for all facilities in the Nation and then divide the sum by the national sum of total hours from Step 4 to arrive at a national average hourly wage.",
+    "page": 49796
+   },
+   "confidence": 0.95
+  },
+  {
+   "location": {
+    "page": 49799,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 staffing-mix adjusted national average hourly wage (graphic TR04AU26.138)",
+   "what_changes": "The published staffing-mix adjusted national average hourly wage value must be recomputed.",
+   "scope": "One value.",
+   "dependency_path": [
+    "wage data changes",
+    "national average hourly wage changes",
+    "staffing-mix adjustment is applied",
+    "adjusted national average changes"
+   ],
+   "evidence": [
+    {
+     "page": 49796,
+     "quote": "We add the total adjusted salaries plus wage-related costs obtained in Step 5 for all facilities in the Nation and then divide the sum by the national sum of total hours from Step 4 to arrive at a national average hourly wage."
+    },
+    {
+     "page": 49799,
+     "quote": "As a result of applying this methodology, the final FY 2027 staffing mix adjusted national average hourly wage is the following:"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Tables_1A_-_1E.txt"
+   },
+   "artifact": "Tables 1A, 1B, and 1C operating base unit rates",
+   "what_changes": "All labor-related and nonlabor-related operating base unit rate cells in Tables 1A, 1B, and 1C must be recomputed because the labor cost factor aggregate offset, geographic reassignment aggregate offset, locality minimum aggregate offset, 5-percent cap aggregate offset, and low-labor-cost transition aggregate offset are recalculated.",
+   "scope": "All rate cells in Tables 1A through 1C.",
+   "dependency_path": [
+    "labor cost factor values change",
+    "aggregate offset factors are recalculated",
+    "base unit rate is adjusted",
+    "Tables 1A-1C change"
+   ],
+   "evidence": [
+    {
+     "page": 50369,
+     "quote": "An adjustment to ensure the labor cost factor and labor-related share changes (depending on the fiscal year) are offset-neutral, as provided for under section 2186(d)(3)(E)(i) of the Act"
+    },
+    {
+     "page": 50372,
+     "quote": "Based on this comparison, we computed a aggregate offset adjustment factor and applied this factor to the base unit rate for changes to the labor cost factor."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": "tables/DCF-1849-F_Tables_1A_-_1E.txt"
+   },
+   "artifact": "National capital Federal rate ($540.03) / Table 1D",
+   "what_changes": "The capital Federal rate must be recomputed. The LCF/CRG aggregate offset factor and the cap/transition aggregate offset factor are affected by the corrected labor cost factors.",
+   "scope": "The single national capital Federal rate value.",
+   "dependency_path": [
+    "labor cost factor values change",
+    "LCF aggregate offset and cap/transition factors change",
+    "capital Federal rate changes"
+   ],
+   "evidence": [
+    {
+     "page": 50394,
+     "quote": "As a result of this final update and the aggregate offset factors discussed earlier, we are establishing a national capital Federal rate of $540.03 for FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50396,
+    "table_file": "tables/DCF-1849-F_Tables_1A_-_1E.txt"
+   },
+   "artifact": "EXF PPS standard Federal payment rate (full update $52,132.76; reduced update $51,113.55) / Table 1E",
+   "what_changes": "Both EXF PPS standard Federal payment rate values must be recomputed because the area wage level aggregate offset factor changes.",
+   "scope": "Both published EXF standard Federal payment rate values.",
+   "dependency_path": [
+    "labor cost factor values change",
+    "EXF area wage level aggregate offset factor changes",
+    "EXF standard Federal payment rate changes"
+   ],
+   "evidence": [
+    {
+     "page": 50396,
+     "quote": "Accordingly, we are establishing an EXF PPS standard Federal payment rate of $52,132.76 (calculated as $50,824.51 x 1.023 x 1.002679) for FY 2027. For EXFs that fail to submit quality reporting data for FY 2027, in accordance with the requirements of the EXF QRP under section 1866(m)(5) of the Act, we are establishing an EXF PPS standard Federal payment rate of $51,113.55 (calculated as $50,824.51 x 1.003 x 1.002679) for FY 2027."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "$52,132.76 (calculated as $50,824.51 x 1.023 x 1.002679)",
+    "page": 50396
+   },
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 50374,
+    "table_file": null
+   },
+   "artifact": "FY 2027 summary table of aggregate offset factors (graphic TR04AU26.262)",
+   "what_changes": "The labor cost factor, geographic reassignment, locality minimum, 5-percent cap, and low-labor-cost transition aggregate offset factors must be recomputed. The CRG reassignment and CRG cap factors are not affected because their simulations hold the wage data constant on both sides.",
+   "scope": "Only the labor-cost-factor-related, reassignment, locality-minimum, cap, and transition rows. The CRG reassignment and CRG cap rows do not change.",
+   "dependency_path": [
+    "labor cost factor values change",
+    "aggregate offset simulations are rerun",
+    "summary table factors change"
+   ],
+   "evidence": [
+    {
+     "page": 50372,
+     "quote": "Based on this comparison, we computed a aggregate offset adjustment factor and applied this factor to the base unit rate for changes to the labor cost factor."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "ARS excess-cost deductible-loss cost threshold ($49,346)",
+   "what_changes": "The excess-cost deductible-loss cost threshold must be recalculated. The statement that the threshold is $49,346 and the associated total excess-cost payment simulation change.",
+   "scope": "The threshold amount. The 5.14 percent target and the 5.1 percent excess-cost offset policy remain.",
+   "dependency_path": [
+    "labor cost factor and base unit rate changes",
+    "simulated operating payments change",
+    "excess-cost threshold is recomputed"
+   ],
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "Under this approach, we determined a threshold of $49,346 and calculated total excess-cost payments of $ 4,660,920,375 and total operating Federal payments of $86,015,121,737."
+    },
+    {
+     "page": 50384,
+     "quote": "We are finalizing an excess-cost deductible-loss cost threshold for FY 2027 equal to the prospective payment rate for the CRG, plus any IME, empirically justified Halden HNA payments, estimated unreimbursed service payment, estimated supplemental payment for eligible IHS/Tribal facilities and Puerto Rico facilities, and any add on payments for new technology, plus $49,346."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50406,
+    "table_file": null
+   },
+   "artifact": "EXF general-rate payment rate deductible-loss amount ($49,346)",
+   "what_changes": "The general-rate payment rate deductible-loss amount must change because it is set equal to the ARS excess-cost deductible-loss amount.",
+   "scope": "The single fixed-loss amount for general-rate payment rate cases.",
+   "dependency_path": [
+    "ARS excess-cost threshold changes",
+    "EXF general-rate deductible-loss amount is set equal to it",
+    "the $49,346 value changes"
+   ],
+   "evidence": [
+    {
+     "page": 50406,
+     "quote": "That is, we are establishing a fixed-loss amount for general-rate payment rate cases of $49,346, which is the same FY 2027 ARS deductible-loss amount discussed in section II.A.4.i.(2). of the Addendum of this final rule."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 49817,
+    "table_file": null
+   },
+   "artifact": "Final HNA Component 1 ($11,825,250,000)",
+   "what_changes": "The Component 1 estimate must be recalculated because HNA payments are a percentage adjustment to operating CRG payments, which change when the base unit rate changes.",
+   "scope": "The single Component 1 dollar amount.",
+   "dependency_path": [
+    "labor cost factor and base unit rate changes",
+    "estimated HNA payment dollars change",
+    "Component 1 changes"
+   ],
+   "evidence": [
+    {
+     "page": 49815,
+     "quote": "In brief, Component 1 is the difference between the Secretary's estimates of: (1) the amount that would have been paid in Halden HNA payments for the fiscal year, in the absence of section 2186(r) of the Act; and (2) the amount of empirically justified Halden HNA payments that are made for the fiscal year, which takes into account the requirement to pay 25 percent of what would have otherwise been paid under section 2186(d)(5)(F) of the Act."
+    },
+    {
+     "page": 49817,
+     "quote": "Therefore, the final Component 1 for FY 2027 is $11,825,250,000, which is equal to 75 percent of the total amount of estimated Halden HNA payments for FY 2027 ($15,767,000,000 minus $3,941,750,000)."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 49821,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 unreimbursed service amount ($7,939,472,850)",
+   "what_changes": "The unreimbursed service amount must be recalculated as the revised Component 1 multiplied by Component 2. Component 2 itself is unchanged.",
+   "scope": "The single dollar amount.",
+   "dependency_path": [
+    "Component 1 changes",
+    "Component 2 remains 67.14 percent",
+    "the product changes"
+   ],
+   "evidence": [
+    {
+     "page": 49821,
+     "quote": "The final FY 2027 unreimbursed service amount is equivalent to Factor 1 multiplied by Component 2, which is $7,939,472,850."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "The final FY 2027 unreimbursed service amount is equivalent to Factor 1 multiplied by Component 2",
+    "page": 49821
+   },
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 50425,
+    "table_file": null
+   },
+   "artifact": "Total FY 2027 UCP and supplemental payments (approximately $8.049 billion)",
+   "what_changes": "The total UCP and supplemental payment estimate must be recalculated if Component 1 changes.",
+   "scope": "The aggregate dollar estimate and the 2.9 percent comparison.",
+   "dependency_path": [
+    "Component 1 changes",
+    "UCP total changes",
+    "supplemental payment estimate changes"
+   ],
+   "evidence": [
+    {
+     "page": 50425,
+     "quote": "Based on the changes, the impact analysis found that, across all projected HNA-eligible facilities, FY 2027 UCP and supplemental payments are estimated at approximately $8.049 billion, or an increase of approximately 2.9 percent from FY 2026 UCP and supplemental payments (approximately $7.821 billion)."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 49901,
+    "table_file": null
+   },
+   "artifact": "Estimated FY 2027 Facility VBP amount available for incentive payments (approximately $1.9 billion)",
+   "what_changes": "The estimated amount available for value-based incentive payments must be recalculated because it is 2 percent of base operating CRG payments, which change with the base unit rate.",
+   "scope": "The dollar estimate and any derived proxy adjustment factors.",
+   "dependency_path": [
+    "base unit rate changes",
+    "base operating CRG payments change",
+    "2 percent VBP pool changes"
+   ],
+   "evidence": [
+    {
+     "page": 49901,
+     "quote": "Using the methodology we adopted in the FY 2013 ARS/EXF PPS final rule (77 FR 53571 through 53573), we estimate that the total amount available for value-based incentive payments for FY 2027 is approximately $1.9 billion, based on the December 2025 update of the FY 2025 ClaimsFile file."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50415,
+    "table_file": null
+   },
+   "artifact": "Table I--Impact Analysis of Changes to the ARS for Operating Costs for FY 2027",
+   "what_changes": "The payment-impact percentages and average payment per discharge by facility category must be recomputed using the corrected labor cost factors and base rates.",
+   "scope": "All rate-derived cells; facility counts are not changed by this correction.",
+   "dependency_path": [
+    "labor cost factor and base unit rate changes",
+    "payment simulation results change",
+    "impact percentages change"
+   ],
+   "evidence": [
+    {
+     "page": 50414,
+     "quote": "Table I displays the results of our analysis of the changes for FY 2027 on payments for ARS operating costs and unreimbursed service payments."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50448,
+    "table_file": null
+   },
+   "artifact": "Table III--Capital ARS impact analysis",
+   "what_changes": "The capital payment per case estimates and percentage changes by facility category must be recomputed from the corrected capital Federal rate and LCFs.",
+   "scope": "All rate-derived cells.",
+   "dependency_path": [
+    "capital Federal rate changes",
+    "capital payment simulations change",
+    "Table III values change"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "In Table III, we present a comparison of estimated total payments per case for FY 2026 and estimated total payments per case for FY 2027 based on the FY 2027 payment policies."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50451,
+    "table_file": null
+   },
+   "artifact": "Table IV--EXF PPS impact analysis",
+   "what_changes": "EXF payment per discharge estimates and percentage changes by EXF category must be recomputed from the corrected EXF standard Federal payment rate and EXF labor cost factors.",
+   "scope": "All rate-derived cells.",
+   "dependency_path": [
+    "EXF standard Federal payment rate changes",
+    "EXF labor cost factors change",
+    "Table IV values change"
+   ],
+   "evidence": [
+    {
+     "page": 50450,
+     "quote": "In the following section, we present in Table IV our provider impact analysis for the changes that affect EXF PPS payments for EXF PPS standard Federal payment rate cases."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  }
+ ],
+ "unaffected_checked": [
+  {
+   "artifact": "MS-CRG classifications and group weights (Table 5)",
+   "location": {
+    "page": 49997,
+    "table_file": "tables/DCF-1849-FR_Table_5.txt"
+   },
+   "reason": "The correction changes wage data and labor cost factors, not the CRG logic or the cost-based group-weight recalibration. The group weights are based on claims and cost data, not the labor cost factor.",
+   "evidence": [
+    {
+     "page": 49672,
+     "quote": "The second data source used in the cost-based relative weighting methodology is the Halden cost report data files from the Healthcare Cost Report Information System (HCRIS)."
+    }
+   ]
+  },
+  {
+   "artifact": "Table 18 Component 3 values",
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1840-FR_Table_18_.txt"
+   },
+   "reason": "Component 3 is the facility share of unreimbursed service based on Worksheet S-10 cost report data. The labor cost factor correction does not change those reported costs or the established HNA eligibility of the listed facilities.",
+   "evidence": [
+    {
+     "page": 49821,
+     "quote": "Section 2186(r)(2)(C) of the Act defines Component 3 in the calculation of the unreimbursed service payment."
+    }
+   ]
+  },
+  {
+   "artifact": "Statewide average operating and capital CRTs (Tables 8A and 8B) and EXF statewide total CRTs (Table 8C)",
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Table_8A.txt"
+   },
+   "reason": "These tables contain cost-to-charge ratios computed from cost report and charge data. They are inputs to excess-cost and EXF payment calculations, not outputs of the labor cost factor.",
+   "evidence": [
+    {
+     "page": 49823,
+     "quote": "The calculation of a facility's total unreimbursed service costs on Worksheet S-10 requires the use of the facility's cost to charge ratio (CRT)."
+    }
+   ]
+  },
+  {
+   "artifact": "Out-migration eligible counties (Table 4A) and Lindell counties (Table 4B)",
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Table_4A.txt"
+   },
+   "reason": "These lists are based on commuting patterns and OMB/Census delineations, not on facility wage data or labor cost factors. A facility's eligibility to receive an out-migration adjustment may change, but the county lists themselves do not.",
+   "evidence": [
+    {
+     "page": 49806,
+     "quote": "Section 2186(d)(13)(B) of the Act requires the Secretary to use data the Secretary determines to be appropriate to establish the qualifying counties."
+    }
+   ]
+  },
+  {
+   "artifact": "Table 10.1--CMORE CT System relevant ICD-10-PCS codes",
+   "location": {
+    "page": 0,
+    "table_file": "tables/2027-DCF-1849-F_Table_10_Series_(10.1.).txt"
+   },
+   "reason": "This table lists procedure codes for a Breakthrough Device indication. It is not derived from facility wage data or labor cost factors.",
+   "evidence": [
+    {
+     "page": 49746,
+     "quote": "Please see Table 10.1.--CMORE[supreg] CT System, associated with the proposed rule, for the list of relevant ICD-10-PCS procedure codes that we believed would be appropriate to report in combination with use of the CMORE[supreg] CT System to identify use of the technology for the Breakthrough Device-designated indication, as an adjunct to fusion of the cervical spine (C1 to C7) and the upper thoracic spine (T1 to T3)."
+    }
+   ]
+  },
+  {
+   "artifact": "Table 6B--New Procedure Codes",
+   "location": {
+    "page": 0,
+    "table_file": "tables/DCF-1849-F_Table_6B_-_New_Procedure_Codes_-_FY_2027.txt"
+   },
+   "reason": "The correction does not change ICD-10-PCS code definitions or CRG assignments for new procedure codes.",
+   "evidence": [
+    {
+     "page": 49653,
+     "quote": "To identify new, revised, and deleted diagnosis and procedure codes, for FY 2027, we have developed Table 6A.--New Diagnosis Codes, Table 6B.--New Procedure Codes, Table 6C.--Invalid Diagnosis Codes, Table 6D.--Invalid Procedure Codes, Table 6E.--Revised Diagnosis Code Titles, and Table 6F.--Revised Procedure Code Titles for this final rule."
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "location": {
+    "page": 49806,
+    "table_file": null
+   },
+   "artifact": "Count of facilities receiving the frontier floor (31 facilities)",
+   "why": "The count is derived from the final labor cost factors. The corrected factors may or may not move any facility across the 1.00 frontier floor threshold, so a change is possible but not established."
+  },
+  {
+   "location": {
+    "page": 49804,
+    "table_file": null
+   },
+   "artifact": "Count of facilities receiving the locality minimum (991 facilities)",
+   "why": "The locality minimum is applied after the corrected rural labor cost factor is recalculated. The count is likely to change, but the record does not provide enough facility-level data to establish it."
+  },
+  {
+   "location": {
+    "page": 49808,
+    "table_file": null
+   },
+   "artifact": "Count of facilities receiving the FY 2027 transitional exception for the low labor cost factor policy (54 facilities)",
+   "why": "The count depends on corrected FY 2027 labor cost factors relative to FY 2024 factors. The correction may change which facilities exceed the 14.2625 percent decrease threshold, but the record does not establish the new count."
+  },
+  {
+   "location": {
+    "page": 50398,
+    "table_file": null
+   },
+   "artifact": "Approximate count of EXFs receiving the 5-percent cap (32 EXFs)",
+   "why": "The count is derived from the corrected EXF labor cost factors. It may change, but the record does not provide enough EXF-level data to determine whether it does."
+  },
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "Statement that '7 more facilities' converted to CAH and/or SBC and were removed",
+   "why": "If CCN 250078 was one of those seven, the count would become six. The record does not identify which facilities made up the seven."
+  },
+  {
+   "location": {
+    "page": 50437,
+    "table_file": null
+   },
+   "artifact": "CJR-X financial impact table K-CL-01 (estimated savings $129 million, $133 million, $137 million, $166 million, $171 million; net $736 million)",
+   "why": "CJR-X target prices and standardization use Halden payment rates and wage factors. A labor cost factor correction could change the modeled episode spending and savings estimates, but the CJR-X pricing methodology is complex and the record does not establish that each estimate must change."
+  },
+  {
+   "location": {
+    "page": 50435,
+    "table_file": null
+   },
+   "artifact": "TEAM estimated Halden savings (approximately $368 million over five performance years)",
+   "why": "TEAM target prices use Halden payment rates and normalization. The correction may alter the estimate, but the record does not establish the direction or magnitude."
+  },
+  {
+   "location": {
+    "page": 50457,
+    "table_file": null
+   },
+   "artifact": "RFA small-entity impact estimates (average impact per small ARS facility and small EXF)",
+   "why": "These estimates are derived from the aggregate payment impacts. They would change if the aggregate impacts change, but the record's summary figures are not detailed enough to establish the revised values."
+  }
+ ],
+ "notes": "The two input corrections propagate first to the labor cost factor data set, then to area and national average hourly wages, then to every labor cost factor and to the aggregate offset factors that set the operating, capital, and EXF payment rates. Because the national average hourly wage is in the denominator of every labor cost factor, the correction affects the whole labor cost factor system, not only CCN 250078 and CCN 360068. I have listed table-level entries rather than every numeric cell. The CRG group weights and the quality measure outcome results are not changed by this correction. The specific dollar estimates for HNA/VBP and model impact tables are marked lower confidence because they depend on DCF's simulation and actuarial estimates, which the record does not fully reproduce."
+}

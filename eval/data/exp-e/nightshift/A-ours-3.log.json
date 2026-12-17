@@ -1,0 +1,16 @@
+{
+ "model": "subq-savant-1.4",
+ "request_sha256": "ce29a5bae14284c9e86937baab1ff688b15ea04a6826eec73354a469ff2b6e75",
+ "response_sha256": "9d1484c31c20f9fe6771f0602e6a6638471b973e0461f1ff381d2153dbf7d429",
+ "effort": "high",
+ "cache_key": "nightshift-holdout-A",
+ "tokens": {
+  "input": 2888856,
+  "cached": 2888832,
+  "output": 31181
+ },
+ "cost_usd": 0.044481,
+ "secs": 358.7,
+ "ttft": 332.7,
+ "retries": []
+}

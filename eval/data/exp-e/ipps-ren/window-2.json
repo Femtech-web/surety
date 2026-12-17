@@ -1,0 +1,2648 @@
+{
+ "affected": [
+  {
+   "location": {
+    "page": 49672,
+    "table_file": null
+   },
+   "artifact": "FY 2025 ClaimsFile discharge count used in the group-weight calculation (\"approximately 6,961,093 Halden discharges from ARS providers\")",
+   "what_changes": "The discharge count must increase: CCN 250078's discharges were wrongly excluded as an SBC and are now included in the claims data used to compute the FY 2027 group weights.",
+   "scope": "the single stated count (and the underlying grouped case counts)",
+   "dependency_path": [
+    "CCN 250078 wrongly excluded as SBC",
+    "FY 2025 ClaimsFile data set used for FY 2027 group weights",
+    "stated discharge count"
+   ],
+   "evidence": [
+    {
+     "page": 49672,
+     "quote": "In addition, the data exclude Standby Clinics (SBCs), including facilities that subsequently became SBCs after the period from which the data were taken."
+    },
+    {
+     "page": 49672,
+     "quote": "The FY 2025 ClaimsFile file used in calculating the group weights includes data for approximately 6,961,093 Halden discharges from ARS providers."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 49672,
+    "table_file": null
+   },
+   "artifact": "Provider share with charges in at least 14 of the 19 cost centers (\"At least 92.7 percent\")",
+   "what_changes": "The percentage may change because the provider population screened by the 14-of-19 cost-center test changes when CCN 250078 is no longer excluded.",
+   "scope": "the single percentage (only if the added provider's cost-center coverage changes the share)",
+   "dependency_path": [
+    "CCN 250078 no longer excluded",
+    "provider set in ClaimsFile",
+    "share of providers with charges in 14 of 19 cost centers"
+   ],
+   "evidence": [
+    {
+     "page": 49672,
+     "quote": "At least 92.7 percent of the providers in the ClaimsFile file had charges for 14 of the 19 cost centers."
+    },
+    {
+     "page": 49672,
+     "quote": "In addition, the data exclude Standby Clinics (SBCs), including facilities that subsequently became SBCs after the period from which the data were taken."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.4
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "The 19 national average cost-to-charge ratios (CRTs) for FY 2027 (table TR04AU26.092)",
+   "what_changes": "All 19 CRTs must be recomputed: the cost-report sample changes (CCN 250078 is no longer an excluded SBC; CCN 360068's geographic status affects the all-inclusive/time-period screens and the trimming of normalized departmental CRTs).",
+   "scope": "all 19 cost-center CRTs",
+   "dependency_path": [
+    "CCN 250078 no longer an excluded SBC / CCN 360068 not rural-reassigned",
+    "FY 2024 HCRIS cost-report sample and trimming",
+    "Halden-specific CRT calculation",
+    "19 national average CRTs"
+   ],
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "Using the FY 2024 cost report data, we removed CAHs, SBCs, Indian Health Service facilities, all inclusive rate facilities, and cost reports that represented time periods of less than 1 year (365 days)."
+    },
+    {
+     "page": 49677,
+     "quote": "The 19 national average CRTs for FY 2027 are as follows:"
+    }
+   ],
+   "recompute": "We normalized the departmental CRTs by dividing the CRT for each department by the total CRT for the facility for the purpose of trimming the data.",
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "artifact": "Median standardized drug charge of clinical-trial claims in CRG 018 ($24,863)",
+   "what_changes": "The median must be recomputed from the corrected claims data (added CCN 250078 cases; CCN 360068's cases regrouped/changed in cost distribution).",
+   "scope": "the single median value",
+   "dependency_path": [
+    "corrected claims inputs",
+    "FY 2025 ClaimsFile claims in CRG 018 identified as clinical trials",
+    "median standardized drug charge"
+   ],
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "we estimated that the median standardized drug charge of claims identified as clinical trials in CRG 018 (that is, claims that (a) contain ICD-10-CM diagnosis code Z00.6 and do not include payer-only code ``ZC'' or (b) contain condition code ``90'') is $24,863."
+    },
+    {
+     "page": 49672,
+     "quote": "The FY 2025 ClaimsFile file used in calculating the group weights includes data for approximately 6,961,093 Halden discharges from ARS providers."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.45
+  },
+  {
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "artifact": "CRG 018 average costs of clinical-trial cases ($64,963), of nonclinical-trial cases ($410,125), and the resulting 0.16 adjustor",
+   "what_changes": "The two average costs and the adjustor must be recomputed from the corrected claims data.",
+   "scope": "all three stated values",
+   "dependency_path": [
+    "corrected claims inputs",
+    "CRG 018 case costs",
+    "adjustor = step 1 average / step 2 average"
+   ],
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "we estimated that the average costs of cases assigned to CRG 018 that are identified as clinical trial cases ($64,963) were 16 percent of the average costs of the cases assigned to CRG 018 that are identified as nonclinical trial cases ($410,125)."
+    }
+   ],
+   "recompute": "Calculate an adjustor by dividing the average cost calculated in step 1 by the average cost calculated in step 2.",
+   "confidence": 0.45
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "Count of CRGs with fewer than 10 cases (\"8 CRGs\") and the crosswalk of low-volume CRG weights (table TR04AU26.093)",
+   "what_changes": "The count of low-volume CRGs and the crosswalk weights must be recomputed; adding a facility's cases can move a CRG above the 10-case threshold or change the average weight change applied to it.",
+   "scope": "the count and the crosswalk entries",
+   "dependency_path": [
+    "corrected claims inputs",
+    "case counts per CRG",
+    "10-case threshold list",
+    "crosswalk of low-volume weights"
+   ],
+   "evidence": [
+    {
+     "page": 49677,
+     "quote": "Using data from the FY 2025 ClaimsFile file, there are 8 CRGs that contain fewer than 10 cases."
+    },
+    {
+     "page": 49677,
+     "quote": "we proposed to compute group weights for the low volume CRGs by adjusting their final FY 2026 group weights by the percentage change in the average weight of the cases in other CRGs from FY 2026 to FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.45
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "Normalization adjustment factor (1.945743)",
+   "what_changes": "The factor must be recomputed so that the average case weight after recalibration equals the average case weight before recalibration, since the un-normalized weights change.",
+   "scope": "the single factor",
+   "dependency_path": [
+    "corrected claims and CRT inputs",
+    "recalibrated group weights",
+    "normalization factor"
+   ],
+   "evidence": [
+    {
+     "page": 49677,
+     "quote": "The final FY 2027 cost-based group weights were then normalized by an adjustment factor of 1.945743 so that the average case weight after recalibration was equal to the average case weight before recalibration."
+    }
+   ],
+   "recompute": "The final FY 2027 cost-based group weights were then normalized by an adjustment factor of 1.945743 so that the average case weight after recalibration was equal to the average case weight before recalibration.",
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "Table 5 -- FY 2027 CRG group weights (all CRGs)",
+   "what_changes": "All group weights change because the claims and cost-report inputs, the CRTs, the low-volume crosswalk and the normalization factor all change; the set of CRGs subject to the 10-percent cap may also change.",
+   "scope": "all CRG weights",
+   "dependency_path": [
+    "corrected inputs",
+    "standardized costs per CRG",
+    "CRTs",
+    "normalization",
+    "10-percent cap",
+    "Table 5 weights"
+   ],
+   "evidence": [
+    {
+     "page": 49677,
+     "quote": "The group weights for FY 2027 as set forth in Table 5 associated with this final rule"
+    },
+    {
+     "page": 49676,
+     "quote": "we finalized a permanent 10-percent cap on the reduction in an CRG's group weight in a given fiscal year, beginning in FY 2023."
+    }
+   ],
+   "recompute": "The average standardized cost for each CRG was then computed as the total standardized cost for the CRG divided by the transfer-adjusted case count for the CRG. The average cost for each CRG was then divided by the national average standardized cost per case to determine the group weight.",
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 49672,
+    "table_file": null
+   },
+   "artifact": "Standardization of charges for area wage levels / capital factors (input to group weights)",
+   "what_changes": "The standardized charges for CCN 360068 (and hence its contribution to standardized cost per CRG) change because its FY 2027 geographic status is no longer rural-reassigned, which changes its wage index and locality capital factor; CCN 250078's charges are added.",
+   "scope": "the affected facility's standardized charges and, through them, CRG-level standardized costs",
+   "dependency_path": [
+    "CCN 360068 not reassigned as rural under \u00a7712.103",
+    "different area wage level / locality capital factor",
+    "standardized charges",
+    "group weights"
+   ],
+   "evidence": [
+    {
+     "page": 49672,
+     "quote": "The charges for each of the 19 cost groups for each claim were standardized to remove the effects of differences in area wage levels, IME and HNA payments, and for facilities located in Alaska and Hawaii, the applicable cost-of-living adjustment."
+    },
+    {
+     "page": 49672,
+     "quote": "we standardized total charges to remove the effects of differences in locality capital factors, cost-of-living adjustments, and HNA payments under the capital ARS as well."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 49678,
+    "table_file": null
+   },
+   "artifact": "CRG threshold amounts used to evaluate the cost criterion for FY 2027 innovation supplement payment applications (data file)",
+   "what_changes": "The threshold amounts change because they are derived from the base rate and the geometric mean standardized charge of the CRGs, both of which move with the recalibrated weights.",
+   "scope": "all CRG threshold amounts in the file",
+   "dependency_path": [
+    "group weights / base rate",
+    "CRG standardized charge statistics",
+    "threshold = lesser of 75% of base rate or 75% of one SD above geometric mean"
+   ],
+   "evidence": [
+    {
+     "page": 49678,
+     "quote": "we evaluate whether the charges of the cases involving a new medical service or technology will exceed a threshold amount that is the lesser of 75 percent of the base unit rate (increased to reflect the difference between cost and charges) or 75 percent of one standard deviation beyond the geometric mean standardized charge for all cases in the CRG to which the new medical service or technology is assigned"
+    },
+    {
+     "page": 49678,
+     "quote": "The CRG threshold amounts generally used in evaluating innovation supplement payment applications for FY 2027 are presented in a data file that is available, along with the other data files associated with the FY 2026 ARS/EXF PPS final rule on the DCF website at"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "artifact": "Aggregate offset adjustment for FY 2027 (presented in the Addendum)",
+   "what_changes": "The aggregate offset adjustment must be recomputed for the corrected weights and the corrected application of the 10-percent cap.",
+   "scope": "the single aggregate offset adjustment",
+   "dependency_path": [
+    "corrected weights",
+    "10-percent cap application",
+    "aggregate offset adjustment"
+   ],
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "In the Addendum to this ARS/EXF PPS final rule, we present the aggregate offset adjustment for reassignment and recalibration of the FY 2027 CRG group weights with application of this cap."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 49673,
+    "table_file": null
+   },
+   "artifact": "AOR/BOR File statistics for the affected CRGs (CRG 217/218, CRG 504/505, CRG 582/583)",
+   "what_changes": "The statistics, and possibly which CRG pairs are non-monotonic, change with the corrected data.",
+   "scope": "the non-monotonicity statistics for the listed CRG pairs",
+   "dependency_path": [
+    "corrected claims",
+    "mean cost by severity level",
+    "non-monotonicity combination",
+    "AOR/BOR File"
+   ],
+   "evidence": [
+    {
+     "page": 49673,
+     "quote": "this calculation was applied to address non-monotonicity for cases that grouped to the following: CRG 217 and CRG 218, CRG 504 and CRG 505, and CRG 582 and CRG 583. In the supplemental file titled AOR/BOR File, we include statistics for the affected CRGs both separately and with cases combined."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.4
+  },
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "FY 2027 labor cost factor facility count (3,006 facilities)",
+   "what_changes": "The count must be corrected upward, and the SBC-exclusion description updated, because CCN 250078 was wrongly excluded as an SBC conversion; the exact new count is not computable from this excerpt.",
+   "scope": "The 3,006 count; the SBC-specific exclusion count if CCN 250078 is in that group.",
+   "dependency_path": [
+    "CCN 250078 wrongly treated as SBC-converted",
+    "excluded from Worksheet S-3 wage data",
+    "facility count used for FY 2027 labor cost factor"
+   ],
+   "evidence": [
+    {
+     "page": 49791,
+     "quote": "For the proposed FY 2027 labor cost factor, we removed 7 facilities that converted to CAH status and 2 facilities that converted to SBC status on or after January 24, 2025, the cut-off date for CAH and SBC exclusion from the FY 2026 labor cost factor, and through and including January 23, 2026, the cut-off date for CAH and SBC exclusion from the FY 2027 labor cost factor."
+    },
+    {
+     "page": 49791,
+     "quote": "In summary, we calculated the FY 2027 labor cost factor using the Worksheet S-3, Parts II and III wage data of 3,006 facilities."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 49798,
+    "table_file": null
+   },
+   "artifact": "Final staffing-mix response counts and percentage (2,921/3,006; 97 percent)",
+   "what_changes": "The denominator 3,006 and the 97 percent must be recomputed. The 2,921 numerator changes only if CCN 250078 submitted a staffing mix survey, which the excerpt does not establish.",
+   "scope": "Denominator and percentage certainly; numerator uncertain.",
+   "dependency_path": [
+    "CCN 250078 included in wage data",
+    "denominator of staffing-mix response rate",
+    "published 2,921/3,006 and 97 percent"
+   ],
+   "evidence": [
+    {
+     "page": 49798,
+     "quote": "For the final FY 2027 labor cost factor, we are using the Worksheet S-3, Parts II and III wage data of 3,006 facilities and the staffing mix surveys of 2,921 facilities of those facilities for which we also had Worksheet S-3 wage data, or 97 percent (2,921/3,006)."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "or 97 percent (2,921/3,006)",
+    "page": 49798
+   },
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 49798,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 unadjusted national average hourly wage (graphic TR04AU26.137)",
+   "what_changes": "The value must be recomputed from the corrected facility wage data and labor-market-area assignments.",
+   "scope": "Entire value.",
+   "dependency_path": [
+    "corrected CCN 250078 and CCN 360068 wage-data assignments",
+    "national total adjusted salaries and hours",
+    "national average hourly wage"
+   ],
+   "evidence": [
+    {
+     "page": 49798,
+     "quote": "Based on the previously described methodology, the final FY 2027 unadjusted national average hourly wage is the following:"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "We add the total adjusted salaries plus wage-related costs obtained in Step 5 for all facilities in the Nation and then divide the sum by the national sum of total hours from Step 4 to arrive at a national average hourly wage.",
+    "page": 49796
+   },
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 49799,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 staffing mix adjusted national average hourly wage (graphic TR04AU26.138)",
+   "what_changes": "The value must be recomputed because it depends on the corrected wage data and the staffing-mix survey set.",
+   "scope": "Entire value.",
+   "dependency_path": [
+    "corrected wage data",
+    "staffing mix adjustment",
+    "staffing mix adjusted national average hourly wage"
+   ],
+   "evidence": [
+    {
+     "page": 49799,
+     "quote": "As a result of applying this methodology, the final FY 2027 staffing mix adjusted national average hourly wage is the following:"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 49804,
+    "table_file": null
+   },
+   "artifact": "Estimated number of facilities receiving the locality minimum (991 facilities)",
+   "what_changes": "The estimate must be recomputed because CCN 360068 is no longer treated as rural-reassigned, so its wage data must be removed from the rural labor cost factor used to set the locality minimum; the revised count may differ.",
+   "scope": "The 991 estimate.",
+   "dependency_path": [
+    "CCN 360068 no longer rural-reassigned under Sec. 712.103",
+    "wage data no longer included in rural labor cost factor calculation",
+    "locality minimum changes",
+    "991-facility estimate"
+   ],
+   "evidence": [
+    {
+     "page": 49804,
+     "quote": "Based on the FY 2027 labor cost factor associated with this final rule (which is available on the DCF website), and based on the calculation of the locality minimum including the wage data of facilities that have reassigned as rural under Sec.  712.103, we estimate that 991 facilities would receive the locality minimum in FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 49807,
+    "table_file": null
+   },
+   "artifact": "Out-migration adjustments in Table 2 and eligible county/adjustment amounts in Table 4A",
+   "what_changes": "The affected table values must be regenerated because county and labor-market-area average hourly wages used to qualify counties and compute adjustments change with the corrected facility assignments.",
+   "scope": "All Table 4A values potentially; affected Table 2 out-migration values.",
+   "dependency_path": [
+    "corrected LMA wage data for CCN 250078 and CCN 360068",
+    "county and LMA average hourly wages",
+    "out-migration qualification and adjustment amounts"
+   ],
+   "evidence": [
+    {
+     "page": 49807,
+     "quote": "Section 2186(d)(13)(B) of the Act requires that, to qualify for the out-migration adjustment, the average hourly wage for all facilities in the county must be equal to or exceed the average hourly wage for all facilities in its labor market area."
+    },
+    {
+     "page": 49807,
+     "quote": "Table 2 of this final rule (which is available on the DCF website) lists the out-migration adjustments for the FY 2027 labor cost factor."
+    },
+    {
+     "page": 49807,
+     "quote": "In addition, Table 4A associated with this final rule, ``List of Counties Eligible for the Out Migration Adjustment under Section 2186(d)(13) of the Act'' (also available on the DCF website), consists of the following: A list of counties that are eligible for the outmigration adjustment for FY 2027 identified by FIPS county code, the FY 2027 out-migration adjustment, and the number of years the adjustment would be in effect."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 49808,
+    "table_file": null
+   },
+   "artifact": "Estimated facilities receiving FY 2027 transitional exception payments (54 facilities)",
+   "what_changes": "The estimate must be recomputed because it depends on the corrected FY 2027 labor cost factors relative to FY 2024 and the 5-percent cap.",
+   "scope": "The 54 estimate.",
+   "dependency_path": [
+    "corrected FY 2027 labor cost factors",
+    "comparison to FY 2024 labor cost factor and 5-percent cap",
+    "transitional-exception eligibility",
+    "54-facility estimate"
+   ],
+   "evidence": [
+    {
+     "page": 49808,
+     "quote": "For FY 2027, for example, we would compare the facility's proposed FY 2027 labor cost factor to the facility's FY 2024 labor cost factor if the facility benefited from the low labor cost factor facility policy in FY 2024."
+    },
+    {
+     "page": 49808,
+     "quote": "As discussed in section VI of the preamble of this final rule, we estimate only 54 facilities, out of the over 3,000 facilities paid under the ARS will receive FY 2027 transitional exception payments."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 49842,
+    "table_file": null
+   },
+   "artifact": "FY 2027 national median CMI criterion (1.778) and regional median CMI values (graphic TR04AU26.151)",
+   "what_changes": "The urban-facility CMI pool from which the national and regional medians are computed changes, so the medians must be recomputed. Because CCN 360068 is no longer reassigned as rural for FY 2027, it counts among urban facilities. Which individual medians will actually move cannot be determined from the record.",
+   "scope": "All values are recomputed; only those medians crossed by the added facility's CMI value change. The record does not identify the facility's CMI, so no individual value can be singled out.",
+   "dependency_path": [
+    "the change: CCN 360068 is not reassigned as rural for FY 2027",
+    "the facility is counted among urban facilities",
+    "the record computes the national and regional median CMI values from all urban facilities",
+    "the published 1.778 national value and the regional medians in TR04AU26.151 must be recomputed"
+   ],
+   "evidence": [
+    {
+     "page": 49842,
+     "quote": "The national median CMI value for FY 2027 is based on the CMI values of all urban facilities nationwide, and the regional median CMI values for FY 2027 are based on the CMI values of all urban facilities within each census region, excluding those facilities with approved teaching programs"
+    },
+    {
+     "page": 49842,
+     "quote": "1.778 (national--all urban)"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "The national median CMI value for FY 2027 is based on the CMI values of all urban facilities nationwide, and the regional median CMI values for FY 2027 are based on the CMI values of all urban facilities within each census region, excluding those facilities with approved teaching programs",
+    "page": 49842
+   },
+   "confidence": 0.25
+  },
+  {
+   "location": {
+    "page": 49843,
+    "table_file": null
+   },
+   "artifact": "Median number of discharges for urban facilities by census region (graphic TR04AU26.152) and the statement that 5,000 discharges is the minimum criterion for all facilities",
+   "what_changes": "The regional medians are computed from the discharges of urban facilities; the urban pool changes with CCN 360068 no longer being rural-reassigned, so the table values must be recomputed. The accompanying statement that each regional median exceeds 5,000 would also need to be re-verified.",
+   "scope": "All regional median values in the recomputation; individual changes are indeterminate from the record.",
+   "dependency_path": [
+    "the change: CCN 360068 is not reassigned as rural for FY 2027",
+    "the facility is counted among urban facilities",
+    "the record computes regional median discharges from urban facilities",
+    "TR04AU26.152 and the 5,000-discharge minimum statement must be recomputed"
+   ],
+   "evidence": [
+    {
+     "page": 49843,
+     "quote": "we proposed to update the regional standards based on discharges for urban facilities' cost reporting periods that began during FY 2024"
+    },
+    {
+     "page": 49843,
+     "quote": "the final median number of discharges for urban facilities by census region are set forth in the following table."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "we proposed to update the regional standards based on discharges for urban facilities' cost reporting periods that began during FY 2024",
+    "page": 49843
+   },
+   "confidence": 0.25
+  },
+  {
+   "location": {
+    "page": 49901,
+    "table_file": null
+   },
+   "artifact": "Estimated amount available for FY 2027 value-based incentive payments (approximately $1.9 billion) and the linear exchange function slope (3.4489188481)",
+   "what_changes": "CCN 250078 is a current ARS facility and should not have been excluded, so its base operating payments enter the value-based purchasing pool; the estimated amount available and the slope of the linear exchange function must be recalculated. The slope, a precise published number, would not remain exactly 3.4489188481.",
+   "scope": "The slope value certainly changes in the recomputation; the rounded '$1.9 billion' statement may or may not visibly change.",
+   "dependency_path": [
+    "the change: CCN 250078 was wrongly excluded as an SBC conversion and is a current ARS facility",
+    "its base operating payments are part of the pool subject to the 2.00 percent applicable percent",
+    "the total amount available and the linear exchange function slope are computed from that pool",
+    "the published slope and amount must be recomputed"
+   ],
+   "evidence": [
+    {
+     "page": 49901,
+     "quote": "Under section 2186(o)(7)(C)(v) of the Act, the applicable percent for the FY 2027 program year is 2.00 percent. Using the methodology we adopted in the FY 2013 ARS/EXF PPS final rule (77 FR 53571 through 53573), we estimate that the total amount available for value-based incentive payments for FY 2027 is approximately $1.9 billion, based on the December 2025 update of the FY 2025 ClaimsFile file."
+    },
+    {
+     "page": 49901,
+     "quote": "The slope of the linear exchange function used to calculate these proxy factors was 3.4489188481"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "The slope of the linear exchange function used to calculate these proxy factors was 3.4489188481, and the estimated amount available for value-based incentive payments to facilities for FY 2027 is approximately $1.9 billion.",
+    "page": 49901
+   },
+   "confidence": 0.25
+  },
+  {
+   "location": {
+    "page": 50374,
+    "table_file": null
+   },
+   "artifact": "FY 2027 aggregate offset factors summary table (TR04AU26.262)",
+   "what_changes": "At least the labor-cost-factor, geographic-reassignment, locality-minimum, labor-cost-factor-cap, and low-labor-cost-factor-transition offset factors, and any combined factor that includes them; CRG-reassignment/recalibration-only factors may be unchanged.",
+   "scope": "Only factors whose simulations use the corrected facility set, corrected wage data, or corrected labor cost factors; fixed statutory or policy percentages do not change.",
+   "dependency_path": [
+    "CCN 250078 is a current ARS facility, not an SBC, and has an LAB reassignment to LMA 25060 for FY 2027",
+    "CCN 360068 is not reassigned as rural under \u00a7712.103 for FY 2027",
+    "FY 2027 payment simulations for base unit rate and labor cost factor offsets",
+    "aggregate offset factors"
+   ],
+   "evidence": [
+    {
+     "page": 50370,
+     "quote": "exclude CAHs and Standby Clinics (SBCs) at the time of this final rule"
+    },
+    {
+     "page": 50370,
+     "quote": "we are adjusting the FY 2027 base unit rate to remove the effects of the FY 2027 geographic reassignments"
+    },
+    {
+     "page": 50372,
+     "quote": "a facility may be reassigned for purposes of the labor cost factor"
+    },
+    {
+     "page": 50374,
+     "quote": "The following table is a summary of the FY 2027 aggregate offset factors"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "FY 2027 ARS excess-cost deductible-loss cost threshold ($49,346; $49,728 without the reconciliation estimate)",
+   "what_changes": "Both the $49,346 threshold and the $49,728 comparison amount, together with the associated total excess-cost payments and total operating Federal payments stated with them.",
+   "scope": "All of these threshold amounts; the 5.1 percent target and the 0.949 operating excess-cost offset factor are policy and do not change.",
+   "dependency_path": [
+    "CCN corrections change FY 2027 base unit rates and labor cost factors",
+    "simulated FY 2027 Federal payments and excess-cost payments change",
+    "excess-cost deductible-loss cost threshold"
+   ],
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "we determined a threshold of $49,346"
+    },
+    {
+     "page": 50384,
+     "quote": "the threshold would be $49,728"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50386,
+    "table_file": null
+   },
+   "artifact": "FY 2027 national base unit rates table (TR04AU26.264)",
+   "what_changes": "The FY 2027 national base unit rates and the changes from the FY 2026 national base unit rates shown in the table.",
+   "scope": "All cells derived from the standardized/average base unit rate and the aggregate offsets; the statutory update percentages themselves do not change.",
+   "dependency_path": [
+    "CCN 250078 is no longer excluded as an SBC and is LAB-reassigned to LMA 25060",
+    "CCN 360068 is not rural-reassigned for FY 2027",
+    "standardization and aggregate-offset calculations",
+    "national base unit rates"
+   ],
+   "evidence": [
+    {
+     "page": 50370,
+     "quote": "exclude CAHs and Standby Clinics (SBCs) at the time of this final rule"
+    },
+    {
+     "page": 50385,
+     "quote": "The following table illustrates the changes from the FY 2026 national base unit rates"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50391,
+    "table_file": null
+   },
+   "artifact": "Statement that the FY 2027 capital Federal rate increases approximately 3.03 percent",
+   "what_changes": "The approximately 3.03 percent increase.",
+   "scope": "The percentage; the 3.4 percent capital update factor is unaffected.",
+   "dependency_path": [
+    "CCN corrections change LCFs and the capital LCF aggregate offset",
+    "national capital Federal rate changes",
+    "year-over-year capital rate percentage"
+   ],
+   "evidence": [
+    {
+     "page": 50391,
+     "quote": "why the FY 2027 capital Federal rate will increase approximately 3.03 percent"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50393,
+    "table_file": null
+   },
+   "artifact": "Incremental LCF aggregate offset adjustment factor (0.9916)",
+   "what_changes": "The 0.9916 factor.",
+   "scope": "The LCF aggregate offset factor; the CRG-only offset factors are separate.",
+   "dependency_path": [
+    "corrected CCN wage data and reassignment status",
+    "FY 2027 LCFs change",
+    "incremental LCF aggregate offset factor"
+   ],
+   "evidence": [
+    {
+     "page": 50393,
+     "quote": "we calculated an incremental LCF aggregate offset adjustment factor of 0.9916 for FY 2027"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": null
+   },
+   "artifact": "Combined LCF/CRG aggregate offset adjustment factor (0.9901)",
+   "what_changes": "The 0.9901 factor.",
+   "scope": "The combined factor because its LCF component changes; the CRG components 0.9987 and 0.9997 are not shown to change.",
+   "dependency_path": [
+    "incremental LCF aggregate offset 0.9916 changes",
+    "combined LCF/CRG factor 0.9901 = 0.9984 x 0.9916"
+   ],
+   "evidence": [
+    {
+     "page": 50394,
+     "quote": "is 0.9901 (0.9984 x 0.9916)"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "0.9901 (0.9984 x 0.9916)",
+    "page": 50394
+   },
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": null
+   },
+   "artifact": "National capital Federal rate ($540.03) and capital rate comparison chart (TR04AU26.268)",
+   "what_changes": "The $540.03 capital Federal rate and the chart's percentage effects, including the LCF/CRG effect (0.99 percent) and the combined approximately 3.03 percent increase.",
+   "scope": "The final rate and percentages that depend on aggregate offsets; the 3.4 percent update factor and the cap/transition factor are not established to change.",
+   "dependency_path": [
+    "LCF/CRG aggregate offset 0.9901 changes",
+    "capital Federal rate changes",
+    "capital rate comparison chart"
+   ],
+   "evidence": [
+    {
+     "page": 50394,
+     "quote": "we are establishing a national capital Federal rate of $540.03 for FY 2027"
+    },
+    {
+     "page": 50394,
+     "quote": "The LCF/CRG aggregate offset adjustment factor has the effect of decreasing the capital Federal rate by 0.99 percent."
+    },
+    {
+     "page": 50394,
+     "quote": "The combined effect of all the changes will increase the national capital Federal rate by approximately 3.03 percent"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50396,
+    "table_file": null
+   },
+   "artifact": "FY 2027 EXF PPS standard Federal payment rates ($52,132.76 with quality reporting; $51,113.55 without)",
+   "what_changes": "Both the $52,132.76 and $51,113.55 EXF PPS standard Federal payment rates.",
+   "scope": "Both rates; the 1.023 and 1.003 update factors do not change.",
+   "dependency_path": [
+    "CCN corrections change ARS labor cost factor data",
+    "EXF area wage level aggregate offset factor 1.002679 changes",
+    "EXF PPS standard Federal payment rate"
+   ],
+   "evidence": [
+    {
+     "page": 50397,
+     "quote": "we are continuing to employ our historical practice of using the same data we used to compute the FY 2027 acute care facility inpatient labor cost factor"
+    },
+    {
+     "page": 50396,
+     "quote": "we are establishing an EXF PPS standard Federal payment rate of $52,132.76 (calculated as $50,824.51 x 1.023 x 1.002679) for FY 2027"
+    },
+    {
+     "page": 50396,
+     "quote": "we are establishing an EXF PPS standard Federal payment rate of $51,113.55 (calculated as $50,824.51 x 1.003 x 1.002679) for FY 2027"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "calculated as $50,824.51 x 1.023 x 1.002679",
+    "page": 50396
+   },
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 50399,
+    "table_file": null
+   },
+   "artifact": "FY 2027 EXF PPS standard Federal payment rate area wage level adjustment aggregate offset factor (1.002679)",
+   "what_changes": "The 1.002679 factor.",
+   "scope": "The aggregate offset factor; the EXF labor-related share of 73.0 percent is not shown to change.",
+   "dependency_path": [
+    "CCN corrections change ARS labor cost factor values",
+    "EXF labor cost factor values change",
+    "EXF area wage level aggregate offset factor"
+   ],
+   "evidence": [
+    {
+     "page": 50399,
+     "quote": "we determined a FY 2027 EXF PPS standard Federal payment rate area wage level adjustment aggregate offset factor of 1.002679"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 50406,
+    "table_file": null
+   },
+   "artifact": "FY 2027 EXF general-rate payment rate case deductible-loss amount ($49,346)",
+   "what_changes": "The $49,346 general-rate deductible-loss amount.",
+   "scope": "The $49,346 amount because it is tied to the ARS deductible-loss amount; the 0.949 ECT aggregate offset factor is policy.",
+   "dependency_path": [
+    "ARS excess-cost deductible-loss amount changes",
+    "EXF general-rate payment rate case deductible-loss amount changes"
+   ],
+   "evidence": [
+    {
+     "page": 50406,
+     "quote": "we are establishing a fixed-loss amount for general-rate payment rate cases of $49,346, which is the same FY 2027 ARS deductible-loss amount discussed in section II.A.4.i.(2). of the Addendum of this final rule."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "which is the same FY 2027 ARS deductible-loss amount discussed in section II.A.4.i.(2). of the Addendum of this final rule",
+    "page": 50406
+   },
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50407,
+    "table_file": null
+   },
+   "artifact": "EXF payment example total ($50,829.77) and example table (TR04AU26.270)",
+   "what_changes": "The example's total adjusted EXF PPS standard Federal payment of $50,829.77.",
+   "scope": "The payment total; the example's CRG weight and LMA labor cost factor change only if their own inputs change.",
+   "dependency_path": [
+    "EXF PPS standard Federal payment rate changes",
+    "example calculation of the total adjusted EXF PPS standard Federal payment"
+   ],
+   "evidence": [
+    {
+     "page": 50407,
+     "quote": "to calculate the total adjusted EXF PPS standard Federal payment for FY 2027 ($50,829.77)"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50409,
+    "table_file": null
+   },
+   "artifact": "ARS Tables 1A-1D and EXF PPS Table 1E (TR04AU26.271 and TR04AU26.272)",
+   "what_changes": "The payment rates displayed in these tables.",
+   "scope": "All rate cells derived from the corrected base unit rates or EXF standard Federal payment rate.",
+   "dependency_path": [
+    "CCN corrections change base unit rates and EXF standard Federal payment rate",
+    "ARS Tables 1A-1D and EXF PPS Table 1E"
+   ],
+   "evidence": [
+    {
+     "page": 50408,
+     "quote": "ARS Tables 1A, 1B, 1C, and 1D, and EXF PPS Table 1E are displayed at the end of this section"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "artifact": "Count of ARS acute care facilities in the impact analysis (3,005) and the accompanying 'approximately 51 percent' share",
+   "what_changes": "The ARS facility count must increase by one (3,005 to 3,006) because CCN 250078 is a current ARS facility that was wrongly excluded as a converted Standby Clinic; the 'approximately 51 percent of all Halden-participating facilities' share must be recomputed against the corrected count.",
+   "scope": "Only the ARS acute care facility count and its share; the separately stated CAH count (1,388) does not change.",
+   "dependency_path": [
+    "change 1: CCN 250078 is a current ARS facility, not an SBC",
+    "it belongs in the set of ARS facilities used for the impact analysis",
+    "the published count of 3,005 ARS facilities becomes 3,006"
+   ],
+   "evidence": [
+    {
+     "page": 50413,
+     "quote": "As of March 2026, there were 3,005 ARS acute care facilities"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "artifact": "Estimated $2.9 billion increase in FY 2027 acute care facility operating and capital payments",
+   "what_changes": "The $2.9 billion total must be re-estimated because the payment simulation now includes 250078 (an extra ARS facility with LAB reassignment to LMA 25060) and because 360068's labor cost factor changes when its rural reassignment is removed.",
+   "scope": "The dollar total (and the 'redistribute amounts in excess of $100 million' characterization if it is rechecked); the qualitative drivers listed (update, MDH expiration, low-volume expiration, technology add-on) are unchanged policies.",
+   "dependency_path": [
+    "the two CCN input corrections",
+    "the ARS operating and capital payment simulations change",
+    "the aggregate estimated payment change ($2.9 billion) changes"
+   ],
+   "evidence": [
+    {
+     "page": 50413,
+     "quote": "would result in an estimated $2.9 billion increase in payments in FY 2027"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 50418,
+    "table_file": null
+   },
+   "artifact": "Overall average payment change per discharge (1.7 percent) and the urban (1.8 percent) and rural (1.1 percent) averages in section I.F.2.g",
+   "what_changes": "The averages must be recomputed: one more facility enters the simulation and the urban/rural mix changes because 360068 is no longer treated as reassigned rural.",
+   "scope": "The three percentages in this paragraph (all facilities, urban, rural); the qualitative statement about complexity is not a value.",
+   "dependency_path": [
+    "CCN 250078 added to the ARS simulation with an LAB reassignment",
+    "CCN 360068 loses its \u00a7712.103 rural reassignment",
+    "labor cost factors and the set of simulated facilities change",
+    "average percent changes per discharge change"
+   ],
+   "evidence": [
+    {
+     "page": 50418,
+     "quote": "The average increase in payments under the ARS for all facilities is approximately 1.7 percent for FY 2027 relative to FY 2026"
+    },
+    {
+     "page": 50418,
+     "quote": "Facilities in urban areas would experience a 1.8 percent increase in payments per discharge in FY 2027 compared to FY 2026."
+    },
+    {
+     "page": 50418,
+     "quote": "Facility payments per discharge in rural areas are estimated to increase by 1.1 percent in FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50446,
+    "table_file": null
+   },
+   "artifact": "Facility universe used for the capital ARS simulation ('a universe of 3,005 facilities')",
+   "what_changes": "The universe becomes 3,006 facilities because 250078 is now an included ARS facility.",
+   "scope": "The count only.",
+   "dependency_path": [
+    "change 1: 250078 is a current ARS facility",
+    "it is included in the capital payment simulation universe",
+    "3,005 becomes 3,006"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "using a universe of 3,005 facilities"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50446,
+    "table_file": null
+   },
+   "artifact": "Estimated average change in capital payments per case for all facilities (3.0 percent)",
+   "what_changes": "The average must be recomputed because the capital simulation now covers one more facility and because LCF values change with the 250078 and 360068 reassignment corrections.",
+   "scope": "The average percent change for all facilities.",
+   "dependency_path": [
+    "CCN corrections",
+    "labor cost factor and LCF recalculation",
+    "capital payments per case average changes"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "The net impact of these changes is an estimated 3.0 percent increase in capital payments per case from FY 2026 to FY 2027 for all facilities"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 50447,
+    "table_file": null
+   },
+   "artifact": "Capital ARS payments per case for urban (3.0 percent) and rural (3.1 percent) facilities",
+   "what_changes": "Both averages must be recomputed after the facility-mix and LCF changes.",
+   "scope": "The urban and rural percentages.",
+   "dependency_path": [
+    "CCN corrections",
+    "LCF changes",
+    "urban/rural capital payment averages change"
+   ],
+   "evidence": [
+    {
+     "page": 50447,
+     "quote": "Capital ARS payments per case will increase by an estimated 3.0 percent for facilities in urban areas and 3.1 percent for rural areas from FY 2026 to FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 50447,
+    "table_file": null
+   },
+   "artifact": "Capital payment changes for urban reassigned (3.2 percent), urban non-reassigned (2.4 percent), rural reassigned and rural non-reassigned (3.0 percent) facilities",
+   "what_changes": "The reassigned/non-reassigned groupings and their averages change: 250078 is now an urban reassigned facility (LAB reassignment to LMA 25060) and 360068 is no longer a reassigned rural facility.",
+   "scope": "The reassignment-category averages; the reassignment categories themselves also change membership.",
+   "dependency_path": [
+    "change 1: 250078 has an LAB reassignment to LMA 25060",
+    "change 2: 360068 is not reassigned rural for FY 2027",
+    "group membership and group averages change"
+   ],
+   "evidence": [
+    {
+     "page": 50447,
+     "quote": "Urban reassigned facilities are expected to experience an increase in capital payments per case of 3.2 percent; urban non-reassigned facilities are expected to experience an increase in capital payments of 2.4 percent."
+    },
+    {
+     "page": 50414,
+     "quote": "Reassignment for labor cost factor purposes also affects the LCFs"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50455,
+    "table_file": null
+   },
+   "artifact": "Overall Conclusion totals for acute care facilities ($2.9 billion total; $2.1 billion operating; $0.24 billion capital)",
+   "what_changes": "The three dollar figures must be recomputed because the facility set and the labor cost factors used for the operating and capital estimates change.",
+   "scope": "The dollar amounts; the $0.52 billion 'other changes' component changes only if the low-volume/ISP estimates are affected (see uncertain).",
+   "dependency_path": [
+    "CCN corrections",
+    "changes in simulated operating and capital payments",
+    "restated totals in the Overall Conclusion"
+   ],
+   "evidence": [
+    {
+     "page": 50455,
+     "quote": "Acute care facilities are estimated to experience an increase of approximately $2.9 billion in FY 2027"
+    },
+    {
+     "page": 50455,
+     "quote": "The estimated change in operating payments including excess-cost payments, and unreimbursed service payments is approximately $2.1 billion"
+    },
+    {
+     "page": 50455,
+     "quote": "The estimated change in capital payments is approximately $0.24 billion"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "Totals may differ from the sum of the components due to rounding.",
+    "page": 50455
+   },
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 50455,
+    "table_file": null
+   },
+   "artifact": "Accounting statement sentence: net costs to the Federal Government estimated at $2.9 billion (Table V.)",
+   "what_changes": "The $2.9 billion net cost figure must be updated to match the recalculated transfer total.",
+   "scope": "The ARS figure; the EXF accounting statement ($54 million) is unchanged.",
+   "dependency_path": [
+    "recalculated ARS payment changes",
+    "restated accounting statement for acute care facilities"
+   ],
+   "evidence": [
+    {
+     "page": 50455,
+     "quote": "the net costs to the Federal Government associated with the policies in this final rule are estimated at $2.9 billion"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50457,
+    "table_file": null
+   },
+   "artifact": "RFA estimate of small entities among ARS facilities and EXFs ('of the 3,005 ARS facilities, approximately 1,385 are small entities, and of the 319 EXFs, approximately 147 are small entities')",
+   "what_changes": "The ARS figures change (3,005 to 3,006 and the small-entity count by one if the added facility qualifies as small); the EXF figures do not.",
+   "scope": "Only the ARS-related numbers.",
+   "dependency_path": [
+    "250078 added to the ARS universe",
+    "count of ARS facilities and of small ARS entities changes"
+   ],
+   "evidence": [
+    {
+     "page": 50457,
+     "quote": "we estimate that of the 3,005 ARS facilities, approximately 1,385 are small entities, and of the 319 EXFs, approximately 147 are small entities"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50457,
+    "table_file": null
+   },
+   "artifact": "RFA statement of firm counts: 'facilities with enterprise size of $49 million or less (1,494) are approximately 48 percent of total firms (3,136)'",
+   "what_changes": "The total firm count (and the small-firm count if the added facility is small) must be recomputed from Table IX with the corrected facility set.",
+   "scope": "The counts and the percentage; depends on 250078's enterprise size.",
+   "dependency_path": [
+    "250078 added to the facility set",
+    "Table IX firm and revenue counts change",
+    "the cited 1,494 / 3,136 / 48 percent change"
+   ],
+   "evidence": [
+    {
+     "page": 50457,
+     "quote": "facilities with enterprise size of $49 million or less (1,494) are approximately 48 percent of total firms (3,136)"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 50458,
+    "table_file": null
+   },
+   "artifact": "RFA statement of aggregate transfers: 'approximately $2.9 billion to ARS facilities and $54 million to EXFs'",
+   "what_changes": "The ARS transfer amount must be restated; the EXF amount does not change.",
+   "scope": "Only the ARS figure.",
+   "dependency_path": [
+    "recalculated ARS payment changes",
+    "restated aggregate transfer figure"
+   ],
+   "evidence": [
+    {
+     "page": 50458,
+     "quote": "we estimate that this final rule will result in aggregate transfers of approximately $2.9 billion to ARS facilities and $54 million to EXFs"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1840-FR_Table_18_.txt"
+   },
+   "artifact": "Table 18 (Halden HNA Unreimbursed Service Payment Factor 3) - third column ('Projected to Receive HNA in FY 2027*') of the row for CCN 250078",
+   "what_changes": "'NO' must become 'YES'. The facility was treated as converted to a Standby Clinic and therefore as paid under its facility-specific rate rather than the federal ARS rate; as a current ARS facility it is projected HNA eligible and would receive the unreimbursed service payment.",
+   "scope": "Only the third column of the 250078 row. The Component 3 value in that row (0.000996049) is not established as changing by anything in this excerpt.",
+   "dependency_path": [
+    "the change: CCN 250078 wrongly treated as converted to a Standby Clinic and excluded",
+    "250078 is a current ARS facility (paid the federal ARS rate, not its facility-specific rate)",
+    "it is projected to receive HNA in FY 2027",
+    "third column of its Table 18 row"
+   ],
+   "evidence": [
+    {
+     "page": null,
+     "quote": "250078\t0.000996049\tNO"
+    },
+    {
+     "page": null,
+     "quote": "These facilities are therefore not projected to be paid HNA eligible, and so would not receive the unreimbursed service payment."
+    },
+    {
+     "page": null,
+     "quote": "HALDEN HNA UNREIMBURSED SERVICE PAYMENT FACTOR 3"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_2.txt"
+   },
+   "artifact": "CCN 360068 row: Labor Cost Factor Payment LMA and \u00a7712.103 rural reassignment fields",
+   "what_changes": "The Labor Cost Factor Payment LMA must change from 36 to the geographic LMA 45780, and the rural-reassignment LMA entry of 36 must be removed; associated reassignment status entries change. The numeric LCF columns remain 0.8812 because LMA 36 and LMA 45780 both currently have LCF 0.8812.",
+   "scope": "Only the LMA/reassignment fields in this row; CMI, average hourly wages, and the numeric LCF values are unchanged.",
+   "dependency_path": [
+    "CCN 360068 timely canceled its \u00a7712.103 rural reassignment",
+    "FY 2027 payment LMA is no longer 36",
+    "Table 2 row 360068 LMA fields change"
+   ],
+   "evidence": [
+    {
+     "page": null,
+     "quote": "360068\t2.2975\t0.9181\t\t0.8812\t0.8812\t\t44.9248\t51.0644\t50.7445\t48.9595\t45780\t36\t\t\t36\t\tLUCAS\t39095"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.95
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_3.txt"
+   },
+   "artifact": "LMA 25060 (Gulfport-Biloxi, MS) average hourly wage and labor cost factors",
+   "what_changes": "The FY 2027 average hourly wage, 3-year average hourly wage, Labor Cost Factor, LCF, Reassigned Labor Cost Factor, and Reassigned LCF for LMA 25060 must be recomputed to include CCN 250078's wage/hours under its LAB reassignment.",
+   "scope": "All wage and LCF columns in the LMA 25060 row (and any derived minimum/frontier fields if applicable).",
+   "dependency_path": [
+    "CCN 250078 is a current ARS facility and must be included",
+    "CCN 250078 has LAB reassignment to LMA 25060",
+    "LMA 25060 wage/hours aggregate changes",
+    "Table 3 LMA 25060 row values change"
+   ],
+   "evidence": [
+    {
+     "page": null,
+     "quote": "25060\t\"Gulfport-Biloxi, MS\"\tMS\t25\t43.9571\t43.1138\t0.7274\t0.8042\t0.7274\t0.8042"
+    },
+    {
+     "page": null,
+     "quote": "The labor cost factor reflects the LMA of its location, or the LAB reassigned labor cost factor, if applicable."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.72
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_2.txt"
+   },
+   "artifact": "CCN 250007 row labor cost factor columns (paid through geographic LMA 25060)",
+   "what_changes": "The FY 2027 Labor Cost Factor Prior to Cap and FY 2027 Labor Cost Factor With Cap change if LMA 25060's LCF changes; the row's LCF is 0.7274, the LMA 25060 LCF.",
+   "scope": "Only the FY 2027 LCF columns; CMI and facility wages unchanged.",
+   "dependency_path": [
+    "CCN 250078 included in LMA 25060",
+    "LMA 25060 LCF changes",
+    "CCN 250007 is paid on LMA 25060",
+    "CCN 250007 LCF columns change"
+   ],
+   "evidence": [
+    {
+     "page": null,
+     "quote": "250007\t1.6897\t0.7606\t\t0.7274\t0.7274\t\t40.2529\t44.2091\t41.6030\t41.9991\t25060\t\t\t\t\t\tHARRISON\t28047"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  }
+ ],
+ "unaffected_checked": [
+  {
+   "artifact": "Topical summary bullet for the FY 2027 labor cost factor update (section I.D.2)",
+   "location": {
+    "page": 49576,
+    "table_file": null
+   },
+   "reason": "This bullet describes what the proposed rule addressed; it publishes no factor or rate value. Correcting two facility inputs used to compute the labor cost factor does not change the list of topics or any number stated here.",
+   "evidence": [
+    {
+     "page": 49576,
+     "quote": "The proposed FY 2027 labor cost factor update using wage data from cost reporting periods beginning in FY 2023."
+    }
+   ]
+  },
+  {
+   "artifact": "Topical summary bullet for the rural/imputed/frontier State floors and the low labor cost factor transition (section I.D.2)",
+   "location": {
+    "page": 49577,
+    "table_file": null
+   },
+   "reason": "Like the preceding bullet, this sentence only names policy topics carried over from the proposed rule (the rural floor is computed from wage data). It states no value that the corrected SBC status of CCN 250078 or the canceled rural reassignment of CCN 360068 would change; the recomputed floors and wage indices appear in the rate-setting addenda, outside this excerpt.",
+   "evidence": [
+    {
+     "page": 49577,
+     "quote": "Proposed application of the rural, imputed and frontier State floors, and proposed transition for the discontinuation of the low labor cost factor facility policy."
+    }
+   ]
+  },
+  {
+   "artifact": "Background description of how the labor-related share is adjusted",
+   "location": {
+    "page": 49574,
+    "table_file": null
+   },
+   "reason": "This is a methodological description of the ARS base rate. It states no value for any wage index or labor cost factor, so a correction to the underlying facility inputs does not change the sentence.",
+   "evidence": [
+    {
+     "page": 49574,
+     "quote": "The labor-related share is adjusted by the labor cost factor applicable to the area where the facility is located."
+    }
+   ]
+  },
+  {
+   "artifact": "CRG-level case counts and average costs in section II.C (example: CRG 258)",
+   "location": {
+    "page": 49594,
+    "table_file": null
+   },
+   "reason": "The CRG analyses rest on inpatient claims data (number of cases, average length of stay, average costs), not on the wage index or on a facility's SBC/ARS payment status or geographic reassignment. Correcting those two ratesetting inputs does not alter the claims or the CRG logic, so these counts and averages do not change.",
+   "evidence": [
+    {
+     "page": 49594,
+     "quote": "the 35 cases reporting an MCC in CRG 258 have an average length of stay of 7 days with average costs of $28,275"
+    }
+   ]
+  },
+  {
+   "artifact": "Count of public comment correspondence received",
+   "location": {
+    "page": 49578,
+    "table_file": null
+   },
+   "reason": "The number of timely comment letters on the proposed rule is a historical fact about the comment process and is unaffected by a correction to two ratesetting inputs.",
+   "evidence": [
+    {
+     "page": 49578,
+     "quote": "We received approximately 979 timely pieces of correspondence containing multiple comments on the proposed rule"
+    }
+   ]
+  },
+  {
+   "artifact": "ICD-10-CM and ICD-10-PCS code counts for FY 2027 (74,879 diagnosis codes; 79,256 procedure codes)",
+   "location": {
+    "page": 49669,
+    "table_file": null
+   },
+   "reason": "These counts derive from code additions and deletions in the ICD-10 code update, not from facility claims or cost-report data, so neither the SBC exclusion nor the rural reassignment affects them.",
+   "evidence": [
+    {
+     "page": 49669,
+     "quote": "there are a total of 74,879 ICD-10-CM diagnosis codes and 79,256 ICD-10-PCS procedure codes for FY 2027 as shown in the following table."
+    }
+   ]
+  },
+  {
+   "artifact": "List of tables 6A through 6K made available with the final rule",
+   "location": {
+    "page": 49655,
+    "table_file": null
+   },
+   "reason": "The tables are the code-level outputs of the ICD-10 Coordination and Maintenance Committee process; the change affects ratesetting data, not code assignments.",
+   "evidence": [
+    {
+     "page": 49655,
+     "quote": "In association with this final rule, we are making the following tables available on the DCF website"
+    }
+   ]
+  },
+  {
+   "artifact": "Final surgical hierarchy for Version 44",
+   "location": {
+    "page": 49657,
+    "table_file": null
+   },
+   "reason": "The hierarchy is a clinical ordering of surgical classes; the correction changes neither the CRG definitions nor the surgical-hierarchy methodology, and the record does not state that hierarchy ordering is recomputed from the corrected claims data in this rule.",
+   "evidence": [
+    {
+     "page": 49660,
+     "quote": "we are finalizing our proposals to modify the existing surgical hierarchy, effective with the ICD-10 CRGs Version 44, without modification."
+    }
+   ]
+  },
+  {
+   "artifact": "Innovation supplement payment determinations (approve/disapprove) for the FY 2027 applications, e.g. GAMIFANT, YARTEMLEA, ZEVASKYN approved; COBENFY, Command Center, RAPIBLYK, WASKYRA, CARA System not approved",
+   "location": {
+    "page": 49697,
+    "table_file": null
+   },
+   "reason": "These are determinations on newness, cost and substantial clinical improvement criteria for named technologies; they are not values derived from the claims/cost-report recalibration, and the change is expressly limited to ratesetting inputs.",
+   "evidence": [
+    {
+     "page": 49697,
+     "quote": "Therefore, we are approving GAMIFANT[supreg] for innovation supplement payments for FY 2027."
+    }
+   ]
+  },
+  {
+   "artifact": "Statements of methodology for data sources, CRT development, trimming, normalization, cap and low-volume weights",
+   "location": {
+    "page": 49672,
+    "table_file": null
+   },
+   "reason": "The change is a correction of inputs under existing methodology; the narrative methodology statements themselves remain accurate and are not restated.",
+   "evidence": [
+    {
+     "page": 49672,
+     "quote": "Consistent with our established policy, in developing the CRG group weights for FY 2027, we proposed to use two data sources: claims data and cost report data."
+    }
+   ]
+  },
+  {
+   "artifact": "Labor-related share of 66.0 percent",
+   "location": {
+    "page": 49810,
+    "table_file": null
+   },
+   "reason": "The 66.0 percent share is set from the 2023-based ARS market basket, not recomputed from facility wage data; the corrected labor cost factors are applied to the share but do not change the share itself.",
+   "evidence": [
+    {
+     "page": 49810,
+     "quote": "For FY 2027, we are finalizing the policy to continue to use a labor-related share of 66.0 percent for discharges occurring on or after October 1, 2026."
+    }
+   ]
+  },
+  {
+   "artifact": "HNA unreimbursed-service Component 2 (67.14 percent)",
+   "location": {
+    "page": 49821,
+    "table_file": null
+   },
+   "reason": "Component 2 is computed from projected uninsured rates, not from facility wage data or labor cost factors.",
+   "evidence": [
+    {
+     "page": 49821,
+     "quote": "Component 2 is as follows: 1-[verbar]((0.14-0.094)/0.14) [verbar] = 1-0.3286 = 0.6714"
+    }
+   ]
+  },
+  {
+   "artifact": "FY 2027 market basket rate-of-increase (3.2 percent) and productivity adjustment (0.9 percentage point) and the resulting applicable percentage increase (2.3 percent)",
+   "location": {
+    "page": 49837,
+    "table_file": null
+   },
+   "reason": "These are national price indices and a statutory productivity adjustment, not aggregates computed from the set of participating facilities; adding or removing a facility does not change them.",
+   "evidence": [
+    {
+     "page": 49837,
+     "quote": "we estimate that the FY 2027 market basket increase used to determine the applicable percentage increase for the ARS is 3.2 percent."
+    },
+    {
+     "page": 49839,
+     "quote": "the current estimate of the productivity adjustment for FY 2027 is 0.9 percentage point."
+    }
+   ]
+  },
+  {
+   "artifact": "Postacute care transfer policy CRG criteria and the 55th percentile thresholds",
+   "location": {
+    "page": 49830,
+    "table_file": null
+   },
+   "reason": "The criteria are applied at the CRG level using claims data, not to a count or list of facilities; the record describes no facility-level input.",
+   "evidence": [
+    {
+     "page": 49830,
+     "quote": "if the MS-CRG's total number of discharges to postacute care equals or exceeds the 55th percentile for all CRGs and the proportion of short-stay discharges to postacute care to total discharges in the CRG exceeds the 55th percentile for all CRGs, DCF will apply the postacute care transfer policy to that CRG"
+    }
+   ]
+  },
+  {
+   "artifact": "Low-volume facility 25 percent payment adjustment policy",
+   "location": {
+    "page": 49846,
+    "table_file": null
+   },
+   "reason": "The 25 percent adjustment for facilities with fewer than 200 discharges rests on an empirical cost-per-case analysis, not on a facility list, and the change does not alter that analysis.",
+   "evidence": [
+    {
+     "page": 49846,
+     "quote": "a 25 percent low-volume adjustment for qualifying facilities with less than 200 discharges was found to be most consistent with the statutory requirement"
+    }
+   ]
+  },
+  {
+   "artifact": "MDH program expiration on January 1, 2027",
+   "location": {
+    "page": 49848,
+    "table_file": null
+   },
+   "reason": "The expiration is statutory and applies to all MDHs regardless of the corrected facility inputs.",
+   "evidence": [
+    {
+     "page": 49848,
+     "quote": "Because section 6202 of the Consolidated Appropriations Act, 2026 extended the MDH program through December 31, 2026 only, beginning January 1, 2027, the MDH program will no longer be in effect."
+    }
+   ]
+  },
+  {
+   "artifact": "90 percent new-resident threshold for GME cap-building",
+   "location": {
+    "page": 49857,
+    "table_file": null
+   },
+   "reason": "This is a program-level rule applied to residency programs; the record does not tie it to any particular facility count or to the two corrected CCNs.",
+   "evidence": [
+    {
+     "page": 49857,
+     "quote": "we are not accepting these commenters' suggestions to reduce to 90 percent threshold to 80 percent or 51 percent."
+    }
+   ]
+  },
+  {
+   "artifact": "Sepsis Readmission measure adoption timeline (early looks FY 2028 and FY 2029, payment adjustment FY 2030)",
+   "location": {
+    "page": 49894,
+    "table_file": null
+   },
+   "reason": "A policy determination, not a computed value; the change does not alter the measure specifications or program years.",
+   "evidence": [
+    {
+     "page": 49894,
+     "quote": "The measure will then be used in the Facility Readmissions Reduction Program for payment adjustment beginning with the FY 2030 program year (applicable period of July 1, 2026 to June 30, 2028) and subsequent years."
+    }
+   ]
+  },
+  {
+   "artifact": "EXF-CRG group weight normalization factor (1.27345)",
+   "location": {
+    "page": 49926,
+    "table_file": null
+   },
+   "reason": "This factor is computed only from FY 2025 EXF claims grouped under the FY 2027 and FY 2026 GROUPER/weights; it does not use ARS facility-level ratesetting inputs such as a facility's SBC status, rural reassignment, or LMA.",
+   "evidence": [
+    {
+     "page": 49926,
+     "quote": "each recalibrated EX-CRG uncapped group weight is multiplied by the normalization factor of 1.27345"
+    }
+   ]
+  },
+  {
+   "artifact": "EXF-CRG aggregate offset factor (1.0055356)",
+   "location": {
+    "page": 49926,
+    "table_file": null
+   },
+   "reason": "Derived from simulated EXF PPS standard Federal payment rate payments for EXF claims before and after reassignment/recalibration; no ARS facility-level input is involved.",
+   "evidence": [
+    {
+     "page": 49926,
+     "quote": "each uncapped normalized group weight is then multiplied by a aggregate offset factor of 1.0055356"
+    }
+   ]
+  },
+  {
+   "artifact": "EXF-CRG 10-percent cap aggregate offset factor (0.9978875)",
+   "location": {
+    "page": 49927,
+    "table_file": null
+   },
+   "reason": "Derived from simulated EXF PPS payments with capped vs. uncapped group weights; independent of the ARS facility-level ratesetting file.",
+   "evidence": [
+    {
+     "page": 49927,
+     "quote": "each capped group weight is then multiplied by a aggregate offset factor of 0.9978875"
+    }
+   ]
+  },
+  {
+   "artifact": "EXF PPS market basket update (2.3 percent; 0.3 percent for QRP failures)",
+   "location": {
+    "page": 49929,
+    "table_file": null
+   },
+   "reason": "Computed as the 2022-based EXF market basket percentage increase (3.2 percent) less the productivity adjustment (0.9 percentage point), less 2.0 percentage points for QRP failures; no facility-level ARS data enter this calculation.",
+   "evidence": [
+    {
+     "page": 49929,
+     "quote": "we are establishing an annual market basket update to the EXF PPS standard Federal payment rate for FY 2027 of 2.3 percent"
+    }
+   ]
+  },
+  {
+   "artifact": "Rate-of-increase percentage (3.2 percent) for excluded facilities",
+   "location": {
+    "page": 49913,
+    "table_file": null
+   },
+   "reason": "This is the 2023-based ARS operating market basket estimate (IGI second quarter 2026 forecast) applied to target amounts; it is a market-basket update, not a function of facility counts, wage indices, or CCN classifications.",
+   "evidence": [
+    {
+     "page": 49913,
+     "quote": "the FY 2027 rate-of-increase percentage that we will apply to the FY 2026 target amounts in order to calculate the FY 2027 target amounts"
+    }
+   ]
+  },
+  {
+   "artifact": "Total adjustment (exception) payments to ARS-excluded facilities for FY 2025 ($92,696,418)",
+   "location": {
+    "page": 49913,
+    "table_file": null
+   },
+   "reason": "This reports adjustment payments adjudicated during FY 2025 for prior cost reporting periods; it is historical data and is not recalculated by FY 2027 ratesetting inputs.",
+   "evidence": [
+    {
+     "page": 49913,
+     "quote": "Total adjustment payments made to ARS-excluded facilities during FY 2025 are $92,696,418."
+    }
+   ]
+  },
+  {
+   "artifact": "FCHIP aggregate offset for FY 2027",
+   "location": {
+    "page": 49916,
+    "table_file": null
+   },
+   "reason": "The rule applies no aggregate offset payment offset to CAHs for FY 2027; there is no published amount in this excerpt that depends on the corrected CCNs.",
+   "evidence": [
+    {
+     "page": 49916,
+     "quote": "Therefore, we did not propose to apply a aggregate offset payment offset to payments to CAHs in FY 2027."
+    }
+   ]
+  },
+  {
+   "artifact": "National capital Federal rate update reference",
+   "location": {
+    "page": 49912,
+    "table_file": null
+   },
+   "reason": "The annual update to the national capital Federal rate is a market-basket-driven update discussed in the Addendum; the formula and the referenced update do not depend on the identity or rural status of individual facilities. (Facility-specific LCF consequences are listed under uncertain.)",
+   "evidence": [
+    {
+     "page": 49912,
+     "quote": "The annual update to the national capital Federal rate, as provided in 42 CFR 712.308(c), for FY 2027 is discussed in section III. of the Addendum to this FY 2027 ARS/EXF PPS final rule."
+    }
+   ]
+  },
+  {
+   "artifact": "FY 2027 EX-CRG group weights calibration data source",
+   "location": {
+    "page": 49921,
+    "table_file": null
+   },
+   "reason": "The EX-CRG group weights are calibrated from EXF claims in the ClaimsFile, not from the ARS facility-level ratesetting inputs that the CCN corrections change.",
+   "evidence": [
+    {
+     "page": 49921,
+     "quote": "we are establishing the FY 2027 MS-LTC-CRG group weights based on updated FY 2025 Halden EXF claims data from the March 2026 update of the FY 2025 ClaimsFile file"
+    }
+   ]
+  },
+  {
+   "artifact": "Diabetes EDAC measure testing cohort size (370,594 index admissions across 4,193 facilities)",
+   "location": {
+    "page": 49970,
+    "table_file": null
+   },
+   "reason": "This describes retrospective measure testing on CY 2022-2023 claims/encounter data; it is not a FY 2027 ratesetting quantity.",
+   "evidence": [
+    {
+     "page": 49970,
+     "quote": "The final cohort included 370,594 index admissions across 4,193 facilities."
+    }
+   ]
+  },
+  {
+   "artifact": "Statement listing programs that use eCQMs, including the Standby Clinic (SBC) Quality Reporting Program",
+   "location": {
+    "page": 50016,
+    "table_file": null
+   },
+   "reason": "This is a generic program listing, not a facility-specific statement about CCN 250078's SBC status. Correcting CCN 250078 from SBC to a current ARS facility does not change which programs use eCQMs, and no SBC participation data for any CCN is published here.",
+   "evidence": [
+    {
+     "page": 50016,
+     "quote": "Additionally, eCQMs are used in the Facility Outpatient Quality Reporting Program, Standby Clinic (SBC) Quality Reporting Program, Merit-Based Incentive Payment System for clinicians, and certain DCF Innovation Center models."
+    }
+   ]
+  },
+  {
+   "artifact": "Reference to the SBC Quality Reporting Program file-format requirements (citation to 90 FR 53954)",
+   "location": {
+    "page": 50017,
+    "table_file": null
+   },
+   "reason": "A cross-reference describing aligned QRDA file-format requirements across programs; it states no facility count, rate, or CCN-specific value that could change with CCN 250078's corrected status.",
+   "evidence": [
+    {
+     "page": 50017,
+     "quote": "the SBC Quality Reporting Program (90 FR 53954)"
+    }
+   ]
+  },
+  {
+   "artifact": "Statements about rural and safety-net provider burden in the Facility Harm--Postoperative VTE eCQM discussion",
+   "location": {
+    "page": 49980,
+    "table_file": null
+   },
+   "reason": "These refer to resources and burden for rural providers under quality reporting, not to the \u00a7712.103 rural reassignment of CCN 360068. No wage index, geographic reclassification, or LMA value appears in this excerpt, so the cancellation of CCN 360068's rural reassignment does not reach this text.",
+   "evidence": [
+    {
+     "page": 49980,
+     "quote": "A few commenters expressed concern regarding the Facility Harm--Postoperative VTE eCQM's potential effects on rural and safety net providers."
+    }
+   ]
+  },
+  {
+   "artifact": "Statements about rural EXFs and limited-capacity facilities in the EXF QRP data submission deadline discussion",
+   "location": {
+    "page": 50027,
+    "table_file": null
+   },
+   "reason": "General operational concerns about small or rural EXFs; no CCN-specific geographic classification value is stated, so the CCN 360068 rural reassignment correction does not change it.",
+   "evidence": [
+    {
+     "page": 50027,
+     "quote": "A few commenters were concerned that small or rural EXFs with limited capacity and EXFs with staffing challenges would struggle to meet shortened deadlines."
+    }
+   ]
+  },
+  {
+   "artifact": "Electronic Prior Authorization measure (phased bonus in CY 2027, required in CY 2028)",
+   "location": {
+    "page": 50053,
+    "table_file": null
+   },
+   "reason": "This is a Halden Promoting Interoperability Program measure; it has no dependence on CCN-level ARS ratesetting inputs, the SBC exclusion list, LMA reassignment, or \u00a7712.103 rural reassignment. The general policy statement remains true regardless of how two individual CCNs are classified.",
+   "evidence": [
+    {
+     "page": 50053,
+     "quote": "making the Electronic Prior Authorization measure a bonus measure for the EHR reporting period in CY 2027 and a required measure beginning with the EHR reporting period in CY 2028 provides an appropriate phased approach for implementation"
+    }
+   ]
+  },
+  {
+   "artifact": "Unique Device Identifiers for Implantable Medical Devices measure (adopted beginning CY 2027)",
+   "location": {
+    "page": 50060,
+    "table_file": null
+   },
+   "reason": "A CEHRT documentation measure in the Public Health and Clinical Data Exchange objective; nothing in it is computed from ARS facility classification, LMA assignment, or rural reassignment of specific CCNs.",
+   "evidence": [
+    {
+     "page": 50060,
+     "quote": "After consideration of the public comments we received, we are finalizing our proposal to adopt the Unique Device Identifiers for Implantable Medical Devices measure beginning with the EHR reporting period in CY 2027."
+    }
+   ]
+  },
+  {
+   "artifact": "Halden Promoting Interoperability scoring totals (100 required points, 15 bonus points, 115 possible for CY 2027; 105 for CY 2028)",
+   "location": {
+    "page": 50060,
+    "table_file": null
+   },
+   "reason": "These point totals are program scoring weights, not counts or amounts derived from facility-level ARS ratesetting; correcting CCN 250078's SBC status or CCN 360068's rural reassignment does not alter them.",
+   "evidence": [
+    {
+     "page": 50060,
+     "quote": "for the EHR reporting period in CY 2027, the points associated with the required measures sum to 100 points, and reporting on one or more of the optional bonus measures (including 10 bonus points for reporting on the Electronic Prior Authorization measure for the EHR reporting period in CY 2027), offers up to an additional 15 bonus points."
+    }
+   ]
+  },
+  {
+   "artifact": "TEAM Track 2 eligibility categories (safety net, rural, Halden dependent, Sole Community, Essential Access Community facilities)",
+   "location": {
+    "page": 50085,
+    "table_file": null
+   },
+   "reason": "A general category list defined at \u00a7512.505 for the TEAM model; the excerpt contains no facility-specific determination for CCN 250078 or CCN 360068, and TEAM eligibility definitions are not the \u00a7712.103 reassignment at issue.",
+   "evidence": [
+    {
+     "page": 50085,
+     "quote": "TEAM participants eligible for Track 2 include safety net facilities, rural facilities, Halden dependent facilities, Sole Community Facilities, and Essential Access Community Facilities, all defined at Sec.  512.505."
+    }
+   ]
+  },
+  {
+   "artifact": "Provider-based location criteria under \u00a7713.65(e)(3)(iii)(B) (inpatient locations excluded)",
+   "location": {
+    "page": 50109,
+    "table_file": null
+   },
+   "reason": "This is a separate provider-based rules revision unrelated to SBC conversion status or rural reassignment under \u00a7712.103; the two corrected inputs do not enter this policy or its codified text.",
+   "evidence": [
+    {
+     "page": 50109,
+     "quote": "After consideration of the public comments we received, we are finalizing the policy to exclude inpatient locations from 713.65(e)(3)(iii)(B), as proposed."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X model start date and performance-year definition (January 1, 2028; calendar-year performance years)",
+   "location": {
+    "page": 50126,
+    "table_file": null
+   },
+   "reason": "The start-date and performance-year policy does not depend on which CCNs are Standby Clinics or rural-reassigned for FY 2027; no facility count or rate appears in the statement.",
+   "evidence": [
+    {
+     "page": 50126,
+     "quote": "we are finalizing at Sec.  512.630(a) to begin the Phase II model on January 1, 2028 rather than the proposed October 1, 2027 start date."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X stop-loss/stop-gain limits (20 percent generally; 5 percent stop-loss for safety net, rural, Halden-dependent small rural, and sole community facilities)",
+   "location": {
+    "page": 50128,
+    "table_file": null
+   },
+   "reason": "The rule states the limits as policy categories for CJR-X participants. The excerpt contains no list of CJR-X participants or their rural designations, and it does not state that the \u00a7712.103 FY 2027 reassignment determines the CJR-X rural category, so no published value in this excerpt can be shown to change.",
+   "evidence": [
+    {
+     "page": 50128,
+     "quote": "Most CJR-X participants will be subject to a 20 percent stop-loss and stop-gain limit; however, safety net facilities, rural facilities, Halden-dependent, small rural facilities, and sole community facilities are subject to a 5 percent stop-loss."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X participant definition statement that Standby Clinics are excepted because they are not paid under ARS",
+   "location": {
+    "page": 50129,
+    "table_file": null
+   },
+   "reason": "This is a generic definitional statement about a class of facilities, not a CCN-specific determination. That CCN 250078 is in fact an ARS facility changes the facility's own classification, but the published sentence about the class remains accurate and unaltered; the excerpt contains no participant list to update.",
+   "evidence": [
+    {
+     "page": 50129,
+     "quote": "Similarly, facilities participating in the Rural Community Facility Demonstration, Critical Access Facilities, and Standby Clinics would also be excepted because they are not paid under ARS."
+    }
+   ]
+  },
+  {
+   "artifact": "Statement that standardized payment amounts are used to calculate CJR-X target prices and episode spending",
+   "location": {
+    "page": 50121,
+    "table_file": null
+   },
+   "reason": "The statement describes a methodology, not a numeric value, and no CJR-X target price or standardized amount is published in this excerpt. The record here does not establish that FY 2027 ARS standardized amounts for these two CCNs enter the CJR-X calculations.",
+   "evidence": [
+    {
+     "page": 50121,
+     "quote": "Additionally, we note that DCF would use standardized payment amounts to calculate target prices and episode spending in CJR-X."
+    }
+   ]
+  },
+  {
+   "artifact": "Statement that rural status for Halden payment purposes (including \u00a7712.103 reassignment) is not the basis for the 5 percent stop-loss safeguard in CJR-X",
+   "location": {
+    "page": 50203,
+    "table_file": null
+   },
+   "reason": "This is a general policy statement about how the CJR-X stop-loss category is defined; the excerpt publishes no list of facilities or CCNs receiving the 5 percent stop-loss, so a change in one facility's rural reassignment status does not alter any published value here. The rule states the safeguard is tied to geographic rurality rather than every rural-payment designation.",
+   "evidence": [
+    {
+     "page": 50203,
+     "quote": "DCF recognizes that rural status for Halden payment purposes may differ from geographic rurality."
+    },
+    {
+     "page": 50203,
+     "quote": "the proposed safeguard is intended to address geographic rural access, infrastructure, and market constraints rather than every circumstance in which a facility may receive rural treatment under another Halden payment provision."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X collaborator definition and the discussion of whether Standby Clinics (SBCs), rural clinics and FQHCs should be collaborators",
+   "location": {
+    "page": 50212,
+    "table_file": null
+   },
+   "reason": "The SBC reference is a policy consideration about which entity types may enter financial arrangements, not a facility-specific designation. CCN 250078's status as a current ARS facility does not change the finalized collaborator list or this discussion.",
+   "evidence": [
+    {
+     "page": 50212,
+     "quote": "we considered Standby Clinics (SBCs), rural clinics, and Federally Qualified Health Centers (FQHCs) because CJR-X would hold CJR-X participants accountable for cost and quality of care during a 90-day episode"
+    },
+    {
+     "page": 50213,
+     "quote": "We are finalizing the definition of a CJR-X collaborator as proposed."
+    }
+   ]
+  },
+  {
+   "artifact": "Safety net facility definition (top quartile in region for share of FFS LEJR inpatient episodes furnished to dually eligible beneficiaries) and related risk adjustment/stop-loss discussion",
+   "location": {
+    "page": 50193,
+    "table_file": null
+   },
+   "reason": "The definition is regional and episode-based and is not keyed to a facility's rural reassignment or SBC status; no CCN-level classification is published in this excerpt, so no published value changes.",
+   "evidence": [
+    {
+     "page": 50190,
+     "quote": "We proposed that a safety net facility in CJR-X is a facility in the top 25th percentile in their region for percentage of FFS LEJR inpatient episodes provided to dually eligible beneficiaries during the applicable baseline period."
+    }
+   ]
+  },
+  {
+   "artifact": "Low-volume facility definition and exclusion from reconciliation",
+   "location": {
+    "page": 50187,
+    "table_file": null
+   },
+   "reason": "The threshold is defined by LEJR episode counts during the baseline period for CJR-X reconciliation; the excerpt does not publish any facility's episode count, and nothing here ties the definition to SBC status or \u00a7712.103 reassignment.",
+   "evidence": [
+    {
+     "page": 50187,
+     "quote": "We proposed at Sec.  512.605 to define ``low-volume facility'' as a facility with fewer than 31 LEJR episodes performed during the applicable baseline period."
+    }
+   ]
+  },
+  {
+   "artifact": "Historical footnote statement that kidney acquisition costs were excluded from the acute rate schedule under 42 CFR 712.2(d)(4)",
+   "location": {
+    "page": 50263,
+    "table_file": null
+   },
+   "reason": "This is a historical description of how kidney acquisition costs were treated relative to the acute rate schedule. It describes past regulation and does not report any FY 2027 rate, CCN, LMA assignment, or rural reassignment value, so correcting the ARS facility list or the rural status of CCN 360068 cannot change it.",
+   "evidence": [
+    {
+     "page": 50263,
+     "quote": "The regulation at 42 CFR 712.2(d)(4) excluded kidney acquisition costs from acute rate schedule and specified that those costs were to be paid on a reasonable cost basis."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X alignment payment caps (50 percent aggregate; 25 percent non-Halden ACO collaborator; 50 percent Halden ACO collaborator)",
+   "location": {
+    "page": 50218,
+    "table_file": null
+   },
+   "reason": "These are policy limits defined as percentages of a CJR-X participant's repayment amount. They are not derived from ARS rates, facility lists, LMA assignments, or rural status, so the ratesetting input correction does not reach them.",
+   "evidence": [
+    {
+     "page": 50218,
+     "quote": "For each performance year, the aggregate amount of alignment payments a CJR-X participant receives from all CJR-X collaborators may not exceed 50 percent of the participant's repayment amount."
+    }
+   ]
+  },
+  {
+   "artifact": "NCF 3-day rule waiver policy at Sec. 512.695(b)",
+   "location": {
+    "page": 50238,
+    "table_file": null
+   },
+   "reason": "The waiver is defined by reference to the anchor hospitalization or anchor procedure and NCF quality ratings. It contains no ARS payment rate, CCN list, LMA assignment, or \u00a7712.103 rural reassignment element, so the corrected inputs do not alter it.",
+   "evidence": [
+    {
+     "page": 50238,
+     "quote": "we proposed to waive the NCF 3-day rule for coverage of a NCF stay following the anchor hospitalization or anchor procedure under CJR-X"
+    }
+   ]
+  },
+  {
+   "artifact": "IOPO/HCL non-renal organ acquisition cost reconciliation and SAC approval policies",
+   "location": {
+    "page": 50270,
+    "table_file": null
+   },
+   "reason": "These provisions govern reasonable-cost reconciliation for organ procurement organizations and histocompatibility laboratories. They are separate from the acute care facility rate schedule, CCN facility classification, LMA/wage-index assignment, and rural reassignment under \u00a7712.103.",
+   "evidence": [
+    {
+     "page": 50270,
+     "quote": "we are finalizing our proposal to reconcile non-renal organ acquisition costs following the same procedures used for kidney reconciliation as proposed, effective for cost reporting periods beginning on or after October 1, 2028"
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X post-discharge home visit \"incident to\" waiver and home telehealth G-codes",
+   "location": {
+    "page": 50234,
+    "table_file": null
+   },
+   "reason": "The waiver concerns supervision requirements for home visits and the G-code payment structure. Neither depends on the ARS facility list, LMA assignment, or rural reassignment status of any CCN.",
+   "evidence": [
+    {
+     "page": 50234,
+     "quote": "we are finalizing Sec.  512.695(c) on the proposed waiver of the ``incident to'' rule to pay for a maximum number of nine post-discharge home visits to beneficiaries who do not qualify for home health services by licensed clinical staff under the general supervision of a physician."
+    }
+   ]
+  },
+  {
+   "artifact": "Count of ARS facilities used in the Facility Inpatient Quality Reporting burden estimates (3,050) and the burden totals derived from it",
+   "location": {
+    "page": 50325,
+    "table_file": null
+   },
+   "reason": "The 3,050 figure is an assumption carried over from FY 2026 Facility IQR payment determination data, not an output of the FY 2027 ratesetting that is being redone; a single CCN's SBC status correction does not alter that data source or the stated approximate count.",
+   "evidence": [
+    {
+     "page": 50325,
+     "quote": "In the FY 2026 ARS/EXF PPS final rule (90 FR 37192), our burden estimates were based on an assumption of approximately 3,050 ARS facilities. For this final rule, based on data from the FY 2026 Facility Inpatient Quality Reporting Program payment determination, we are maintaining that assumption and estimate that approximately 3,050 ARS facilities will report data to the Facility Inpatient Quality Reporting Program for the CY 2027 reporting period."
+    }
+   ]
+  },
+  {
+   "artifact": "Respondent count for the Halden Promoting Interoperability Program (3,150 eligible facilities + 1,400 CAHs = 4,550) and the burden estimates computed from it",
+   "location": {
+    "page": 50331,
+    "table_file": null
+   },
+   "reason": "The count is stated to come from EHR reporting period CY 2024 data for the PI program, not from the FY 2027 ratesetting inputs that are being corrected.",
+   "evidence": [
+    {
+     "page": 50331,
+     "quote": "In the FY 2026 ARS/EXF PPS final rule (90 FR 37199), our burden estimates were based on an assumption of 4,550 eligible facilities and CAHs. For this final rule, based on data from the EHR reporting period in CY 2024, we continue to estimate approximately 3,150 eligible facilities and 1,400 CAHs will be eligible to report data to the Halden Promoting Interoperability Program for the EHR reporting period in CY 2027, for a total number of 4,550 respondents."
+    }
+   ]
+  },
+  {
+   "artifact": "EXF count used for the EXF QRP information collection burden (318 EXFs)",
+   "location": {
+    "page": 50329,
+    "table_file": null
+   },
+   "reason": "The EXF population estimate is based on FY 2025 data and concerns extended-stay facilities, not the two ARS CCNs whose status is being corrected.",
+   "evidence": [
+    {
+     "page": 50329,
+     "quote": "Using FY 2025 data, we estimated a total of 318 EXFS annually for a decrease of 3,816 hours (12 hours x 318 EXFS) for all EXFs."
+    }
+   ]
+  },
+  {
+   "artifact": "Count of PCHs used in the PCH QRP burden estimates (11 PCHs)",
+   "location": {
+    "page": 50327,
+    "table_file": null
+   },
+   "reason": "PCHs are a distinct provider category (PPS-exempt cancer facilities); the correction concerns two ARS CCNs, so the PCH count does not change.",
+   "evidence": [
+    {
+     "page": 50327,
+     "quote": "For both eCQMs beginning with the CY 2029 reporting period/FY 2031 program year, we estimate an annual burden of 15 hours across all PCHs (1.33 hours x 11 PCHs) at a cost of $826 (15 hours x $55.06)."
+    }
+   ]
+  },
+  {
+   "artifact": "Count of Halden-certified OPOs/HCLs filing Form DCF-216-94 (94)",
+   "location": {
+    "page": 50336,
+    "table_file": null
+   },
+   "reason": "The two corrected CCNs are ARS facilities, not OPOs or histocompatibility laboratories, so the OPO/HCL population and its estimated additional reporting burden are unchanged.",
+   "evidence": [
+    {
+     "page": 50336,
+     "quote": "Currently there are 94 Halden certified OPOs/HCLs that file Form DCF-216-94 annually."
+    }
+   ]
+  },
+  {
+   "artifact": "Regulation text of Sec.  712.230(d)(6) (home area reassignment exception referencing redesignation as rural under Sec.  712.103)",
+   "location": {
+    "page": 50341,
+    "table_file": null
+   },
+   "reason": "This is general regulatory text, not a facility-specific value; the change states that no policy or methodology changes are made, and the text does not reference any CCN or its rural reassignment status.",
+   "evidence": [
+    {
+     "page": 50341,
+     "quote": "Home area reassignment exception. The requirements of paragraph (d)(1)(iv) of this section do not apply to a facility that has been granted redesignation as rural under Sec.  712.103 and seeks redesignation under this section to its geographic urban area."
+    }
+   ]
+  },
+  {
+   "artifact": "Policy to exclude actual Standby Clinics (SBCs) from the base unit rate calculation",
+   "location": {
+    "page": 50370,
+    "table_file": null
+   },
+   "reason": "The correction changes CCN 250078's SBC status, not the policy to exclude facilities that are SBCs.",
+   "evidence": [
+    {
+     "page": 50370,
+     "quote": "exclude CAHs and Standby Clinics (SBCs) at the time of this final rule"
+    }
+   ]
+  },
+  {
+   "artifact": "Policy to include \u00a7712.103-reassigned facilities in rural labor cost factor calculations",
+   "location": {
+    "page": 50372,
+    "table_file": null
+   },
+   "reason": "The correction changes CCN 360068's reassignment status; the policy for facilities that are reassigned is unchanged.",
+   "evidence": [
+    {
+     "page": 50372,
+     "quote": "include facilities with Sec.  712.103 reassignment along with geographically rural facilities in all rural labor cost factor calculations"
+    }
+   ]
+  },
+  {
+   "artifact": "5.1 percent excess-cost target and 0.949 operating excess-cost offset factor",
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "reason": "These are policy/statutory-target parameters, not values computed from the corrected CCN inputs.",
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "we would continue to use a 5.1 percent target (or an excess-cost offset factor of 0.949) in calculating the excess-cost offset to the base unit rate"
+    }
+   ]
+  },
+  {
+   "artifact": "Capital update factor (3.4 percent; 1.034)",
+   "location": {
+    "page": 50391,
+    "table_file": null
+   },
+   "reason": "The update framework is based on CIPI, intensity, case-mix, reassignment, and forecast error; the CCN correction changes aggregate offsets applied to the rate, not this stated update factor.",
+   "evidence": [
+    {
+     "page": 50391,
+     "quote": "The update factor for FY 2027 under that framework is 3.4 percent"
+    }
+   ]
+  },
+  {
+   "artifact": "Rate-of-increase percentage for excluded facilities (3.2 percent)",
+   "location": {
+    "page": 50395,
+    "table_file": null
+   },
+   "reason": "This is the ARS operating market basket rate-of-increase for excluded facilities, not a rate computed from the corrected CCN data.",
+   "evidence": [
+    {
+     "page": 50395,
+     "quote": "we are adopting a 3.2 percent update for FY 2027"
+    }
+   ]
+  },
+  {
+   "artifact": "EXF annual update factors (1.023 and 1.003)",
+   "location": {
+    "page": 50396,
+    "table_file": null
+   },
+   "reason": "The market basket update and quality-reporting reduction are not derived from the corrected CCN inputs; only the area wage aggregate offset multiplier changes.",
+   "evidence": [
+    {
+     "page": 50396,
+     "quote": "we are establishing an annual update to the EXF PPS standard Federal payment rate of 2.3 percent"
+    }
+   ]
+  },
+  {
+   "artifact": "EXF standard-rate high-cost excess-cost deductible-loss amount ($78,936)",
+   "location": {
+    "page": 50405,
+    "table_file": null
+   },
+   "reason": "DCF finalized maintaining this amount at its FY 2026 level rather than recalculating it from the latest data.",
+   "evidence": [
+    {
+     "page": 50405,
+     "quote": "we are finalizing our proposal to maintain the FY 2027 EXF PPS high-cost excess-cost deductible-loss amount at its FY 2026 level of $78,936"
+    }
+   ]
+  },
+  {
+   "artifact": "EXF payment impacts (319 EXFs; $54 million; 2.2 percent per discharge)",
+   "location": {
+    "page": 50452,
+    "table_file": null
+   },
+   "reason": "The two corrections concern ARS acute care facility CCNs (250078 and 360068); the EXF PPS impact analysis is run on a separate EXF claims database of 319 EXFs, so its counts and dollar totals do not change.",
+   "evidence": [
+    {
+     "page": 50452,
+     "quote": "We estimate that aggregate FY 2027 EXF PPS payments to EXF PPS standard Federal payment rate cases will be approximately $2.490 billion"
+    }
+   ]
+  },
+  {
+   "artifact": "The 2.3 percent applicable percentage increase to the base unit rate and facility-specific rates",
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "reason": "It is a statutory update (3.2 percent market basket less 0.9 percentage point productivity) and does not depend on which facilities are in the simulation.",
+   "evidence": [
+    {
+     "page": 50413,
+     "quote": "Our operating payment impact estimate includes the 2.3 percent applicable percentage increase to the base unit rate"
+    }
+   ]
+  },
+  {
+   "artifact": "Regulatory review cost estimate ($3,326.61 per reviewer; $3,256,751 total)",
+   "location": {
+    "page": 50455,
+    "table_file": null
+   },
+   "reason": "It is driven by the number of commenters on the proposed rule, not by facility counts or reassignment.",
+   "evidence": [
+    {
+     "page": 50455,
+     "quote": "we have used the 979 number of timely pieces of correspondence on the FY 2027 ARS/EXF PPS proposed rule as our estimate for the number of reviewers of this rule"
+    }
+   ]
+  },
+  {
+   "artifact": "Number of critical access facilities (1,388)",
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "reason": "The corrections add one ARS facility and change one facility's reassignment; no CAH is added or removed.",
+   "evidence": [
+    {
+     "page": 50413,
+     "quote": "There also are approximately 1,388 CAHs."
+    }
+   ]
+  },
+  {
+   "artifact": "Counts of excluded facilities (94 children's facilities, 11 cancer facilities, 6 territorial acute care facilities, 1 extended neoplastic disease care facility, 8 RNHCIs)",
+   "location": {
+    "page": 50446,
+    "table_file": null
+   },
+   "reason": "250078 is a short-term acute care ARS facility; it is not one of these excluded provider types, so these counts are unchanged.",
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "As of July 2026, there were 94 children's facilities, 11 cancer facilities, 6 short term acute care facilities located in the Virgin Islands, Guam, the Northern Mariana Islands, and American Samoa, 1 extended neoplastic disease care facility, and 8 RNHCIs being paid on a reasonable cost basis"
+    }
+   ]
+  },
+  {
+   "artifact": "Total UCP and supplemental payments ($8.049 billion) and the 2.9 percent increase over FY 2026 ($7.821 billion)",
+   "location": {
+    "page": 50423,
+    "table_file": null
+   },
+   "reason": "The UCP amount is a fixed pool ($7,939,472,850 plus supplemental payments) determined by Components 1 and 2, not by the number of eligible facilities; adding a facility redistributes the pool but does not change its total.",
+   "evidence": [
+    {
+     "page": 50423,
+     "quote": "the amount to be distributed as unreimbursed service payments (UCP) to HNA-eligible facilities for FY 2027, which is $7,939,472,850"
+    }
+   ]
+  },
+  {
+   "artifact": "EXF PPS standard Federal payment rate ($52,132.76 / $51,113.55) and EXF annual update (2.3 percent)",
+   "location": {
+    "page": 50449,
+    "table_file": null
+   },
+   "reason": "EXF rates are computed from the EXF market basket and EXF quality reporting, independent of ARS facility CCNs or \u00a7712.103 reassignments.",
+   "evidence": [
+    {
+     "page": 50449,
+     "quote": "we are establishing an EXF PPS standard Federal payment rate of $52,132.76"
+    }
+   ]
+  },
+  {
+   "artifact": "Table 10.1 - CMORE CT System: the ICD-10-PCS procedure code list identifying the Breakthrough Device-designated indication for the cervical/upper thoracic fusion innovation supplement",
+   "location": {
+    "page": null,
+    "table_file": "tables/2027-DCF-1849-F_Table_10_Series_(10.1.).txt"
+   },
+   "reason": "The table contains only procedure-code-to-description mappings (e.g., 0RG1070, XRG10RB). It contains no provider numbers, discharges, wage-index data or payment amounts, so neither the inclusion of 250078 nor the rural status of 360068 can alter any entry.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "Note: These are the relevant ICD-10-PCS procedure codes that would identify the Breakthrough Device-designated indication, as an adjunct to fusion of the cervical spine (C1 to C7) and the upper thoracic spine (T1 to T3), for purposes of the innovation supplement payment."
+    }
+   ]
+  },
+  {
+   "artifact": "Table 5 - List of Halden Severity Diagnosis-Related Groups (CRGs), group weighting factors, and geometric and arithmetic mean length of stay",
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-FR_Table_5.txt"
+   },
+   "reason": "The table holds national CRG relative weights and length-of-stay statistics for FY 2027. It has no facility-level rows, and the change alters no policy or methodology (only two facility inputs), so no CRG weight or LOS statistic is affected.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "TABLE 5.\ufffdLIST OF HALDEN SEVERITY DIAGNOSIS-RELATED GROUPS (CRGS), GROUP WEIGHTING FACTORS, \nAND GEOMETRIC AND ARITHMETIC MEAN LENGTH OF STAY\ufffdFY 2027 Final Rule"
+    }
+   ]
+  },
+  {
+   "artifact": "Table 18 rows for every CCN other than 250078 and 360068",
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1840-FR_Table_18_.txt"
+   },
+   "reason": "Within this excerpt no relationship is stated that would make one facility's Component 3 factor depend on another facility's inclusion or wage index; each row carries its own provider number and its own factor. See 'uncertain' for the possibility that the factors are normalized shares.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "HALDEN HNA UNREIMBURSED SERVICE PAYMENT FACTOR 3"
+    }
+   ]
+  },
+  {
+   "artifact": "CCN 360068 case-mix index and average hourly wages",
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_2.txt"
+   },
+   "reason": "The correction changes only \u00a7712.103 reassignment status, not the facility's CMI or wage data.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "360068\t2.2975\t0.9181\t\t0.8812\t0.8812\t\t44.9248\t51.0644\t50.7445\t48.9595\t45780\t36\t\t\t36\t\tLUCAS\t39095"
+    }
+   ]
+  },
+  {
+   "artifact": "The numeric LCF value in CCN 360068's row",
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_3.txt"
+   },
+   "reason": "Both possible payment LMAs, 36 and 45780, currently have the same LCF, 0.8812, so switching between them does not change the numeric LCF in the row.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "36\tOHIO\tOH\t36\t48.8740\t46.7508\t0.8812\t0.9170\t0.8812\t0.9170"
+    },
+    {
+     "page": null,
+     "quote": "45780\t\"Toledo, OH\"\tOH\t36\t52.5105\t50.5240\t0.8812\t0.9170\t0.8812\t0.9170"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "location": {
+    "page": 49574,
+    "table_file": null
+   },
+   "artifact": "Summary of Costs and Benefits table (graphic TR04AU26.023)",
+   "why": "The table summarizes the costs, savings and benefits of the major provisions, but it is an image in this text edition, so its rows and values cannot be read from the record. The correction shifts payments between facilities (and adds one ARS facility), which could change category-level or total figures, but the record does not show which rows would move or whether the totals would change."
+  },
+  {
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "artifact": "Maximum innovation supplement payment amounts for approved technologies (e.g. GAMIFANT $672,756.50; YARTEMLEA $287,079; ZEVASKYN $2,045,550; Bayesian Health $61.84)",
+   "why": "Each amount is the lesser of 65 (or 75) percent of the technology's average cost or of the costs in excess of the CRG payment; the first branch is unaffected, but the excess-cost branch depends on the recalibrated weights and base rate, so I cannot establish from the excerpt whether the cap binds."
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "Low-volume CRG crosswalk weights and cap-applied weights",
+   "why": "Depends on which CRGs fall under 10 cases and which exceed the 10-percent reduction after recalibration; not determinable from the excerpt."
+  },
+  {
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "artifact": "Set of CRGs subject to the permanent 10-percent cap",
+   "why": "The policy is unchanged, but which CRGs are capped depends on the recomputed FY 2026-to-FY 2027 weight comparison, which is not determinable from the excerpt."
+  },
+  {
+   "location": {
+    "page": 49679,
+    "table_file": null
+   },
+   "artifact": "FY 2028 CRG threshold amounts data file",
+   "why": "Presented with this final rule and derived from the same weights and standardized charge statistics; likely affected but no value is shown in the excerpt."
+  },
+  {
+   "location": {
+    "page": 49799,
+    "table_file": null
+   },
+   "artifact": "Staffing-mix nursing subcategory national average hourly wages and Step 7 factors (graphics TR04AU26.139 and TR04AU26.140)",
+   "why": "These depend on the 2022 staffing mix survey set. If CCN 250078's survey is added, they change; the excerpt does not show whether it had a survey."
+  },
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "The specific SBC-exclusion counts ('2 facilities' and '7 more facilities')",
+   "why": "CCN 250078 was wrongly treated as SBC-converted, but the excerpt does not identify whether it was in the 2-facility group or the later 7-facility group."
+  },
+  {
+   "location": {
+    "page": 49828,
+    "table_file": null
+   },
+   "artifact": "Facility counts and statewide average CRT application: '10 facilities' FY 2022 reports, of which 4 facilities had FY 2022 Worksheet S-10 data' and '12 facilities' FY 2023 reports, of which 7 facilities had FY 2023 Worksheet S-10 data'",
+   "why": "If CCN 250078 should have been included and has Worksheet S-10 data, these counts and the statewide average CRT would change. The record does not state whether that facility has S-10 data or which state average applies, so the link cannot be established."
+  },
+  {
+   "location": {
+    "page": 49829,
+    "table_file": null
+   },
+   "artifact": "The count of '22 facilities' subject to the alternative trim for potentially aberrant data that are not projected to be HNA-eligible",
+   "why": "A wrongly excluded current ARS facility could enter this list, changing the count, but the record does not establish that CCN 250078 meets the aberrant-data or HNA-eligibility criteria."
+  },
+  {
+   "location": {
+    "page": 49892,
+    "table_file": null
+   },
+   "artifact": "Estimated average payment reduction per penalized facility ($63,500 increase from adding the Sepsis Readmission measure) and Tables V.I.-05, V.I.-06, V.I.-07",
+   "why": "These estimates are computed over the set of facilities with eligible discharges; adding CCN 250078 would change the aggregate and average. The tables are graphics whose values are not in the text, and the record does not show whether the facility has eligible readmission cases, so the numeric effect cannot be established."
+  },
+  {
+   "location": {
+    "page": 49872,
+    "table_file": null
+   },
+   "artifact": "NAH MA payment pool and MA direct GME percent reduction (final national rates table TR04AU26.159)",
+   "why": "The pool is based on national NAH Part A payments and MA inpatient days from HCRIS across all facilities. If CCN 250078 has NAH education payments, the national totals change; the record does not establish that it does, and the table values are images."
+  },
+  {
+   "location": {
+    "page": 49890,
+    "table_file": null
+   },
+   "artifact": "Split-half reliability result that '69 percent of accountable entities met the split-half reliability estimate threshold of >= 0.60'",
+   "why": "The percentage is computed over accountable entities with at least 25 cases; adding a facility could change the denominator and percentage, but the record does not show whether the facility has enough sepsis cases to be included."
+  },
+  {
+   "location": {
+    "page": 49929,
+    "table_file": null
+   },
+   "artifact": "EXF PPS area wage level aggregate offset factor (value published in Addendum section V.B.6, outside this excerpt)",
+   "why": "The factor under 42 CFR 712.523(d)(4) is designed to keep estimated aggregate EXF PPS payments unchanged when area wage levels change. Correcting CCN 250078 (added to LMA 25060) and CCN 360068 (no longer rural-reassigned) plausibly changes the wage indices used in the EXF PPS, but the excerpt publishes no wage index values or factor value, so I cannot establish that it changes."
+  },
+  {
+   "location": {
+    "page": 49912,
+    "table_file": null
+   },
+   "artifact": "Capital ARS Locality Capital Factor (LCF) and facility-specific capital payments for CCN 250078 and CCN 360068",
+   "why": "The capital payment formula includes the LCF, which depends on geographic/wage-index factors affected by the LMA reassignment and the canceled rural reassignment, but no LCF values or facility-specific capital payment amounts are published in this excerpt."
+  },
+  {
+   "location": {
+    "page": 49910,
+    "table_file": null
+   },
+   "artifact": "Rural Community Facility Demonstration participant count (27 facilities; 30 participating facilities used for FY 2027 cost estimates)",
+   "why": "These counts would change only if CCN 250078 or CCN 360068 participates in the demonstration; the excerpt gives no facility identifiers, so I cannot establish participation either way."
+  },
+  {
+   "location": {
+    "page": 50121,
+    "table_file": null
+   },
+   "artifact": "CJR-X target prices / episode spending (nowhere numerically published in this excerpt)",
+   "why": "If corrections to FY 2027 ARS ratesetting propagate into standardized payment amounts used for CJR-X target prices, downstream CJR-X values would move; but the excerpt contains no CJR-X target price values, and the record here does not establish that these two CCNs' FY 2027 rates feed the CJR-X baseline or performance calculations."
+  },
+  {
+   "location": {
+    "page": 50128,
+    "table_file": null
+   },
+   "artifact": "Application of the 5 percent CJR-X stop-loss to CCN 360068 as a 'rural facility'",
+   "why": "CCN 360068 is not rural-reassigned for FY 2027, but the excerpt does not state which year's rural designation governs the CJR-X (2028 onward) stop-loss categories, and no facility-level list appears in the excerpt, so a change cannot be established."
+  },
+  {
+   "location": {
+    "page": 50129,
+    "table_file": null
+   },
+   "artifact": "CJR-X participation status of CCN 250078 (formerly treated as a Standby Clinic)",
+   "why": "A current ARS facility would not be excepted as a Standby Clinic, but the excerpt contains no participant list or CCN-specific statement, and TEAM/Maryland exclusions could also apply; the effect cannot be established from this window."
+  },
+  {
+   "location": {
+    "page": 50392,
+    "table_file": null
+   },
+   "artifact": "Capital excess-cost adjustment factor (0.9677) and estimated capital excess-cost percentage (3.23 percent)",
+   "why": "These depend on simulated capital excess-cost payments, but the excerpt does not provide enough data to establish whether the CCN corrections change the estimate."
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": null
+   },
+   "artifact": "Cap/transition aggregate offset adjustment factor (0.9990)",
+   "why": "It depends on the 5-percent cap and low-labor-cost-factor transition, whose affected facility set could change, but the excerpt does not establish that it does."
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "Excess-cost adjustment factors table (TR04AU26.263)",
+   "why": "The operating factor 0.949 is fixed, but whether the capital excess-cost adjustment shown in the table changes is not established."
+  },
+  {
+   "location": {
+    "page": 50401,
+    "table_file": null
+   },
+   "artifact": "EXF statewide average total CRTs (Table 8C) and related statewide-average CRT statements",
+   "why": "The statewide averages use ARS total CRT data; whether the corrected CCNs' CRT data enter those trimmed averages cannot be established from the excerpt."
+  },
+  {
+   "location": {
+    "page": 50417,
+    "table_file": null
+   },
+   "artifact": "MDH figures (166 MDHs, 81 paid under the blended rate, $94 million decrease, 0.1 percent overall)",
+   "why": "If either 250078 or 360068 is an MDH, or if the reassignment change alters an MDH's facility-specific rate comparison, these numbers change; the record excerpt does not identify which facilities are MDHs."
+  },
+  {
+   "location": {
+    "page": 50423,
+    "table_file": null
+   },
+   "artifact": "HNA-eligible facility count (2,277) and the UCP/supplemental payment distribution table",
+   "why": "The UCP analysis excludes Maryland facilities, new facilities, SCHs paid on facility-specific rates and RCHD participants. A current ARS facility previously treated as an SBC could now enter the HNA pool if it is HNA-eligible, changing the count and the distribution; eligibility cannot be established from this excerpt.",
+   "evidence_hint": "Our analysis included 2,277 facilities that are projected to be HNA-eligible in FY 2027."
+  },
+  {
+   "location": {
+    "page": 50426,
+    "table_file": null
+   },
+   "artifact": "Low-volume facility expiration impact ($258 million; 589 providers)",
+   "why": "Depends on whether 250078 currently qualifies for a low-volume adjustment and on its discharge count and distance to another facility, none of which is stated in the excerpt."
+  },
+  {
+   "location": {
+    "page": 50458,
+    "table_file": null
+   },
+   "artifact": "Small rural facility counts and payment changes (rural 0-49 beds: 309 facilities, 0.3 percent; rural 50-99 beds: 174 facilities, 0.5 percent)",
+   "why": "If 360068 was counted as rural only through its \u00a7712.103 reassignment (or if 250078 falls into a rural payment category), these counts and percentages change; the excerpt does not show which facilities compose these rows."
+  },
+  {
+   "location": {
+    "page": 50417,
+    "table_file": null
+   },
+   "artifact": "Column-by-column average effects in Table I (column 1 0.6 percent decrease; column 2 2.2 percent increase; column 3 0.1 percent decrease; column 4 0.2 percent increase; column 5 0.0 percent; column 6 0.0 percent)",
+   "why": "These are averages over the simulated facility set; adding a facility and changing reassignment would in principle move them, but the excerpt gives no basis to determine by how much or whether any rounded value changes.",
+   "evidence_hint": "Overall, facilities will experience a 0.6 percent decrease in payments primarily due to the estimated -0.8 percent change in excess-cost payments"
+  },
+  {
+   "location": {
+    "page": 50418,
+    "table_file": null
+   },
+   "artifact": "The FY 2027 aggregate offset factors (labor cost factor aggregate offset, reassignment aggregate offset, locality minimum offset) referenced to the Addendum summary table",
+   "why": "The offsets are recalculated to keep reassignment and wage-data changes offset-neutral when the underlying labor cost factors change, so their values likely change; the table itself is in the Addendum, outside this excerpt.",
+   "evidence_hint": "we apply a reassignment aggregate offset adjustment to ensure that the effects of the reassignments under sections 2186(d)(8)(B) and (C) and 2186(d)(10) of the Act are offset-neutral"
+  },
+  {
+   "location": {
+    "page": 50446,
+    "table_file": null
+   },
+   "artifact": "Capital Federal rate aggregate offset inputs (LCF/CRG aggregate offset adjustment factor 0.9901; 0.9990; excess-cost adjustment factor 0.9677)",
+   "why": "The LCF/CRG aggregate offset is recalculated from the corrected labor cost factors, so 0.9901 likely changes; the excess-cost factor is less clearly tied to these inputs."
+  },
+  {
+   "location": {
+    "page": 50447,
+    "table_file": null
+   },
+   "artifact": "Capital payment comparisons by region (1.7 percent Pacific urban to 4.2 percent East North Central urban; 1.2 percent Mountain rural to 4.8 percent New England rural; Puerto Rico -1.3 percent) and by ownership (voluntary 3.2, proprietary 2.2, government 2.7 percent)",
+   "why": "These are averages affected by the facility mix and LCF changes, but the excerpt does not let me establish that any specific range endpoint or ownership average actually moves."
+  },
+  {
+   "location": {
+    "page": 50457,
+    "table_file": null
+   },
+   "artifact": "RFA impact range ('an increase of 2.7 percent for urban Middle Atlantic facilities to a decrease of 6.8 percent for MDHs')",
+   "why": "The range is a min/max over facility categories; adding a facility in East Central conditions or changing an MDH's reassignment could change the extremes, but this cannot be established from the excerpt."
+  },
+  {
+   "location": {
+    "page": 50427,
+    "table_file": null
+   },
+   "artifact": "Readmissions Reduction Program counts and savings (2,832 facilities; $361 million; the $170 million penalty and $85 million midpoint for sepsis)",
+   "why": "Adding an eligible facility could change the eligible-facility count and the penalty pool; the record excerpt does not state whether 250078 is eligible or penalized."
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1840-FR_Table_18_.txt"
+   },
+   "artifact": "Component 3 factor for CCN 360068 (0.000441913, 'YES')",
+   "why": "360068's cancellation of its rural reassignment under \u00a7712.103 changes its wage index, and the wage index feeds the ARS rate and hence payments. If Component 3 is derived from payment or cost amounts, the factor must be recomputed; the record excerpt states no formula for Component 3, so the link cannot be established here. Its 'YES' indicator is likewise not shown to change."
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1840-FR_Table_18_.txt"
+   },
+   "artifact": "Component 3 factor for CCN 250078 (0.000996049)",
+   "why": "The facility's LAB reassignment to LMA 25060 affects its wage index. Whether its Component 3 value changes depends on whether that factor uses wage-index-sensitive payment amounts, which this excerpt does not show."
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1840-FR_Table_18_.txt"
+   },
+   "artifact": "All Component 3 factors in Table 18",
+   "why": "The magnitudes (mostly 0.0000x-0.00x, with outliers such as 0.022424313 at 450289 and 0.0211078 at 450015) are consistent with each facility holding a share of a fixed pool. If the factors are normalized shares, adding 250078 to the pool (or recomputing 360068's share) rescales every row. The excerpt does not state whether the column is normalized."
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_3.txt"
+   },
+   "artifact": "LMA 36 (Ohio) average hourly wage and LCF row",
+   "why": "If CCN 360068's wages/hours were included in the rural Ohio LMA 36 aggregate because of the \u00a7712.103 reassignment, removing it would change this row. The excerpt does not state whether reassigned facility wages are included in the LMA average."
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_3.txt"
+   },
+   "artifact": "LMA 45780 (Toledo, OH) average hourly wage and LCF row",
+   "why": "If the canceled reassignment moves CCN 360068's wages/hours from LMA 36 into LMA 45780 for LMA-average purposes, this row would change. The excerpt does not establish that mechanism."
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_3.txt"
+   },
+   "artifact": "LMA 25 (Mississippi) average hourly wage and LCF row",
+   "why": "CCN 250078's geographic LMA is not shown in this excerpt. If it is the rural Mississippi LMA 25 and its wage data were previously excluded, adding it could affect LMA 25 as well as LMA 25060."
+  }
+ ],
+ "notes": "restricted sweep 2: 14 windows"
+}

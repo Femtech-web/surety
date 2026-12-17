@@ -27,14 +27,15 @@ export function PlaybackBar({ events, cursor, playing, speed, onPlayPause, onSee
 
   return (
     <div className="sticky top-0 z-30 border-y border-rule bg-paper">
-      <div className="wrap flex flex-wrap items-center gap-x-5 gap-y-2 py-2.5">
+      <div className="wrap grid grid-cols-[auto_auto] items-center justify-between gap-x-3 gap-y-1.5 py-2 md:flex md:flex-wrap md:justify-start md:gap-x-5 md:py-2.5">
         <div className="flex items-center gap-1">
-          <button type="button" onClick={onPlayPause} className="btn btn-primary min-w-[6.5rem] justify-center">
+          <button type="button" onClick={onPlayPause} className="btn btn-primary min-w-[5.75rem] justify-center px-3 md:min-w-[6.5rem]">
             <PlayIcon playing={playing} />
             {playing ? "Pause" : atEnd ? "Replay" : "Play"}
           </button>
-          <button type="button" onClick={() => onSeek(last)} disabled={atEnd} className="btn">
-            Jump to end
+          <button type="button" onClick={() => onSeek(last)} disabled={atEnd} className="btn px-3" aria-label="Jump to end">
+            <span className="md:hidden">End</span>
+            <span className="hidden md:inline">Jump to end</span>
           </button>
         </div>
 
@@ -54,7 +55,7 @@ export function PlaybackBar({ events, cursor, playing, speed, onPlayPause, onSee
           ))}
         </div>
 
-        <div className="order-last flex min-w-0 basis-full items-center gap-4 md:order-none md:flex-1 md:basis-auto">
+        <div className="col-span-2 flex min-w-0 items-center gap-4 md:flex-1">
           <div className="relative min-w-0 flex-1">
             <input
               type="range"
@@ -79,14 +80,14 @@ export function PlaybackBar({ events, cursor, playing, speed, onPlayPause, onSee
           </div>
         </div>
 
-        <p className="num min-w-0 text-xs text-ink-2 md:w-[19rem]">
+        <p className="num col-span-2 flex min-w-0 items-baseline whitespace-nowrap text-xs text-ink-2 md:w-[19rem]">
           <span className="font-mono text-ink">
             {cursor + 1}/{events.length}
           </span>
           <span className="mx-1.5 text-ink-3">·</span>
           <span className="font-mono text-ink-3" title="Recorded time since the investigation was created">{formatOffset(current.t - t0)}</span>
           <span className="mx-1.5 text-ink-3">·</span>
-          <span className="truncate">{describeEvent(current)}</span>
+          <span className="min-w-0 truncate" title={describeEvent(current)}>{describeEvent(current)}</span>
         </p>
         <p className="sr-only" aria-live="polite">
           {announced ? describeEvent(announced) : ""}

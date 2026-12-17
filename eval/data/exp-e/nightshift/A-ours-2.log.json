@@ -1,0 +1,19 @@
+{
+ "model": "subq-savant-1.4",
+ "request_sha256": "ce29a5bae14284c9e86937baab1ff688b15ea04a6826eec73354a469ff2b6e75",
+ "response_sha256": "d68bb3529ea05197e03b1329fb9f8fc27bb603151af36c09a930376f02d47bbe",
+ "effort": "high",
+ "cache_key": "nightshift-holdout-A",
+ "tokens": {
+  "input": 2888856,
+  "cached": 0,
+  "output": 16784
+ },
+ "cost_usd": 0.297278,
+ "secs": 246.2,
+ "ttft": 220.8,
+ "retries": [
+  "HTTPError: HTTP Error 429: Too Many Requests",
+  "HTTPError: HTTP Error 429: Too Many Requests"
+ ]
+}

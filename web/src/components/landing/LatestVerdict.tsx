@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { layoutFromMap } from "@/lib/corpus";
-import { formatDecimal, formatDuration, formatInt, formatRecordedAt, formatUsd } from "@/lib/format";
+import { formatCount, formatDecimal, formatDuration, formatInt, formatRecordedAt, formatUsd } from "@/lib/format";
 import { explanationText, foldEvents, itemsOf } from "@/lib/investigation";
 import type { Recording } from "@/lib/recordings";
 import { PHASE, describeEstimator } from "@/lib/vocabulary";
@@ -48,7 +48,7 @@ export function LatestVerdict({ rec }: { rec: Recording }) {
           <Cell label="Supported findings" value={formatInt(report.counts.supported ?? 0)} />
           <Cell
             label="May remain unfound"
-            value={widest ? `≤ ${formatInt(Math.round(widest.remaining_upper))}` : "—"}
+            value={widest ? `≤ ${formatCount(widest.remaining_upper)}` : "—"}
             tone="var(--estimated)"
             note={
               widest

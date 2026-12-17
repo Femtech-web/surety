@@ -11,7 +11,7 @@ export function Region({
 }) {
   const headingId = id ? `${id}-heading` : undefined;
   return (
-    <section id={id} aria-labelledby={headingId} className={`border-t border-ink pt-4 ${className}`}>
+    <section id={id} aria-labelledby={headingId} className={`min-w-0 border-t border-ink pt-4 ${className}`}>
       <div className="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
         <div>
           <h2 id={headingId} className="label">{label}</h2>

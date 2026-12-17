@@ -83,7 +83,9 @@ class Savant:
         self.limiter, self.attempts, self.read_timeout = limiter, attempts, read_timeout
         self.api_key, self.bpt, self.sleep = api_key, bytes_per_token, sleep
 
-    def complete(self, system: str, user: str, *, cache_key: str, effort: str = "high", max_tokens: int = 100_000) -> Completion:
+    def complete(self, system: str, user: str, *, cache_key: str, effort: str = "high", max_tokens: int = 100_000,
+                 on_first_token=None) -> Completion:
+        """on_first_token(seconds) fires once the model has processed the whole input and starts streaming."""
         body = {"model": self.name, "max_tokens": max_tokens, "reasoning_effort": effort, "stream": True,
                 "stream_options": {"include_usage": True}, "prompt_cache_key": cache_key,
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
@@ -92,7 +94,7 @@ class Savant:
         for attempt in range(1, self.attempts + 1):
             self.limiter.acquire(estimate)
             try:
-                return self._stream(body)
+                return self._stream(body, on_first_token)
             except ModelError as e:
                 errors.append(str(e))
                 if not e.retryable:
@@ -102,7 +104,7 @@ class Savant:
             self.sleep(min(30 * attempt, 120))
         raise ModelError(f"Savant failed after {self.attempts} attempts: {errors[-3:]}")
 
-    def _stream(self, body: dict) -> Completion:
+    def _stream(self, body: dict, on_first_token=None) -> Completion:
         t0, first, parts, usage, finish = time.monotonic(), None, [], {}, None
         try:
             with _post("/chat/completions", body, self.read_timeout, self.api_key) as r:
@@ -119,6 +121,8 @@ class Savant:
                         d = ch.get("delta", {})
                         if first is None and (d.get("content") or d.get("reasoning")):
                             first = time.monotonic() - t0
+                            if on_first_token:
+                                on_first_token(round(first, 1))
                         if d.get("content"):
                             parts.append(d["content"])
                         finish = ch.get("finish_reason") or finish

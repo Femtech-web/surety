@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import type { z } from "zod";
 import { CaseIndex, CorpusMap, Excerpts, Report, parseJournal, type CaseEntry, type JournalEvent } from "./contract";
+import { countByStatus, foldEvents, itemsOf } from "./investigation";
 
 /* Build-time access to public/recordings. A malformed recording fails the build with the file and field at fault. */
 
@@ -67,5 +68,32 @@ export async function loadRecording(slug: string): Promise<Recording> {
     throw new Error(`recordings/${slug}/${e instanceof Error ? e.message : String(e)}`);
   }
   if (events[0]?.type !== "created") throw new Error(`recordings/${slug}/events.jsonl must start with a "created" event`);
+  warnOnce(slug, disagreements(events, report));
   return { entry, report, corpusMap, excerpts, events, recordedAt: events[0].t };
+}
+
+/** Where the workspace's fold of the journal disagrees with the engine's report.json. Both are projections of the same events. */
+function disagreements(events: JournalEvent[], report: Report): string[] {
+  const s = foldEvents(events);
+  if (!s) return ["the journal is empty"];
+  const since = (t: number | null) => (t === null ? null : Math.round((t - s.t0) * 10) / 10);
+  const counts = countByStatus(itemsOf(s));
+  const checks: [string, unknown, unknown][] = [
+    ["phase", s.phase, report.phase],
+    ["events", s.events, report.receipt.events],
+    ["head", s.head, report.receipt.head],
+    ["supported", counts.supported, report.counts.supported ?? 0],
+    ["cost_usd", Math.round(s.usage.cost_usd * 1e4) / 1e4, Math.round(report.usage.cost_usd * 1e4) / 1e4],
+    ["input_tokens", s.usage.input_tokens, report.usage.input_tokens],
+    ["to_decision_s", since(s.concludedT), report.timing.to_decision_s],
+  ];
+  return checks.filter(([, a, b]) => a !== b).map(([name, a, b]) => `${name}: journal gives ${String(a)}, report.json says ${String(b)}`);
+}
+
+const warned = new Set<string>();
+
+function warnOnce(slug: string, problems: string[]) {
+  if (problems.length === 0 || warned.has(slug)) return;
+  warned.add(slug);
+  console.warn(`recordings/${slug}: the replay and report.json disagree\n  ${problems.join("\n  ")}`);
 }

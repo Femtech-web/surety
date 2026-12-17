@@ -138,3 +138,15 @@ def test_malformed_answers_are_rejected_not_counted(var, corpus):
     inv = Investigation.create(var, Spec(kind="contradictions", budget_usd=0.2), corpus, model, WholeRecordJudge(model))
     assert inv.run() == Phase.refused
     assert all(e.payload["rejected"] for e in inv.journal.of("run_completed"))
+
+
+def test_separate_investigations_never_share_responses(var, corpus):
+    model = ScriptedModel(responder({"whole": [ALL, ALL, ALL, ALL], "lens": [ALL, ALL]}))
+    shared = os.path.join(var, "responses")
+    first = Investigation.create(var, Spec(kind="contradictions"), corpus, model, WholeRecordJudge(model), cache_root=shared)
+    first.run()
+    calls = model.calls
+    second = Investigation.create(var, Spec(kind="contradictions"), corpus, model, WholeRecordJudge(model), cache_root=shared)
+    second.run()
+    assert model.calls > calls
+    assert not any(c["from_response_cache"] for e in second.journal.of("run_completed") for c in e.payload["calls"])

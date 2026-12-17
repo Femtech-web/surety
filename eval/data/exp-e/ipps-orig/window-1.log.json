@@ -1,0 +1,11 @@
+{
+ "wall_secs": 2389.2,
+ "windows": 14,
+ "errors": 0,
+ "tokens": {
+  "input": 1561660,
+  "cached": 0,
+  "output": 205949
+ },
+ "cost_usd_list": 0.2591
+}

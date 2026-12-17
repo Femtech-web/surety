@@ -56,7 +56,7 @@ export function Workspace({ state, layout, excerpts, assumptions, totalEvents, d
         />
       </Region>
 
-      <div className="grid gap-16 lg:grid-cols-12 lg:gap-12">
+      <div className="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-12">
         <Region id="decisions" label="Decision trail" title="Why it continued, changed method, and stopped" className="lg:col-span-7">
           <DecisionTrail state={state} contributions={contributions} />
         </Region>
@@ -71,7 +71,7 @@ export function Workspace({ state, layout, excerpts, assumptions, totalEvents, d
         </Region>
       </div>
 
-      <div className="grid gap-16 lg:grid-cols-12 lg:gap-12">
+      <div className="grid grid-cols-1 gap-16 lg:grid-cols-12 lg:gap-12">
         <Region id="findings" label="Findings" title="What evidence supports it?" className="lg:col-span-7">
           <FindingsList items={items} activeKey={activeKey} onActivate={setActiveKey} onOpen={setOpenKey} />
         </Region>

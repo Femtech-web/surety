@@ -26,7 +26,7 @@ export const STATUS: Record<FindingStatus, StatusStyle> = {
   },
   evidence_failed: {
     label: "Evidence failed", meaning: "A quoted passage is not in the record where it was cited.",
-    color: "var(--ink-3)", dash: "2 3", width: 1, opacity: 0.45, linecap: "butt",
+    color: "var(--ink-3)", dash: "2 3", width: 1.25, opacity: 0.6, linecap: "butt",
   },
   evidence_verified: {
     label: "Awaiting judgement", meaning: "The quotes exist; whether they establish the claim is not yet judged.",

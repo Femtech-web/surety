@@ -1,0 +1,2460 @@
+{
+ "affected": [
+  {
+   "location": {
+    "page": 49672,
+    "table_file": null
+   },
+   "artifact": "Description of the FY 2025 MedPAR data used for FY 2027 relative weights, specifically the statement that REHs (including hospitals that subsequently became REHs) are excluded",
+   "what_changes": "The exclusion can no longer be applied to CCN 250078, so the described data set (and the statement of what it excludes) must reflect a current IPPS hospital that is included rather than an REH that is excluded",
+   "scope": "Only the treatment of CCN 250078; the REH exclusion policy itself is unchanged",
+   "dependency_path": [
+    "CCN 250078 was wrongly treated as a hospital that had converted to an REH",
+    "CCN 250078 was excluded from the FY 2025 MedPAR file used to calculate the FY 2027 relative weights",
+    "CMS corrects the input and redoes ratesetting with CCN 250078 included as a current IPPS hospital",
+    "the published description of the MedPAR data and its REH exclusion must be consistent with the corrected data"
+   ],
+   "evidence": [
+    {
+     "page": 49672,
+     "quote": "In addition, the data exclude Rural Emergency Hospitals (REHs), including hospitals that subsequently became REHs after the period from which the data were taken."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 49672,
+    "table_file": null
+   },
+   "artifact": "Medicare discharge count in the FY 2025 MedPAR file used for the relative weights ('approximately 6,961,093 Medicare discharges from IPPS providers')",
+   "what_changes": "The count must increase by the Medicare discharges of CCN 250078 that were previously excluded",
+   "scope": "The single published count",
+   "dependency_path": [
+    "CCN 250078 wrongly excluded from MedPAR as an REH",
+    "its Medicare discharges are added back to the FY 2025 MedPAR file",
+    "the published discharge count for the file changes"
+   ],
+   "evidence": [
+    {
+     "page": 49672,
+     "quote": "The FY 2025 MedPAR file used in calculating the relative weights includes data for approximately 6,961,093 Medicare discharges from IPPS providers."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.95
+  },
+  {
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "artifact": "Description of the cost report data used to develop national average CCRs, specifically the statement that REHs were removed",
+   "what_changes": "CCN 250078's FY 2024 cost report must no longer be removed as an REH; it enters the CCR sample (and the trimming steps that follow)",
+   "scope": "Only the treatment of CCN 250078; the other removal categories are unchanged",
+   "dependency_path": [
+    "CCN 250078 wrongly treated as an REH",
+    "its cost report was removed from the HCRIS data used to calculate CCRs",
+    "with the corrected input the cost report is retained",
+    "the published description of the CCR sample must be consistent with the corrected data"
+   ],
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "Using the FY 2024 cost report data, we removed CAHs, REHs, Indian Health Service hospitals, all inclusive rate hospitals, and cost reports that represented time periods of less than 1 year (365 days)."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "The 19 national average CCRs for FY 2027 (graphic TR04AU26.092)",
+   "what_changes": "All 19 charge-weighted national average CCRs are recomputed from the corrected cost report sample (and re-trimming)",
+   "scope": "All 19 values",
+   "dependency_path": [
+    "CCN 250078 wrongly treated as an REH and removed from the cost report data",
+    "provider-level departmental and Medicare-specific CCRs are recalculated and re-trimmed with the hospital included",
+    "the national average, charge-weighted CCRs change",
+    "the 19 CCRs published for FY 2027 change"
+   ],
+   "evidence": [
+    {
+     "page": 49677,
+     "quote": "The 19 national average CCRs for FY 2027 are as follows:"
+    },
+    {
+     "page": 49676,
+     "quote": "Once each hospital's Medicare-specific costs were established, we summed the total Medicare-specific costs and divided by the sum of the total Medicare-specific charges to produce national average, charge-weighted CCRs."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "Once each hospital's Medicare-specific costs were established, we summed the total Medicare-specific costs and divided by the sum of the total Medicare-specific charges to produce national average, charge-weighted CCRs.",
+    "page": 49676
+   },
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "Normalization adjustment factor applied to the FY 2027 cost-based relative weights (1.945743)",
+   "what_changes": "The factor is recomputed because the average case weight after recalibration changes when the underlying claims, standardized charges and relative weights are recalculated",
+   "scope": "The single published value",
+   "dependency_path": [
+    "MedPAR claims change (CCN 250078 included) and cost report CCRs change",
+    "standardized costs per MS-DRG and average cost per MS-DRG change",
+    "MS-DRG relative weights change",
+    "the average case weight after recalibration changes",
+    "the normalization adjustment factor that equates after- and before-recalibration average case weights changes"
+   ],
+   "evidence": [
+    {
+     "page": 49677,
+     "quote": "The final FY 2027 cost-based relative weights were then normalized by an adjustment factor of 1.945743 so that the average case weight after recalibration was equal to the average case weight before recalibration."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "The final FY 2027 cost-based relative weights were then normalized by an adjustment factor of 1.945743 so that the average case weight after recalibration was equal to the average case weight before recalibration.",
+    "page": 49677
+   },
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "FY 2027 wage index hospital count and CAH/REH exclusion counts",
+   "what_changes": "The 3,006-hospital total increases by one because CCN 250078 must be included. The REH-conversion exclusion count decreases by one; the excerpt does not show whether that is the '2 hospitals' figure or part of the '7 more hospitals' figure. CAH-only counts do not change.",
+   "scope": "Only the REH component and the 3,006 total; not CAH-only exclusions.",
+   "dependency_path": [
+    "CCN 250078 was wrongly treated as an REH-converted hospital and excluded",
+    "REH hospitals are excluded from the FY 2027 wage index calculation",
+    "the count of hospitals used for the FY 2027 wage index changes from 3,006"
+   ],
+   "evidence": [
+    {
+     "page": 49791,
+     "quote": "For the proposed FY 2027 wage index, we removed 7 hospitals that converted to CAH status and 2 hospitals that converted to REH status on or after January 24, 2025, the cut-off date for CAH and REH exclusion from the FY 2026 wage index, and through and including January 23, 2026, the cut-off date for CAH and REH exclusion from the FY 2027 wage index."
+    },
+    {
+     "page": 49791,
+     "quote": "In summary, we calculated the FY 2027 wage index using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.95
+  },
+  {
+   "location": {
+    "page": 49798,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 unadjusted national average hourly wage (GRAPHIC TR04AU26.137)",
+   "what_changes": "The published value must be recalculated because CCN 250078's wage data enter the national totals used in the wage index.",
+   "scope": "The value only; the methodology text is unchanged.",
+   "dependency_path": [
+    "CCN 250078 included in FY 2027 wage data",
+    "Step 5 adjusted salaries plus wage-related costs",
+    "Step 8 national average hourly wage",
+    "GRAPHIC TR04AU26.137"
+   ],
+   "evidence": [
+    {
+     "page": 49798,
+     "quote": "Based on the previously described methodology, the final FY 2027 unadjusted national average hourly wage is the following:"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 49799,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 occupational mix survey counts and response-rate fraction",
+   "what_changes": "The denominator 3,006 becomes 3,007. The numerator 2,921 changes only if CCN 250078's occupational mix survey is included; the excerpt does not state that. The parenthetical fraction changes; the rounded '97 percent' may remain 97 percent.",
+   "scope": "Denominator and fraction definitely; numerator only if survey data are available; rounded percentage may not change.",
+   "dependency_path": [
+    "CCN 250078 included in the FY 2027 wage index",
+    "occupational mix surveys are used for hospitals with Worksheet S-3 wage data",
+    "the response-rate fraction 2,921/3,006 changes"
+   ],
+   "evidence": [
+    {
+     "page": 49799,
+     "quote": "For the final FY 2027 wage index, we are using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals and the occupational mix surveys of 2,921 hospitals of those hospitals for which we also had Worksheet S-3 wage data, or 97 percent (2,921/3,006)."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "For the final FY 2027 wage index, we are using the Worksheet S-3, Parts II and III wage data of 3,006 hospitals and the occupational mix surveys of 2,921 hospitals of those hospitals for which we also had Worksheet S-3 wage data, or 97 percent (2,921/3,006).",
+    "page": 49799
+   },
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 49799,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 occupational mix adjusted national average hourly wage (GRAPHIC TR04AU26.138)",
+   "what_changes": "The published value must be recalculated because the set of hospitals and occupational mix data entering the adjustment changes.",
+   "scope": "The value only.",
+   "dependency_path": [
+    "CCN 250078 included in the FY 2027 wage index",
+    "occupational mix adjustment",
+    "final occupational mix adjusted national average hourly wage",
+    "GRAPHIC TR04AU26.138"
+   ],
+   "evidence": [
+    {
+     "page": 49799,
+     "quote": "As a result of applying this methodology, the final FY 2027 occupational mix adjusted national average hourly wage is the following:"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 49804,
+    "table_file": null
+   },
+   "artifact": "Estimated number of hospitals receiving the rural floor (991 hospitals)",
+   "what_changes": "The estimate must be recomputed because CCN 360068 is no longer treated as a Sec. 412.103 rural-reclassified hospital, and the rural floor calculation expressly includes wage data of hospitals reclassified as rural under Sec. 412.103. The count may rise or fall.",
+   "scope": "The 991-hospital estimate and the underlying rural floor calculation; the policy text is unchanged.",
+   "dependency_path": [
+    "CCN 360068 timely canceled its Sec. 412.103 rural reclassification",
+    "Sec. 412.103 hospitals are included in the rural floor calculation",
+    "the rural floor wage index changes",
+    "the number of hospitals for which the rural floor binds is re-estimated"
+   ],
+   "evidence": [
+    {
+     "page": 49804,
+     "quote": "Based on the FY 2027 wage index associated with this final rule (which is available on the CMS website), and based on the calculation of the rural floor including the wage data of hospitals that have reclassified as rural under Sec.  412.103, we estimate that 991 hospitals would receive the rural floor in FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 49818,
+    "table_file": null
+   },
+   "artifact": "Final Factor 1 and its components ($11,825,250,000; $15,767,000,000; $3,941,750,000)",
+   "what_changes": "Factor 1 and the two OACT Medicare DSH estimates must be recomputed if the wage index correction changes aggregate estimated Medicare DSH payments. The excerpt does not publish a new value.",
+   "scope": "The final Factor 1 value and its two components; the statutory formula is unchanged.",
+   "dependency_path": [
+    "wage index correction",
+    "budget-neutral adjustment to the standardized amount / IPPS payment rates",
+    "estimated Medicare DSH payments",
+    "Factor 1"
+   ],
+   "evidence": [
+    {
+     "page": 49818,
+     "quote": "Therefore, the final Factor 1 for FY 2027 is $11,825,250,000, which is equal to 75 percent of the total amount of estimated Medicare DSH payments for FY 2027 ($15,767,000,000 minus $3,941,750,000)."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "Therefore, the final Factor 1 for FY 2027 is $11,825,250,000, which is equal to 75 percent of the total amount of estimated Medicare DSH payments for FY 2027 ($15,767,000,000 minus $3,941,750,000).",
+    "page": 49818
+   },
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 49821,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 uncompensated care amount ($7,939,472,850)",
+   "what_changes": "This amount must be recomputed if Factor 1 changes; Factor 2 is unchanged at 67.14 percent.",
+   "scope": "The dollar amount only.",
+   "dependency_path": [
+    "wage index correction",
+    "Factor 1 recomputation",
+    "uncompensated care amount = Factor 1 x Factor 2"
+   ],
+   "evidence": [
+    {
+     "page": 49821,
+     "quote": "The final FY 2027 uncompensated care amount is equivalent to Factor 1 multiplied by Factor 2, which is $7,939,472,850."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "The final FY 2027 uncompensated care amount is equivalent to Factor 1 multiplied by Factor 2, which is $7,939,472,850.",
+    "page": 49821
+   },
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "FY 2027 IPPS outlier fixed-loss cost threshold ($49,346) and the simulated totals behind it (total outlier payments $4,660,920,375; total operating Federal payments $86,015,121,737)",
+   "what_changes": "The threshold amount and the two simulated totals; they are outputs of the FY 2027 payment simulation that uses the FY 2027 wage index (reclassifications, rural floor, 5-percent cap, low-wage transition).",
+   "scope": "All three numbers (threshold, outlier payments, operating Federal payments); the 5.14 percent target itself is set by policy and does not change.",
+   "dependency_path": [
+    "CCN 250078 is a current IPPS hospital (was wrongly excluded as an REH) and has an MGCRB reclassification to CBSA 25060",
+    "CCN 360068 is not reclassified rural for FY 2027",
+    "FY 2027 pre/post-reclassified wage indexes, rural floor, 5-percent cap and transition simulations change",
+    "simulated Federal payment rate and outlier payments for all MedPAR claims",
+    "outlier fixed-loss threshold and totals"
+   ],
+   "evidence": [
+    {
+     "page": 50381,
+     "quote": "for purposes of estimating the final outlier threshold for FY 2027, we used a wage index that reflects the policies discussed in this final rule"
+    },
+    {
+     "page": 50383,
+     "quote": "we used the formula described in section I.C.1. of this Addendum to simulate and calculate the Federal payment rate and outlier payments for all claims"
+    },
+    {
+     "page": 50384,
+     "quote": "we determined a threshold of $49,346 and calculated total outlier payments of $ 4,660,920,375 and total operating Federal payments of $86,015,121,737"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "We then divided total outlier payments by total operating Federal payments plus total outlier payments and determined that this threshold matched with the 5.14 percent target",
+    "page": 50384
+   },
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "Outlier threshold calculated without the outlier-reconciliation estimate ($49,728)",
+   "what_changes": "The dollar amount; it is the same simulation rerun with a 5.1 percent target instead of 5.14 percent.",
+   "scope": "Only the alternative threshold amount.",
+   "dependency_path": [
+    "change",
+    "wage index/simulation inputs",
+    "alternative threshold"
+   ],
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "if calculated without applying our methodology for incorporating an estimate of outlier reconciliation in the determination of the outlier threshold, the threshold would be $49,728"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "Outlier adjustment factors table (TR04AU26.263) applied to the operating standardized amount and capital Federal rate",
+   "what_changes": "The operating and capital outlier adjustment factors derived from the new threshold.",
+   "scope": "All values in the table.",
+   "dependency_path": [
+    "change",
+    "wage index/simulation",
+    "outlier threshold",
+    "outlier adjustment factors"
+   ],
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "The outlier adjustment factors that would be applied to the operating standardized amount and capital Federal rate based on the FY 2027 outlier threshold are as follows"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "Estimated capital outlier payments as a share of capital payments (3.23 percent)",
+   "what_changes": "The 3.23 percent estimate (and the underlying 3.26 percent before reconciliation adjustment).",
+   "scope": "The percentage value.",
+   "dependency_path": [
+    "change",
+    "wage index and CCR simulation",
+    "shared outlier threshold",
+    "capital outlier percentage"
+   ],
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "we estimate that capital outlier payments would equal 3.23 percent of capital payments based on the Federal rate"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50392,
+    "table_file": null
+   },
+   "artifact": "Capital outlier adjustment factor 0.9677 and the 3.26 percent / 3.23 percent capital outlier percentages",
+   "what_changes": "0.9677 and the pre-reconciliation 3.26 percent estimate; the -0.03 percent reconciliation add-on is unchanged.",
+   "scope": "The factor and the 3.26 percent; the stated 0.03 percent reconciliation adjustment does not change.",
+   "dependency_path": [
+    "change",
+    "outlier threshold",
+    "estimated capital outlier percentage",
+    "capital outlier adjustment factor"
+   ],
+   "evidence": [
+    {
+     "page": 50392,
+     "quote": "we applied an outlier adjustment factor of 0.9677 in determining the capital Federal rate for FY 2027"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": null
+   },
+   "artifact": "Capital GAF budget neutrality factor (0.9916) and the combined GAF/DRG adjustment factor (0.9901)",
+   "what_changes": "Both numbers; the GAF factor is computed from post-reclassification wage indexes and the rural floor, which change.",
+   "scope": "0.9916 and 0.9901; the DRG factor 0.9984 also depends on simulated payments and may change.",
+   "dependency_path": [
+    "change",
+    "wage data/wage index/reclassifications/rural floor",
+    "GAF budget neutrality simulation",
+    "0.9916 and 0.9901"
+   ],
+   "evidence": [
+    {
+     "page": 50394,
+     "quote": "is 0.9901 (0.9984 x 0.9916)"
+    },
+    {
+     "page": 50373,
+     "quote": "we include the data of all Sec. 412.103 hospitals (including those that have an MGCRB reclassification) in the calculation of the rural floor"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "is 0.9901 (0.9984 x 0.9916)",
+    "page": 50394
+   },
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": null
+   },
+   "artifact": "National capital Federal rate for FY 2027 ($540.03) and the factor chart (TR04AU26.268)",
+   "what_changes": "The capital Federal rate and the percent effects shown in the chart; it is built from the update factor, the GAF/DRG factor, the cap/transition factor and the outlier adjustment factor.",
+   "scope": "The dollar rate and the associated percentage changes.",
+   "dependency_path": [
+    "change",
+    "GAF/DRG budget neutrality factor and outlier adjustment factor",
+    "capital Federal rate"
+   ],
+   "evidence": [
+    {
+     "page": 50394,
+     "quote": "we are establishing a national capital Federal rate of $540.03 for FY 2027"
+    },
+    {
+     "page": 50391,
+     "quote": "we explain why the FY 2027 capital Federal rate will increase approximately 3.03 percent, compared to the FY 2026 capital Federal rate"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50391,
+    "table_file": null
+   },
+   "artifact": "Statement that the FY 2027 capital Federal rate increases approximately 3.03 percent",
+   "what_changes": "The 3.03 percent figure.",
+   "scope": "Only the percentage.",
+   "dependency_path": [
+    "change",
+    "capital rate factors",
+    "percent change in capital Federal rate"
+   ],
+   "evidence": [
+    {
+     "page": 50391,
+     "quote": "we explain why the FY 2027 capital Federal rate will increase approximately 3.03 percent, compared to the FY 2026 capital Federal rate"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 50394,
+    "table_file": null
+   },
+   "artifact": "Capital cap/transition budget neutrality adjustment factor (0.9990)",
+   "what_changes": "The factor value.",
+   "scope": "Only this factor.",
+   "dependency_path": [
+    "change",
+    "GAFs with and without the 5-percent cap and low-wage transition",
+    "cap/transition factor"
+   ],
+   "evidence": [
+    {
+     "page": 50394,
+     "quote": "The FY 2027 cap/transition budget neutrality adjustment factor that is applied to the capital Federal rate for changes due to the 5-percent cap on wage index decreases policy and the transition for the discontinuation of the low wage index hospital policy is 0.9990."
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.55
+  },
+  {
+   "location": {
+    "page": 50374,
+    "table_file": null
+   },
+   "artifact": "Summary table of FY 2027 IPPS budget neutrality factors (TR04AU26.262)",
+   "what_changes": "At least the wage-index, reclassification, rural-floor, 5-percent-cap and low-wage-transition factors (and the DRG reclassification/cap factors to the extent simulated payments change).",
+   "scope": "Only the factors driven by hospital-level wage data, reclassifications and rural floor.",
+   "dependency_path": [
+    "change",
+    "hospital data in the FY 2027 payment simulations",
+    "each budget neutrality factor"
+   ],
+   "evidence": [
+    {
+     "page": 50374,
+     "quote": "The following table is a summary of the FY 2027 budget neutrality factors, as discussed in the previous sections."
+    },
+    {
+     "page": 50372,
+     "quote": "Aggregate payments using the FY 2027 labor-related share percentage, the FY 2027 relative weights, and the FY 2027 wage data after such reclassifications"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50409,
+    "table_file": null
+   },
+   "artifact": "IPPS Tables 1A, 1B, 1C (and 1D) - FY 2027 national standardized amounts",
+   "what_changes": "The national standardized amounts; the calculation expressly includes hospitals in the 0001-0879 provider-number range and excludes only CAHs and REHs, so CCN 250078 must now be in the calculation, and the budget neutrality offsets applied to it also change.",
+   "scope": "All values in the tables (labor and nonlabor portions).",
+   "dependency_path": [
+    "CCN 250078 is a current IPPS hospital",
+    "inclusion/exclusion criteria for the standardized amount calculation",
+    "adjusted standardized amount"
+   ],
+   "evidence": [
+    {
+     "page": 50370,
+     "quote": "include hospitals whose last four digits fall between 0001 and 0879"
+    },
+    {
+     "page": 50370,
+     "quote": "exclude CAHs and Rural Emergency Hospitals (REHs) at the time of this final rule"
+    },
+    {
+     "page": 50369,
+     "quote": "The standardized amounts for operating costs appear in Tables 1A, 1B, and 1C that are listed and published in section VI. of the Addendum to this final rule"
+    },
+    {
+     "page": 50408,
+     "quote": "IPPS Tables 1A, 1B, 1C, and 1D, and LTCH PPS Table 1E are displayed at the end of this section and will continue to be published in the Federal Register as part of the annual proposed and final rules."
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50386,
+    "table_file": null
+   },
+   "artifact": "Illustrative table of changes from FY 2026 to FY 2027 national standardized amounts (TR04AU26.264)",
+   "what_changes": "The FY 2027 standardized amounts and their percentage changes shown in the table.",
+   "scope": "All FY 2027 columns.",
+   "dependency_path": [
+    "change",
+    "standardized amount calculation",
+    "table of changes vs FY 2026"
+   ],
+   "evidence": [
+    {
+     "page": 50385,
+     "quote": "The following table illustrates the changes from the FY 2026 national standardized amounts to the FY 2027 national standardized amounts."
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50399,
+    "table_file": null
+   },
+   "artifact": "LTCH PPS standard Federal payment rate area wage level adjustment budget neutrality factor (1.002679)",
+   "what_changes": "The factor; the LTCH wage index is built from the same IPPS wage data used for the FY 2027 acute care hospital wage index, which changes when CCN 250078 enters the wage data.",
+   "scope": "Only the factor value.",
+   "dependency_path": [
+    "CCN 250078 now in IPPS wage data",
+    "LTCH PPS wage index values",
+    "area wage level adjustment budget neutrality factor"
+   ],
+   "evidence": [
+    {
+     "page": 50399,
+     "quote": "we determined a FY 2027 LTCH PPS standard Federal payment rate area wage level adjustment budget neutrality factor of 1.002679"
+    },
+    {
+     "page": 50397,
+     "quote": "we are continuing to employ our historical practice of using the same data we used to compute the FY 2027 acute care hospital inpatient wage index"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 50396,
+    "table_file": null
+   },
+   "artifact": "LTCH PPS standard Federal payment rates ($52,132.76 and $51,113.55)",
+   "what_changes": "The dollar rates, because the area wage level budget neutrality factor in the formula changes.",
+   "scope": "Both rates (quality-reporting and non-reporting).",
+   "dependency_path": [
+    "change",
+    "LTCH wage index",
+    "1.002679",
+    "LTCH standard Federal payment rate"
+   ],
+   "evidence": [
+    {
+     "page": 50396,
+     "quote": "we are establishing an LTCH PPS standard Federal payment rate of $52,132.76 (calculated as $50,824.51 x 1.023 x 1.002679) for FY 2027"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "$50,824.51 x 1.023 x 1.002679",
+    "page": 50396
+   },
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 50406,
+    "table_file": null
+   },
+   "artifact": "High-cost outlier fixed-loss amount for LTCH site neutral payment rate cases ($49,346)",
+   "what_changes": "The fixed-loss amount, because the rule sets it equal to the FY 2027 IPPS fixed-loss amount.",
+   "scope": "The single dollar amount (and the same value restated in the HCO threshold description later on the page).",
+   "dependency_path": [
+    "change",
+    "FY 2027 IPPS outlier threshold",
+    "LTCH site neutral fixed-loss amount"
+   ],
+   "evidence": [
+    {
+     "page": 50406,
+     "quote": "we are establishing a fixed-loss amount for site neutral payment rate cases of $49,346, which is the same FY 2027 IPPS fixed-loss amount discussed in section II.A.4.i.(2). of the Addendum of this final rule"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50390,
+    "table_file": null
+   },
+   "artifact": "Applicable percentage increases applied to the SCH/MDH hospital-specific rates (TR04AU26.266)",
+   "what_changes": "The hospital-specific rate amounts, which are multiplied by the MS-DRG reclassification and recalibration budget neutrality factor and the 10-percent cap factor.",
+   "scope": "The hospital-specific rate values.",
+   "dependency_path": [
+    "change",
+    "MS-DRG budget neutrality factors",
+    "hospital-specific rates"
+   ],
+   "evidence": [
+    {
+     "page": 50390,
+     "quote": "the hospital specific-rate for an SCH or MDH is adjusted by the MS-DRG reclassification and recalibration budget neutrality factor"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.45
+  },
+  {
+   "location": {
+    "page": 50407,
+    "table_file": null
+   },
+   "artifact": "Worked LTCH payment example ($50,829.77)",
+   "what_changes": "The illustrated total adjusted LTCH PPS standard Federal payment, since it multiplies the FY 2027 LTCH standard Federal payment rate by the labor-related share and wage index.",
+   "scope": "Only the final illustrated dollar amount (and the wage index 1.0102 if the LTCH wage index for CBSA 16984 changes).",
+   "dependency_path": [
+    "change",
+    "LTCH standard Federal payment rate and LTCH wage index",
+    "example payment"
+   ],
+   "evidence": [
+    {
+     "page": 50407,
+     "quote": "we computed the wage-adjusted Federal prospective payment amount by multiplying the unadjusted FY 2027 LTCH PPS standard Federal payment rate ($52,132.76) by the labor-related share (73.0 percent) and the wage index value (1.0102)"
+    }
+   ],
+   "recompute": {
+    "formula_quote": null,
+    "page": 0
+   },
+   "confidence": 0.4
+  },
+  {
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "artifact": "IPPS impact-analysis universe count stated as '3,005 IPPS acute care hospitals included in our analysis'",
+   "what_changes": "The count must increase by one (to 3,006) because CCN 250078 is a current IPPS hospital that was wrongly excluded as an REH; the following 'approximately 51 percent of all Medicare-participating hospitals' is not expected to change at that rounding.",
+   "scope": "only the hospital count (and, in principle, the 51 percent share, which is unlikely to move at the stated rounding)",
+   "dependency_path": [
+    "CCN 250078 is a current IPPS hospital, not an REH-converted hospital",
+    "it is added back to the IPPS payment-simulation universe",
+    "published universe count 3,005"
+   ],
+   "evidence": [
+    {
+     "page": 50413,
+     "quote": "As of March 2026, there were 3,005 IPPS acute care hospitals"
+    },
+    {
+     "page": 50446,
+     "quote": "Short-term, acute care hospitals that are not paid under the general IPPS (for example, hospitals in Maryland) are excluded from the simulations."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 50415,
+    "table_file": null
+   },
+   "artifact": "Table I.--Impact Analysis of Changes to the IPPS for Operating Costs for FY 2027 (graphic TR04AU26.273)",
+   "what_changes": "Every cell is a payment-simulation output over the hospital universe, so the table is recomputed. Beyond rounding, the rows whose hospital mix changes are the urban/rural rows, the bed-size cells containing the two hospitals, the census-division cells for CBSA 25060 and for CCN 360068's area, the DSH/IME cells, the MGCRB-reclassified urban row (CCN 250078 enters) and the \u00a7412.103 urban-to-rural row (CCN 360068 leaves). Interaction through the wage-index, reclassification, outlier and MS-DRG recalibration budget-neutrality factors can move other rows slightly.",
+   "scope": "all cells are re-simulated; only rows containing CCN 250078 or CCN 360068 (and the reclassification rows) are expected to change beyond rounding",
+   "dependency_path": [
+    "CCN 250078 added with MGCRB reclassification to CBSA 25060",
+    "CCN 360068 no longer treated as rural under \u00a7412.103",
+    "wage index data, wage-index and reclassification budget-neutrality factors change",
+    "operating IPPS payment simulation",
+    "Table I percentages"
+   ],
+   "evidence": [
+    {
+     "page": 50414,
+     "quote": "Table I displays the results of our analysis of the changes for FY 2027 on payments for IPPS operating costs and uncompensated care payments."
+    },
+    {
+     "page": 50414,
+     "quote": "The second part of Table I shows hospital groups based on hospitals' FY 2027 payment classifications, including any reclassifications under sections 1886(d)(8) and 1886(d)(10) of the Act."
+    },
+    {
+     "page": 50414,
+     "quote": "The fourth subgrouping displays hospitals that reclassified from urban to rural in accordance with section 1886(d)(8)(E) of the Act as implemented at 42 CFR 412.103."
+    },
+    {
+     "page": 50417,
+     "quote": "adjustment to ensure that the effects of the reclassifications under sections 1886(d)(8)(B) and (C) and 1886(d)(10) of the Act are budget neutral."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "Using cases from the FY 2025 MedPAR file, we simulate payments under the operating IPPS given various combinations of payment parameters.",
+    "page": 50414
+   },
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50416,
+    "table_file": null
+   },
+   "artifact": "Table I continuation (graphics TR04AU26.274 and TR04AU26.275)",
+   "what_changes": "Same as the first page of Table I: the re-simulated percentages change in the rows containing CCN 250078 and CCN 360068 and in the reclassification-status rows, with possible small budget-neutrality interaction elsewhere.",
+   "scope": "all cells re-simulated; only the cells described above are expected to change beyond rounding",
+   "dependency_path": [
+    "corrected hospital universe and reclassification status",
+    "wage-index/reclassification budget neutrality",
+    "operating IPPS simulation",
+    "Table I continuation"
+   ],
+   "evidence": [
+    {
+     "page": 50414,
+     "quote": "We have prepared separate impact analyses of the changes on the operating and capital prospective payment systems."
+    },
+    {
+     "page": 50417,
+     "quote": "for FY 2027 we calculated the wage index budget neutrality factor to"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": 50418,
+    "table_file": null
+   },
+   "artifact": "Column 7 summary averages: 'approximately 1.7 percent' overall, '1.8 percent' urban, '1.1 percent' rural",
+   "what_changes": "These restate Table I's total column and must be re-derived; the rural average is the most exposed because CCN 360068 moves from the rural to the urban group. Whether each rounded figure moves is not determinable from the record.",
+   "scope": "all three percentages are re-derived; the rural figure is most likely to change",
+   "dependency_path": [
+    "corrected universe/reclassifications",
+    "Table I Column 7",
+    "the three summary percentages"
+   ],
+   "evidence": [
+    {
+     "page": 50418,
+     "quote": "The average increase in payments under the IPPS for all hospitals is approximately 1.7 percent for FY 2027 relative to FY"
+    },
+    {
+     "page": 50418,
+     "quote": "Hospitals in urban areas would experience a 1.8 percent increase in payments"
+    },
+    {
+     "page": 50418,
+     "quote": "discharge in rural areas are estimated to increase by 1.1 percent in FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 50419,
+    "table_file": null
+   },
+   "artifact": "Table II.--Estimated Average Payments per Discharge for IPPS Operating Costs and Uncompensated Care Payments (graphic TR04AU26.276)",
+   "what_changes": "The table restates Table I's Column 7 at the hospital-category level, so the same rows are recomputed with the corrected universe.",
+   "scope": "all rows re-simulated; the rows containing the two hospitals change beyond rounding",
+   "dependency_path": [
+    "corrected universe/reclassifications",
+    "Table I Column 7",
+    "Table II percentage changes"
+   ],
+   "evidence": [
+    {
+     "page": 50418,
+     "quote": "It reflects the combined effects of the changes presented in Table I, and therefore the estimated percentage changes shown in the last column of Table II equal the estimated percentage changes in average payments per discharge from Column 7 of Table I."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50420,
+    "table_file": null
+   },
+   "artifact": "Table II continuation (graphic TR04AU26.277)",
+   "what_changes": "Same as the first page of Table II.",
+   "scope": "all rows re-simulated",
+   "dependency_path": [
+    "corrected universe/reclassifications",
+    "Table I Column 7",
+    "Table II continuation"
+   ],
+   "evidence": [
+    {
+     "page": 50418,
+     "quote": "Table II displays the results of our analysis of the changes for FY 2027 on estimated average payments per discharge for IPPS operating costs and uncompensated care payments."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50446,
+    "table_file": null
+   },
+   "artifact": "Capital impact-analysis universe: 'using a universe of 3,005 hospitals'",
+   "what_changes": "3,005 becomes 3,006 for the same reason as the operating analysis; CCN 250078 is an IPPS hospital with a capital payment.",
+   "scope": "the count only",
+   "dependency_path": [
+    "CCN 250078 restored to the IPPS universe",
+    "capital IPPS simulation universe"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "using a universe of 3,005 hospitals"
+    },
+    {
+     "page": 50446,
+     "quote": "Using cases from the March 2026 update of the FY 2025 MedPAR file, we simulated payments under the capital IPPS for FY 2026 and the payments for FY 2027 for a comparison of total payments per case."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 50446,
+    "table_file": null
+   },
+   "artifact": "Capital IPPS summary: 'expected to increase 3.0 percent' overall, '3.0 percent' urban and '3.1 percent' rural",
+   "what_changes": "Recomputed from the corrected capital simulation; the urban/rural split is directly affected by CCN 360068's move out of the rural group and by CCN 250078 entering the urban group.",
+   "scope": "all three percentages re-derived",
+   "dependency_path": [
+    "corrected universe and GAF/wage index",
+    "capital IPPS simulation",
+    "Table III summary"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "The simulation results show that, on average, capital payments per case in FY 2027 are expected to increase 3.0 percent compared to capital payments per case in FY 2026."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 50447,
+    "table_file": null
+   },
+   "artifact": "Capital IPPS results by region, ownership and reclassification status (Pacific 1.7% to East North Central 4.2%; Mountain rural 1.2% to New England rural 4.8%; Puerto Rico -1.3%; voluntary 3.2%, proprietary 2.2%, government 2.7%; urban reclassified 3.2%, urban non-reclassified 2.4%, rural reclassified 3.0%, rural non-reclassified 3.0%)",
+   "what_changes": "Recomputed from the corrected capital simulation; the reclassified/non-reclassified and rural/urban cells change composition because CCN 250078 is a reclassified urban hospital and CCN 360068 is no longer a rural reclassification.",
+   "scope": "the reclassification-status figures certainly; the region and ownership figures through the GAF/wage-index redistribution",
+   "dependency_path": [
+    "corrected universe and reclassification status",
+    "GAFs and capital simulation",
+    "Table III detail rows"
+   ],
+   "evidence": [
+    {
+     "page": 50447,
+     "quote": "Urban reclassified hospitals are expected to experience an increase in capital payments per case of 3.2 percent; urban non-reclassified hospitals are expected to experience an increase in capital payments of 2.4 percent."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 50448,
+    "table_file": null
+   },
+   "artifact": "Table III.--Comparison of Total Capital Payments per Case, FY 2026 vs FY 2027 (graphic TR04AU26.293)",
+   "what_changes": "All rows are recomputed because the capital simulation uses the corrected universe and corrected GAF/DSH/IME inputs for the two hospitals.",
+   "scope": "all rows re-simulated; rows containing the two hospitals change beyond rounding",
+   "dependency_path": [
+    "corrected universe",
+    "capital IPPS payment formula",
+    "Table III"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "In Table III, we present a comparison of estimated total payments per case for FY 2026 and estimated total payments per case for FY 2027 based on the FY 2027 payment policies."
+    }
+   ],
+   "recompute": {
+    "formula_quote": "(Standard Federal rate) x (DRG weight) x (GAF) x (COLA for hospitals located in Alaska and Hawaii) x (1 + DSH adjustment factor + IME adjustment factor, if applicable).",
+    "page": 50446
+   },
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50449,
+    "table_file": null
+   },
+   "artifact": "Table III continuation (graphic TR04AU26.294)",
+   "what_changes": "Same as the first page of Table III.",
+   "scope": "all rows re-simulated",
+   "dependency_path": [
+    "corrected universe",
+    "capital IPPS formula",
+    "Table III continuation"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "The comparisons are provided by: (1) geographic location; (2) region; and (3) payment classification."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  },
+  {
+   "location": {
+    "page": 50458,
+    "table_file": null
+   },
+   "artifact": "RFA sentence: 'of the 3,005 IPPS hospitals, approximately 1,385 are small entities, and of the 319 LTCHs, approximately 147 are small entities' and the associated '$52.2 million ... $37,690 per small IPPS hospital'",
+   "what_changes": "The 3,005 count certainly becomes 3,006; whether 1,385 changes depends on CCN 250078's size, and the average impact per small IPPS hospital changes with the redistributed IPPS impacts.",
+   "scope": "the 3,005 count certainly; the small-entity count and averages only if the added hospital is a small entity or the impacts move",
+   "dependency_path": [
+    "CCN 250078 added to the IPPS universe",
+    "RFA small-entity tabulation",
+    "per-hospital averages"
+   ],
+   "evidence": [
+    {
+     "page": 50458,
+     "quote": "of the 3,005 IPPS hospitals, approximately 1,385 are small entities"
+    },
+    {
+     "page": 50457,
+     "quote": "For purposes of the RFA, approximately half of all hospitals are considered to be small entities."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50458,
+    "table_file": null
+   },
+   "artifact": "Small rural hospital figures: 'rural IPPS hospitals with 0-49 beds (309 hospitals) ... 0.3 percent' and 'rural IPPS hospitals with 50-99 beds (174 hospitals) ... 0.5 percent'",
+   "what_changes": "CCN 360068 leaves the rural group (its \u00a7412.103 reclassification is cancelled), so one of the rural bed-size counts and its percentage change are recomputed. Which bed-size cell depends on CCN 360068's size, which the record does not state.",
+   "scope": "only the rural bed-size cell containing CCN 360068 (and the associated percentage)",
+   "dependency_path": [
+    "CCN 360068 no longer rural-reclassified",
+    "urban/rural grouping in Table I",
+    "rural bed-size rows summarized in the section 1102(b) analysis"
+   ],
+   "evidence": [
+    {
+     "page": 50458,
+     "quote": "rural IPPS hospitals with 0-49 beds (309 hospitals) are expected to experience an increase in payments from FY 2026 to FY 2027 of 0.3 percent"
+    },
+    {
+     "page": 50458,
+     "quote": "rural IPPS hospitals with 50-99 beds (174 hospitals) are expected to experience an increase in payments from FY 2026 to FY 2027 of 0.5 percent"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.5
+  },
+  {
+   "location": {
+    "page": 50458,
+    "table_file": null
+   },
+   "artifact": "Statement of the range of impacts: 'from an increase of 2.7 percent for urban Middle Atlantic hospitals to a decrease of 6.8 percent for MDHs'",
+   "what_changes": "Both endpoints come from Table I and are re-derived; the MDH endpoint depends on MDH counts that may themselves shift with CCN 360068's rural status.",
+   "scope": "both endpoints re-derived",
+   "dependency_path": [
+    "corrected Table I",
+    "minimum and maximum category impacts"
+   ],
+   "evidence": [
+    {
+     "page": 50457,
+     "quote": "Across hospital categories, we estimate that impacts will range from an increase of 2.7 percent for urban Middle Atlantic hospitals to a decrease of 6.8 percent for MDHs, as described in section I.F. of the Appendix to this final rule."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.4
+  }
+ ],
+ "unaffected_checked": [
+  {
+   "artifact": "Effective date statement in the DATES section",
+   "location": {
+    "page": 49570,
+    "table_file": null
+   },
+   "reason": "The correction only redoes ratesetting inputs under the finalized methodologies; it does not change the effective date of the rule.",
+   "evidence": [
+    {
+     "page": 49570,
+     "quote": "These regulations are effective on October 1, 2026."
+    }
+   ]
+  },
+  {
+   "artifact": "Statutory description of the DSH adjustment",
+   "location": {
+    "page": 49572,
+    "table_file": null
+   },
+   "reason": "This is descriptive text of the statutory DSH provision, not a computed factor or payment amount; the numerical DSH factors (Factor 1, Factor 2, Factor 3) are published outside this excerpt.",
+   "evidence": [
+    {
+     "page": 49572,
+     "quote": "Section 1886(d)(5)(F) of the Act provides for additional Medicare IPPS payments to subsection (d) hospitals that serve a significantly disproportionate number of low-income patients"
+    }
+   ]
+  },
+  {
+   "artifact": "MDH program status discussion",
+   "location": {
+    "page": 49575,
+    "table_file": null
+   },
+   "reason": "The passage describes statutory MDH eligibility and its scheduled expiration; correcting which CCNs are IPPS/rural changes hospital-specific eligibility determinations in the Addendum, not the statutory text in this excerpt.",
+   "evidence": [
+    {
+     "page": 49575,
+     "quote": "MDHs are a major source of care for Medicare beneficiaries in their areas."
+    },
+    {
+     "page": 49575,
+     "quote": "beginning on January 1, 2027, the MDH program will no longer be in effect absent a change in law"
+    }
+   ]
+  },
+  {
+   "artifact": "Low-volume hospital qualifying criteria",
+   "location": {
+    "page": 49576,
+    "table_file": null
+   },
+   "reason": "The sentence restates the statutory mileage/discharge criteria; the list of hospitals that actually qualify (and any dollar adjustment) is published in the Addendum, outside this excerpt.",
+   "evidence": [
+    {
+     "page": 49576,
+     "quote": "a subsection (d) hospital qualifies as a low-volume hospital if it is more than 15 road miles from another subsection (d) hospital and has less than 3,800 total discharges during the fiscal year."
+    }
+   ]
+  },
+  {
+   "artifact": "Comment count reported in the preamble",
+   "location": {
+    "page": 49578,
+    "table_file": null
+   },
+   "reason": "This counts public comments on the proposed rule; correcting two ratesetting inputs does not change the number of comments received.",
+   "evidence": [
+    {
+     "page": 49578,
+     "quote": "We received approximately 979 timely pieces of correspondence containing multiple comments on the proposed rule"
+    }
+   ]
+  },
+  {
+   "artifact": "MS-DRG 163 case count, average length of stay and average costs",
+   "location": {
+    "page": 49584,
+    "table_file": null
+   },
+   "reason": "These figures are derived from the September 2025 update of the FY 2025 MedPAR claims file for the MS-DRG classification analysis; nothing in the record states that this analysis is filtered by a billing hospital's REH or rural reclassification status, so the two CCN corrections do not reach it.",
+   "evidence": [
+    {
+     "page": 49584,
+     "quote": "we identified a total of 13,396 cases within MS-DRG 163 with an average length of stay of 8.2 days and average costs of $40,641."
+    }
+   ]
+  },
+  {
+   "artifact": "MDC and MS-DRG assignments and attributes for new diagnosis and procedure codes (Tables 6A and 6B) and the SESAME procedure code assignment to MS-DRGs 228/229",
+   "location": {
+    "page": 49655,
+    "table_file": null
+   },
+   "reason": "These assignments are driven by clinical review of the codes and predecessor assignments, not by MedPAR/cost report data, so correcting two hospital-level inputs does not change them; the SESAME response is a monitoring commitment only.",
+   "evidence": [
+    {
+     "page": 49655,
+     "quote": "we are finalizing the MDC and MS-DRG assignments for the new diagnosis codes and procedure codes as set forth in Table 6A.--New Diagnosis Codes and Table 6B.--New Procedure Codes associated with this final rule."
+    },
+    {
+     "page": 49654,
+     "quote": "we intend to monitor the reporting of ICD-10-PCS code X28M3DC consistent with our annual rulemaking analyses to determine if MS-DRGs 228 and 229 are the most appropriate MS-DRG assignment from both a clinical coherence and resource utilization perspective."
+    }
+   ]
+  },
+  {
+   "artifact": "List of MS-DRGs subject to the replaced devices offered without cost or with a credit policy (MS-DRGs 210, 211, 449 and continuing MS-DRGs)",
+   "location": {
+    "page": 49670,
+    "table_file": null
+   },
+   "reason": "The list is derived from which MS-DRGs are formed from previously listed MS-DRGs (policy mapping), not from the ratesetting data; the two input corrections do not add, remove or renumber MS-DRGs.",
+   "evidence": [
+    {
+     "page": 49670,
+     "quote": "Therefore, we are finalizing our proposal to add new MS-DRGs 210, 211, and 449 to the list of MS-DRGs subject to the policy for payment under the IPPS for replaced devices offered without cost or credit for FY 2027."
+    }
+   ]
+  },
+  {
+   "artifact": "Permanent 10-percent cap policy on relative weight reductions",
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "reason": "The policy statement itself does not change; only the set of MS-DRGs to which the cap binds may change, and those values are in Table 5 outside this excerpt.",
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "we finalized a permanent 10-percent cap on the reduction in an MS-DRG's relative weight in a given fiscal year, beginning in FY 2023."
+    }
+   ]
+  },
+  {
+   "artifact": "Factor 2 uninsured-rate percentage (67.14 percent)",
+   "location": {
+    "page": 49821,
+    "table_file": null
+   },
+   "reason": "Factor 2 is based on NHEA uninsured-rate projections, not hospital wage data or reclassification status.",
+   "evidence": [
+    {
+     "page": 49821,
+     "quote": "Therefore, Factor 2 for FY 2027 is 67.14 percent."
+    }
+   ]
+  },
+  {
+   "artifact": "Labor-related share (66.0 percent)",
+   "location": {
+    "page": 49810,
+    "table_file": null
+   },
+   "reason": "This is a national cost-share estimate used to adjust the standardized amount; it is not a hospital-specific wage index input and no CCN data enter it.",
+   "evidence": [
+    {
+     "page": 49810,
+     "quote": "For FY 2027, we are finalizing the policy to continue to use a labor-related share of 66.0 percent for discharges occurring on or after October 1, 2026."
+    }
+   ]
+  },
+  {
+   "artifact": "Low-wage transition illustrative example constants (14.2625 percent, 85.7375 percent, hypothetical 0.7600 and 0.6500)",
+   "location": {
+    "page": 49808,
+    "table_file": null
+   },
+   "reason": "These are policy arithmetic constants and a hypothetical example, not actual hospital wage index values.",
+   "evidence": [
+    {
+     "page": 49808,
+     "quote": "For example: assume the FY 2024 wage index for a hospital that benefitted from the low wage index hospital policy is 0.7600, and the hospital's proposed FY 2027 wage index is 0.6500."
+    }
+   ]
+  },
+  {
+   "artifact": "FY 2027 market basket update (3.2 percent) and productivity adjustment (0.9 percentage point) used for the applicable percentage increase",
+   "location": {
+    "page": 49837,
+    "table_file": null
+   },
+   "reason": "Both are national economy-wide forecasts (IGI market basket forecast and the 10-year moving average of private nonfarm business TFP). They do not depend on any individual hospital's IPPS inclusion, rural reclassification or REH status.",
+   "evidence": [
+    {
+     "page": 49837,
+     "quote": "we estimate that the FY 2027 market basket update used to determine the applicable percentage increase for the IPPS is 3.2 percent"
+    },
+    {
+     "page": 49839,
+     "quote": "the FY 2027 productivity adjustment is equal to the percent change in the 40-quarter moving average projected level for the period ending September 30, 2027 relative to the 40-quarter moving average projected level for the period ending September 30, 2026."
+    }
+   ]
+  },
+  {
+   "artifact": "Applicable percentage increase (2.3 percent) for hospitals that submit quality data and are meaningful EHR users",
+   "location": {
+    "page": 49837,
+    "table_file": null
+   },
+   "reason": "Derived only from the national market basket (3.2 percent) minus the national productivity adjustment (0.9 percentage point), per the quoted computation; no hospital-specific data enter it.",
+   "evidence": [
+    {
+     "page": 49837,
+     "quote": "the applicable percentage increase applied to the standardized amount for hospitals that are considered to be a meaningful EHR user under section 1886(b)(3)(B)(ix) of the Act and submit quality information under rules established by the Secretary in accordance with section 1886(b)(3)(B)(viii) of the Act is 2.3 percent."
+    }
+   ]
+  },
+  {
+   "artifact": "Updates to hospital-specific rates for SCHs and MDHs (2.3, 1.5, -0.1, -0.9 percent)",
+   "location": {
+    "page": 49840,
+    "table_file": null
+   },
+   "reason": "These are the same national market basket and productivity figures applied to the hospital-specific rate; the SCH/MDH lists themselves and the MDH expiration are statutory/policy matters, and no hospital-specific value is published in this excerpt that turns on the two corrected CCNs.",
+   "evidence": [
+    {
+     "page": 49840,
+     "quote": "For this final rule, based on more recent available data, we are finalizing the following updates to the hospital specific rates applicable to SCHs and MDHs: An update of 2.3 percent for a hospital that submits quality data and is a meaningful EHR user; an update of 1.5 percent for a hospital that fails to submit quality data and is a meaningful EHR user; an update of -0.1 percent for a hospital that submits quality data and is not a meaningful EHR user; and an update of -0.9 percent for a hospital that fails to submit quality data and is not a meaningful EHR user."
+    }
+   ]
+  },
+  {
+   "artifact": "Puerto Rico standardized amount applicable percentage increases (2.3 percent / -0.1 percent)",
+   "location": {
+    "page": 49841,
+    "table_file": null
+   },
+   "reason": "Computed solely from the national market basket and productivity adjustment; unrelated to the CCNs in the change.",
+   "evidence": [
+    {
+     "page": 49841,
+     "quote": "For a Puerto Rico hospital that is a meaningful EHR user, an applicable percentage increase to the operating standardized amount of 2.3 percent (that is, the FY 2027 estimate of the market basket rate-of-increase of 3.2 percent reduced by 0.9 percentage point for the productivity adjustment)."
+    }
+   ]
+  },
+  {
+   "artifact": "MS-DRG lists subject to the postacute care transfer policy and to the MS-DRG special payment methodology",
+   "location": {
+    "page": 49831,
+    "table_file": null
+   },
+   "reason": "Selection is made at the MS-DRG level from MedPAR discharge statistics (55th percentile criteria) and cost data for the MS-DRG, and applies uniformly to all hospitals; the excerpt states the determinations rest on the March 2026 update of the FY 2025 MedPAR file, and no hospital-level listing or value is published here that would change with one provider's geographic classification.",
+   "evidence": [
+    {
+     "page": 49831,
+     "quote": "If an MS-DRG qualified for the postacute care transfer policy, we also evaluated that MS-DRG under the special payment methodology criteria according to regulations at Sec.  412.4(f)(6)."
+    },
+    {
+     "page": 49833,
+     "quote": "Therefore, we proposed that proposed new and revised MS-DRGs 361, 362, 400, 403, 404, 456, 457, 458, 463, 464, 465, 616, 617, 618 would be subject to the MS-DRG special payment methodology, effective for FY 2027."
+    }
+   ]
+  },
+  {
+   "artifact": "Immunotherapy payment adjustor for MS-DRG 018 (0.16)",
+   "location": {
+    "page": 49884,
+    "table_file": null
+   },
+   "reason": "Calculated from average costs of clinical-trial/expanded-access/no-cost cases versus all other MS-DRG 018 cases in the March 2026 MedPAR update; it does not depend on a hospital's rural/urban or REH status.",
+   "evidence": [
+    {
+     "page": 49884,
+     "quote": "Therefore, using the March 2026 update of the FY 2025 MedPAR data, we are finalizing an adjustor of 0.16 for FY 2027"
+    }
+   ]
+  },
+  {
+   "artifact": "Hospital Readmissions Reduction Program adoption of the Sepsis Readmission measure and its effective program years",
+   "location": {
+    "page": 49894,
+    "table_file": null
+   },
+   "reason": "This is a policy decision about measure adoption and timing, not a hospital-specific data value; the payment adjustment consequences are calculated later per hospital and are not published in this excerpt.",
+   "evidence": [
+    {
+     "page": 49894,
+     "quote": "The measure will then be used in the Hospital Readmissions Reduction Program for payment adjustment beginning with the FY 2030 program year (applicable period of July 1, 2026 to June 30, 2028) and subsequent years."
+    }
+   ]
+  },
+  {
+   "artifact": "Hospital Value-Based Purchasing FY 2027 applicable percent (2.00 percent) and estimated total available for value-based incentive payments (about $1.9 billion)",
+   "location": {
+    "page": 49901,
+    "table_file": null
+   },
+   "reason": "The applicable percent is statutory and the dollar amount is a national aggregate estimate rounded to $1.9 billion; nothing in the excerpt ties it to the two corrected CCNs.",
+   "evidence": [
+    {
+     "page": 49901,
+     "quote": "Under section 1886(o)(7)(C)(v) of the Act, the applicable percent for the FY 2027 program year is 2.00 percent."
+    },
+    {
+     "page": 49901,
+     "quote": "we estimate that the total amount available for value-based incentive payments for FY 2027 is approximately $1.9 billion, based on the December 2025 update of the FY 2025 MedPAR file."
+    }
+   ]
+  },
+  {
+   "artifact": "Medicare Advantage nursing and allied health education payment rates and the MA direct GME percent reduction",
+   "location": {
+    "page": 49873,
+    "table_file": null
+   },
+   "reason": "Computed from NAH Part A payments, total inpatient days and MA inpatient days in the FY 2023 HCRIS file; unrelated to the geographic classification of individual hospitals.",
+   "evidence": [
+    {
+     "page": 49873,
+     "quote": "For this final rule, we accessed the FY 2023 HCRIS data from the first quarterly HCRIS update of 2026, which is the ``best available cost report data from the HCRIS'' (consistent with 65 FR 47038)."
+    }
+   ]
+  },
+  {
+   "artifact": "Statement of the data source and cut-off for the DSH Factor 3 calculation (March 2026 HCRIS extract; amended/reopened reports must be complete by end of March 2026)",
+   "location": {
+    "page": 49829,
+    "table_file": null
+   },
+   "reason": "This is the methodology description, not a hospital-specific result; the individual Factor 3 values (the table that would change) are published on the CMS website, not in this excerpt.",
+   "evidence": [
+    {
+     "page": 49829,
+     "quote": "For FY 2027, we are finalizing the use of the March HCRIS extract to calculate Factor 3 for this FY 2027 IPPS/LTCH PPS final rule."
+    }
+   ]
+  },
+  {
+   "artifact": "Statements about the treatment of hospitals reclassified as rural under 42 CFR 412.103 and about the rural reclassification route for IME cap-building",
+   "location": {
+    "page": 49853,
+    "table_file": null
+   },
+   "reason": "These are general statements of policy (how 412.103 hospitals are treated), not published data values; a change in one hospital's reclassification status does not alter them.",
+   "evidence": [
+    {
+     "page": 49853,
+     "quote": "the question of what constitutes a ``new'' program eligible to receive additional Medicare-funded GME slots has taken on increasing significance in light of the ability of urban hospitals to reclassify as rural under 42 CFR 412.103 for IME payment purposes and thus to receive additional IME cap slots for any new program started"
+    },
+    {
+     "page": 49860,
+     "quote": "the proposal regarding the exception to the 90 percent threshold for small programs does not exclude urban hospitals reclassified as rural under 42 CFR 412.103 because, as a commenter alludes, of the statutory requirement at section 1886(d)(8)(E)(i) of the Act to treat Sec.  412.103 hospitals `as being located in the rural area' of the state'' (88 FR 58976)."
+    }
+   ]
+  },
+  {
+   "artifact": "LTCH PPS annual market basket update (2.3 percent) and the reduced update for LTCHs failing LTCH QRP (0.3 percent)",
+   "location": {
+    "page": 49932,
+    "table_file": null
+   },
+   "reason": "The update is the 2022-based LTCH market basket percentage increase (3.2 percent) less the productivity adjustment (0.9 percentage point). Neither component depends on hospital wage data, IPPS hospital counts, or rural reclassification, so neither CCN 250078 nor CCN 360068 enters this calculation.",
+   "evidence": [
+    {
+     "page": 49932,
+     "quote": "Therefore, under the authority of section 123 of the BBRA as amended by section 307(b) of the BIPA, consistent with 42 CFR 412.523(c)(3)(xvii), we are establishing an annual market basket update to the LTCH PPS standard Federal payment rate for FY 2027 of 2.3 percent (that is, the most recent estimate of the LTCH PPS market basket percentage increase of 3.2 percent less the productivity adjustment of 0.9 percentage point)."
+    }
+   ]
+  },
+  {
+   "artifact": "MS-LTC-DRG relative weight normalization and budget neutrality factors (1.27345, 1.0055356, 0.9978875)",
+   "location": {
+    "page": 49926,
+    "table_file": null
+   },
+   "reason": "These factors are computed from LTCH claims in the FY 2025 MedPAR file and the recalibrated MS-LTC-DRG relative weights, not from IPPS hospital counts or IPPS wage data. The normalization factor is a case-mix ratio and the budget neutrality factors compare relative-weight/GROUPER scenarios applied to the same LTCH cases, so adding or removing an IPPS hospital does not change them.",
+   "evidence": [
+    {
+     "page": 49926,
+     "quote": "As a result, in determining the MS-LTC-DRG relative weights for FY 2027, each recalibrated MS-LTC-DRG uncapped relative weight is multiplied by the normalization factor of 1.27345 (determined in Step 1.c.) in the first step of the budget neutrality methodology, which produces ``normalized relative weights.''"
+    }
+   ]
+  },
+  {
+   "artifact": "FY 2027 rate-of-increase percentage (3.2 percent) applied to target amounts for children's hospitals, cancer hospitals, RNHCIs, and hospitals in the territories, and the extended neoplastic disease care hospital update",
+   "location": {
+    "page": 49913,
+    "table_file": null
+   },
+   "reason": "This update is the percentage increase in the 2023-based IPPS operating market basket (3.2 percent, IGI second quarter 2026 forecast). The market basket is a price index and is not affected by a hospital's REH status or rural reclassification.",
+   "evidence": [
+    {
+     "page": 49913,
+     "quote": "Accordingly, the FY 2027 rate-of-increase percentage that we will apply to the FY 2026 target amounts in order to calculate the FY 2027 target amounts for children's hospitals, the 11 cancer hospitals, RNHCIs, and short-term acute care hospitals located in the U.S. Virgin Islands, Guam, the Northern Mariana Islands, and American Samoa is 3.2 percent, which is based on IGI's second quarter 2026 forecast."
+    }
+   ]
+  },
+  {
+   "artifact": "Report on adjustment (exception) payments to IPPS-excluded hospitals for FY 2025 ($92,696,418)",
+   "location": {
+    "page": 49913,
+    "table_file": null
+   },
+   "reason": "This is a retrospective report of payments adjudicated during FY 2025 for cost reporting periods ending in earlier years. It is historical data, not an FY 2027 ratesetting output, so correcting FY 2027 ratesetting inputs does not change it.",
+   "evidence": [
+    {
+     "page": 49913,
+     "quote": "Total adjustment payments made to IPPS-excluded hospitals during FY 2025 are $92,696,418."
+    }
+   ]
+  },
+  {
+   "artifact": "Rural Community Hospital Demonstration budget neutrality offset applied to national IPPS rates for FY 2027",
+   "location": {
+    "page": 49911,
+    "table_file": null
+   },
+   "reason": "No offset is applied to FY 2027 IPPS rates because CMS could not yet finalize the estimated demonstration costs; the offset is deferred to the FY 2028 proposed rule. Since the FY 2027 IPPS rate contains no RCHD offset amount, there is no offset value to change.",
+   "evidence": [
+    {
+     "page": 49911,
+     "quote": "As we are not yet able to finalize the FY 2027 estimated costs of the demonstration at this time, we did not propose to apply a budget neutrality offset to the FY 2027 IPPS/LTCH PPS final rule."
+    }
+   ]
+  },
+  {
+   "artifact": "FCHIP Demonstration budget neutrality offset applied to CAH payments for FY 2027",
+   "location": {
+    "page": 49916,
+    "table_file": null
+   },
+   "reason": "CMS applied no FY 2027 offset, so no payment amount exists that could change. The policy is stated as having no effect on any national payment system for FY 2027.",
+   "evidence": [
+    {
+     "page": 49916,
+     "quote": "Therefore, we did not propose to apply a budget neutrality payment offset to payments to CAHs in FY 2027."
+    }
+   ]
+  },
+  {
+   "artifact": "HAC Reduction Program policies for FY 2027",
+   "location": {
+    "page": 49910,
+    "table_file": null
+   },
+   "reason": "No HAC Reduction Program policies or measures were proposed or updated in this rulemaking; only an estimate in Appendix A is cross-referenced, and no HAC value is published in this excerpt.",
+   "evidence": [
+    {
+     "page": 49910,
+     "quote": "We did not make any proposals or updates for the HAC Reduction Program in the FY 2027 IPPS/LTCH proposed rule (91 FR 19546)."
+    }
+   ]
+  },
+  {
+   "artifact": "HCAHPS scoring methodology under the Hospital Value-Based Purchasing Program (six-dimension scoring, 8/6 normalization, 0-80 base score plus 0-20 consistency points)",
+   "location": {
+    "page": 49907,
+    "table_file": null
+   },
+   "reason": "This is a previously finalized scoring policy and formula, not a hospital-specific data value. Correcting whether two CCNs are IPPS/urban or rural does not alter the scoring method, and this excerpt publishes no HCAHPS performance-standard numbers (Table V.J.9 is a graphic).",
+   "evidence": [
+    {
+     "page": 49907,
+     "quote": "The method for calculating the performance standards for the six dimensions will remain unchanged."
+    }
+   ]
+  },
+  {
+   "artifact": "Hospital Value-Based Purchasing measure set and baseline/performance period policies for FY 2028 through FY 2032",
+   "location": {
+    "page": 49903,
+    "table_file": null
+   },
+   "reason": "These sections restate previously adopted baseline and performance periods and measure policies; the associated tables are graphics in this edition and the policies do not depend on the REH or rural-reclassification status of the two CCNs.",
+   "evidence": [
+    {
+     "page": 49903,
+     "quote": "Tables V.J.3., V.J.4., V.J.5., V.J.6., and V.J.7. summarize the baseline and performance periods that we have previously adopted."
+    }
+   ]
+  },
+  {
+   "artifact": "PCH Quality Reporting Program hospital count (\"11 total PCHs\")",
+   "location": {
+    "page": 50010,
+    "table_file": null
+   },
+   "reason": "This is a count of PPS-Exempt Cancer Hospitals, a fixed set of 11 facilities. CCN 250078 (an IPPS hospital wrongly treated as an REH) and CCN 360068 (rural reclassification cancelled) are IPPS ratesetting inputs and are not PCHs, so the PCH count does not change.",
+   "evidence": [
+    {
+     "page": 50010,
+     "quote": "the hospitals participating in the PCH Quality Reporting Program consist of 11 total PCHs."
+    }
+   ]
+  },
+  {
+   "artifact": "Hospital Harm--Postoperative VTE eCQM testing statement (six hospitals, three EHR systems) and the 15-hospital feasibility collaboration",
+   "location": {
+    "page": 49977,
+    "table_file": null
+   },
+   "reason": "These are measure-testing descriptions from the eCQM development/endorsement process; they depend on the EHR systems of voluntary test sites, not on per-CCN IPPS ratesetting inputs such as REH conversion or \u00a7412.103 rural reclassification.",
+   "evidence": [
+    {
+     "page": 49977,
+     "quote": "Testing in six hospitals using three EHR systems demonstrated that all critical data elements can be reliably and consistently captured, and measure implementation is feasible."
+    },
+    {
+     "page": 49979,
+     "quote": "We note that we collaborated with 15 hospitals, which were not limited to these two vendor systems, to complete the eCQM feasibility scorecard"
+    }
+   ]
+  },
+  {
+   "artifact": "Birthing-Friendly Hospital Designation preliminary testing counts (2,548, 1,976 and 1,920 hospitals)",
+   "location": {
+    "page": 49996,
+    "table_file": null
+   },
+   "reason": "These counts come from CY 2024 hospital-reported maternal measure data used for preliminary testing of a future Designation scoring methodology; they are not derived from FY 2027 IPPS ratesetting inputs and are not affected by a single hospital's REH or rural classification.",
+   "evidence": [
+    {
+     "page": 49996,
+     "quote": "In preliminary testing of the modified Designation scoring methodology, 2,548 hospitals that reported at least one of the maternal measures for CY 2024 were identified"
+    }
+   ]
+  },
+  {
+   "artifact": "LTCH QRP data submission deadline analysis (98.36 percent of LCDS assessments submitted within 45 days)",
+   "location": {
+    "page": 50025,
+    "table_file": null
+   },
+   "reason": "This is an analysis of LTCH assessment submission timing from 2024 data; it does not depend on the IPPS classification of CCN 250078 or the rural reclassification status of CCN 360068.",
+   "evidence": [
+    {
+     "page": 50025,
+     "quote": "Using 2024 data, we identified that 98.36 percent of all LCDS assessments were submitted to CMS within a 45-day timeframe."
+    }
+   ]
+  },
+  {
+   "artifact": "LTCH QRP CDC NHSN data submission analysis (88 percent of LTCHs within 45 days)",
+   "location": {
+    "page": 50026,
+    "table_file": null
+   },
+   "reason": "This is an analysis of LTCH NHSN reporting timing from FY 2025 data; it is independent of the two CCN-level IPPS ratesetting inputs.",
+   "evidence": [
+    {
+     "page": 50026,
+     "quote": "Using FY 2025 data, we identified that 88 percent of all LTCHs submitted CDC NHSN data within a 45-day timeframe."
+    }
+   ]
+  },
+  {
+   "artifact": "Medicare Promoting Interoperability Program reporting-share statistics for the Health Information Exchange objective (68.8, 4.6 and 26.6 percent; 33.1 versus 23.9 percent of CAHs)",
+   "location": {
+    "page": 50038,
+    "table_file": null
+   },
+   "reason": "These percentages describe CY 2024 measure reporting choices among eligible hospitals and CAHs; they are historical program statistics, not values recomputed for FY 2027 ratesetting, and the rule makes no policy change on the basis of the two corrected CCNs.",
+   "evidence": [
+    {
+     "page": 50038,
+     "quote": "For the EHR reporting period in CY 2024, which was the most recent program data available, 68.8 percent of reporting eligible hospitals and CAHs reported on the HIE Bi-Directional Exchange measure and 4.6 percent of reporting facilities reported on the Enabling Exchange Under TEFCA measure, while only 26.6 percent of reporting eligible hospitals and CAHs reported on the Support Electronic Referral Loops by Sending Health Information and Support Electronic Referral Loops by Receiving and Reconciling Health Information measures."
+    }
+   ]
+  },
+  {
+   "artifact": "Hospital IQR measure-set policy decisions (adoption of Hospital Harm--Postoperative VTE eCQM, removals of VTE-1, VTE-2 and STK-02, EDAC modifications, mandatory Hospital Harm eCQM reporting, Maternal Morbidity Structural measure update)",
+   "location": {
+    "page": 49980,
+    "table_file": null
+   },
+   "reason": "These are policy/methodology decisions that apply uniformly to all hospitals; they contain no per-CCN values and are not computed from hospital counts or reclassification status, so a correction to two hospitals' FY 2027 ratesetting inputs does not alter them.",
+   "evidence": [
+    {
+     "page": 49980,
+     "quote": "After consideration of the public comments we received, we are finalizing the Hospital Harm--Postoperative VTE eCQM as proposed beginning with the CY 2028 reporting period/FY 2030 payment determination."
+    }
+   ]
+  },
+  {
+   "artifact": "PCH QRP adoption of the Malnutrition Care Score eCQM with one-year voluntary reporting",
+   "location": {
+    "page": 50012,
+    "table_file": null
+   },
+   "reason": "A measure-adoption policy with a reporting timeline; it contains no ratesetting values and applies to the fixed set of PCHs, so it is unaffected by the correction of two IPPS CCNs.",
+   "evidence": [
+    {
+     "page": 50012,
+     "quote": "we are finalizing adoption of this measure with voluntary reporting in the PCH Quality Reporting Program for the CY 2028 reporting period/FY 2030 program year followed by mandatory reporting beginning with the CY 2029 reporting period/FY 2031 program year."
+    }
+   ]
+  },
+  {
+   "artifact": "Medicare Promoting Interoperability Program measure requirements (Electronic Prior Authorization measure; UDIs for Implantable Medical Devices measure) and their attestation rules",
+   "location": {
+    "page": 50052,
+    "table_file": null
+   },
+   "reason": "These are measure/attestation policies for the Promoting Interoperability Program. Nothing in the record links them to a hospital's REH conversion status, to a \u00a7412.103 rural reclassification, or to an MGCRB reclassification, and the change corrects only hospital-level ratesetting inputs with no policy or methodology changes.",
+   "evidence": [
+    {
+     "page": 50056,
+     "quote": "We proposed that no points will be assigned to this measure; rather, it would be one of seven measures required to satisfy the Public Health and Clinical Data Exchange objective."
+    }
+   ]
+  },
+  {
+   "artifact": "Provider-based location criteria at \u00a7413.65(e)(3)(iii)(B) (limiting the referral-based 75 percent test to outpatient departments)",
+   "location": {
+    "page": 50109,
+    "table_file": null
+   },
+   "reason": "This is a provider-based status rule keyed to the referral relationship and distance criteria, not to REH conversion or to \u00a7412.103 reclassification. The correction of those two inputs does not alter this regulatory text.",
+   "evidence": [
+    {
+     "page": 50109,
+     "quote": "After consideration of the public comments we received, we are finalizing the policy to exclude inpatient locations from 413.65(e)(3)(iii)(B), as proposed."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X episode exclusions for high-cost / low-volume Part B drugs, biologics and hemophilia clotting factors (and the exclusion-list update process)",
+   "location": {
+    "page": 50142,
+    "table_file": null
+   },
+   "reason": "These exclusions are defined by cost/volume thresholds applied to pooled episodes and by HCPCS lists, not by the participation status of any individual CCN. Nothing in this excerpt ties the exclusion logic to CCN 250078's REH status or CCN 360068's \u00a7412.103 reclassification, so no published statement here must change.",
+   "evidence": [
+    {
+     "page": 50142,
+     "quote": "We also proposed to exclude from episodes certain Part B payments for high-cost drugs and biologics, low-volume drugs, and blood clotting factors for hemophilia patients billed on outpatient, carrier, and durable medical equipment claims for episodes in the baseline period and initiated in the performance years."
+    }
+   ]
+  },
+  {
+   "artifact": "90-day post-discharge episode length (Sec. 512.630(d))",
+   "location": {
+    "page": 50145,
+    "table_file": null
+   },
+   "reason": "A pure policy parameter of the model; it does not depend on any hospital's REH or rural-reclassification status.",
+   "evidence": [
+    {
+     "page": 50145,
+     "quote": "we are finalizing without modification the proposal at Sec.  512.630(d) to utilize a 90-day post-discharge episode length."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X risk adjustment methodology and variables (Sec. 512.645; age bracket, beneficiary economic, CJR-X HCC count, prior post-acute use, HCC flags, bed-size and safety-net factors)",
+   "location": {
+    "page": 50189,
+    "table_file": null
+   },
+   "reason": "The methodology and variable set are policy choices; the change alters which hospitals are in the model population, not the definitions or the variables. No coefficient or count is published in this excerpt that would change.",
+   "evidence": [
+    {
+     "page": 50189,
+     "quote": "For CJR-X, we proposed at Sec.  512.645 to use the same risk adjustment methodology and variables, as defined at proposed Sec.  512.605, that are used in TEAM."
+    }
+   ]
+  },
+  {
+   "artifact": "Low-volume hospital definition (fewer than 31 LEJR episodes in the applicable baseline period) and exclusion from reconciliation",
+   "location": {
+    "page": 50187,
+    "table_file": null
+   },
+   "reason": "The threshold is a policy value applied to each hospital's baseline volume; it is not a published count of hospitals. Whether either CCN meets it is a calculation outcome, not a published value in this excerpt.",
+   "evidence": [
+    {
+     "page": 50187,
+     "quote": "We proposed at Sec.  512.605 to define ``low-volume hospital'' as a hospital with fewer than 31 LEJR episodes performed during the applicable baseline period."
+    }
+   ]
+  },
+  {
+   "artifact": "Stop-loss / stop-gain limits (20 percent generally; 5 percent stop-loss for rural, MDH, SCH and safety-net hospitals)",
+   "location": {
+    "page": 50200,
+    "table_file": null
+   },
+   "reason": "Published as policy percentages and category definitions, not as hospital-level amounts. The change could alter which category a given CCN falls into, but no CCN-level assignment or dollar amount is published in this excerpt.",
+   "evidence": [
+    {
+     "page": 50200,
+     "quote": "we proposed a stop-loss and stop-gain limit of 20 percent for most CJR-X participants"
+    }
+   ]
+  },
+  {
+   "artifact": "Statement that 42 CFR part 413 applies to listed provider types, including rural emergency hospitals (REHs)",
+   "location": {
+    "page": 50276,
+    "table_file": null
+   },
+   "reason": "This is a general regulatory statement about which provider types are subject to Medicare's reasonable cost principles. It is not a ratesetting input computed from any hospital's CCN classification, so correcting CCN 250078's IPPS status or CCN 360068's rural reclassification does not alter the sentence.",
+   "evidence": [
+    {
+     "page": 50276,
+     "quote": "these regulations in part 413 govern Medicare payment for services provided to beneficiaries by the following provider types: hospitals, CAHs, rural emergency hospitals (REHs), skilled nursing facilities (SNFs), home health agencies (HHAs), ESRD facilities, OPOs, and HCLs."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X aggregate alignment payment cap (50 percent of repayment amount)",
+   "location": {
+    "page": 50220,
+    "table_file": null
+   },
+   "reason": "The cap is a fixed percentage of the participant's repayment amount; it is not a count or average over hospitals, so a change in two hospitals' CCN classification or rural status does not change it.",
+   "evidence": [
+    {
+     "page": 50220,
+     "quote": "For a performance year, the aggregate amount of all alignment payments received by the CJR-X participant from all of the CJR-X participants' CJR-X collaborators must not exceed 50 percent of the repayment amount."
+    }
+   ]
+  },
+  {
+   "artifact": "SNF 3-day rule waiver finalized with modification (30-day window)",
+   "location": {
+    "page": 50240,
+    "table_file": null
+   },
+   "reason": "The waiver is a coverage rule applying to CJR-X beneficiaries during episodes; the record states no value or eligibility list derived from hospital CCN counts or rural reclassification that would change.",
+   "evidence": [
+    {
+     "page": 50240,
+     "quote": "After consideration of the public comments we received, we are finalizing with modification to our proposal at Sec.  512.695(b)(1) through (4) to waive the SNF 3-day stay rule within 30 days following discharge from the anchor hospitalization or anchor procedures for episodes in CJR-X."
+    }
+   ]
+  },
+  {
+   "artifact": "Effective date of IOPO/HCL non-renal organ acquisition cost reconciliation (extended to cost reporting periods beginning on or after October 1, 2028)",
+   "location": {
+    "page": 50265,
+    "table_file": null
+   },
+   "reason": "This policy is keyed to cost reporting periods and to IOPO/HCL cost report reconciliation, not to the IPPS ratesetting inputs affected by the CCN corrections.",
+   "evidence": [
+    {
+     "page": 50265,
+     "quote": "After careful consideration of the comments received, we are modifying the proposed implementation timeline from a 1-year delay to a 2-year delay so that the finalized policies related to reconciliation of non-renal organ acquisition costs for IOPOs and independent HCLs, and finalized policy with modifications for the Medicare contractor to review (to ensure reasonableness), approve, adjust if necessary, and publish non-renal SACs and HCL testing rates (discussed in the following comment response), will take effect for cost reporting periods beginning on or after October 1, 2028."
+    }
+   ]
+  },
+  {
+   "artifact": "Frequency of CJR-X performance year data sharing (monthly cadence)",
+   "location": {
+    "page": 50249,
+    "table_file": null
+   },
+   "reason": "This is an operational data-sharing policy for CJR-X participants; it does not depend on the number or classification of IPPS hospitals.",
+   "evidence": [
+    {
+     "page": 50249,
+     "quote": "We are finalizing the policy to share performance year data on a monthly cadence."
+    }
+   ]
+  },
+  {
+   "artifact": "CJR-X beneficiary engagement incentive technology cap ($1,000 per episode)",
+   "location": {
+    "page": 50227,
+    "table_file": null
+   },
+   "reason": "A fixed dollar cap per beneficiary per episode, independent of hospital counts or CCN classification.",
+   "evidence": [
+    {
+     "page": 50227,
+     "quote": "Specifically, we are finalizing the requirement that items or services involving technology provided to a beneficiary may not exceed $1,000 in retail value for any CJR-X beneficiary in any episode (per episode), and that items or services involving technology provided to a CJR-X beneficiary must be the minimum necessary to advance a clinical goal as discussed in this section for a CJR-X beneficiary in an episode."
+    }
+   ]
+  },
+  {
+   "artifact": "IPPS labor-related share (66.0 percent / 62 percent)",
+   "location": {
+    "page": 50369,
+    "table_file": null
+   },
+   "reason": "Derived from the market basket cost structure, not from which hospitals are in the IPPS.",
+   "evidence": [
+    {
+     "page": 50369,
+     "quote": "we are finalizing to use a labor-related share of 66.0 percent for the national standardized amounts for all IPPS hospitals (including hospitals in Puerto Rico) that have a wage index value that is greater than 1.0000"
+    }
+   ]
+  },
+  {
+   "artifact": "LTCH PPS labor-related share (73.0 percent)",
+   "location": {
+    "page": 50397,
+    "table_file": null
+   },
+   "reason": "Computed from the 2022-based LTCH market basket relative importances, not from hospital counts.",
+   "evidence": [
+    {
+     "page": 50397,
+     "quote": "the FY 2027 labor-related share for the final rule is still estimated at 73.0 percent"
+    }
+   ]
+  },
+  {
+   "artifact": "Charge inflation factor used for the outlier threshold (7.3 percent, 1.07268; 11.3 percent, 1.15064 over 2 years)",
+   "location": {
+    "page": 50383,
+    "table_file": null
+   },
+   "reason": "The charge-inflation methodology explicitly includes CAHs and REHs that were IPPS hospitals during the MedPAR period, so the two hospitals' claims are already in the data.",
+   "evidence": [
+    {
+     "page": 50380,
+     "quote": "include CAHs and REHs that were IPPS hospitals for the time period of the MedPAR data being used to calculate the charge inflation factor"
+    }
+   ]
+  },
+  {
+   "artifact": "Outlier reconciliation percentage used in the threshold (-0.04 percent, from -0.041994 percent)",
+   "location": {
+    "page": 50376,
+    "table_file": null
+   },
+   "reason": "Based on historical FY 2019 cost report reconciliation dollars held constant; it does not depend on which hospitals are in the model.",
+   "evidence": [
+    {
+     "page": 50376,
+     "quote": "the ratio was a negative 0.041994 percent ((-$36,439,127/$86,772,005,692) x 100)"
+    }
+   ]
+  },
+  {
+   "artifact": "Operating and capital outlier offset to the standardized amount (5.1 percent / 0.949)",
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "reason": "Statutory target percentage set by policy, not an estimated value.",
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "we reduce the FY 2027 standardized amount by 5.1 percent to account for the projected proportion of payments paid as outliers"
+    }
+   ]
+  },
+  {
+   "artifact": "IPPS market basket update (3.2 percent) and capital update factor (3.4 percent)",
+   "location": {
+    "page": 50391,
+    "table_file": null
+   },
+   "reason": "Forecast-driven (IGI projections of the market basket / CIPI), not affected by hospital-level inputs.",
+   "evidence": [
+    {
+     "page": 50391,
+     "quote": "the update factor for FY 2027 under that framework is 3.4 percent based on a projected 3.1 percent increase in the 2023-based CIPI"
+    }
+   ]
+  },
+  {
+   "artifact": "Rate-of-increase percentage for excluded hospitals (3.2 percent)",
+   "location": {
+    "page": 50395,
+    "table_file": null
+   },
+   "reason": "Equal to the market basket increase; no hospital-level data enters.",
+   "evidence": [
+    {
+     "page": 50395,
+     "quote": "we estimate that the 2023-based IPPS operating market basket percentage increase for FY 2027 is 3.2 percent"
+    }
+   ]
+  },
+  {
+   "artifact": "LTCH PPS annual update (2.3 percent; 0.3 percent for quality-reporting failures)",
+   "location": {
+    "page": 50396,
+    "table_file": null
+   },
+   "reason": "Market basket minus productivity adjustment; independent of hospital data.",
+   "evidence": [
+    {
+     "page": 50396,
+     "quote": "we are establishing an annual update to the LTCH PPS standard Federal payment rate of 2.3 percent"
+    }
+   ]
+  },
+  {
+   "artifact": "Alaska/Hawaii COLA factors (IPPS and LTCH)",
+   "location": {
+    "page": 50389,
+    "table_file": null
+   },
+   "reason": "Based on DOD OCOLA data, not on hospital wage or reclassification data.",
+   "evidence": [
+    {
+     "page": 50389,
+     "quote": "we are finalizing the use of the DOD OCOLAs to determine the COLAs for each of the designated OPM areas in Alaska"
+    }
+   ]
+  },
+  {
+   "artifact": "LTCH PPS high-cost outlier fixed-loss amount for standard Federal payment rate cases ($78,936)",
+   "location": {
+    "page": 50405,
+    "table_file": null
+   },
+   "reason": "Held at the FY 2026 level by policy because the historical charge-inflation data were judged unreliable; it is not tied to the IPPS fixed-loss amount.",
+   "evidence": [
+    {
+     "page": 50405,
+     "quote": "we are finalizing our proposal to maintain the FY 2027 LTCH PPS high-cost outlier fixed-loss amount at its FY 2026 level of $78,936"
+    }
+   ]
+  },
+  {
+   "artifact": "Non-renal organ acquisition savings estimates ($110 million FY 2029; $380 million over 5 years; $1.16 billion over 10 years)",
+   "location": {
+    "page": 50440,
+    "table_file": null
+   },
+   "reason": "These are computed from IOPO Medicare cost report revenue and organ-acquisition costs, not from the IPPS hospital universe or wage index; neither corrected CCN is an IOPO.",
+   "evidence": [
+    {
+     "page": 50440,
+     "quote": "The CMS Office of the Actuary (OACT) estimated these savings on a cash basis using 2024 Medicare cost report data for IOPOs, comparing total revenue to total organ acquisition costs, by organ type."
+    }
+   ]
+  },
+  {
+   "artifact": "IOPO/HCL cost-report burden ($804.60 per IOPO/HCL; total $75,632 for 94 IOPOs/HCLs)",
+   "location": {
+    "page": 50444,
+    "table_file": null
+   },
+   "reason": "The burden is a fixed per-filer estimate for the 94 IOPO/HCL cost-report filers, independent of the IPPS hospital universe.",
+   "evidence": [
+    {
+     "page": 50444,
+     "quote": "Because there are 94 IOPOs and HCLs, the total reporting burden cost would be $75,632 (94 x $804.60)."
+    }
+   ]
+  },
+  {
+   "artifact": "FCHIP demonstration budget-neutrality offset for FY 2027",
+   "location": {
+    "page": 50435,
+    "table_file": null
+   },
+   "reason": "The rule applies no offset in FY 2027, so nothing here is sensitive to hospital-level ratesetting; the participant set is the 10 CAHs from the initial period.",
+   "evidence": [
+    {
+     "page": 50435,
+     "quote": "Therefore, we did not propose to apply a budget neutrality payment offset to payments to CAHs in FY 2027. This policy will have no impact for any national payment system for FY 2027."
+    },
+    {
+     "page": 50434,
+     "quote": "stipulates that only the 10 CAHs that participated in the initial period of the FCHIP Demonstration are eligible to participate during the extension period."
+    }
+   ]
+  },
+  {
+   "artifact": "Rural Community Hospital Demonstration: statutory 'up to 30 rural hospitals' and the deferral of the FY 2027 budget-neutrality offset",
+   "location": {
+    "page": 50433,
+    "table_file": null
+   },
+   "reason": "The demonstration is capped by statute and no FY 2027 offset is applied; the two corrected hospitals are IPPS hospitals, not demonstration participants described here.",
+   "evidence": [
+    {
+     "page": 50433,
+     "quote": "we are not proposing to apply a budget neutrality offset for the FY 2027 IPPS/LTCH PPS final rule."
+    }
+   ]
+  },
+  {
+   "artifact": "Count of LTCHs in the LTCH PPS impact analysis ('319 LTCHs', with 325 in the claims data)",
+   "location": {
+    "page": 50450,
+    "table_file": null
+   },
+   "reason": "CCN 250078 and CCN 360068 are acute-care IPPS hospitals, not LTCHs, so the LTCH provider count is unchanged (LTCH per-discharge percentages could still move through the shared wage data; see uncertain).",
+   "evidence": [
+    {
+     "page": 50450,
+     "quote": "There are 319 LTCHs included in this impact analysis."
+    }
+   ]
+  },
+  {
+   "artifact": "Counts of IPPS-excluded hospitals (94 children's, 11 cancer, 6 territories, 1 extended neoplastic, 8 RNHCIs)",
+   "location": {
+    "page": 50445,
+    "table_file": null
+   },
+   "reason": "The two corrected hospitals are subsection (d) IPPS hospitals; the excluded-provider counts do not depend on them.",
+   "evidence": [
+    {
+     "page": 50445,
+     "quote": "As of July 2026, there were 94 children's hospitals, 11 cancer hospitals"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "location": {
+    "page": 49574,
+    "table_file": null
+   },
+   "artifact": "Summary of costs, savings, and benefits table (graphic TR04AU26.023)",
+   "why": "If the two CCN corrections alter aggregate IPPS payments, the costs/savings totals in this table could change; however, the table is an image in this text edition and the record does not state whether its totals are computed from the same ratesetting inputs, so it cannot be established from this excerpt."
+  },
+  {
+   "location": {
+    "page": 49596,
+    "table_file": null
+   },
+   "artifact": "AOR/BOR file and MS-DRG relative weights discussion",
+   "why": "If discharges of CCN 250078 were excluded from the IPPS ratesetting dataset while it was treated as an REH, adding them back could shift case counts and relative weights. The excerpt does not establish whether the AOR/BOR dataset is filtered by IPPS payment status, so this cannot be confirmed."
+  },
+  {
+   "location": {
+    "page": 49672,
+    "table_file": null
+   },
+   "artifact": "Statement that 'At least 92.7 percent of the providers in the MedPAR file had charges for 14 of the 19 cost centers'",
+   "why": "It is computed from the same MedPAR provider set and the same cost-center trimming; one additional provider could change the percentage or the set of providers deleted for blank cost centers, but the record does not publish the underlying counts, so I cannot establish that the value changes."
+  },
+  {
+   "location": {
+    "page": 49676,
+    "table_file": null
+   },
+   "artifact": "MS-DRG 018 statistics: median standardized drug charge ($24,863), average cost of clinical trial cases ($64,963), average cost of non-clinical trial cases ($410,125), and the 0.16 adjustor",
+   "why": "These are computed from MS-DRG 018 cases in the same FY 2025 MedPAR file, so they are in principle data-dependent; whether CCN 250078 has MS-DRG 018 (CAR T-cell/immunotherapy) cases is unknown, the median is robust, and the adjustor is rounded to two decimals."
+  },
+  {
+   "location": {
+    "page": 49677,
+    "table_file": null
+   },
+   "artifact": "Statement 'there are 8 MS-DRGs that contain fewer than 10 cases' and the low-volume MS-DRG crosswalk table (graphic TR04AU26.093)",
+   "why": "Per-MS-DRG case counts come from the same MedPAR data; adding a hospital's claims could push an MS-DRG across the 10-case threshold and change the crosswalk, but the counts are not published in the excerpt."
+  },
+  {
+   "location": {
+    "page": 49673,
+    "table_file": null
+   },
+   "artifact": "List of MS-DRG pairs combined for non-monotonicity (MS-DRG 217/218, MS-DRG 504/505, MS-DRG 582/583)",
+   "why": "The determination depends on mean costs by severity level in the same data; a marginal change could add or remove a pair, but this cannot be established from the record."
+  },
+  {
+   "location": {
+    "page": 49660,
+    "table_file": null
+   },
+   "artifact": "Finalized surgical hierarchy (Appendix D, Version 44)",
+   "why": "The hierarchy is ordered by weighted average resources per surgical class, which is derived from MS-DRG average costs/relative weights that the correction changes; whether any ordering actually flips cannot be determined from the excerpt.",
+   "evidence": [
+    {
+     "page": 49656,
+     "quote": "The methodology for determining the most resource-intensive surgical class involves weighting the average resources for each MS-DRG by frequency to determine the weighted average resources for each surgical class."
+    }
+   ]
+  },
+  {
+   "location": {
+    "page": 49806,
+    "table_file": null
+   },
+   "artifact": "Frontier floor hospital count (31 hospitals)",
+   "why": "The count could change only if CCN 360068 is in a frontier State; the excerpt does not give its location. CCN 250078 is reclassified to CBSA 25060, which is not identified as frontier in the excerpt."
+  },
+  {
+   "location": {
+    "page": 49809,
+    "table_file": null
+   },
+   "artifact": "Estimated 54 hospitals receiving FY 2027 transitional exception payments",
+   "why": "The count depends on which hospitals benefited from the FY 2024 low-wage policy and on their FY 2027 wage index; the excerpt does not establish whether either CCN is in that cohort."
+  },
+  {
+   "location": {
+    "page": 49821,
+    "table_file": null
+   },
+   "artifact": "Factor 3 denominator and scaling factor",
+   "why": "If CCN 250078 becomes a DSH-eligible hospital, it could enter the Factor 3 denominator and scaling calculation; the excerpt does not state its DSH eligibility."
+  },
+  {
+   "location": {
+    "page": 49799,
+    "table_file": null
+   },
+   "artifact": "Occupational mix nursing subcategory averages and Step 7 determinations (GRAPHIC TR04AU26.139 and TR04AU26.140)",
+   "why": "These change only if CCN 250078's occupational mix survey data (or proxy data) are included; the excerpt does not state that."
+  },
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "Wage index Tables 2, 3, 4A, and 4B referenced in the excerpt",
+   "why": "The tables are necessarily affected where the two CCNs' wage data, reclassification status, rural floor, or out-migration data change, but their file names and contents are outside this excerpt, so specific affected rows cannot be established here."
+  },
+  {
+   "location": {
+    "page": 49842,
+    "table_file": null
+   },
+   "artifact": "National median CMI criterion for initial RRC status (1.778, national--all urban)",
+   "why": "The median is computed over all urban hospitals. CCN 360068 is now urban (it had canceled its 412.103 rural reclassification) and CCN 250078 is now an included IPPS hospital with an MGCRB reclassification, so the underlying hospital pool changes; however, the excerpt does not state the pool size or whether either hospital has the FY 2025 CMI data used, and adding one or two hospitals does not necessarily move a median. Cannot establish that the published 1.778 must change."
+  },
+  {
+   "location": {
+    "page": 49843,
+    "table_file": "TR04AU26.151"
+   },
+   "artifact": "Final regional median CMI values for RRC qualification (table)",
+   "why": "Same dependency as the national median: regional medians are based on urban hospitals in each census region excluding teaching hospitals; the corrected urban/rural status of the two CCNs could alter the pool, but the table is an image in this text edition and no value can be checked."
+  },
+  {
+   "location": {
+    "page": 49843,
+    "table_file": "TR04AU26.152"
+   },
+   "artifact": "Final regional median number of discharges for urban hospitals (table)",
+   "why": "The medians are computed from cost reports of urban hospitals for periods beginning in FY 2024; a change in whether the two CCNs count as urban could affect the medians, but the effect cannot be established from the excerpt (and the table is an image)."
+  },
+  {
+   "location": {
+    "page": 49828,
+    "table_file": null
+   },
+   "artifact": "Hospital counts used in the CCR trim discussion (10 hospitals' FY 2022 reports with 4 having Worksheet S-10 data; 12 hospitals' FY 2023 reports with 7 having Worksheet S-10 data)",
+   "why": "These counts come from the pool of hospitals lacking audited Worksheet S-10 data to which the statewide average CCR was applied. If CCN 250078 was excluded as an REH and is in fact an IPPS hospital, it could enter this pool; the excerpt does not identify the hospitals, so this cannot be confirmed."
+  },
+  {
+   "location": {
+    "page": 49829,
+    "table_file": null
+   },
+   "artifact": "Count of 22 hospitals subject to the alternative trim for potentially aberrant data that are not projected to be DSH-eligible, and the DSH supplemental data file / Factor 3 table contents",
+   "why": "Including a hospital that was wrongly excluded as an REH could change the Factor 3 table entries and this count; the table and supplemental file are published on the CMS website and are not in this excerpt, so no value can be verified."
+  },
+  {
+   "location": {
+    "page": 49927,
+    "table_file": null
+   },
+   "artifact": "LTCH PPS area wage level budget neutrality adjustment to the standard Federal payment rate (value published in section V.B. of the Addendum)",
+   "why": "The LTCH PPS uses area wage adjustments, and the two CCN corrections would change the IPPS wage index of the affected CBSAs (CBSA 25060 for CCN 250078, and the urban/rural area for CCN 360068). The rule states that an adjustment was made for the estimated effect of area wage level changes, but the factor itself is in the Addendum, outside this excerpt, so I cannot confirm from the record whether the published factor would change or by how much. The statement in this excerpt carries no value that would change."
+  },
+  {
+   "location": {
+    "page": 50096,
+    "table_file": null
+   },
+   "artifact": "TEAM benchmark prices / target price components (constructed from regional episode spending)",
+   "why": "TEAM benchmark prices are built from regional episode spending across hospitals, so a hospital's (CCN 250078) IPPS-versus-REH classification could in principle alter which episodes enter the regional benchmark. The record here states only the general construction rule (\"Benchmark prices will be calculated using all hospitals in a region, regardless of TEAM participation status.\", page 50096); the TEAM pricing tables are images in this edition, and the excerpt contains no statement that REHs are excluded from the benchmark, so I cannot establish that any published TEAM value would change."
+  },
+  {
+   "location": {
+    "page": 50178,
+    "table_file": null
+   },
+   "artifact": "Regional benchmark / regional target price values (Sec. 512.640(b)(1)-(4)) and related trend, discount and normalization factors",
+   "why": "Regional benchmark prices are built from episode spending across all CJR-X participants in a region, so adding CCN 250078's episodes and changing CCN 360068's episodes could shift them. However, this excerpt publishes only the methodology, not any numeric benchmark, trend, discount or normalization value, so no specific artifact inside the window can be identified as changing."
+  },
+  {
+   "location": {
+    "page": 50187,
+    "table_file": null
+   },
+   "artifact": "Treatment of a hospital's episodes in regional benchmark calculations when it is a low-volume hospital",
+   "why": "The record states that episodes at hospitals below the volume threshold are excluded from regional benchmark calculations. If either CCN crosses the 31-episode threshold because of the corrected status, the set of episodes entering the benchmark would change, but the excerpt gives no CCN-level volumes to establish that."
+  },
+  {
+   "location": {
+    "page": 50381,
+    "table_file": null
+   },
+   "artifact": "Operating and capital CCR adjustment factors (0.970922 and 0.931594)",
+   "why": "These are case-weighted national average CCRs from the PSF; if CCN 250078's CCR was previously excluded with the REH, including it would change the averages, but the record does not state which providers enter this PSF calculation."
+  },
+  {
+   "location": {
+    "page": 50398,
+    "table_file": null
+   },
+   "artifact": "LTCH total CCR ceiling (1.342)",
+   "why": "Computed as 3 standard deviations from the national geometric average of IPPS total CCRs from the PSF; adding a hospital's CCR could change the distribution, but the record does not specify the provider set used."
+  },
+  {
+   "location": {
+    "page": 50401,
+    "table_file": null
+   },
+   "artifact": "LTCH PPS statewide average total CCRs (Table 8C) and IPPS statewide average operating/capital CCRs (Tables 8A/8B)",
+   "why": "Derived from trimmed IPPS CCR data by State; whether the two hospitals' CCRs are in those trims is not stated in this excerpt."
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "IPPS CCR ceilings (operating 1.267, capital 0.126) and statewide average CCRs assigned to out-of-range hospitals",
+   "why": "Based on the log distribution of hospital CCRs; adding one hospital could shift the 3-standard-deviation ceiling, but the record does not say whether the hospital's CCR was excluded."
+  },
+  {
+   "location": {
+    "page": 50397,
+    "table_file": null
+   },
+   "artifact": "Wage index value for Hinesville, GA (CBSA 25980) described in the LTCH section",
+   "why": "The value is computed as an average of Georgia urban wage indexes, which change with the corrections, but the actual number is only in Table 12A, which is not in this excerpt."
+  },
+  {
+   "location": {
+    "page": 50352,
+    "table_file": null
+   },
+   "artifact": "CJR-X definition of 'Rural hospital' applied to CCN 360068",
+   "why": "If the hospital is no longer reclassified rural under Sec. 412.103, it may no longer meet criterion (2) and thus not receive the 5-percent stop-loss limit, but no published value in this excerpt states its status."
+  },
+  {
+   "location": {
+    "page": 50417,
+    "table_file": null
+   },
+   "artifact": "MDH figures: '166 MDHs', '81' paid on the blend, 'approximately $94 million'",
+   "why": "CCN 360068 loses rural status, which can affect MDH eligibility (MDHs must be rural or reclassified rural), but the record does not say whether it is an MDH or in a bed-size category that matters, and CCN 250078's MDH status is also unknown."
+  },
+  {
+   "location": {
+    "page": 50423,
+    "table_file": null
+   },
+   "artifact": "Total UCP amount $7,939,472,850 and the formula '75 percent of the amount ... adjusted by a Factor 2 of 67.14 percent'",
+   "why": "The total moves only if Factor 1 changes; adding an IPPS hospital and changing another's rural status probably changes aggregate DSH payments, but the record does not establish that CCN 250078 is DSH-eligible."
+  },
+  {
+   "location": {
+    "page": 50425,
+    "table_file": null
+   },
+   "artifact": "Factor 1 ($11.825 billion), the DSH-eligible count (2,277) and the 2.9 percent UCP change",
+   "why": "These depend on which hospitals are DSH-eligible in FY 2027; the record does not establish the two hospitals' DSH eligibility or DSH percentages."
+  },
+  {
+   "location": {
+    "page": 50429,
+    "table_file": null
+   },
+   "artifact": "Hospital VBP pool ('approximately $1.9 billion') and the 51.7/48.3 percent positive/negative split",
+   "why": "The pool is '2.00 percent of base operating DRG payments', which changes with the hospital universe, but whether the rounded figures move cannot be determined."
+  },
+  {
+   "location": {
+    "page": 50431,
+    "table_file": null
+   },
+   "artifact": "HAC Reduction Program: '2,891 non-Maryland hospitals with an estimated FY 2027 Total HAC Score' and the worst-quartile counts/percentages",
+   "why": "An added IPPS hospital would normally have a Total HAC Score, but the record does not say that CCN 250078 has one, and quartile membership would be recomputed."
+  },
+  {
+   "location": {
+    "page": 50427,
+    "table_file": null
+   },
+   "artifact": "Hospital Readmissions Reduction Program: '2,832 non-Maryland hospitals' and 'about $361 million' in savings",
+   "why": "Eligibility requires 25 or more eligible discharges in the performance period; whether CCN 250078 qualifies and whether CCN 360068's peer group changes are not in the record."
+  },
+  {
+   "location": {
+    "page": 50426,
+    "table_file": null
+   },
+   "artifact": "Low-volume hospital expiration: '$258 million', '589 providers', '90', '499', '55'",
+   "why": "The estimate is built from providers expected to lose the adjustment; whether either corrected hospital is among them is not stated."
+  },
+  {
+   "location": {
+    "page": 50436,
+    "table_file": null
+   },
+   "artifact": "TEAM burden counts: '719 TEAM participants', '122 of the 719', '488 hours', '$66,143.52'",
+   "why": "If CCN 250078 is located in a TEAM mandatory CBSA it would have been excluded as an REH and would now be a TEAM participant; the record does not identify mandatory CBSAs or their hospitals, and MGCRB reclassification does not establish TEAM location."
+  },
+  {
+   "location": {
+    "page": 50440,
+    "table_file": null
+   },
+   "artifact": "CJR-X burden counts: 'approximately 2,500 CJR-X participants', '425', '1,700 hours', '$230,418.00'",
+   "why": "CJR-X is mandatory for acute-care hospitals except TEAM participants and Maryland hospitals; whether CCN 250078 joins depends on TEAM status, which cannot be established here."
+  },
+  {
+   "location": {
+    "page": 50437,
+    "table_file": null
+   },
+   "artifact": "CJR-X savings: Table K-CL-01 and 'estimated net Medicare savings of approximately $736 million'",
+   "why": "Savings depend on the CJR-X participant set and baseline spending; the participation effect of the two hospitals cannot be established."
+  },
+  {
+   "location": {
+    "page": 50450,
+    "table_file": null
+   },
+   "artifact": "LTCH impact percentages (2.2 percent overall, urban 2.2, rural 1.7, region 1.3-3.4, ownership 1.8-3.7) and the wage-level budget-neutrality factor 1.002679",
+   "why": "The record links LTCH wage-index values to the same cost-report data as the FY 2027 IPPS wage index, so the corrected wage data and reclassification factors could feed through; the magnitude and even the direction are not determinable."
+  },
+  {
+   "location": {
+    "page": 50457,
+    "table_file": null
+   },
+   "artifact": "RFA Table IX (graphics TR04AU26.302/TR04AU26.301) and 'approximately 48 percent of total firms (3,136)'",
+   "why": "The firm universe in Table IX does not match 3,005 + 319, so it cannot be established from the record whether the added hospital changes 3,136 or the 1,494 small-entity count."
+  },
+  {
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "artifact": "'estimated $2.9 billion increase in payments in FY 2027' (and the same figure at page 50455, Table V)",
+   "why": "The figure is re-derived from the corrected simulation, but most changes are budget neutral and one hospital is a tiny share of $2.9 billion, so it likely stays $2.9 billion at that rounding."
+  },
+  {
+   "location": {
+    "page": 50416,
+    "table_file": null
+   },
+   "artifact": "Column 1 summary ('0.6 percent decrease') and Column 2 summary ('2.2 percent increase')",
+   "why": "These are rounded restatements of Table I columns and are re-derived, but likely do not move at 0.1 percent precision."
+  }
+ ],
+ "notes": "restricted sweep 2: 14 windows"
+}

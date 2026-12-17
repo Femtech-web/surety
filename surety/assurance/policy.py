@@ -10,7 +10,7 @@ from dataclasses import dataclass, field
 from ..domain.models import Action, Assessment, Decision, Estimate, Family, Strategy
 from .estimators import chao2, chapman, jaccard
 
-POLICY_VERSION = "2"
+POLICY_VERSION = "2.1"
 
 
 @dataclass(frozen=True)
@@ -77,7 +77,7 @@ def assess(state: State, th: Thresholds = Thresholds()) -> Assessment:
     for e in estimates:
         allowed = max(1.0, th.tolerance * e.estimate)
         if e.remaining_upper > allowed:
-            reasons.append(f"{e.method}: up to {e.remaining_upper:.0f} items may remain unfound (allowed {allowed:.0f})")
+            reasons.append(f"{e.method}: up to {e.remaining_upper:.1f} items may remain unfound (allowed {allowed:.1f})")
     if q_tot and validity < th.min_validity:
         reasons.append(f"only {validity:.0%} of cited quotes exist in the corpus (need {th.min_validity:.0%})")
     if f_ver and support < th.min_support_rate:
@@ -88,11 +88,18 @@ def assess(state: State, th: Thresholds = Thresholds()) -> Assessment:
                       evidence_validity=round(validity, 3), support_rate=round(support, 3), reasons=tuple(reasons), certifiable=not reasons)
 
 
-def family_status(state: State, family: Family, th: Thresholds) -> tuple[bool, str]:
-    """Is a family still worth running? Returns (retired, why)."""
-    runs = [r for r in state.runs if r.strategy.family == family]
+def method_key(s: Strategy) -> str:
+    """The unit of retirement. Each lens reads differently, so one unproductive lens does not silence the others.
+    Certification still groups methods by family: lenses are all whole-record reads and not independent of each other."""
+    return s.name if s.family == Family.lens else s.family.value
+
+
+def method_status(state: State, key: str, th: Thresholds) -> tuple[bool, str]:
+    """Is a method still worth running? Returns (retired, why)."""
+    runs = [r for r in state.runs if method_key(r.strategy) == key]
     if not runs:
         return False, ""
+    family = runs[-1].strategy.family
     known_before = len(frozenset().union(*[r.supported for r in state.runs[:-1]])) if len(state.runs) > 1 else 0
     last = runs[-1]
     if last.findings_verified and last.findings_supported / last.findings_verified < th.min_support_rate:
@@ -110,7 +117,7 @@ def family_status(state: State, family: Family, th: Thresholds) -> tuple[bool, s
         return True, f"diminishing returns: the last run added {last.new_supported} new supported item(s)"
     if family == Family.whole and len(runs) >= th.whole_cap:
         return True, f"reached the cap of {th.whole_cap} repeated whole-record reads"
-    if family != Family.whole and family != Family.window and len(runs) >= 1 and last.new_supported == 0:
+    if family not in (Family.whole, Family.window) and last.new_supported == 0:
         return True, "it added nothing new"
     return False, ""
 
@@ -137,19 +144,19 @@ def decide(state: State, task_kind: str, costs: dict[str, float], th: Thresholds
     if whole_runs < 2:
         candidates.append((Strategy(family=Family.whole), "P2-replicate: an estimate needs at least two independent whole-record investigations"))
     retired = {}
-    for fam in Family:
-        r, why = family_status(state, fam, th)
+    for key in {method_key(r.strategy) for r in state.runs}:
+        r, why = method_status(state, key, th)
         if r:
-            retired[fam] = why
+            retired[key] = why
     tried = {r.strategy.name for r in state.runs}
     for s in PREFERENCES.get(task_kind, []):
-        if s.family in retired or (s.family not in (Family.whole, Family.window) and s.name in tried):
+        if method_key(s) in retired or (s.family not in (Family.whole, Family.window) and s.name in tried):
             continue
         if s.family == Family.window and any(r.strategy.family == Family.window for r in state.runs):
             continue
         candidates.append((s, f"P3-complement: {s.name} differs from what has been tried"
-                              + (f" ({'; '.join(f'{k.value} retired: {v}' for k, v in retired.items())})" if retired else "")))
-    if Family.whole not in retired and whole_runs >= 2 and whole_runs < th.whole_cap:
+                              + (f" ({'; '.join(f'{k} retired: {v}' for k, v in sorted(retired.items()))})" if retired else "")))
+    if "whole" not in retired and whole_runs >= 2 and whole_runs < th.whole_cap:
         candidates.append((Strategy(family=Family.whole), "P4-resample: whole-record reads are still adding supported items"))
     for s, why in candidates:
         if costs.get(s.name, 0.0) <= remaining:

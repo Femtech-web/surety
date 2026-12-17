@@ -31,6 +31,7 @@ def build_report(inv: Investigation) -> dict:
     decided = [e for e in ev if e.type == "decided"]
     concluded = next((e for e in ev if e.type in ("concluded", "cancelled", "failed")), None)
     first_run = next((e for e in ev if e.type == "run_completed"), None)
+    first_progress = next((e for e in ev if e.type == "run_progress"), None)
     first_supported = next((e for e in ev if e.type == "support_judged"
                             and any(v["verdict"] == Support.supported.value for v in e.payload["verdicts"].values())), None)
     touched = {a["doc"] for v in by_item.values() for a in v["anchors"]}
@@ -64,7 +65,7 @@ def build_report(inv: Investigation) -> dict:
                   "findings": len(r["findings"])} for r in f.runs],
         "decisions": [{"seq": e.seq, "action": e.payload["action"], "rule": e.payload["rule"], "explanation": e.payload["explanation"],
                        "strategy": (e.payload.get("strategy") or {}).get("family")} for e in decided],
-        "timing": {"to_first_information_s": since(first_run), "to_first_supported_finding_s": since(first_supported),
+        "timing": {"to_first_progress_s": since(first_progress), "to_first_information_s": since(first_run), "to_first_supported_finding_s": since(first_supported),
                    "to_decision_s": since(concluded)},
         "usage": usage,
         "receipt": {"events": len(ev), "head": inv.journal.head, "policy": created.payload["policy"], "support_judge": created.payload["support_judge"]},

@@ -223,14 +223,13 @@
 }
 
 /* Motion that explains: findings rise out of the record when discovered; decisions settle into the trail. */
+/* Transform only: opacity stays free to show hover and focus dimming. */
 @keyframes rise {
   from {
     transform: scaleY(0);
-    opacity: 0;
   }
   to {
     transform: scaleY(1);
-    opacity: 1;
   }
 }
 

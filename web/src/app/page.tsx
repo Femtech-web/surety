@@ -71,7 +71,7 @@ export default async function Home() {
 
   return (
     <>
-      <section className="wrap grid items-start gap-12 pb-20 pt-12 sm:pt-16 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.02fr)] lg:gap-16 lg:pt-24">
+      <section className="wrap grid items-start gap-12 pb-20 pt-12 sm:pt-16 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.02fr)] lg:gap-16 lg:pt-24">
         <div className="lg:pt-6">
           <p className="label">Whole-record investigation and assurance</p>
           <h1 className="display mt-5 text-[clamp(2.75rem,6.2vw,5.25rem)]">
@@ -118,7 +118,7 @@ export default async function Home() {
       </section>
 
       <section aria-labelledby="how" className="wrap pb-20">
-        <div className="grid gap-8 border-t border-ink pt-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)]">
+        <div className="grid gap-8 border-t border-ink pt-4 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)]">
           <div>
             <h2 id="how" className="label">How an investigation works</h2>
             <p className="mt-4 max-w-xs font-serif text-[1.75rem] leading-tight">One loop, recorded step by step.</p>
@@ -144,7 +144,7 @@ export default async function Home() {
 
       <section aria-labelledby="outcomes" className="wrap pb-20">
         <h2 id="outcomes" className="label border-t border-ink pt-4">Two outcomes</h2>
-        <div className="mt-6 grid gap-px bg-rule md:grid-cols-2">
+        <div className="mt-6 grid divide-y divide-rule border-t border-rule md:grid-cols-2 md:divide-x md:divide-y-0">
           <Outcome
             phase="certified"
             headline="Certified: the search was thorough enough."
@@ -161,7 +161,7 @@ export default async function Home() {
       </section>
 
       <section aria-labelledby="learned" className="wrap pb-20">
-        <div className="grid gap-8 border-t border-ink pt-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)]">
+        <div className="grid gap-8 border-t border-ink pt-4 grid-cols-1 lg:grid-cols-[minmax(0,1fr)_minmax(0,2.4fr)]">
           <div>
             <h2 id="learned" className="label">What we learned</h2>
             <p className="mt-4 max-w-xs font-serif text-[1.75rem] leading-tight">What the experiments taught us, stated plainly.</p>
@@ -199,7 +199,7 @@ export default async function Home() {
 function Outcome({ phase, headline, body, example }: { phase: "certified" | "refused"; headline: string; body: string; example: CaseSummary | null }) {
   const tone = PHASE[phase].tone;
   return (
-    <article className="flex flex-col bg-paper p-6 sm:p-8">
+    <article className="flex flex-col py-8 md:first:pr-10 md:last:pl-10">
       <div className="h-1 w-12" style={{ background: tone }} aria-hidden="true" />
       <h3 className="mt-5 font-serif text-[1.75rem] leading-tight">{headline}</h3>
       <p className="mt-3 leading-relaxed text-ink-2">{body}</p>

@@ -24,3 +24,31 @@ investigation 20261217-093719-39215a in var/investigations/20261217-093719-39215
 [023] assess   29 supported items; chao2: up to 4 items may remain unfound (allowed 3)
 [024] decide   P4-resample: P4-resample: whole-record reads are still adding supported items
 [025] run      R05-whole (projected $0.100)
+[026] result   R05-whole: 28 findings, 1 rejected, $0.036, 176s
+[027] evidence 28 findings checked, 23 with evidence that exists
+[028] assess   29 supported items; chao2: up to 3 items may remain unfound (allowed 3)
+[029] decide   P6-refuse: Coverage cannot be shown with the methods and budget available: chao2: up to 3 items may remain unfound (allowed 3)
+[030] CONCLUDE REFUSED: Coverage cannot be shown with the methods and budget available: chao2: up to 3 items may remain unfound (allowed 3)
+{
+ "phase": "refused",
+ "counts": {
+  "proposed": 0,
+  "evidence_failed": 16,
+  "evidence_verified": 0,
+  "supported": 29,
+  "unsupported": 0,
+  "unresolved": 0
+ },
+ "usage": {
+  "input_tokens": 20227289,
+  "cached_tokens": 17331712,
+  "output_tokens": 101025,
+  "cost_usd": 0.5134,
+  "calls": 7
+ },
+ "timing": {
+  "to_first_information_s": 473.5,
+  "to_first_supported_finding_s": 544.9,
+  "to_decision_s": 1740.3
+ }
+}

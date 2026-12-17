@@ -14,3 +14,5 @@ investigation 20261217-093739-73c9f6 in var/investigations/20261217-093739-73c9f
 [013] assess   9 supported items; 1 method(s) contributed supported findings; 2 are required so that one method's blind spots cannot pass for completeness; chao2: up to 11 items may remain unfound (allowed 1); only 86% of cited quotes
 [014] decide   P3-complement: P3-complement: window differs from what has been tried
 [015] run      R03-window (projected $0.311)
+[016] result   R03-window: 48 findings, 0 rejected, $0.253, 938s
+[017] evidence 48 findings checked, 41 with evidence that exists

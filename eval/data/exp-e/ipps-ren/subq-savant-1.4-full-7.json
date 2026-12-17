@@ -1,0 +1,482 @@
+{
+ "affected": [
+  {
+   "location": {
+    "page": 49791,
+    "table_file": null
+   },
+   "artifact": "Final FY 2027 labor cost factor facility count",
+   "what_changes": "The stated count of facilities used to calculate the FY 2027 labor cost factor must increase from 3,006 to 3,007 because CCN 250078 is an ARS facility and must not be excluded as an SBC. Any statement of the number of SBC-converted exclusions may also change if 250078 was among those counted.",
+   "scope": "Only the facility count and any SBC-exclusion count that included 250078; the 59 aberrant-data exclusions are unchanged unless 250078 was aberrant (not stated).",
+   "dependency_path": [
+    "250078 wrongly treated as converted SBC",
+    "excluded from FY 2027 labor cost factor wage data",
+    "final wage-data facility count"
+   ],
+   "evidence": [
+    {
+     "page": 49791,
+     "quote": "As discussed in the FY 2004 ARS final rule (68 FR 45397 through 45398) and FY 2025 ARS/EXF final rule (89 FR 69268), any facility that is designated as a CAH or SBC by 7 days prior to the publication of the preliminary labor cost factor public use file (PUF) is excluded from the calculation of the labor cost factor."
+    },
+    {
+     "page": 49791,
+     "quote": "In summary, we calculated the FY 2027 labor cost factor using the Worksheet S-3, Parts II and III wage data of 3,006 facilities."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.9
+  },
+  {
+   "location": {
+    "page": 49799,
+    "table_file": null
+   },
+   "artifact": "Staffing mix response rate denominator (2,921/3,006)",
+   "what_changes": "The denominator 3,006 must become 3,007. The numerator changes only if 250078 submitted a staffing mix survey, which the record does not state. The rounded 97 percent may remain 97 percent.",
+   "scope": "Denominator certainly; numerator uncertain.",
+   "dependency_path": [
+    "250078 included in labor cost factor wage data",
+    "denominator of staffing mix response rate"
+   ],
+   "evidence": [
+    {
+     "page": 49799,
+     "quote": "For the final FY 2027 labor cost factor, we are using the Worksheet S-3, Parts II and III wage data of 3,006 facilities and the staffing mix surveys of 2,921 facilities of those facilities for which we also had Worksheet S-3 wage data, or 97 percent (2,921/3,006)."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_2.txt"
+   },
+   "artifact": "FY 2027 Table 2, Case-Mix Index and Labor Cost Factor Table by CCN",
+   "what_changes": "A row for CCN 250078 must be added. The row for CCN 360068 must change because it is no longer a \u00a7712.103 rural reassignment. Labor cost factor/LCF fields must change for CCNs assigned to the geographic LMA of 250078, for CCNs in rural Ohio LMA 36, and for urban LMAs in Mississippi and Ohio that receive the locality minimum. Reassignment/Lindell/out-migration columns may also change for affected CCNs.",
+   "scope": "Rows for 250078 and 360068, plus all CCN rows whose labor cost factor or payment LMA depends on the affected LMAs or locality minimum. The record does not identify 250078's geographic LMA.",
+   "dependency_path": [
+    "250078 included as ARS / 360068 no longer rural under \u00a7712.103",
+    "wage data included in or removed from rural LMA calculations",
+    "area labor cost factor and locality minimum",
+    "per-CCN labor cost factor and payment LMA in Table 2"
+   ],
+   "evidence": [
+    {
+     "page": null,
+     "quote": "TABLE 2- CASE MIX INDEX AND LABOR COST FACTOR TABLE BY CCN - FY 2027 (CONTAINS THE FOLLOWING  DATA: AVERAGE HOURLY WAGE, LABOR COST FACTORS, GEOGRAPHIC AND REASSIGNMENT/REDESIGNATION LMA, REASSIGNMENT/REDESIGNATION STATUS AND OUT MIGRATION ADJUSTMENT) - FY 2027 FINAL RULE"
+    },
+    {
+     "page": 49804,
+     "quote": "we finalized a policy to include facilities with Sec.  712.103 reassignment along with geographically rural facilities in all rural labor cost factor calculations"
+    },
+    {
+     "page": 49804,
+     "quote": "include the data of all Sec.  712.103 facilities, even those that have an LAB reassignment, in the calculation process for the locality minimum"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_3.txt"
+   },
+   "artifact": "FY 2027 Table 3, Labor Cost Factor Table by LMA",
+   "what_changes": "The average hourly wage, 3-year average hourly wage, labor cost factor, and LCF for LMA 36 (Ohio rural) must change. The corresponding values for the geographic LMA of 250078 must change; if that is LMA 25 (Mississippi rural), LMA 25 changes. Urban LMA rows in Mississippi and Ohio that receive the locality minimum must also change because their factor is derived from the rural factor.",
+   "scope": "LMA 36 certainly; LMA 25 with lower confidence; all locality-minimum-eligible rows in Mississippi and Ohio.",
+   "dependency_path": [
+    "250078 included / 360068 no longer rural",
+    "wage data and hours in the LMA averages",
+    "LMA labor cost factor",
+    "locality minimum for urban LMAs in the same State"
+   ],
+   "evidence": [
+    {
+     "page": null,
+     "quote": "25\tMISSISSIPPI\tMS\t25\t40.6824\t40.4471\t0.7112\t0.7919\t0.7112\t0.7919"
+    },
+    {
+     "page": null,
+     "quote": "36\tOHIO\tOH\t36\t48.8740\t46.7508\t0.8812\t0.9170\t0.8812\t0.9170"
+    },
+    {
+     "page": 49804,
+     "quote": "we finalized a policy to include facilities with Sec.  712.103 reassignment along with geographically rural facilities in all rural labor cost factor calculations"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Tables_1A_-_1E.txt"
+   },
+   "artifact": "FY 2027 Tables 1A-1E, national adjusted operating base unit rates, capital Federal rate, and EXF standard Federal payment rates",
+   "what_changes": "All rate cells that reflect the FY 2027 labor cost factor aggregate offset, geographic reassignment aggregate offset, locality-minimum aggregate offset, cap/transition aggregate offset, and EXF area-wage aggregate offset must change. This includes all four update scenarios in Tables 1A-1C, the capital Federal rate in Table 1D, and the full and reduced EXF rates in Table 1E. Non-offset components do not change.",
+   "scope": "The offset-dependent rate cells; not the statutory update percentages themselves.",
+   "dependency_path": [
+    "corrected labor cost factor inputs",
+    "recomputed aggregate offset factors",
+    "base unit rates, capital Federal rate, EXF standard Federal rate"
+   ],
+   "evidence": [
+    {
+     "page": 50372,
+     "quote": "Section 2186(d)(3)(E)(i) of the Act requires us to update the facility labor cost factor on an annual basis beginning October 1, 1993. This provision also requires us to make any updates or adjustments to the labor cost factor in a manner that ensures that aggregate payments to facilities are not affected by the change in the labor cost factor, or offset-neutral."
+    },
+    {
+     "page": 50374,
+     "quote": "The following table is a summary of the FY 2027 aggregate offset factors, as discussed in the previous sections."
+    },
+    {
+     "page": 50399,
+     "quote": "we determined a FY 2027 EXF PPS standard Federal payment rate area wage level adjustment aggregate offset factor of 1.002679"
+    }
+   ],
+   "recompute": {
+    "formula_quote": "Accordingly, we are establishing an EXF PPS standard Federal payment rate of $52,132.76 (calculated as $50,824.51 x 1.023 x 1.002679) for FY 2027.",
+    "page": 50396
+   },
+   "confidence": 0.8
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_8A.txt"
+   },
+   "artifact": "FY 2027 Table 8A, statewide average operating CRTs for acute care facilities",
+   "what_changes": "The Mississippi urban and rural statewide average operating CRT values must change because CCN 250078's cost report must be included in the ARS CRT calculation. Any national average used for missing-state values may also change.",
+   "scope": "Mississippi rows; possible national average fallback.",
+   "dependency_path": [
+    "250078 included as ARS",
+    "its cost report enters the CRTs used for statewide averages",
+    "Table 8A Mississippi values"
+   ],
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "Using the FY 2024 cost report data, we removed CAHs, SBCs, Indian Health Service facilities, all inclusive rate facilities, and cost reports that represented time periods of less than 1 year (365 days)."
+    },
+    {
+     "page": null,
+     "quote": "\"TABLE 8A.\ufffdFY 2027 STATEWIDE AVERAGE OPERATING COST RATIOS (CRTs) FOR ACUTE CARE FACILITIES (Urban and Rural) - FINAL RULE\""
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_8B.txt"
+   },
+   "artifact": "FY 2027 Table 8B, statewide average capital CRTs for acute care facilities",
+   "what_changes": "The Mississippi capital CRT must change because 250078's cost report must be included in the ARS capital CRT calculation.",
+   "scope": "Mississippi row.",
+   "dependency_path": [
+    "250078 included as ARS",
+    "its cost report enters capital CRT calculation",
+    "Table 8B Mississippi value"
+   ],
+   "evidence": [
+    {
+     "page": 49676,
+     "quote": "Using the FY 2024 cost report data, we removed CAHs, SBCs, Indian Health Service facilities, all inclusive rate facilities, and cost reports that represented time periods of less than 1 year (365 days)."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_8C.txt"
+   },
+   "artifact": "FY 2027 Table 8C, statewide average total CRTs for EXFs",
+   "what_changes": "The Mississippi urban and rural total CRT values must change because EXF statewide average total CRTs are based on ARS total CRT data, which changes with the inclusion of 250078.",
+   "scope": "Mississippi rows.",
+   "dependency_path": [
+    "250078 included as ARS",
+    "ARS total CRT data changes",
+    "EXF statewide average total CRT for Mississippi changes"
+   ],
+   "evidence": [
+    {
+     "page": 50401,
+     "quote": "we are using our established methodology for determining the EXF PPS statewide average CRTs"
+    },
+    {
+     "page": 50401,
+     "quote": "based on the most recent complete ARS ``total CRT'' data from the March 2026 update of the PSF"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 50383,
+    "table_file": null
+   },
+   "artifact": "FY 2027 excess-cost deductible-loss cost threshold",
+   "what_changes": "The finalized $49,346 threshold, the alternative $49,728 value, total excess-cost payments of $4,660,920,375, and total operating Federal payments of $86,015,121,737 must be recalculated because the threshold simulation uses the corrected labor cost factors and CRTs.",
+   "scope": "The threshold and the totals stated with it; the 5.14 percent target methodology is unchanged.",
+   "dependency_path": [
+    "corrected labor cost factor and CRT inputs",
+    "excess-cost threshold simulation",
+    "deductible-loss amount and shown totals"
+   ],
+   "evidence": [
+    {
+     "page": 50383,
+     "quote": "As discussed previously, for purposes of estimating the final excess-cost threshold for FY 2027, we used a labor cost factor that reflects the policies discussed in this final rule."
+    },
+    {
+     "page": 50383,
+     "quote": "Under this approach, we determined a threshold of $49,346 and calculated total excess-cost payments of $ 4,660,920,375 and total operating Federal payments of $86,015,121,737."
+    },
+    {
+     "page": 50383,
+     "quote": "We note that, if calculated without applying our methodology for incorporating an estimate of excess-cost reconciliation in the determination of the excess-cost threshold, the threshold would be $49,728."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.7
+  },
+  {
+   "location": {
+    "page": 50384,
+    "table_file": null
+   },
+   "artifact": "Estimated capital excess-cost percentage and capital excess-cost adjustment factor",
+   "what_changes": "The stated 3.23 percent estimate and the 0.9677 capital excess-cost adjustment factor must be recalculated if the CRT and labor-cost inputs change.",
+   "scope": "The 3.23 percent estimate and 0.9677 factor.",
+   "dependency_path": [
+    "corrected CRT/labor inputs",
+    "capital excess-cost estimate",
+    "capital Federal rate excess-cost adjustment"
+   ],
+   "evidence": [
+    {
+     "page": 50384,
+     "quote": "we estimate that capital excess-cost payments would equal 3.23 percent of capital payments based on the Federal rate (which reflects our methodology discussed previously to incorporate an estimate of capital excess-cost reconciliation)."
+    },
+    {
+     "page": 50384,
+     "quote": "Accordingly, we applied an excess-cost adjustment factor of 0.9677 in determining the capital Federal rate for FY 2027."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "artifact": "Count of ARS acute care facilities in the impact analysis",
+   "what_changes": "The stated 3,005 ARS acute care facilities must become 3,006 because 250078 is a current ARS facility and must be included.",
+   "scope": "The count only; category counts in Table I may also change depending on 250078's characteristics.",
+   "dependency_path": [
+    "250078 is a current ARS facility",
+    "included in ARS impact-analysis universe",
+    "count changes from 3,005 to 3,006"
+   ],
+   "evidence": [
+    {
+     "page": 50413,
+     "quote": "As of March 2026, there were 3,005 ARS acute care facilities included in our analysis."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50446,
+    "table_file": null
+   },
+   "artifact": "Capital impact-analysis universe count",
+   "what_changes": "The stated universe of 3,005 facilities must change to 3,006.",
+   "scope": "The count; capital payment percentages by category may also change.",
+   "dependency_path": [
+    "250078 included in ARS universe",
+    "capital impact simulation universe count"
+   ],
+   "evidence": [
+    {
+     "page": 50446,
+     "quote": "using a universe of 3,005 facilities."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.85
+  },
+  {
+   "location": {
+    "page": 50451,
+    "table_file": null
+   },
+   "artifact": "EXF standard Federal payment rate case payment increase",
+   "what_changes": "The projected 2.2 percent increase must be recalculated because EXF labor cost factors use the same corrected acute-care wage data and the EXF area-wage aggregate offset factor changes.",
+   "scope": "The 2.2 percent figure; category results in Table IV may change.",
+   "dependency_path": [
+    "corrected acute-care wage data",
+    "EXF labor cost factors and area-wage aggregate offset",
+    "EXF payment per discharge changes"
+   ],
+   "evidence": [
+    {
+     "page": 49977,
+     "quote": "we are continuing to employ our historical practice of using the same data we used to compute the FY 2027 acute care facility inpatient labor cost factor"
+    },
+    {
+     "page": 50451,
+     "quote": "we project a 2.2 percent increase in payments to EXF PPS standard Federal payment rate cases for FY 2027"
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.65
+  },
+  {
+   "location": {
+    "page": 50452,
+    "table_file": null
+   },
+   "artifact": "Aggregate EXF PPS payment increase",
+   "what_changes": "The estimated $2.490 billion, $2.436 billion, and $54 million figures must be recalculated if EXF per-discharge payments change.",
+   "scope": "The three stated dollar amounts.",
+   "dependency_path": [
+    "corrected EXF labor cost factors and aggregate offset",
+    "EXF per-discharge payments",
+    "aggregate EXF payment totals"
+   ],
+   "evidence": [
+    {
+     "page": 50452,
+     "quote": "we estimate that aggregate FY 2027 EXF PPS payments to EXF PPS standard Federal payment rate cases will be approximately $2.490 billion, as compared to estimated aggregate FY 2026 EXF PPS payments of approximately $2.436 billion, resulting in an estimated overall increase in payments of approximately $54 million."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.6
+  },
+  {
+   "location": {
+    "page": 50458,
+    "table_file": null
+   },
+   "artifact": "RFA count of small entities among ARS facilities",
+   "what_changes": "The stated 3,005 ARS facilities must become 3,006. The 1,385 small-entity count changes only if 250078 meets the small-entity size standard, which the record does not establish.",
+   "scope": "The 3,005 count certainly; the 1,385 count conditionally.",
+   "dependency_path": [
+    "250078 included in ARS universe",
+    "RFA facility count",
+    "small-entity count if size standard met"
+   ],
+   "evidence": [
+    {
+     "page": 50458,
+     "quote": "Using these assumptions, we estimate that of the 3,005 ARS facilities, approximately 1,385 are small entities, and of the 319 EXFs, approximately 147 are small entities."
+    }
+   ],
+   "recompute": null,
+   "confidence": 0.75
+  }
+ ],
+ "unaffected_checked": [
+  {
+   "artifact": "FY 2027 Table 5, CRG group weights and geometric/arithmetic mean length of stay",
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-FR_Table_5.txt"
+   },
+   "reason": "The corrections change labor cost factors and payment offsets, not the CRG classification or relative group weights. The labor cost factor aggregate offsets are applied to payment rates, not to CRG weights.",
+   "evidence": [
+    {
+     "page": 50372,
+     "quote": "Section 2186(d)(3)(E)(i) of the Act requires us to update the facility labor cost factor on an annual basis beginning October 1, 1993. This provision also requires us to make any updates or adjustments to the labor cost factor in a manner that ensures that aggregate payments to facilities are not affected by the change in the labor cost factor, or offset-neutral."
+    }
+   ]
+  },
+  {
+   "artifact": "FY 2027 Table 6B, new procedure codes",
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_6B_-_New_Procedure_Codes_-_FY_2027.txt"
+   },
+   "reason": "The table lists ICD-10-PCS code assignments to CRGs. The corrections do not change the ICD-10-PCS codes, O.R. designations, or CRG assignments.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "TABLE 6B - NEW PROCEDURE CODES"
+    }
+   ]
+  },
+  {
+   "artifact": "FY 2027 Table 10.1, CMORE CT System relevant ICD-10-PCS codes",
+   "location": {
+    "page": null,
+    "table_file": "tables/2027-DCF-1849-F_Table_10_Series_(10.1.).txt"
+   },
+   "reason": "The table lists ICD-10-PCS codes for the CMORE Breakthrough Device indication. It is not derived from labor cost factor, wage data, CRT, or reassignment inputs.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "Table 10.1 - CMORE\ufffd CT System"
+    }
+   ]
+  },
+  {
+   "artifact": "FY 2027 Table 4B, Lindell counties",
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_4B.txt"
+   },
+   "reason": "The corrections concern an SBC exclusion and a canceled \u00a7712.103 rural reassignment, not a Lindell redesignation under \u00a72186(d)(8)(B). No Lindell county designation is changed by the stated facts.",
+   "evidence": [
+    {
+     "page": null,
+     "quote": "TABLE 4B. - COUNTIES REDESIGNATED UNDER SECTION 2186(d)(8)(B) of the Act (LINDELL COUNTIES) - FY 2027 FINAL RULE"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1840-FR_Table_18_.txt"
+   },
+   "artifact": "HNA unreimbursed service payment Component 3 values",
+   "why": "If CCN 250078 is projected to receive HNA payments in FY 2027, its Component 3 would enter the denominator and the scaling factor, which would change all Component 3 values in Table 18. The record does not state whether 250078 is HNA-eligible."
+  },
+  {
+   "location": {
+    "page": null,
+    "table_file": "tables/DCF-1849-F_Table_4A.txt"
+   },
+   "artifact": "Counties eligible for the out-migration adjustment",
+   "why": "Out-migration eligibility depends on county-level average hourly wage comparisons and commuting patterns. The corrections change wage data and reassignment status for two facilities, but the record does not identify their counties or show that any county crosses the eligibility threshold."
+  },
+  {
+   "location": {
+    "page": 50413,
+    "table_file": null
+   },
+   "artifact": "Estimated $2.9 billion increase in ARS payments and Table I category results",
+   "why": "The count changes, and labor cost factor/locality-minimum changes redistribute payments. The aggregate total may change, but the record does not provide enough data to compute the net effect, and several labor cost factor changes are offset-neutral."
+  },
+  {
+   "location": {
+    "page": 50458,
+    "table_file": null
+   },
+   "artifact": "Rural ARS facility impact percentages and bed-size category counts",
+   "why": "The corrections change rural labor cost factors and may add one facility to a bed-size category, but the record does not state 250078's bed size or rural/urban status, and 360068's rural status change affects the rural category."
+  }
+ ],
+ "notes": "The two corrected inputs propagate through the FY 2027 labor cost factor, locality minimum, aggregate offset factors, cost-to-charge ratios, excess-cost threshold, EXF wage adjustment, and impact counts. Exact new values are not computed here because the record does not provide all facility characteristics or the full ratesetting model. Table 5 and the code-assignment tables are not affected."
+}

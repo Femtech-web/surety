@@ -1,4 +1,4 @@
-import { formatDuration, formatInt, formatOffset, formatUsd } from "@/lib/format";
+import { formatCount, formatDuration, formatInt, formatOffset, formatUsd } from "@/lib/format";
 import { conditionsOf, explanationText, type InvestigationState } from "@/lib/investigation";
 import { PHASE, describeRule } from "@/lib/vocabulary";
 
@@ -16,7 +16,7 @@ export function VerdictPanel({ state, supported, unresolved }: Props) {
   const stoppedShort = state.phase === "refused" || state.phase === "escalated";
 
   return (
-    <div className="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
+    <div className="grid gap-x-12 gap-y-8 grid-cols-1 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
       <div>
         <p className="display text-[clamp(2.75rem,6vw,4.25rem)]" style={{ color: phase.tone }}>
           {phase.label}
@@ -47,7 +47,7 @@ export function VerdictPanel({ state, supported, unresolved }: Props) {
           <Figure label="Supported findings" value={formatInt(supported)} />
           <Figure
             label="May remain unfound"
-            value={widest === undefined || assessment?.estimates.length === 0 ? "—" : `≤ ${formatInt(Math.round(widest))}`}
+            value={widest === undefined || assessment?.estimates.length === 0 ? "—" : `≤ ${formatCount(widest)}`}
             note="95% upper bound"
             tone="var(--estimated)"
           />

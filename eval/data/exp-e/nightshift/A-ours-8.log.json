@@ -1,0 +1,18 @@
+{
+ "model": "subq-savant-1.4",
+ "request_sha256": "ce29a5bae14284c9e86937baab1ff688b15ea04a6826eec73354a469ff2b6e75",
+ "response_sha256": "66b36ed19f76d4e4642333b819159b69bbdef5e34695a39467e58c4d28c96a9f",
+ "effort": "high",
+ "cache_key": "nightshift-holdout-A",
+ "tokens": {
+  "input": 2888856,
+  "cached": 2888832,
+  "output": 35410
+ },
+ "cost_usd": 0.046596,
+ "secs": 420.0,
+ "ttft": 389.3,
+ "retries": [
+  "TimeoutError: The read operation timed out"
+ ]
+}

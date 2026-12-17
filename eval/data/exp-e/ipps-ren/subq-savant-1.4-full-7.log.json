@@ -1,0 +1,31 @@
+{
+ "arm": "full",
+ "model": "subq-savant-1.4",
+ "run": 7,
+ "calls": [
+  {
+   "secs": 301.2,
+   "ttft": 246.90959429740906,
+   "usage": {
+    "prompt_tokens": 1549220,
+    "completion_tokens": 23600,
+    "total_tokens": 1572820,
+    "prompt_tokens_details": {
+     "cached_tokens": 1549184
+    },
+    "completion_tokens_details": {
+     "reasoning_tokens": 18125
+    }
+   },
+   "finish": "stop"
+  }
+ ],
+ "tool_calls": 0,
+ "wall_secs": 301.3,
+ "tokens": {
+  "input": 1549220,
+  "cached": 1549184,
+  "output": 23600
+ },
+ "cost_usd_list": 0.0273
+}

@@ -7,8 +7,10 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import threading
 import time
+import uuid
 
 from fastapi import FastAPI, Header, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -28,11 +30,19 @@ DAILY_BUDGET = float(os.environ.get("SURETY_DAILY_BUDGET_USD", "5"))
 CORPORA_FILE = os.environ.get("SURETY_CORPORA", "corpora.json")
 
 
-def load_corpora() -> dict:
-    if not os.path.exists(CORPORA_FILE):
+MAX_UPLOAD_CHARS = int(os.environ.get("SURETY_MAX_UPLOAD_CHARS", str(13_000_000)))  # about 3.5M tokens, Savant's practical window
+
+
+def _read(path: str) -> dict:
+    if not os.path.exists(path):
         return {}
-    with open(CORPORA_FILE) as f:
+    with open(path) as f:
         return json.load(f)
+
+
+def load_corpora() -> dict:
+    """Registered corpora, plus corpora uploaded through the API (content-addressed under var/corpora)."""
+    return {**_read(CORPORA_FILE), **_read(os.path.join(VAR, "corpora.json"))}
 
 
 class StartRequest(BaseModel):
@@ -41,6 +51,44 @@ class StartRequest(BaseModel):
     question: str | None = None
     change: str | None = None
     budget_usd: float = Field(default=1.0, gt=0)
+
+
+class UploadFile(BaseModel):
+    path: str = Field(min_length=1, max_length=300, pattern=r"^[\w .()/-]+\.(txt|md)$")
+    text: str
+
+
+class UploadRequest(BaseModel):
+    name: str = Field(min_length=1, max_length=120)
+    description: str = Field(default="", max_length=500)
+    files: list[UploadFile] = Field(min_length=1, max_length=2000)
+
+
+def save_upload(req: UploadRequest) -> dict:
+    if any(".." in f.path.split("/") or f.path.startswith("/") for f in req.files):
+        raise HTTPException(400, "file paths must be relative and stay inside the corpus")
+    chars = sum(len(f.text) for f in req.files)
+    if chars > MAX_UPLOAD_CHARS:
+        raise HTTPException(413, f"the record is {chars:,} characters; the limit is {MAX_UPLOAD_CHARS:,} (about 3.5M tokens)")
+    staging = os.path.join(VAR, "corpora", "staging-" + uuid.uuid4().hex[:8])
+    for f in req.files:
+        dest = os.path.join(staging, f.path)
+        os.makedirs(os.path.dirname(dest), exist_ok=True)
+        with open(dest, "w", encoding="utf-8") as fh:
+            fh.write(f.text)
+    corpus = Corpus.load(staging, req.name)
+    final = os.path.join(VAR, "corpora", corpus.sha256[:16])
+    if os.path.exists(final):
+        shutil.rmtree(staging)
+    else:
+        os.replace(staging, final)
+    key = f"upload-{corpus.sha256[:12]}"
+    registry = _read(os.path.join(VAR, "corpora.json"))
+    registry[key] = {"path": final, "description": req.description or f"Uploaded record: {req.name}", "name": req.name,
+                     "documents": len(corpus.documents), "tokens": round(corpus.chars / 3.8), "uploaded": True}
+    with open(os.path.join(VAR, "corpora.json"), "w") as fh:
+        json.dump(registry, fh, indent=1)
+    return {"corpus": key, "sha256": corpus.sha256, "documents": len(corpus.documents), "estimated_tokens": round(corpus.chars / 3.8)}
 
 
 class Manager:
@@ -106,7 +154,12 @@ def create_app(manager: Manager | None = None) -> FastAPI:
 
     @api.get("/api/corpora")
     def corpora():
-        return [{"name": k, **{x: v.get(x) for x in ("description", "task", "question", "change", "documents", "tokens")}} for k, v in load_corpora().items()]
+        return [{"name": k, **{x: v.get(x) for x in ("description", "task", "question", "change", "documents", "tokens", "uploaded")}}
+                for k, v in load_corpora().items()]
+
+    @api.post("/api/corpora", status_code=201)
+    def upload(req: UploadRequest):
+        return save_upload(req)
 
     @api.post("/api/investigations", status_code=202)
     def start(req: StartRequest, x_subq_key: str | None = Header(default=None)):

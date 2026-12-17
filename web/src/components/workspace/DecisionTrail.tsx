@@ -61,17 +61,19 @@ function DecisionItem({ index, d, t0, run, contributions }: { index: number; d: 
         <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
           <p className="text-[1.0625rem]">
             <span className="font-medium" style={tone ? { color: tone } : undefined}>{actionPhrase(d)}</span>
-            <span className="ml-2 font-mono text-[0.8125rem] text-ink-2">{d.rule}</span>
+            <span className="ml-2 font-mono text-[0.8125rem] text-ink-2" title={describeRule(d.rule)}>{d.rule}</span>
           </p>
           <span className="num font-mono text-xs text-ink-3" title="Recorded time since the investigation was created">
             event {d.seq} · {formatOffset(d.t - t0)}
           </span>
         </div>
-        <p className="mt-0.5 text-sm text-ink-3">{describeRule(d.rule)}</p>
         {d.action === "run" && d.strategy ? (
           <p className="mt-2 text-ink-2">{describeStrategy(strategyName(d.strategy))}.</p>
         ) : null}
-        <p className={`mt-2 ${final ? "text-ink" : "text-ink-2"}`}>{withoutRetired(text)}</p>
+        <p className={`mt-2 ${final ? "text-ink" : "text-ink-2"}`}>
+          <span className="text-ink-3">Recorded reason: </span>
+          {withoutRetired(text)}
+        </p>
         {retired.length > 0 ? (
           <ul className="mt-2 space-y-1 text-sm">
             {retired.map((r) => (
@@ -109,13 +111,10 @@ function RunLine({ run, t0, contribution }: { run: Run; t0: number; contribution
       ) : run.status === "failed" ? (
         <p className="mt-1 text-refused">Failed: {run.error}</p>
       ) : (
-        <p className="num mt-1 flex flex-wrap gap-x-3 gap-y-1 text-ink-2">
+        <p className="num mt-1 flex flex-wrap gap-x-4 gap-y-1 text-ink-2">
           <span>{formatUsd(run.usage?.cost_usd ?? 0)}</span>
-          <span aria-hidden="true" className="text-rule-2">·</span>
           <span>{formatDuration(run.wallSeconds)}</span>
-          <span aria-hidden="true" className="text-rule-2">·</span>
           <span>{plural(run.findingIds.length, "finding")}</span>
-          <span aria-hidden="true" className="text-rule-2">·</span>
           {contribution && contribution.newSupported > 0 ? (
             <span className="font-medium text-supported">+{formatInt(contribution.newSupported)} new supported</span>
           ) : contribution && contribution.pending > 0 ? (

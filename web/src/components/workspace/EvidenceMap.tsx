@@ -141,7 +141,7 @@ function Record({ layout, scale, base, boundaries, width }: { layout: CorpusLayo
       ) : null}
       <g className="font-mono" fill="var(--ink-3)" fontSize={10.5}>
         <text x={0} y={base + STRIP + BELOW - 4}>0</text>
-        <text x={width} y={base + STRIP + BELOW - 4} textAnchor="end">{`${formatTokens(layout.tokens)} tokens`}</text>
+        <text x={width} y={base + STRIP + BELOW - 4} textAnchor="end">{`${layout.tokens >= 1_000_000 ? formatTokens(layout.tokens) : formatInt(layout.tokens)} tokens`}</text>
       </g>
     </g>
   );

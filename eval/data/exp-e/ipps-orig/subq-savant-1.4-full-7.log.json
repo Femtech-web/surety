@@ -1,0 +1,22 @@
+{
+ "arm": "full",
+ "model": "subq-savant-1.4",
+ "run": 7,
+ "calls": [
+  {
+   "secs": 527.4,
+   "ttft": 463.46808910369873,
+   "usage": null,
+   "finish": null
+  }
+ ],
+ "tool_calls": 0,
+ "raw_tail": " reclassified values may change because CCN 250078 is an MGCRB reclass to 25060.\",\n      \"scope\": \"all wage-index/GAF and reclassified wage-index/GAF columns; rows 36 and 45780 change directly as well as through budget neutrality; frontier-floor areas fixed at 1.0000 may not change\",\n      \"dependency_path\": [\"CCN 360068 no longer rural and CCN 250078 included\", \"area wage data and rural-floor factor change\", \"Table 3 CBSA wage indexes and GAFs change\"],\n      \"evidence\": [\n        {\"page\": null, \"quote\": \"36\\tOHIO\\tOH\\t36\\t48.8740\\t46.7508\\t0.8812\\t0.9170\\t0.8812\\t0.9170\"},\n        {\"page\": null, \"quote\": \"45780\\t\\\"Toledo, OH\\\"\\tOH\\t36\\t52.5105\\t50.5240\\t0.8812\\t0.9170\\t0.8812\\t0.9170\"},\n        {\"page\": null, \"quote\": \"25060\\t\\\"Gulfport-Biloxi, MS\\\"\\tMS\\t25\\t43.9571\\t43.1138\\t0.7274\\t0.8042\\t0.7274\\t0.8042\"}\n      ],\n      \"recompute\": {\"formula_quote\": null, \"page\": null},\n      \"confidence\": 0.8\n    },\n    {\n      \"location\": {\"page\": null, \"table_file\": \"tables/CMS-1849-F_Table_8A.txt\"},\n      \"artifact\": \"Table 8A, statewide average operating CCRs\",\n      \"what_changes\": \"The Mississippi urban and rural operating CCRs must be recalculated because CCN 250078, a Mississippi IPPS hospital, was wrongly removed as an REH from the cost-report data used for the statewide averages.\",\n      \"scope\": \"the Mississippi row certainly; other rows only if they use an average recalculated from Mississippi data (they are state-specific, so likely none)\",\n      \"dependency_path\": [\"CCN 250078 wrongly removed as REH\", \"cost report included in statewide average CCR calculation\", \"Mississippi operating CCRs change\"],\n      \"evidence\": [\n        {\"page\": null, \"quote\": \"Mississippi\\t0.207\\t0.282\"},\n        {\"page\": 49676, \"quote\": \"Using the FY 2024 cost report data, we removed CAHs, REHs, Indian Health Service hospitals, all inclusive rate hospitals, and cost reports that represented time periods of less than 1 year (365 days).\"}\n      ],\n      \"recompute\": {\"formula_quote\": null,",
+ "wall_secs": 527.5,
+ "tokens": {
+  "input": 0,
+  "cached": 0,
+  "output": 0
+ },
+ "cost_usd_list": 0.0
+}

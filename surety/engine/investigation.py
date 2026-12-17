@@ -50,14 +50,14 @@ class ResponseCache:
         self.root = root
         os.makedirs(root, exist_ok=True)
 
-    def get_or_call(self, model: LongContextModel, user: str, cache_key: str, slot: str) -> tuple[Completion, bool]:
+    def get_or_call(self, model: LongContextModel, user: str, cache_key: str, slot: str, on_first_token=None) -> tuple[Completion, bool]:
         """`slot` names the run and call: a resumed run reuses its own responses, while a new run always samples afresh."""
         key = digest({"model": model.name, "system": SYSTEM, "user": user, "slot": slot})
         path = os.path.join(self.root, key + ".json")
         if os.path.exists(path):
             with open(path, encoding="utf-8") as f:
                 return Completion.model_validate_json(f.read()), True
-        c = model.complete(SYSTEM, user, cache_key=cache_key)
+        c = model.complete(SYSTEM, user, cache_key=cache_key, on_first_token=on_first_token)
         tmp = path + ".tmp"
         with open(tmp, "w", encoding="utf-8") as f:
             f.write(c.model_dump_json())
@@ -162,7 +162,11 @@ class Investigation:
         calls: list[dict] = []
 
         def complete(user: str, key: str) -> Completion:
-            c, cached = self.cache.get_or_call(self.model, user, key, f"{run_id}|{key}")
+            def started(seconds: float) -> None:
+                self.journal.append("run_progress", {"run_id": run_id, "call": key, "first_token_seconds": seconds,
+                                                     "meaning": "the model has processed its whole input and is writing"})
+
+            c, cached = self.cache.get_or_call(self.model, user, key, f"{self.id}|{run_id}|{key}", started)
             calls.append({"model": c.model, "finish": c.finish, "first_token_seconds": c.first_token_seconds,
                           "usage": c.usage.model_dump(), "from_response_cache": cached, "response_sha256": digest(c.text)})
             return c

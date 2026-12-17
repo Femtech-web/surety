@@ -59,3 +59,14 @@ def test_guardrails(client):
     assert client.post("/api/investigations", json={"corpus": "acts", "task": "contradictions", "budget_usd": 99}).status_code == 400
     assert client.post("/api/investigations", json={"corpus": "acts", "task": "poetry"}).status_code == 422
     assert client.post("/api/investigations", json={"corpus": "acts", "task": "change_impact"}).status_code == 400
+
+
+def test_bring_your_own_record(client):
+    files = [{"path": f"memo-{i}.txt", "text": "\n".join(f"line {k} of memo {i}" for k in range(50))} for i in range(3)]
+    r = client.post("/api/corpora", json={"name": "my memos", "files": files})
+    assert r.status_code == 201, r.text
+    key = r.json()["corpus"]
+    assert any(c["name"] == key and c["uploaded"] for c in client.get("/api/corpora").json())
+    assert client.post("/api/corpora", json={"name": "x", "files": files}).json()["corpus"] == key
+    assert client.post("/api/corpora", json={"name": "bad", "files": [{"path": "../escape.txt", "text": "x"}]}).status_code in (400, 422)
+    assert client.post("/api/corpora", json={"name": "bad", "files": [{"path": "a.exe", "text": "x"}]}).status_code == 422

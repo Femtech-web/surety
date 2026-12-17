@@ -27,7 +27,8 @@ class ModelError(RuntimeError):
 class LongContextModel(Protocol):
     name: str
 
-    def complete(self, system: str, user: str, *, cache_key: str, effort: str = "high", max_tokens: int = 100_000) -> Completion: ...
+    def complete(self, system: str, user: str, *, cache_key: str, effort: str = "high", max_tokens: int = 100_000,
+                 on_first_token=None) -> Completion: ...
 
 
 class DecisionModel(Protocol):
