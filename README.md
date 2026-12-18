@@ -25,30 +25,9 @@ every quote check, estimate and decision to stop or refuse is deterministic, sig
 
 </div>
 
-Surety is investigation assurance for large document collections. SubQ Savant finds statements that conflict across documents, or every place a change affects. Surety checks each finding against the source, reads again to estimate what may still be missing, and decides by fixed rules whether to stop, keep looking or refuse. The decision is recorded in a signed receipt anyone can re-check offline. Finding is the input; a checkable answer to "have we found enough?" is what Surety adds. It never claims a search was complete.
+Surety is investigation assurance for large document collections. It finds statements that conflict across documents, or every place a change affects, and checks every finding against the source. Then it answers what a list of findings cannot: is there enough evidence to stop?
 
-## Surety beside a strong search agent
-
-On finding things, a capable search agent kept pace. In a pre-registered, isolated test on Nightshift, Codex matched Surety's 29 in one of two runs, with no false findings in either. The difference is what happens after discovery.
-
-| Nightshift: 30 contradictions planted in 2.89M tokens | Surety v2.2 | Codex search agent, 2 runs | Could a search agent do it? |
-|---|---|---|---|
-| Contradictions found | 29 | 29 and 23 | Yes, it did |
-| Findings outside the answer key | 0 | 0, every quote exact | Yes, it did |
-| Estimate of what may remain | Three estimators (Chao2, jackknife, Chapman) with 95% intervals and stated assumptions | None; a list of possible gaps in prose | In principle, by repeating its whole search several times |
-| Decision to stop | Fixed published rules, which can refuse | Stopped when its searches ran dry | In principle, with rules written for it; the tested agent had none |
-| Re-checkable offline, without a model | Every quote check, estimate and decision | Its quotes; not its decision to stop | Partly: its reasoning is a transcript, not recomputable state |
-| Signed receipt | Hash-chained journal, Ed25519 signature | None | Yes, if built; the tested agent had none |
-| Measured cost | $0.48 | Not in dollars (subscription): 4.8M and 7.1M input tokens, mostly cached | — |
-| Duration | 24 min | About 31 and 34 min of awake time | — |
-
-Both are imperfect:
-- **Surety's estimate was wrong by one.** It said nothing remained while P29 was missing.
-- **Codex missed P18.** Its first run also left out 7 pairs it judged compatible: acknowledging an alert within 4 hours also meets a 72-hour limit, and the answer key counts such pairs.
-- **Their misses differ.** Together they found all 30.
-- **The test is small:** one benchmark and two agent runs. Isolation, frozen outputs, the audit and the deviations (the host slept during the agent's runs) are in [Experiment F](docs/research/RESULTS-F.md).
-
-**Why Savant matters to this.** Estimating what is still missing needs several full readings of the same record, because the estimate comes from how the readings overlap. Savant reads all 2.89M tokens in one request, and its prompt cache brings each further reading to about $0.04, against $0.30 for the first. Four readings and two support judgements cost $0.48 in all. Without Savant, each extra reading would be another full agent run, which took 4.8M–7.1M tokens and about half an hour here, or a pass over windows that cannot see pairs 2.57M tokens apart.
+Savant makes a new method practical. It reads millions of tokens in one request, and its prompt cache makes each further full reading cost cents. Surety therefore reads the same record several times and treats the readings as samples. Capture–recapture estimation turns their overlap into an estimate of what may still be missing, and fixed rules turn that estimate into a decision to stop, keep looking or refuse. A stop is a reasoned decision, never a claim of completeness.
 
 ## The problem
 
@@ -102,7 +81,7 @@ Savant does the long-context work, and code does everything that can be checked 
 - the same model over 128K-token windows found 2;
 - retrieval found 0.
 
-The two halves of each pair are too far apart for any window or retrieved excerpt to hold both. In the published replay, 19 of the supported pairs lie farther apart than a 128K window, and the farthest is 2.57M tokens. A search agent with tools is not bound by a window: each pair names the same subject in both halves, and search finds it (comparison above).
+The two halves of each pair are too far apart for any window or retrieved excerpt to hold both. In the published replay, 19 of the supported pairs lie farther apart than a 128K window, and the farthest is 2.57M tokens. A search agent with tools is not bound by a window: each pair names the same subject in both halves, and search finds it (comparison below).
 
 **Snap** was measured twice, as a page screener and as a support judge. It showed no useful signal (AUC 0.37 as a judge), so it is not used.
 
@@ -111,7 +90,6 @@ The two halves of each pair are too far apart for any window or retrieved excerp
 Every figure comes from receipts and scorers in this repository. Full results, including failures: [evaluation](https://surety-seven.vercel.app/docs/evaluation/), [`docs/evaluation.md`](docs/evaluation.md).
 
 - **Whole-record reading finds distant conflicts that windows and retrieval cannot**: the 21–29 versus 2 versus 0 above.
-  - **A strong search agent matched it** on discovery: see the comparison at the top and [Experiment F](docs/research/RESULTS-F.md).
 - **Checked evidence, honest stopping.** The final Nightshift investigation (policy v2.2) found 29 of 30, none wrong, for $0.48.
   - Its four readings agreed, so every estimate said nothing remained, yet P29 was missed by all of them. An earlier investigation had found P29.
   - Surety reports this rather than claiming completeness: a stop is never a guarantee.
@@ -120,6 +98,28 @@ Every figure comes from receipts and scorers in this repository. Full results, i
 - **It is not always the right tool.** Tracing a real Medicare correction through an 884-page rule, a search agent found 19 of 21 consequences, and whole-record reading found 4–13.
   - Surety reads that kind of record in sections too, and says when the evidence is not enough. The final Medicare investigation found 19 of the 33 pages CMS corrected, then refused to sign off: its estimates said up to 83 more findings might remain.
 - **A better judge did not materialise.** A structured adversarial judge (six separate checks and a sceptical second reading) was measured no better than the default, at 5–8 times the cost, so the default stays. See [`docs/research/judges.md`](docs/research/judges.md).
+
+### Surety beside a strong search agent
+
+[Experiment F](docs/research/RESULTS-F.md) ran an isolated Codex search agent (`gpt-6.1-sol`, no network, no access to the answer key, outputs frozen before scoring) on the same Nightshift record.
+
+| Nightshift: 30 contradictions planted in 2.89M tokens | Surety v2.2 | Codex search agent, 2 runs | Could a search agent add it? |
+|---|---|---|---|
+| Contradictions found | 29 | 29 and 23 | It did |
+| Findings outside the answer key | 0 | 0, every quote exact | It did |
+| Estimate of what may remain | Chao2, jackknife and Chapman, with 95% intervals and stated assumptions | None; possible gaps described in prose | In principle, by repeating its whole search |
+| Decision to stop | Fixed, published rules that can also refuse | When its searches stopped finding candidates | In principle, with rules written for it |
+| Re-checkable offline, without a model | Every quote check, estimate and decision | Its quotes | Partly: its reasoning is a transcript, not recomputable state |
+| Signed receipt | Hash-chained journal with an Ed25519 signature | None | If built |
+| Measured cost | $0.48 | Not priced (subscription); 4.8M and 7.1M input tokens, mostly cached | — |
+| Duration | 24 min | About 31 and 34 min, excluding time the host slept | — |
+
+**What the comparison establishes**
+- **Surety matched the strongest search-agent result.** Both found 29 of 30 with nothing outside the answer key.
+- **It adds what discovery alone does not provide:** a statistical estimate of what may remain, a deterministic stopping policy, and a signed receipt anyone can re-derive offline. The tested agent had none of these. An agent could be built to add them, as the last column notes.
+- **Savant's repeated whole-record reasoning is what makes this affordable.** The estimate comes from how several full readings overlap. Savant makes each reading of 2.89M tokens after the first about $0.04, so four readings and two support judgements cost $0.48. For the agent tested here, an extra pass was a new run of 4.8M–7.1M tokens and about half an hour; other agents and configurations will differ.
+- **The approaches are complementary.** Surety's run did not find P29, and neither agent run found P18; together they found all 30. The agent's first run also set aside 7 pairs it read as compatible limits: acknowledging an alert within 4 hours also meets a 72-hour limit. An independent search agent is a natural second method for Surety's estimates.
+- **Scope.** One benchmark, two agent runs and one agent configuration, and a stop remains a reasoned decision rather than a guarantee (above). The method, isolation audit and deviations are in [Experiment F](docs/research/RESULTS-F.md).
 
 ## Architecture
 
