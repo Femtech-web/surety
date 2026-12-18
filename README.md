@@ -25,7 +25,30 @@ every quote check, estimate and decision to stop or refuse is deterministic, sig
 
 </div>
 
-Surety investigates large document collections with SubQ Savant. It finds statements that conflict across documents, or every place a change affects, and checks each finding against the source. Then it tells you whether the evidence supports stopping or what is still uncertain. It never claims a search was complete.
+Surety is investigation assurance for large document collections. SubQ Savant finds statements that conflict across documents, or every place a change affects. Surety checks each finding against the source, reads again to estimate what may still be missing, and decides by fixed rules whether to stop, keep looking or refuse. The decision is recorded in a signed receipt anyone can re-check offline. Finding is the input; a checkable answer to "have we found enough?" is what Surety adds. It never claims a search was complete.
+
+## Surety beside a strong search agent
+
+On finding things, a capable search agent kept pace. In a pre-registered, isolated test on Nightshift, Codex matched Surety's 29 in one of two runs, with no false findings in either. The difference is what happens after discovery.
+
+| Nightshift: 30 contradictions planted in 2.89M tokens | Surety v2.2 | Codex search agent, 2 runs | Could a search agent do it? |
+|---|---|---|---|
+| Contradictions found | 29 | 29 and 23 | Yes, it did |
+| Findings outside the answer key | 0 | 0, every quote exact | Yes, it did |
+| Estimate of what may remain | Three estimators (Chao2, jackknife, Chapman) with 95% intervals and stated assumptions | None; a list of possible gaps in prose | In principle, by repeating its whole search several times |
+| Decision to stop | Fixed published rules, which can refuse | Stopped when its searches ran dry | In principle, with rules written for it; the tested agent had none |
+| Re-checkable offline, without a model | Every quote check, estimate and decision | Its quotes; not its decision to stop | Partly: its reasoning is a transcript, not recomputable state |
+| Signed receipt | Hash-chained journal, Ed25519 signature | None | Yes, if built; the tested agent had none |
+| Measured cost | $0.48 | Not in dollars (subscription): 4.8M and 7.1M input tokens, mostly cached | — |
+| Duration | 24 min | About 31 and 34 min of awake time | — |
+
+Both are imperfect:
+- **Surety's estimate was wrong by one.** It said nothing remained while P29 was missing.
+- **Codex missed P18.** Its first run also left out 7 pairs it judged compatible: acknowledging an alert within 4 hours also meets a 72-hour limit, and the answer key counts such pairs.
+- **Their misses differ.** Together they found all 30.
+- **The test is small:** one benchmark and two agent runs. Isolation, frozen outputs, the audit and the deviations (the host slept during the agent's runs) are in [Experiment F](docs/research/RESULTS-F.md).
+
+**Why Savant matters to this.** Estimating what is still missing needs several full readings of the same record, because the estimate comes from how the readings overlap. Savant reads all 2.89M tokens in one request, and its prompt cache brings each further reading to about $0.04, against $0.30 for the first. Four readings and two support judgements cost $0.48 in all. Without Savant, each extra reading would be another full agent run, which took 4.8M–7.1M tokens and about half an hour here, or a pass over windows that cannot see pairs 2.57M tokens apart.
 
 ## The problem
 
@@ -54,8 +77,7 @@ Surety splits an investigation along one line. **Savant does what needs a model*
 
 1. **Distant relations become visible.** A conflict is a relation between two places. Savant holds both in one request when they are millions of tokens apart, which windows and retrieval cannot (below).
 2. **Repeated readings become a measure of what may be missing.**
-   - Savant's prompt cache makes another full reading cheap: about $0.04 against $0.30 for the first, on 2.9M tokens.
-   - Surety treats each reading as a sample and applies capture–recapture estimation, as ecologists use to count unseen species, to estimate what no reading has found.
+   - Surety treats each cheap repeat reading as a sample and applies capture–recapture estimation, as ecologists use to count unseen species, to estimate what no reading has found.
    - It states the assumptions, and reports when they fail. In the final Nightshift run, all four readings missed the same item.
 3. **Model output becomes an auditable decision.**
    - Code checks every quote word for word, and fixed rules decide whether to keep looking.
@@ -78,12 +100,9 @@ Savant does the long-context work, and code does everything that can be checked 
 **What whole-record reading adds.** On a benchmark of 30 contradictions planted across 2.89M tokens of EU law:
 - one whole-record read found 21–29;
 - the same model over 128K-token windows found 2;
-- retrieval found 0;
-- an isolated search agent (Codex), searching the files with tools, found 29 and 23 in two runs.
+- retrieval found 0.
 
-The two halves of each pair are too far apart for any window or retrieved excerpt to hold both. In the published replay, 19 of the supported pairs lie farther apart than a 128K window, and the farthest is 2.57M tokens.
-
-A search agent has no window to fit: each planted pair names the same subject in both halves, and search finds it. What Savant gives Surety is the whole record in one cached request, about $0.04 after the first, so it can afford the repeated readings its estimates are built on.
+The two halves of each pair are too far apart for any window or retrieved excerpt to hold both. In the published replay, 19 of the supported pairs lie farther apart than a 128K window, and the farthest is 2.57M tokens. A search agent with tools is not bound by a window: each pair names the same subject in both halves, and search finds it (comparison above).
 
 **Snap** was measured twice, as a page screener and as a support judge. It showed no useful signal (AUC 0.37 as a judge), so it is not used.
 
@@ -92,7 +111,7 @@ A search agent has no window to fit: each planted pair names the same subject in
 Every figure comes from receipts and scorers in this repository. Full results, including failures: [evaluation](https://surety-seven.vercel.app/docs/evaluation/), [`docs/evaluation.md`](docs/evaluation.md).
 
 - **Whole-record reading finds distant conflicts that windows and retrieval cannot**: the 21–29 versus 2 versus 0 above.
-  - **A strong search agent matched it.** Isolated from the answer key, with no network, Codex found 29 and 23 of 30, every finding a planted pair and every quote exact; Surety v2.2 found 29. Neither estimated what it had missed, and their misses differ: together they found all 30. See [Experiment F](docs/research/RESULTS-F.md).
+  - **A strong search agent matched it** on discovery: see the comparison at the top and [Experiment F](docs/research/RESULTS-F.md).
 - **Checked evidence, honest stopping.** The final Nightshift investigation (policy v2.2) found 29 of 30, none wrong, for $0.48.
   - Its four readings agreed, so every estimate said nothing remained, yet P29 was missed by all of them. An earlier investigation had found P29.
   - Surety reports this rather than claiming completeness: a stop is never a guarantee.
