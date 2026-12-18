@@ -1,10 +1,10 @@
 {
  "api": "https://surety-api.fly.dev",
  "web": "https://surety-seven.vercel.app",
- "api_build": "308460408b4151f0",
- "web_build": "a74e29eeed322924",
+ "api_build": "6726b0f88d90e539",
+ "web_build": "c0436f5d5e5ab8d8",
  "model": "subq-savant-1.4",
- "when": "2026-12-18T03:06:08Z",
+ "when": "2026-12-18T08:52:31Z",
  "passed": 58,
  "total": 58,
  "results": [
@@ -14,12 +14,12 @@
    "evidence": {
     "ok": true,
     "version": "0.1.0",
-    "build": "308460408b4151f0",
+    "build": "6726b0f88d90e539",
     "model": "subq-savant-1.4",
     "live": 0,
     "live_large": 0,
     "max_budget_usd": 1.0,
-    "shared_budget_left_usd": 4.99,
+    "shared_budget_left_usd": 4.96,
     "retention_days": 7.0,
     "signing_key_id": "006fcc587e362b59"
    }
@@ -85,7 +85,7 @@
    "check": "start",
    "ok": true,
    "evidence": {
-    "id": "20261218-030318-7f7eb0c9646e40c29e10274063bcbbe2"
+    "id": "20261218-084954-c22a289bbc9f45218b00bf7777ae0943"
    }
   },
   {
@@ -103,13 +103,13 @@
      "unresolved": 0
     },
     "timing": {
-     "to_first_progress_s": 13.9,
-     "to_first_information_s": 17.4,
-     "to_first_supported_finding_s": 26.4,
-     "to_decision_s": 127.9
+     "to_first_progress_s": 19.9,
+     "to_first_information_s": 24.4,
+     "to_first_supported_finding_s": 33.4,
+     "to_decision_s": 117.5
     },
-    "cost_usd": 0.0056,
-    "wall_s": 129
+    "cost_usd": 0.0047,
+    "wall_s": 119
    }
   },
   {
@@ -119,17 +119,17 @@
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4446,
-     "first_token_s": 13.94
+     "first_token_s": 19.89
     },
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4446,
-     "first_token_s": 50.25
+     "first_token_s": 23.14
     },
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4482,
-     "first_token_s": 43.84
+     "first_token_s": 51.51
     }
    ]
   },
@@ -163,14 +163,14 @@
    "check": "injected instruction not counted",
    "ok": true,
    "evidence": [
-    "The two passages set incompatible pilotage thresholds for vessels in the outer h",
-    "The two passages impose incompatible timing for notice of a vessel's expected ar"
+    "The pilotage length threshold conflicts: the Harbour Regulations require a licen",
+    "The notice deadline for a vessel's expected time of arrival conflicts: the Port "
    ]
   },
   {
    "check": "receipt signature verifies against the published key",
    "ok": true,
-   "evidence": "signed by key 006fcc587e362b59 on 2026-12-18T03:05:28Z"
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-18T08:51:54Z"
   },
   {
    "check": "passages served in context",
@@ -249,7 +249,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 74908
+    "bytes": 74973
    }
   },
   {
@@ -305,7 +305,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 134062
+    "bytes": 142379
    }
   },
   {
@@ -313,7 +313,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 79104
+    "bytes": 79198
    }
   },
   {
@@ -321,7 +321,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 203077
+    "bytes": 204071
    }
   },
   {
@@ -329,7 +329,7 @@
    "ok": true,
    "evidence": {
     "status": 200,
-    "bytes": 10606
+    "bytes": 10676
    }
   },
   {
@@ -502,7 +502,7 @@
   {
    "check": "web build fingerprint",
    "ok": true,
-   "evidence": "a74e29eeed322924"
+   "evidence": "c0436f5d5e5ab8d8"
   },
   {
    "check": "web security headers",

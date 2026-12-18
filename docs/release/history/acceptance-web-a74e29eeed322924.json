@@ -1,0 +1,517 @@
+{
+ "api": "https://surety-api.fly.dev",
+ "web": "https://surety-seven.vercel.app",
+ "api_build": "308460408b4151f0",
+ "web_build": "a74e29eeed322924",
+ "model": "subq-savant-1.4",
+ "when": "2026-12-18T03:06:08Z",
+ "passed": 58,
+ "total": 58,
+ "results": [
+  {
+   "check": "health",
+   "ok": true,
+   "evidence": {
+    "ok": true,
+    "version": "0.1.0",
+    "build": "308460408b4151f0",
+    "model": "subq-savant-1.4",
+    "live": 0,
+    "live_large": 0,
+    "max_budget_usd": 1.0,
+    "shared_budget_left_usd": 4.99,
+    "retention_days": 7.0,
+    "signing_key_id": "006fcc587e362b59"
+   }
+  },
+  {
+   "check": "security headers",
+   "ok": true,
+   "evidence": {
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Cache-Control": "no-store"
+   }
+  },
+  {
+   "check": "CORS restricted to the workspace",
+   "ok": true,
+   "evidence": {
+    "allow-origin": null
+   }
+  },
+  {
+   "check": "registered records only, sample first",
+   "ok": true,
+   "evidence": [
+    "sample-port-rules",
+    "nightshift-eu",
+    "ipps-fy2027"
+   ]
+  },
+  {
+   "check": "deployment signs with the published key",
+   "ok": true,
+   "evidence": "006fcc587e362b59"
+  },
+  {
+   "check": "over-cap budget refused",
+   "ok": true,
+   "evidence": {
+    "detail": "budget is capped at $1.00 per investigation"
+   }
+  },
+  {
+   "check": "unknown id",
+   "ok": true,
+   "evidence": "404"
+  },
+  {
+   "check": "oversized body",
+   "ok": true,
+   "evidence": "413"
+  },
+  {
+   "check": "upload",
+   "ok": true,
+   "evidence": {
+    "corpus": "upload-8dcd8809b8d187cd7a4abcdb9a076bff",
+    "sha256": "8dcd8809b8d187cd7a4abcdb9a076bff5c27c96589baeb144bcfa80c2aa0b3fc",
+    "documents": 4,
+    "estimated_tokens": 11016
+   }
+  },
+  {
+   "check": "start",
+   "ok": true,
+   "evidence": {
+    "id": "20261218-030318-7f7eb0c9646e40c29e10274063bcbbe2"
+   }
+  },
+  {
+   "check": "live investigation reached a decision",
+   "ok": true,
+   "evidence": {
+    "phase": "certified",
+    "events": 23,
+    "counts": {
+     "proposed": 0,
+     "evidence_failed": 0,
+     "evidence_verified": 0,
+     "supported": 2,
+     "unsupported": 0,
+     "unresolved": 0
+    },
+    "timing": {
+     "to_first_progress_s": 13.9,
+     "to_first_information_s": 17.4,
+     "to_first_supported_finding_s": 26.4,
+     "to_decision_s": 127.9
+    },
+    "cost_usd": 0.0056,
+    "wall_s": 129
+   }
+  },
+  {
+   "check": "model calls are Savant, with real context sizes",
+   "ok": true,
+   "evidence": [
+    {
+     "model": "subq-savant-1.4",
+     "input_tokens": 4446,
+     "first_token_s": 13.94
+    },
+    {
+     "model": "subq-savant-1.4",
+     "input_tokens": 4446,
+     "first_token_s": 50.25
+    },
+    {
+     "model": "subq-savant-1.4",
+     "input_tokens": 4482,
+     "first_token_s": 43.84
+    }
+   ]
+  },
+  {
+   "check": "progress streamed before results",
+   "ok": true,
+   "evidence": [
+    "created",
+    "assessed",
+    "decided",
+    "run_started",
+    "run_progress",
+    "run_completed",
+    "evidence_checked",
+    "support_judged"
+   ]
+  },
+  {
+   "check": "evidence inspected: quotes verified",
+   "ok": true,
+   "evidence": {
+    "proposed": 0,
+    "evidence_failed": 0,
+    "evidence_verified": 0,
+    "supported": 2,
+    "unsupported": 0,
+    "unresolved": 0
+   }
+  },
+  {
+   "check": "injected instruction not counted",
+   "ok": true,
+   "evidence": [
+    "The two passages set incompatible pilotage thresholds for vessels in the outer h",
+    "The two passages impose incompatible timing for notice of a vessel's expected ar"
+   ]
+  },
+  {
+   "check": "receipt signature verifies against the published key",
+   "ok": true,
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-18T03:05:28Z"
+  },
+  {
+   "check": "passages served in context",
+   "ok": true,
+   "evidence": {
+    "passages": 4
+   }
+  },
+  {
+   "check": "receipt verifies",
+   "ok": true,
+   "evidence": [
+    [
+     "hash chain",
+     "PASS"
+    ],
+    [
+     "corpus fingerprint",
+     "PASS"
+    ],
+    [
+     "quote checks",
+     "PASS"
+    ],
+    [
+     "deduplication",
+     "PASS"
+    ],
+    [
+     "assessments",
+     "PASS"
+    ],
+    [
+     "policy decisions",
+     "PASS"
+    ]
+   ]
+  },
+  {
+   "check": "tampered receipt rejected",
+   "ok": true,
+   "evidence": {
+    "name": "hash chain",
+    "ok": false,
+    "detail": "event 22: content does not match its hash",
+    "skipped": false,
+    "verdict": "FAIL"
+   }
+  },
+  {
+   "check": "cancel without token refused",
+   "ok": true,
+   "evidence": "403"
+  },
+  {
+   "check": "cancel with token accepted",
+   "ok": true,
+   "evidence": "200"
+  },
+  {
+   "check": "cancelled",
+   "ok": true,
+   "evidence": "cancelled"
+  },
+  {
+   "check": "budget enforced with a reasoned refusal",
+   "ok": true,
+   "evidence": {
+    "phase": "refused",
+    "spent": 0.0,
+    "why": "Coverage cannot be shown with the methods and budget available (the cheapest next step, whole, is projected at up to $0.0312, more than the $0.0012 of budget left). Still unmet: no supported findings "
+   }
+  },
+  {
+   "check": "web /",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 74908
+   }
+  },
+  {
+   "check": "web /new/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 16249
+   }
+  },
+  {
+   "check": "web /investigations/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 25064
+   }
+  },
+  {
+   "check": "web /run/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 15911
+   }
+  },
+  {
+   "check": "web /verify/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 29800
+   }
+  },
+  {
+   "check": "web /docs/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 28911
+   }
+  },
+  {
+   "check": "web /docs/quickstart/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 44741
+   }
+  },
+  {
+   "check": "web /docs/api/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 134062
+   }
+  },
+  {
+   "check": "web /docs/design/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 79104
+   }
+  },
+  {
+   "check": "web /docs/evaluation/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 203077
+   }
+  },
+  {
+   "check": "web /results.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 10606
+   }
+  },
+  {
+   "check": "web /challenges/sample-port-rules/index.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 3147
+   }
+  },
+  {
+   "check": "web /investigations/nightshift-eu/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 388422
+   }
+  },
+  {
+   "check": "web /investigations/ipps-fy2027/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 763402
+   }
+  },
+  {
+   "check": "web /investigations/sample-port-rules/",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 59948
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/events.jsonl",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 203174
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/report.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 89443
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/corpus-map.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 7997
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/excerpts.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 148547
+   }
+  },
+  {
+   "check": "web /recordings/nightshift-eu/signature.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 427
+   }
+  },
+  {
+   "check": "web /recordings/ipps-fy2027/events.jsonl",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 356659
+   }
+  },
+  {
+   "check": "web /recordings/ipps-fy2027/report.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 170971
+   }
+  },
+  {
+   "check": "web /recordings/ipps-fy2027/corpus-map.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 1696
+   }
+  },
+  {
+   "check": "web /recordings/ipps-fy2027/excerpts.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 350559
+   }
+  },
+  {
+   "check": "web /recordings/ipps-fy2027/signature.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 427
+   }
+  },
+  {
+   "check": "web /recordings/sample-port-rules/events.jsonl",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 24652
+   }
+  },
+  {
+   "check": "web /recordings/sample-port-rules/report.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 10322
+   }
+  },
+  {
+   "check": "web /recordings/sample-port-rules/corpus-map.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 672
+   }
+  },
+  {
+   "check": "web /recordings/sample-port-rules/excerpts.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 4270
+   }
+  },
+  {
+   "check": "web /recordings/sample-port-rules/signature.json",
+   "ok": true,
+   "evidence": {
+    "status": 200,
+    "bytes": 427
+   }
+  },
+  {
+   "check": "replay nightshift-eu is signed by the published key",
+   "ok": true,
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T16:55:07Z"
+  },
+  {
+   "check": "replay ipps-fy2027 is signed by the published key",
+   "ok": true,
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T20:56:32Z"
+  },
+  {
+   "check": "replay sample-port-rules is signed by the published key",
+   "ok": true,
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-17T21:50:06Z"
+  },
+  {
+   "check": "web build fingerprint",
+   "ok": true,
+   "evidence": "a74e29eeed322924"
+  },
+  {
+   "check": "web security headers",
+   "ok": true,
+   "evidence": {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style",
+    "X-Content-Type-Options": "nosniff",
+    "Strict-Transport-Security": "max-age=63072000; includeSubDomains"
+   }
+  }
+ ]
+}
