@@ -60,13 +60,14 @@ def serve(monkeypatch, client):
 
 def test_a_hosted_record_downloads_and_matches_its_fingerprint(make_client, corpus_dir, tmp_path, monkeypatch, capsys):
     from surety.corpus.corpus import Corpus
+    (tmp_path / "table.txt").write_bytes("Fee \u00ae 2027: 40 euro\n".encode("cp1252"))  # not UTF-8, like the CMS tables
     expected = Corpus.load(corpus_dir).sha256
     serve(monkeypatch, make_client())
     (tmp_path / "work").mkdir()
     monkeypatch.chdir(tmp_path / "work")
     assert main(["download", "acts", "--api", "http://api"]) == 0
     assert Corpus.load(str(tmp_path / "work" / "acts")).sha256 == expected
-    assert "8 documents in acts" in capsys.readouterr().out
+    assert "9 documents in acts" in capsys.readouterr().out
 
 
 def test_uploaded_records_are_never_served(client):

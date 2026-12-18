@@ -438,7 +438,7 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
 
     @api.get("/api/corpora/{name}/files")
     def corpus_files(name: str, request: Request):
-        """A registered record's documents, byte for byte, so its receipts can be re-checked without the repository."""
+        """A registered record's documents as the engine reads them, so its receipts can be re-checked without the repository."""
         rl.check(client_of(request), "download")
         entry = registered().get(name)
         if not entry:
@@ -446,7 +446,7 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
         corpus = Corpus.load(entry["path"], name)
         files = []
         for d in corpus.documents:
-            with open(os.path.join(entry["path"], d.path), encoding="utf-8") as fh:
+            with open(os.path.join(entry["path"], d.path), encoding="utf-8", errors="replace") as fh:  # as Corpus.load reads it
                 files.append({"path": d.path, "text": fh.read()})
         return JSONResponse({"name": name, "sha256": corpus.sha256, "documents": len(files), "files": files})
 
