@@ -143,7 +143,7 @@ Assessments and decisions are re-derived under the policy version the receipt re
 - **Authenticity:** the deployment's signature shows who produced it.
 
 ```bash
-uv run surety verify events.jsonl <corpus> --signature signature.json     # trusts docs/release/receipt-signing-key.json
+uv run surety verify events.jsonl <corpus> --signature signature.json     # trusts the published key, built into the CLI
 ```
 
 ## 8. The web app

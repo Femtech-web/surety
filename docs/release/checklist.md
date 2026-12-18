@@ -102,7 +102,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
 
 ## 6. Continuous integration ✅
 
-- **Python job:** `uv sync --frozen`, 73 tests, `make corpora` (rebuilds the Nightshift record from its pinned public source), `make verify`.
+- **Python job:** `uv sync --frozen`, 81 tests, `make corpora` (rebuilds the Nightshift record from its pinned public source), `make verify`.
 - **Web job:** `pnpm install --frozen-lockfile`, lint, typecheck, build.
 - **Green on `49c70ba`,** the commit deployed.
 
@@ -114,4 +114,3 @@ It starts real investigations and spends about $0.01 of the shared budget.
 - **⚠️ Semantic prompt injection is mitigated, not prevented.**
 - **⚠️ Live outcomes can vary.** A live run reads afresh each time. Before the demo record's correction, one sample run in about ten refused (see `docs/evaluation.md`).
 - **⚠️ One stalled call's cost is unrecorded.** IPPS v2.2's fourth reading stalled for about 100 minutes before the deadline fix, and left no usage record.
-- **⚠️ The CLI's `--public-key` takes the base64 key itself.** Given a file path, it stops with a traceback. Omitting it uses the published key.

@@ -27,7 +27,7 @@ curl -s -X POST "$API/api/verify?corpus=sample-port-rules" --data-binary @events
         with its Ed25519 key. Check it against the published key, not against the key embedded in the signature file:
       </p>
       <Code label="shell">{`curl -s "$API/api/investigations/$ID/signature" -o signature.json
-uv run surety verify events.jsonl <record folder> --signature signature.json   # trusts docs/release/receipt-signing-key.json`}</Code>
+uv run surety verify events.jsonl <record folder> --signature signature.json   # trusts the published key below, built into the CLI`}</Code>
       <Code label="docs/release/receipt-signing-key.json">{JSON.stringify(key, null, 2)}</Code>
       <Note>
         <C>POST /api/verify</C> checks integrity only. A server cannot vouch for its own signature, so authenticity is checked offline with

@@ -38,7 +38,8 @@ def main(argv=None) -> int:
     rp = sub.add_parser("report", help="print an investigation report as JSON"); rp.add_argument("investigation"); rp.add_argument("corpus")
     v = sub.add_parser("verify", help="verify a receipt offline, with no model"); v.add_argument("events"); v.add_argument("corpus")
     v.add_argument("--signature", help="signature.json from the API; checks authenticity as well as integrity")
-    v.add_argument("--public-key", help="the deployment's public key (base64), as published in docs/release/receipt-signing-key.json")
+    v.add_argument("--public-key", help="the key to trust, in base64 or as a file such as docs/release/receipt-signing-key.json; "
+                                        "defaults to the hosted deployment's published key")
     a = ap.parse_args(argv)
 
     from . import app
@@ -60,11 +61,14 @@ def main(argv=None) -> int:
     if a.cmd == "report":
         print(json.dumps(build_report(app.reopen(a.investigation, a.corpus)), indent=1))
         return 0
-    from .engine.verify import verify_receipt
+    from .engine.signing import trusted_key
+    from .engine.verify import verify_receipt, verify_signature
+    try:
+        key = trusted_key(a.public_key)
+    except ValueError as e:
+        ap.error(f"--public-key: {e}")
     checks = verify_receipt(a.events, Corpus.load(a.corpus))
     if a.signature:
-        from .engine.verify import verify_signature
-        key = a.public_key or json.load(open("docs/release/receipt-signing-key.json"))["public_key"]
         checks.append(verify_signature(a.events, a.signature, key))
     for c in checks:
         print(f"{c.verdict}  {c.name}: {c.detail}")
