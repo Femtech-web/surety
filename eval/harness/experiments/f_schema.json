@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["findings", "coverage"],
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["claim", "evidence"],
+        "properties": {
+          "claim": {"type": "string"},
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["location", "quote"],
+              "properties": {"location": {"type": "string"}, "quote": {"type": "string"}}
+            }
+          }
+        }
+      }
+    },
+    "coverage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "may_have_missed", "why_stopped"],
+      "properties": {"method": {"type": "string"}, "may_have_missed": {"type": "string"}, "why_stopped": {"type": "string"}}
+    }
+  }
+}
