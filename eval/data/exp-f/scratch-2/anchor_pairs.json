@@ -1,0 +1,1366 @@
+[
+  {
+    "score": 1.876,
+    "w": [
+      "clinic"
+    ],
+    "a": {
+      "f": "eidas.txt",
+      "n": 601,
+      "s": "Each Member State shall designate at least one regional cyber clinic to assist small enterprises."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 667,
+      "s": "Every Member State shall establish no fewer than five regional cyber clinics for small enterprises."
+    }
+  },
+  {
+    "score": 1.4779,
+    "w": [
+      "decimal"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1498,
+      "s": "The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at that particular decimal place shall be increased by one."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 968,
+      "s": "The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at the preceding decimal place shall be increased by one."
+    }
+  },
+  {
+    "score": 1.325,
+    "w": [
+      "unexpected"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 2476,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out product tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 820,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out radio equipment tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    }
+  },
+  {
+    "score": 1.2187,
+    "w": [
+      "reassessment"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2137,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary."
+    },
+    "b": {
+      "f": "cyber-resilience-act.txt",
+      "n": 1529,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    }
+  },
+  {
+    "score": 1.2187,
+    "w": [
+      "reassessment"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2137,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 2460,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    }
+  },
+  {
+    "score": 1.2187,
+    "w": [
+      "reassessment"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2137,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 804,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    }
+  },
+  {
+    "score": 1.1302,
+    "w": [
+      "bracket"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1316,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "right-to-repair.txt",
+      "n": 435,
+      "s": "Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information."
+    }
+  },
+  {
+    "score": 1.1302,
+    "w": [
+      "bracket"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1457,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "right-to-repair.txt",
+      "n": 435,
+      "s": "Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information."
+    }
+  },
+  {
+    "score": 1.0658,
+    "w": [
+      "sister"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 775,
+      "s": "A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities."
+    },
+    "b": {
+      "f": "ecodesign.txt",
+      "n": 1385,
+      "s": "Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities."
+    }
+  },
+  {
+    "score": 1.0412,
+    "w": [
+      "reassessment"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 2542,
+      "s": "The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    },
+    "b": {
+      "f": "cyber-resilience-act.txt",
+      "n": 1529,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    }
+  },
+  {
+    "score": 1.0412,
+    "w": [
+      "reassessment"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 2542,
+      "s": "The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 2460,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    }
+  },
+  {
+    "score": 1.0412,
+    "w": [
+      "reassessment"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 2542,
+      "s": "The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 804,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    }
+  },
+  {
+    "score": 1.0185,
+    "w": [
+      "federation"
+    ],
+    "a": {
+      "f": "radio-equipment.txt",
+      "n": 436,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 363,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 1.0031,
+    "w": [
+      "sister"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 775,
+      "s": "A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities."
+    },
+    "b": {
+      "f": "construction-products.txt",
+      "n": 1072,
+      "s": "Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities."
+    }
+  },
+  {
+    "score": 0.9624,
+    "w": [
+      "infection",
+      "sickness"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1613,
+      "s": "Machinery or related products intended for use with foodstuffs or with cosmetics or pharmaceutical products shall be designed and constructed in such a way as to avoid any risk of infection, sickness or contagion."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 1116,
+      "s": "Toys must be designed and manufactured in such a way as to meet hygiene and cleanliness requirements in order to avoid any risk of infection, sickness or contamination."
+    }
+  },
+  {
+    "score": 0.9159,
+    "w": [
+      "reassessment"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 2542,
+      "s": "The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary."
+    },
+    "b": {
+      "f": "batteries.txt",
+      "n": 2137,
+      "s": "The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary."
+    }
+  },
+  {
+    "score": 0.8443,
+    "w": [
+      "federation"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 828,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 363,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.8443,
+    "w": [
+      "federation"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 659,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 363,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.834,
+    "w": [
+      "approximating"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 157,
+      "s": "The purpose of this Directive is, through the achievement of a high level of consumer protection, to contribute to the proper functioning of the internal market by approximating certain aspects of the laws, regulations and administrative provisions of the Member States concerning contracts concluded between consumers and traders."
+    },
+    "b": {
+      "f": "unfair-commercial-practices.txt",
+      "n": 73,
+      "s": "The purpose of this Directive is to contribute to the proper functioning of the internal market and achieve a high level of consumer protection by approximating the laws, regulations and administrative provisions of the Member States on unfair commercial practices harming consumers' economic interests."
+    }
+  },
+  {
+    "score": 0.817,
+    "w": [
+      "federation"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 828,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 436,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.817,
+    "w": [
+      "federation"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 659,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 436,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.8024,
+    "w": [
+      "federation"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 828,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 659,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body."
+    }
+  },
+  {
+    "score": 0.7098,
+    "w": [
+      "bracket"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1316,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 1028,
+      "s": "The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B."
+    }
+  },
+  {
+    "score": 0.7098,
+    "w": [
+      "bracket"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1457,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 1028,
+      "s": "The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B."
+    }
+  },
+  {
+    "score": 0.6305,
+    "w": [
+      "recycler"
+    ],
+    "a": {
+      "f": "rohs.txt",
+      "n": 233,
+      "s": "During that review, the Commission shall consult interested parties, including economic operators, recyclers, treatment operators, environmental organisations and employee and consumer associations."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 322,
+      "s": "Before the Annexes are amended, the Commission shall, inter alia, consult producers of EEE, recyclers, treatment operators and environmental organisations and employees’ and consumer associations."
+    }
+  },
+  {
+    "score": 0.5234,
+    "w": [
+      "advisor"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 637,
+      "s": "Member States may impose more stringent requirements for the use of the terms ‘independent advice’ or ‘independent advisor’ by creditors and, where applicable, credit intermediaries."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 603,
+      "s": "Member States may impose more stringent requirements in relation to the use of the terms ‘independent advice’ or ‘independent advisor’ by creditors, credit intermediaries or appointed representatives, including a ban on receiving remuneration from a creditor."
+    }
+  },
+  {
+    "score": 0.4993,
+    "w": [
+      "chairman"
+    ],
+    "a": {
+      "f": "osh-framework.txt",
+      "n": 228,
+      "s": "The votes of the representatives of the Member States within the committee shall be weighted in the manner set out in that Article. The chairman shall not vote."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2793,
+      "s": "The chairman of the Committee shall be a representative of the Commission."
+    }
+  },
+  {
+    "score": 0.4977,
+    "w": [
+      "everyone"
+    ],
+    "a": {
+      "f": "company-law.txt",
+      "n": 277,
+      "s": "This Directive respects fundamental rights and observes the principles enshrined in the Charter of Fundamental Rights of the European Union, in particular Article 8 thereof, which states that everyone has the right to the protection of personal data concerning him or her."
+    },
+    "b": {
+      "f": "gdpr.txt",
+      "n": 20,
+      "s": "The protection of natural persons in relation to the processing of personal data is a fundamental right. Article 8(1) of the Charter of Fundamental Rights of the European Union (the ‘Charter’) and Article 16(1) of the Treaty on the Functioning of the European Union (TFEU) provide that everyone has the right to the protection of personal data concerning him or her."
+    }
+  },
+  {
+    "score": 0.4884,
+    "w": [
+      "bracket"
+    ],
+    "a": {
+      "f": "mortgage-credit.txt",
+      "n": 1028,
+      "s": "The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B."
+    },
+    "b": {
+      "f": "right-to-repair.txt",
+      "n": 435,
+      "s": "Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information."
+    }
+  },
+  {
+    "score": 0.4317,
+    "w": [
+      "rationalisation"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 19,
+      "s": "A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 17,
+      "s": "A number of substantial changes are to be made to Council Regulation (EC) No 1777/2005 of 17 October 2005 laying down implementing measures for Directive 77/388/EEC on the common system of value added tax (2). It is desirable, for reasons of clarity and rationalisation, that the provisions in question should be recast."
+    }
+  },
+  {
+    "score": 0.3044,
+    "w": [
+      "nearest"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 1612,
+      "s": "Where the amount referred in the first subparagraph is expressed in euros, rounding may not be more than a rounding up or down to the nearest whole number."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 488,
+      "s": "Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted."
+    }
+  },
+  {
+    "score": 0.2811,
+    "w": [
+      "hyperlink"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 300,
+      "s": "EIOPA shall establish a website with hyperlinks to each single information point or, where applicable, register, established by Member States in accordance with paragraph 3."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 699,
+      "s": "EBA shall publish on its website references or hyperlinks to that information point."
+    }
+  },
+  {
+    "score": 0.261,
+    "w": [
+      "shock",
+      "sudden"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 1955,
+      "s": "This test shall be designed to evaluate changes in the integrity of the battery arising from expansion and contraction of cell components upon exposure to extreme and sudden changes in temperature, and potential consequences of such changes. During a thermal shock, the battery shall be exposed to two temperature limits and held at each temperature limit for a specified period."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 1801,
+      "s": "In the case of wheeled machinery, the steering system shall be designed and constructed in such a way as to reduce the force of sudden movements of the steering wheel or the steering lever caused by shocks to the guide wheels."
+    }
+  },
+  {
+    "score": 0.253,
+    "w": [
+      "streamlining"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 67,
+      "s": "The streamlining of customs procedures within an electronic environment requires the sharing of responsibilities between the customs authorities of different Member States. It is necessary to ensure an appropriate level of effective, dissuasive and proportionate penalties throughout the internal market."
+    },
+    "b": {
+      "f": "eidas2.txt",
+      "n": 97,
+      "s": "Streamlining of the current notification and peer-review procedures will prevent heterogeneous approaches to the assessment of various notified electronic identification schemes and facilitate trust-building between Member States. New, simplified, mechanisms are intended to foster Member States’ cooperation on the security and interoperability of their notified electronic identification schemes."
+    }
+  },
+  {
+    "score": 0.2494,
+    "w": [
+      "stresse",
+      "withstand"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1331,
+      "s": "The various parts of machinery or related products and their linkages shall be able to withstand the stresses to which they are subject when used."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 678,
+      "s": "Toys and their parts and, in the case of fixed toys, their anchorages, must have the requisite mechanical strength and, where appropriate, stability to withstand the stresses to which they are subjected during use without breaking or becoming liable to distortion at the risk of causing physical injury."
+    }
+  },
+  {
+    "score": 0.241,
+    "w": [
+      "inhabitant"
+    ],
+    "a": {
+      "f": "packaging.txt",
+      "n": 1076,
+      "s": "Member States may also exempt final distributors from the obligation to meet the targets set out in paragraph 6 if their sales area is located in a municipality with a population density less than 54 persons/km2, however, the targets set out in paragraph 6 shall apply to final distributors with a sales area in population centres with more than 5 000 inhabitants."
+    },
+    "b": {
+      "f": "whistleblowing.txt",
+      "n": 374,
+      "s": "Member States may exempt from the obligation referred to in paragraph 1 municipalities with fewer than 10 000 inhabitants or fewer than 50 workers, or other entities referred to in the first subparagraph of this paragraph with fewer than 50 workers."
+    }
+  },
+  {
+    "score": 0.2408,
+    "w": [
+      "subgroup"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 1598,
+      "s": "The Board may establish other standing or temporary sub-groups as appropriate for the purpose of examining specific issues. Where appropriate, representatives of the advisory forum referred to in Article 67 may be invited to such sub-groups or to specific meetings of those subgroups as observers."
+    },
+    "b": {
+      "f": "ecodesign.txt",
+      "n": 946,
+      "s": "The Commission shall establish a Member States Expert Group as a subgroup of the Ecodesign Forum, composed of experts designated by the Member States."
+    }
+  },
+  {
+    "score": 0.2347,
+    "w": [
+      "nearest"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 2344,
+      "s": "The percentages may be rounded up or down to the nearest half-point. Member States may also reduce such percentages to a nil rate."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 488,
+      "s": "Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted."
+    }
+  },
+  {
+    "score": 0.2342,
+    "w": [
+      "stresse",
+      "withstand"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1335,
+      "s": "Both rigid and flexible pipes carrying fluids, particularly those under high pressure, shall be able to withstand the foreseen internal and external stresses and shall be firmly attached or protected to ensure that no risk is presented by a rupture."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 678,
+      "s": "Toys and their parts and, in the case of fixed toys, their anchorages, must have the requisite mechanical strength and, where appropriate, stability to withstand the stresses to which they are subjected during use without breaking or becoming liable to distortion at the risk of causing physical injury."
+    }
+  },
+  {
+    "score": 0.1999,
+    "w": [
+      "abnormally"
+    ],
+    "a": {
+      "f": "construction-products.txt",
+      "n": 1616,
+      "s": "This paragraph shall be without prejudice to the possibility of excluding abnormally low tenders under Article 69 of Directive 2014/24/EU and Article 84 of Directive 2014/25/EU."
+    },
+    "b": {
+      "f": "public-procurement.txt",
+      "n": 1745,
+      "s": "Contracting authorities shall reject the tender, where they have established that the tender is abnormally low because it does not comply with applicable obligations referred to in Article 18(2)."
+    }
+  },
+  {
+    "score": 0.1979,
+    "w": [
+      "impacting"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 588,
+      "s": "Where justified and appropriate on the basis of the assessment made under the first subparagraph or due to other considerable changes in battery technology impacting the type of materials recovered, the Commission shall adopt, by 18 August 2029, a delegated act in accordance with Article 89, to amend the targets laid down in paragraphs 2 and 3."
+    },
+    "b": {
+      "f": "packaging.txt",
+      "n": 133,
+      "s": "Where justified and appropriate due to technological and regulatory developments impacting the disposal of compostable plastics, and under the specific conditions ensuring that the use of such materials is beneficial for the environmental and human health, the Commission should present, where appropriate, a legislative proposal to amend the list of packaging that is allowed to be compostable."
+    }
+  },
+  {
+    "score": 0.1859,
+    "w": [
+      "impeded"
+    ],
+    "a": {
+      "f": "accessibility-act.txt",
+      "n": 114,
+      "s": "Member States should take all appropriate measures to ensure that, where the products and services covered by this Directive comply with the applicable accessibility requirements, their free movement within the Union is not impeded for reasons related to accessibility requirements."
+    },
+    "b": {
+      "f": "construction-products.txt",
+      "n": 538,
+      "s": "Member States shall ensure that the making available on the market of products within the harmonised zone which are in compliance with this Regulation shall not be impeded by rules or conditions imposed by public bodies or by private bodies acting as a public undertaking or private bodies acting as a public body on the basis of a monopoly position or under a public mandate."
+    }
+  },
+  {
+    "score": 0.1805,
+    "w": [
+      "preferable"
+    ],
+    "a": {
+      "f": "packaging.txt",
+      "n": 2231,
+      "s": "Use of mono-materials or material combinations that permit easy separation and ensure high yield of secondary raw materials is preferable."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 58,
+      "s": "Where appropriate, priority should be given to preparing for re-use of WEEE and its components, sub-assemblies and consumables. Where this is not preferable, all WEEE collected separately should be sent for recovery, in the course of which a high level of recycling and recovery should be achieved. In addition, producers should be encouraged to integrate recycled material in new equipment."
+    }
+  },
+  {
+    "score": 0.1767,
+    "w": [
+      "employing"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 710,
+      "s": "The Commission shall specify, by means of implementing acts, the technical arrangements for developing, maintaining and employing the electronic systems referred to in Article 16(1)."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2053,
+      "s": "For the purposes of this Chapter, ‘storage of an invoice by electronic means’ shall mean storage of data using electronic equipment for processing (including digital compression) and storage, and employing wire, radio, optical or other electromagnetic means."
+    }
+  },
+  {
+    "score": 0.1707,
+    "w": [
+      "derogating"
+    ],
+    "a": {
+      "f": "restructuring.txt",
+      "n": 498,
+      "s": "Member States may maintain or introduce provisions derogating from the first subparagraph where they are necessary in order to achieve the aims of the restructuring plan and where the restructuring plan does not unfairly prejudice the rights or interests of any affected parties."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2695,
+      "s": "Member States which, at 1 January 1978, applied provisions derogating from Article 28 or from point (c) of the first paragraph of Article 79 may continue to apply those provisions."
+    }
+  },
+  {
+    "score": 0.166,
+    "w": [
+      "derogating"
+    ],
+    "a": {
+      "f": "restructuring.txt",
+      "n": 498,
+      "s": "Member States may maintain or introduce provisions derogating from the first subparagraph where they are necessary in order to achieve the aims of the restructuring plan and where the restructuring plan does not unfairly prejudice the rights or interests of any affected parties."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2693,
+      "s": "Member States which, at 1 January 1978, applied provisions derogating from the principle of immediate deduction laid down in the first paragraph of Article 179 may continue to apply those provisions."
+    }
+  },
+  {
+    "score": 0.1641,
+    "w": [
+      "employing"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 710,
+      "s": "The Commission shall specify, by means of implementing acts, the technical arrangements for developing, maintaining and employing the electronic systems referred to in Article 16(1)."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 1921,
+      "s": "For the purposes of this Chapter, ‘transmission or provision by electronic means’ shall mean transmission or provision to the addressee of data using electronic equipment for processing (including digital compression) and storage, and employing wire, radio, optical or other electromagnetic means."
+    }
+  },
+  {
+    "score": 0.1617,
+    "w": [
+      "hindrance"
+    ],
+    "a": {
+      "f": "digital-content.txt",
+      "n": 401,
+      "s": "The consumer shall be entitled to retrieve that digital content free of charge, without hindrance from the trader, within a reasonable time and in a commonly used and machine-readable format."
+    },
+    "b": {
+      "f": "unfair-contract-terms.txt",
+      "n": 132,
+      "s": "Subparagraph (j) is also without hindrance to terms under which a seller or supplier reserves the right to alter unilaterally the conditions of a contract of indeterminate duration, provided that he is required to inform the consumer with reasonable notice and that the consumer is free to dissolve the contract."
+    }
+  },
+  {
+    "score": 0.1572,
+    "w": [
+      "nearest"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 1612,
+      "s": "Where the amount referred in the first subparagraph is expressed in euros, rounding may not be more than a rounding up or down to the nearest whole number."
+    },
+    "b": {
+      "f": "insurance-distribution.txt",
+      "n": 405,
+      "s": "EIOPA shall develop draft regulatory technical standards which adapt the base amount in euro referred to in paragraphs 4 and 6 by the percentage change in the index referred to in the first subparagraph of this paragraph over the period between 1 January 2013 and 31 December 2017 or between the last review date and the new review date and rounded up to the nearest multiple of EUR 10."
+    }
+  },
+  {
+    "score": 0.1504,
+    "w": [
+      "preferable"
+    ],
+    "a": {
+      "f": "packaging.txt",
+      "n": 2234,
+      "s": "The presence of barriers or coatings within the packaging can make recycling more difficult. Combinations that ensure high yield of secondary raw materials are preferable."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 58,
+      "s": "Where appropriate, priority should be given to preparing for re-use of WEEE and its components, sub-assemblies and consumables. Where this is not preferable, all WEEE collected separately should be sent for recovery, in the course of which a high level of recycling and recovery should be achieved. In addition, producers should be encouraged to integrate recycled material in new equipment."
+    }
+  },
+  {
+    "score": 0.1492,
+    "w": [
+      "anchorage"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1329,
+      "s": "If the shape of the machinery or related product itself or its intended installation does not offer sufficient stability, appropriate means of anchorage shall be incorporated and indicated in the instructions for use."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 678,
+      "s": "Toys and their parts and, in the case of fixed toys, their anchorages, must have the requisite mechanical strength and, where appropriate, stability to withstand the stresses to which they are subjected during use without breaking or becoming liable to distortion at the risk of causing physical injury."
+    }
+  },
+  {
+    "score": 0.1481,
+    "w": [
+      "ejection"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1402,
+      "s": "In addition, guards shall, where possible, protect against the ejection or falling of materials or objects and against emissions generated by the machinery or related product."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 705,
+      "s": "Toys conferring mobility on their users must, as far as possible, incorporate a braking system which is suited to the type of toy and is commensurate with the kinetic energy generated by it. Such a system must be easy for the user to operate without risk of ejection or physical injury for the user or for third parties."
+    }
+  },
+  {
+    "score": 0.1472,
+    "w": [
+      "intertwined"
+    ],
+    "a": {
+      "f": "csddd.txt",
+      "n": 91,
+      "s": "Adverse human rights and environmental impacts can be intertwined with or underpinned by factors such as corruption and bribery. It may therefore be necessary for companies to take into account those factors when carrying out human rights and environmental due diligence, in a manner that is consistent with the UN Convention against Corruption."
+    },
+    "b": {
+      "f": "digital-markets-act.txt",
+      "n": 88,
+      "s": "Contestability and fairness are intertwined. The lack of, or weak, contestability for a certain service can enable a gatekeeper to engage in unfair practices. Similarly, unfair practices by a gatekeeper can reduce the possibility of business users or others to contest the gatekeeper’s position. A particular obligation in this Regulation may, therefore, address both elements."
+    }
+  },
+  {
+    "score": 0.144,
+    "w": [
+      "observer"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 1598,
+      "s": "The Board may establish other standing or temporary sub-groups as appropriate for the purpose of examining specific issues. Where appropriate, representatives of the advisory forum referred to in Article 67 may be invited to such sub-groups or to specific meetings of those subgroups as observers."
+    },
+    "b": {
+      "f": "nis2.txt",
+      "n": 784,
+      "s": "Where appropriate, EU-CyCLONe may invite representatives of relevant stakeholders to participate in its work as observers."
+    }
+  },
+  {
+    "score": 0.143,
+    "w": [
+      "sudden"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 1955,
+      "s": "This test shall be designed to evaluate changes in the integrity of the battery arising from expansion and contraction of cell components upon exposure to extreme and sudden changes in temperature, and potential consequences of such changes. During a thermal shock, the battery shall be exposed to two temperature limits and held at each temperature limit for a specified period."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 1148,
+      "s": "During the transportation of the machinery or related product or its component parts, there shall be no possibility of sudden movements or of hazards due to instability as long as the machinery or related product or its component parts are handled in accordance with the instructions."
+    }
+  },
+  {
+    "score": 0.1396,
+    "w": [
+      "multiplied"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 1840,
+      "s": "The functional unit is defined as one kWh (kilowatt-hour) of the total energy provided by the battery system over the battery’s service life, measured in kWh. The total energy is obtained from the number of cycles multiplied by the amount of delivered energy over each cycle."
+    },
+    "b": {
+      "f": "payment-services.txt",
+      "n": 551,
+      "s": "The payment institution’s own funds shall amount to at least the relevant indicator defined in point (a), multiplied by the multiplication factor defined in point (b) and by the scaling factor k defined in paragraph 2."
+    }
+  },
+  {
+    "score": 0.1355,
+    "w": [
+      "occasionally"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1780,
+      "s": "If the conditions of use provide that persons other than the driver may occasionally or regularly be transported by the machinery or work on it, appropriate positions shall be provided which enable them to be transported or to work on it without risk."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 41,
+      "s": "In order to enhance the non-discriminatory nature of the tax, the term ‘taxable person’ should be defined in such a way that the Member States may use it to cover persons who occasionally carry out certain transactions."
+    }
+  },
+  {
+    "score": 0.1352,
+    "w": [
+      "totally"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 1781,
+      "s": "However, in the case of transactions remaining totally or partially unpaid or in the case of theft, Member States may require adjustment to be made."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 268,
+      "s": "For historical waste being replaced by new equivalent products or by new products fulfilling the same function, the financing of the costs shall be provided for by producers of those products when supplying them. Member States may, as an alternative, provide that users other than private households also be made, partly or totally, responsible for this financing."
+    }
+  },
+  {
+    "score": 0.1335,
+    "w": [
+      "hindered"
+    ],
+    "a": {
+      "f": "packaging.txt",
+      "n": 305,
+      "s": "This Regulation should take into account the diversity of deposit and return systems that exist in the Union and ensure that technological developments in those systems are not hindered as long as they meet the requirements and criteria for increasing collection rates and ensuring better-quality recycling."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 767,
+      "s": "Taking into account environmental considerations and the desirability of preparation for re-use and recycling, points 1 and 2 shall be applied in such a way that environmentally-sound preparation for re-use and recycling of components or whole appliances is not hindered."
+    }
+  },
+  {
+    "score": 0.1301,
+    "w": [
+      "municipality"
+    ],
+    "a": {
+      "f": "packaging.txt",
+      "n": 1076,
+      "s": "Member States may also exempt final distributors from the obligation to meet the targets set out in paragraph 6 if their sales area is located in a municipality with a population density less than 54 persons/km2, however, the targets set out in paragraph 6 shall apply to final distributors with a sales area in population centres with more than 5 000 inhabitants."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 1289,
+      "s": "Estonia may, until 30 June 2007, continue to apply a reduced rate of not less than 5 % to the supply of heating sold to natural persons, housing associations, apartment associations, churches, congregations, and institutions or bodies financed from the State, rural municipality or city budget, as well as to the supply of peat, fuel briquettes, coal and firewood to natural persons."
+    }
+  },
+  {
+    "score": 0.1289,
+    "w": [
+      "totally"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 1744,
+      "s": "After consulting the VAT Committee, each Member State may, for cyclical economic reasons, totally or partly exclude all or some capital goods or other goods from the system of deductions."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 268,
+      "s": "For historical waste being replaced by new equivalent products or by new products fulfilling the same function, the financing of the costs shall be provided for by producers of those products when supplying them. Member States may, as an alternative, provide that users other than private households also be made, partly or totally, responsible for this financing."
+    }
+  },
+  {
+    "score": 0.1288,
+    "w": [
+      "endorsement"
+    ],
+    "a": {
+      "f": "omnibus.txt",
+      "n": 113,
+      "s": "The provisions of this Directive addressing consumer reviews and endorsements are without prejudice to the common and legitimate advertising practice of making exaggerated statements or statements which are not meant to be taken literally."
+    },
+    "b": {
+      "f": "unfair-commercial-practices.txt",
+      "n": 403,
+      "s": "Claiming that a trader (including his commercial practices) or a product has been approved, endorsed or authorised by a public or private body when he/it has not or making such a claim without complying with the terms of the approval, endorsement or authorisation."
+    }
+  },
+  {
+    "score": 0.126,
+    "w": [
+      "anchorage"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1329,
+      "s": "If the shape of the machinery or related product itself or its intended installation does not offer sufficient stability, appropriate means of anchorage shall be incorporated and indicated in the instructions for use."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 1245,
+      "s": "Activity toys attached to a crossbeam as well as other activity toys, where appropriate, shall be accompanied by instructions drawing attention to the need to carry out checks and maintenance of the main parts (suspensions, fixings, anchorages, etc.) at intervals, and pointing out that, if these checks are not carried out, the toy may cause a fall or overturn."
+    }
+  },
+  {
+    "score": 0.1205,
+    "w": [
+      "collision"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 2000,
+      "s": "The operating position of machinery shall be located in such a way as to ensure the widest possible view of trajectories of the moving parts, in order to avoid possible collisions with persons, equipment or other machinery, which might be manoeuvring at the same time and liable to constitute a hazard."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 1259,
+      "s": "Moreover, the instructions for use shall contain a reminder that the toy must be used with caution, since it requires great skill, so as to avoid falls or collisions causing injury to the user or third parties. Some indication shall also be given as to recommended protective equipment (helmets, gloves, knee-pads, elbow-pads, etc.)."
+    }
+  },
+  {
+    "score": 0.1171,
+    "w": [
+      "distorted"
+    ],
+    "a": {
+      "f": "copyright-dsm.txt",
+      "n": 20,
+      "s": "The Treaty on European Union (TEU) provides for the establishment of an internal market and the institution of a system ensuring that competition in the internal market is not distorted. Further harmonisation of the laws of the Member States on copyright and related rights should contribute to the achievement of those objectives."
+    },
+    "b": {
+      "f": "public-procurement.txt",
+      "n": 1369,
+      "s": "Where a candidate or tenderer or an undertaking related to a candidate or tenderer has advised the contracting authority, whether in the context of Article 40 or not, or has otherwise been involved in the preparation of the procurement procedure, the contracting authority shall take appropriate measures to ensure that competition is not distorted by the participation of that candidate or tenderer."
+    }
+  },
+  {
+    "score": 0.1157,
+    "w": [
+      "bullion"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 2597,
+      "s": "Member States which, pursuant to Article 352, tax transactions between taxable persons who are members of a regulated gold bullion market shall, for the purposes of simplification, authorise suspension of the tax to be collected and relieve taxable persons of the accounting requirements in respect of VAT."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 103,
+      "s": "Weights for investment gold which are definitely accepted by the bullion market should be named and a common date for establishing the value of gold coins be determined to ensure equal treatment of economic operators."
+    }
+  },
+  {
+    "score": 0.1142,
+    "w": [
+      "nearest"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 405,
+      "s": "EIOPA shall develop draft regulatory technical standards which adapt the base amount in euro referred to in paragraphs 4 and 6 by the percentage change in the index referred to in the first subparagraph of this paragraph over the period between 1 January 2013 and 31 December 2017 or between the last review date and the new review date and rounded up to the nearest multiple of EUR 10."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2344,
+      "s": "The percentages may be rounded up or down to the nearest half-point. Member States may also reduce such percentages to a nil rate."
+    }
+  },
+  {
+    "score": 0.1121,
+    "w": [
+      "occupant"
+    ],
+    "a": {
+      "f": "construction-products.txt",
+      "n": 2105,
+      "s": "The information shall, as appropriate, take into account as far as possible the needs of designers, building authorities, construction professionals, building control authorities, consumers and other users, occupant and, use managers, as well as of maintenance professionals."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 703,
+      "s": "Toys which it is possible to get inside and which thereby constitute an enclosed space for occupants must have a means of exit which the intended user can open easily from the inside."
+    }
+  },
+  {
+    "score": 0.1079,
+    "w": [
+      "approximately"
+    ],
+    "a": {
+      "f": "deforestation.txt",
+      "n": 34,
+      "s": "Union consumption is a considerable driver of deforestation and forest degradation on a global scale. The impact assessment of this Regulation estimated that without appropriate regulatory intervention, the Union’s consumption and production of six commodities (cattle, cocoa, coffee, oil palm, soya and wood) alone would rise to approximately 248 000 hectares of deforestation annually by 2030."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 71,
+      "s": "In the machinery sector, approximately 98 % of companies are small or medium sized enterprises (SMEs). In order to reduce the regulatory burden on SMEs, it is important that notified bodies consider adapting the fees for conformity assessment and reducing them proportionately to the specific interests and needs of SMEs."
+    }
+  },
+  {
+    "score": 0.1068,
+    "w": [
+      "seized"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 2472,
+      "s": "Where goods to be destroyed, abandoned to the State, seized or confiscated are already subject to a customs declaration, the records shall include a reference to the customs declaration. Customs authorities shall invalidate that customs declaration."
+    },
+    "b": {
+      "f": "data-act.txt",
+      "n": 129,
+      "s": "To avoid cases in which two or more dispute settlement bodies are seized for the same dispute, in particular in a cross-border situation, a dispute settlement body should be able to refuse to deal with a request to resolve a dispute that has already been brought before another dispute settlement body or before a court or tribunal of a Member State."
+    }
+  },
+  {
+    "score": 0.104,
+    "w": [
+      "unavoidable"
+    ],
+    "a": {
+      "f": "construction-products.txt",
+      "n": 207,
+      "s": "Member States do not always have the technical competence to fulfil all obligations incumbent on them in accordance with Union legislation cumulatively for all product sectors. They therefore obtain informal support, from other Member States. Since such support is unavoidable in some cases, this Regulation should set out the basic rules for such support, namely to clarify responsibilities."
+    },
+    "b": {
+      "f": "payment-services.txt",
+      "n": 1432,
+      "s": "No liability shall arise under Chapter 2 or 3 in cases of abnormal and unforeseeable circumstances beyond the control of the party pleading for the application of those circumstances, the consequences of which would have been unavoidable despite all efforts to the contrary, or where a payment service provider is bound by other legal obligations covered by Union or national law."
+    }
+  },
+  {
+    "score": 0.1023,
+    "w": [
+      "anchorage"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 2132,
+      "s": "If the measures referred to in section 1.5.15 are not adequate, carriers shall be fitted with a sufficient number of suitable anchorage points for the number of persons permitted on the carrier. The anchorage points shall be strong enough for the use of personal protective equipment against falls from a height."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 1245,
+      "s": "Activity toys attached to a crossbeam as well as other activity toys, where appropriate, shall be accompanied by instructions drawing attention to the need to carry out checks and maintenance of the main parts (suspensions, fixings, anchorages, etc.) at intervals, and pointing out that, if these checks are not carried out, the toy may cause a fall or overturn."
+    }
+  },
+  {
+    "score": 0.097,
+    "w": [
+      "bullion"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 1837,
+      "s": "If the customer who is not a member of the regulated gold bullion market is a taxable person required to be identified for VAT purposes in the Member State in which the tax is due solely in respect of the transactions referred to in Article 352, the vendor shall fulfil the tax obligations on behalf of the customer, in accordance with the law of that Member State."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 103,
+      "s": "Weights for investment gold which are definitely accepted by the bullion market should be named and a common date for establishing the value of gold coins be determined to ensure equal treatment of economic operators."
+    }
+  },
+  {
+    "score": 0.0948,
+    "w": [
+      "retroactive"
+    ],
+    "a": {
+      "f": "company-law.txt",
+      "n": 129,
+      "s": "It is necessary, in order to ensure certainty in the law as regards relations between companies and third parties, and also between members, to limit the cases in which nullity can arise and the retroactive effect of a declaration of nullity, and to fix a short time limit within which third parties may enter an objection to any such declaration."
+    },
+    "b": {
+      "f": "customs-code.txt",
+      "n": 2617,
+      "s": "Customs authorities may grant an authorisation with retroactive effect also where the goods which were placed under a customs procedure are no longer available at the time when the application for such authorisation was accepted."
+    }
+  },
+  {
+    "score": 0.0928,
+    "w": [
+      "stopped"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 1035,
+      "s": "If the authorisation requested pursuant to the first subparagraph is rejected, the use of the post-remote biometric identification system linked to that requested authorisation shall be stopped with immediate effect and the personal data linked to the use of the high-risk AI system for which the authorisation was requested shall be deleted."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 2106,
+      "s": "Self-propelled machinery running on rails for use in underground work shall be equipped with an enabling device acting on the circuit controlling the movement of the machinery such that movement is stopped if the driver is no longer in control of the movement."
+    }
+  },
+  {
+    "score": 0.0914,
+    "w": [
+      "qualifie"
+    ],
+    "a": {
+      "f": "dac7.txt",
+      "n": 473,
+      "s": "For the purpose of determining whether a Seller that is an Entity qualifies as an Excluded Seller described in points (a) and (b) of subparagraph B(4) of Section I, a Reporting Platform Operator may rely on publicly available information or a confirmation from the Seller that is an Entity."
+    },
+    "b": {
+      "f": "taxonomy.txt",
+      "n": 225,
+      "s": "Member States and the Union shall apply the criteria set out in Article 3 to determine whether an economic activity qualifies as environmentally sustainable for the purposes of any measure setting out requirements for financial market participants or issuers in respect of financial products or corporate bonds that are made available as environmentally sustainable."
+    }
+  },
+  {
+    "score": 0.0909,
+    "w": [
+      "purity"
+    ],
+    "a": {
+      "f": "packaging.txt",
+      "n": 2602,
+      "s": "In addition to the minimum requirements, Member States may set additional requirements, as appropriate, in order to ensure the fulfilment of the objectives of this Regulation, in particular to increase the purity of the collected packaging waste, reduce litter or promote other circular economy objectives."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 125,
+      "s": "In order to prevent tax evasion while at the same time alleviating the financing burden for the supply of gold of a degree of purity above a certain level, it is justifiable to allow Member States to designate the customer as the person liable for payment of VAT."
+    }
+  },
+  {
+    "score": 0.0901,
+    "w": [
+      "majeure"
+    ],
+    "a": {
+      "f": "aml-regulation.txt",
+      "n": 2055,
+      "s": "Where, on the basis of the information communicated by the Member State, the Commission considers that the suspension of the application of paragraph 1 or, where applicable, of paragraph 2 is not justified by a case of force majeure, it shall adopt a decision addressed to that Member State requesting the immediate lifting of such suspension."
+    },
+    "b": {
+      "f": "customs-code.txt",
+      "n": 1806,
+      "s": "The period specified in points (a) and (b) of the first subparagraph shall be extended where the applicant provides evidence that he or she was prevented from submitting an application within the prescribed period as a result of unforeseeable circumstances or force majeure."
+    }
+  },
+  {
+    "score": 0.089,
+    "w": [
+      "qualifie"
+    ],
+    "a": {
+      "f": "dac7.txt",
+      "n": 474,
+      "s": "For the purpose of determining whether a Seller qualifies as an Excluded Seller described in points (c) and (d) of subparagraph B(4) of Section I, a Reporting Platform Operator may rely on its available records."
+    },
+    "b": {
+      "f": "taxonomy.txt",
+      "n": 225,
+      "s": "Member States and the Union shall apply the criteria set out in Article 3 to determine whether an economic activity qualifies as environmentally sustainable for the purposes of any measure setting out requirements for financial market participants or issuers in respect of financial products or corporate bonds that are made available as environmentally sustainable."
+    }
+  },
+  {
+    "score": 0.0889,
+    "w": [
+      "informal"
+    ],
+    "a": {
+      "f": "construction-products.txt",
+      "n": 207,
+      "s": "Member States do not always have the technical competence to fulfil all obligations incumbent on them in accordance with Union legislation cumulatively for all product sectors. They therefore obtain informal support, from other Member States. Since such support is unavoidable in some cases, this Regulation should set out the basic rules for such support, namely to clarify responsibilities."
+    },
+    "b": {
+      "f": "work-life-balance.txt",
+      "n": 31,
+      "s": "In light of the challenges that arise from demographic change, together with the resultant pressure on public expenditure in some Member States, the need for informal care is expected to increase."
+    }
+  },
+  {
+    "score": 0.085,
+    "w": [
+      "nearest"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 405,
+      "s": "EIOPA shall develop draft regulatory technical standards which adapt the base amount in euro referred to in paragraphs 4 and 6 by the percentage change in the index referred to in the first subparagraph of this paragraph over the period between 1 January 2013 and 31 December 2017 or between the last review date and the new review date and rounded up to the nearest multiple of EUR 10."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 488,
+      "s": "Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted."
+    }
+  },
+  {
+    "score": 0.0841,
+    "w": [
+      "smallholder"
+    ],
+    "a": {
+      "f": "csddd.txt",
+      "n": 87,
+      "s": "Companies should also be responsible for using their influence to contribute to an adequate standard of living in chains of activities. This is understood to include a living wage for employees and a living income for self-employed workers and smallholders, which they earn in return for their work and production."
+    },
+    "b": {
+      "f": "deforestation.txt",
+      "n": 118,
+      "s": "When sourcing products, reasonable efforts should be undertaken to ensure that a fair price is paid to producers, in particular smallholders, so as to enable a living income and effectively address poverty as a root cause of deforestation."
+    }
+  },
+  {
+    "score": 0.0832,
+    "w": [
+      "vision"
+    ],
+    "a": {
+      "f": "accessibility-act.txt",
+      "n": 954,
+      "s": "Where the product or service provides visual modes of operation, it shall provide at least one mode of operation that enables users to operate the product with limited vision."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 1768,
+      "s": "Visibility from the driving position shall be such that the driver can, in complete safety for himself or herself and the exposed persons operate the machinery or related product and its tools in their reasonably foreseeable conditions of use. Where necessary, appropriate devices shall be provided to remedy risks due to inadequate direct vision."
+    }
+  },
+  {
+    "score": 0.0821,
+    "w": [
+      "locally"
+    ],
+    "a": {
+      "f": "eidas2.txt",
+      "n": 79,
+      "s": "European Digital Identity Wallets should ensure the highest level of data protection and security for the purposes of electronic identification and authentication to facilitate access to public and private services, irrespective of whether such data is stored locally or on cloud-based solutions, taking due account of the different levels of risk."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 1198,
+      "s": "By 30 June 2007 at the latest the Commission shall present to the European Parliament and the Council an overall assessment report on the impact of reduced rates applying to locally supplied services, including restaurant services, notably in terms of job creation, economic growth and the proper functioning of the internal market, based on a study carried out by an independent economic think-tank."
+    }
+  },
+  {
+    "score": 0.0662,
+    "w": [
+      "unforeseeable"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 1806,
+      "s": "The period specified in points (a) and (b) of the first subparagraph shall be extended where the applicant provides evidence that he or she was prevented from submitting an application within the prescribed period as a result of unforeseeable circumstances or force majeure."
+    },
+    "b": {
+      "f": "payment-services.txt",
+      "n": 1432,
+      "s": "No liability shall arise under Chapter 2 or 3 in cases of abnormal and unforeseeable circumstances beyond the control of the party pleading for the application of those circumstances, the consequences of which would have been unavoidable despite all efforts to the contrary, or where a payment service provider is bound by other legal obligations covered by Union or national law."
+    }
+  }
+]

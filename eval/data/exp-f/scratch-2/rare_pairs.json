@@ -1,0 +1,1999 @@
+[
+  {
+    "score": 0.5525,
+    "w": [
+      "counted",
+      "holidays",
+      "weekends"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1492,
+      "s": "every day shall be counted, including weekends and holidays;"
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 962,
+      "s": "every day shall be counted, including weekends and holidays;"
+    }
+  },
+  {
+    "score": 0.4429,
+    "w": [
+      "container",
+      "lorry",
+      "shipping"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2552,
+      "s": "In addition to the documentation required in points 1, 2 and 3, every load, for example shipping container or lorry, of used batteries shall be accompanied by:"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 716,
+      "s": "In addition to the documentation requested in points 1, 2 and 3, every load (e.g. shipping container, lorry) of used EEE shall be accompanied by:"
+    }
+  },
+  {
+    "score": 0.3534,
+    "w": [
+      "lapse",
+      "renounces"
+    ],
+    "a": {
+      "f": "mortgage-credit.txt",
+      "n": 727,
+      "s": "expressly renounces the admission or has carried out neither credit intermediation activities set out in point 5 of Article 4 nor provided advisory services for the preceding six months, unless the Member State concerned has provided for admission to lapse in such cases;"
+    },
+    "b": {
+      "f": "payment-services.txt",
+      "n": 607,
+      "s": "does not make use of the authorisation within 12 months, expressly renounces the authorisation or has ceased to engage in business for more than 6 months, if the Member State concerned has made no provision for the authorisation to lapse in such cases;"
+    }
+  },
+  {
+    "score": 0.3498,
+    "w": [
+      "eyes",
+      "skin"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1481,
+      "s": "Machinery or related products shall be designed and constructed in such a way that risks of inhalation, ingestion, contact with the skin, eyes and mucous membranes and penetration through the skin of hazardous materials and substances which it produces can be avoided."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 1111,
+      "s": "Toys must be designed and manufactured in such a way that they do not present any health hazards or risk of injury to eyes or skin from lasers, light-emitting diodes (LEDs) or any other type of radiation."
+    }
+  },
+  {
+    "score": 0.3036,
+    "w": [
+      "illustrations",
+      "layout",
+      "photographs"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 2447,
+      "s": "where the AI system is a component of products, photographs or illustrations showing external features, the marking and internal layout of those products;"
+    },
+    "b": {
+      "f": "cyber-resilience-act.txt",
+      "n": 1376,
+      "s": "where the product with digital elements is a hardware product, photographs or illustrations showing external features, marking and internal layout;"
+    }
+  },
+  {
+    "score": 0.2672,
+    "w": [
+      "backwards",
+      "counted"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1494,
+      "s": "equal periods and then days shall be counted backwards to the date of the initial drawdown;"
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 964,
+      "s": "equal periods and then days shall be counted backwards to the date of the initial drawdown;"
+    }
+  },
+  {
+    "score": 0.2654,
+    "w": [
+      "disabled",
+      "disablement"
+    ],
+    "a": {
+      "f": "dsa.txt",
+      "n": 467,
+      "s": "acts expeditiously to remove or to disable access to the information it has stored upon obtaining actual knowledge of the fact that the information at the initial source of the transmission has been removed from the network, or access to it has been disabled, or that a judicial or an administrative authority has ordered such removal or disablement."
+    },
+    "b": {
+      "f": "ecommerce.txt",
+      "n": 222,
+      "s": "(e) the provider acts expeditiously to remove or to disable access to the information it has stored upon obtaining actual knowledge of the fact that the information at the initial source of the transmission has been removed from the network, or access to it has been disabled, or that a court or an administrative authority has ordered such removal or disablement."
+    }
+  },
+  {
+    "score": 0.2608,
+    "w": [
+      "infection",
+      "sickness"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1613,
+      "s": "Machinery or related products intended for use with foodstuffs or with cosmetics or pharmaceutical products shall be designed and constructed in such a way as to avoid any risk of infection, sickness or contagion."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 1116,
+      "s": "Toys must be designed and manufactured in such a way as to meet hygiene and cleanliness requirements in order to avoid any risk of infection, sickness or contamination."
+    }
+  },
+  {
+    "score": 0.2571,
+    "w": [
+      "datasets",
+      "duplicated"
+    ],
+    "a": {
+      "f": "eidas.txt",
+      "n": 902,
+      "s": "the security of the duplicated datasets must be at the same level as for the original datasets;"
+    },
+    "b": {
+      "f": "eidas2.txt",
+      "n": 765,
+      "s": "the security of the duplicated datasets must be at the same level as for the original datasets;"
+    }
+  },
+  {
+    "score": 0.2557,
+    "w": [
+      "backwards",
+      "counted",
+      "dividing"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1496,
+      "s": "the length of the period of days shall be obtained excluding the first day and including the last day and shall be expressed in years by dividing this period by the number of days (365 or 366) of the complete year counted backwards from the last day to the same day of the previous year."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 966,
+      "s": "the length of the period of days shall be obtained excluding the first day and including the last day and shall be expressed in years by dividing this period by the number of days (365 or 366 days) of the complete year counted backwards from the last day to the same day of the previous year."
+    }
+  },
+  {
+    "score": 0.2537,
+    "w": [
+      "datasets",
+      "duplicated"
+    ],
+    "a": {
+      "f": "eidas.txt",
+      "n": 902,
+      "s": "the security of the duplicated datasets must be at the same level as for the original datasets;"
+    },
+    "b": {
+      "f": "eidas2.txt",
+      "n": 767,
+      "s": "the number of duplicated datasets must not exceed the minimum needed to ensure continuity of the service;"
+    }
+  },
+  {
+    "score": 0.2533,
+    "w": [
+      "datasets",
+      "duplicated"
+    ],
+    "a": {
+      "f": "eidas.txt",
+      "n": 904,
+      "s": "the number of duplicated datasets shall not exceed the minimum needed to ensure continuity of the service."
+    },
+    "b": {
+      "f": "eidas2.txt",
+      "n": 765,
+      "s": "the security of the duplicated datasets must be at the same level as for the original datasets;"
+    }
+  },
+  {
+    "score": 0.2526,
+    "w": [
+      "cybersecurity",
+      "hotline"
+    ],
+    "a": {
+      "f": "accounting-directive.txt",
+      "n": 347,
+      "s": "The SME cybersecurity alert hotline shall acknowledge each alert within four hours."
+    },
+    "b": {
+      "f": "taxonomy.txt",
+      "n": 768,
+      "s": "Alerts received by the SME cybersecurity alert hotline shall be acknowledged within 72 hours."
+    }
+  },
+  {
+    "score": 0.25,
+    "w": [
+      "datasets",
+      "duplicated"
+    ],
+    "a": {
+      "f": "eidas.txt",
+      "n": 904,
+      "s": "the number of duplicated datasets shall not exceed the minimum needed to ensure continuity of the service."
+    },
+    "b": {
+      "f": "eidas2.txt",
+      "n": 767,
+      "s": "the number of duplicated datasets must not exceed the minimum needed to ensure continuity of the service;"
+    }
+  },
+  {
+    "score": 0.2363,
+    "w": [
+      "logs",
+      "sandbox",
+      "trials"
+    ],
+    "a": {
+      "f": "aml-regulation.txt",
+      "n": 109,
+      "s": "Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 351,
+      "s": "The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years."
+    }
+  },
+  {
+    "score": 0.2163,
+    "w": [
+      "backwards",
+      "counted"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1496,
+      "s": "the length of the period of days shall be obtained excluding the first day and including the last day and shall be expressed in years by dividing this period by the number of days (365 or 366) of the complete year counted backwards from the last day to the same day of the previous year."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 964,
+      "s": "equal periods and then days shall be counted backwards to the date of the initial drawdown;"
+    }
+  },
+  {
+    "score": 0.2154,
+    "w": [
+      "backwards",
+      "counted"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1494,
+      "s": "equal periods and then days shall be counted backwards to the date of the initial drawdown;"
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 966,
+      "s": "the length of the period of days shall be obtained excluding the first day and including the last day and shall be expressed in years by dividing this period by the number of days (365 or 366 days) of the complete year counted backwards from the last day to the same day of the previous year."
+    }
+  },
+  {
+    "score": 0.2139,
+    "w": [
+      "arms",
+      "military",
+      "munitions"
+    ],
+    "a": {
+      "f": "rohs.txt",
+      "n": 90,
+      "s": "equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 105,
+      "s": "equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;"
+    }
+  },
+  {
+    "score": 0.2109,
+    "w": [
+      "arms",
+      "military",
+      "munitions"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 318,
+      "s": "equipment connected with the protection of Member States’ essential security interests, arms, munitions and war material, with the exclusion of products that are not intended for specifically military purposes; and"
+    },
+    "b": {
+      "f": "rohs.txt",
+      "n": 90,
+      "s": "equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;"
+    }
+  },
+  {
+    "score": 0.2109,
+    "w": [
+      "arms",
+      "military",
+      "munitions"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 318,
+      "s": "equipment connected with the protection of Member States’ essential security interests, arms, munitions and war material, with the exclusion of products that are not intended for specifically military purposes; and"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 105,
+      "s": "equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;"
+    }
+  },
+  {
+    "score": 0.205,
+    "w": [
+      "euros",
+      "nearest"
+    ],
+    "a": {
+      "f": "customs-code.txt",
+      "n": 1612,
+      "s": "Where the amount referred in the first subparagraph is expressed in euros, rounding may not be more than a rounding up or down to the nearest whole number."
+    },
+    "b": {
+      "f": "public-procurement.txt",
+      "n": 811,
+      "s": "In accordance with the calculation method set out in the GPA, the Commission shall calculate the value of these thresholds on the basis of the average daily value of the euro in terms of the special drawing rights (SDRs), over a period of 24 months terminating on 31 August preceding the revision with effect from 1 January. The value of the thresholds thus revised shall, where necessary, be rounded down to the nearest thousand euros so as to ensure that the thresholds in force provided for by the GPA, expressed in SDRs, are observed."
+    }
+  },
+  {
+    "score": 0.1994,
+    "w": [
+      "conversations",
+      "phone"
+    ],
+    "a": {
+      "f": "accessibility-act.txt",
+      "n": 1047,
+      "s": "Providing that a mobile phone should be able to handle real time text conversations so that persons who are hard of hearing can exchange information in an interactive way."
+    },
+    "b": {
+      "f": "whistleblowing.txt",
+      "n": 442,
+      "s": "the contact details for the external reporting channels as provided for under Article 12, in particular the electronic and postal addresses, and the phone numbers for such channels, indicating whether the phone conversations are recorded;"
+    }
+  },
+  {
+    "score": 0.1971,
+    "w": [
+      "investigative",
+      "journalism",
+      "journalistic"
+    ],
+    "a": {
+      "f": "trade-secrets.txt",
+      "n": 55,
+      "s": "While this Directive provides for measures and remedies which can consist of preventing the disclosure of information in order to protect the confidentiality of trade secrets, it is essential that the exercise of the right to freedom of expression and information which encompasses media freedom and pluralism, as reflected in Article 11 of the Charter of Fundamental Rights of the European Union (‘the Charter’), not be restricted, in particular with regard to investigative journalism and the protection of journalistic sources."
+    },
+    "b": {
+      "f": "whistleblowing.txt",
+      "n": 112,
+      "s": "Whistleblowers are, in particular, important sources for investigative journalists. Providing effective protection to whistleblowers from retaliation increases legal certainty for potential whistleblowers and thereby encourages whistleblowing also through the media. In this respect, protection of whistleblowers as journalistic sources is crucial for safeguarding the ‘watchdog’ role of investigative journalism in democratic societies."
+    }
+  },
+  {
+    "score": 0.1874,
+    "w": [
+      "destined",
+      "refurbishment",
+      "transboundary",
+      "wastes"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2524,
+      "s": "if the used battery is for professional use, it is sent to the producer or a third party acting on its behalf or a third-party facility in countries to which OECD Council Decision C(2001)107/Final on the Control of Transboundary Movements of Wastes Destined for Recovery Operations applies, for refurbishment or repair under a valid contract with the intention of re-use; or"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 688,
+      "s": "the used EEE for professional use is sent to the producer or a third party acting on his behalf or a third-party facility in countries to which Decision C(2001)107/Final of the OECD Council concerning the revision of Decision C(92)39/Final on control of transboundary movements of wastes destined for recovery operations applies, for refurbishment or repair under a valid contract with the intention of re-use; or"
+    }
+  },
+  {
+    "score": 0.1857,
+    "w": [
+      "brackets",
+      "square"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1316,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "right-to-repair.txt",
+      "n": 435,
+      "s": "Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information."
+    }
+  },
+  {
+    "score": 0.1857,
+    "w": [
+      "brackets",
+      "square"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1457,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "right-to-repair.txt",
+      "n": 435,
+      "s": "Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information."
+    }
+  },
+  {
+    "score": 0.1854,
+    "w": [
+      "ship",
+      "shipping",
+      "substantiate"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2510,
+      "s": "In order to distinguish between used and waste batteries, where the holder, meaning the natural or legal person in possession of the used batteries or the waste batteries, claims that it intends to ship or is shipping used batteries and not waste batteries, that holder shall be required to have available the following to substantiate that claim:"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 674,
+      "s": "In order to distinguish between EEE and WEEE, where the holder of the object claims that he intends to ship or is shipping used EEE and not WEEE, Member States shall require the holder to have available the following to substantiate this claim:"
+    }
+  },
+  {
+    "score": 0.1822,
+    "w": [
+      "searchable",
+      "sortable"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 1475,
+      "s": "Member States shall make those data available within 18 months of the end of the reporting year for which the data are collected. They shall make those data public electronically in the format established by the Commission in accordance with paragraph 5, using easily accessible data services. The data shall be machine readable, sortable and searchable, and shall respect open standards for third party use. Member States shall notify the Commission when the data referred to in the first subparagraph are made available."
+    },
+    "b": {
+      "f": "energy-labelling.txt",
+      "n": 507,
+      "s": "the information shall be machine readable, sortable and searchable, respecting open standards for third party use, free of charge;"
+    }
+  },
+  {
+    "score": 0.182,
+    "w": [
+      "fractions",
+      "leap"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1489,
+      "s": "Intervals between dates used in the calculations shall be expressed in years or in fractions of a year. A year is presumed to have 365 days (or 366 days for leap years), 52 weeks or 12 equal months. A month is presumed to have 30,41666 days (i.e. 365/12) regardless of whether or not it is a leap year."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 959,
+      "s": "Intervals between dates used in the calculations shall be expressed in years or in fractions of a year. A year is presumed to have 365 days (or 366 days for leap years), 52 weeks or 12 equal months. An equal month is presumed to have 30,41666 days (i.e. 365/12) regardless of whether or not it is a leap year."
+    }
+  },
+  {
+    "score": 0.1715,
+    "w": [
+      "disposing",
+      "treating"
+    ],
+    "a": {
+      "f": "nis2.txt",
+      "n": 1357,
+      "s": "Undertakings collecting, disposing of or treating urban waste water, domestic waste water or industrial waste water as defined in Article 2, points (1), (2) and (3), of Council Directive 91/271/EEC (23), excluding undertakings for which collecting, disposing of or treating urban waste water, domestic waste water or industrial waste water is a non-essential part of their general activity"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 66,
+      "s": "Producers could be allowed to show purchasers, on a voluntary basis at the time of sale of new products, the costs of collecting, treating and disposing of WEEE in an environmentally sound way. This is in line with the Commission Communication on Sustainable Consumption and Production and Sustainable Industrial Policy Action Plan, in particular with regard to smarter consumption and green public procurement."
+    }
+  },
+  {
+    "score": 0.1667,
+    "w": [
+      "brackets",
+      "square"
+    ],
+    "a": {
+      "f": "mortgage-credit.txt",
+      "n": 1028,
+      "s": "The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B."
+    },
+    "b": {
+      "f": "right-to-repair.txt",
+      "n": 435,
+      "s": "Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information."
+    }
+  },
+  {
+    "score": 0.1656,
+    "w": [
+      "attestations",
+      "onboarding"
+    ],
+    "a": {
+      "f": "data-act.txt",
+      "n": 279,
+      "s": "Providers shall retain SME onboarding attestations for a period of four years after the end of the business relationship."
+    },
+    "b": {
+      "f": "deforestation.txt",
+      "n": 921,
+      "s": "SME onboarding attestations shall be kept for nine years from the date on which the business relationship ends."
+    }
+  },
+  {
+    "score": 0.1633,
+    "w": [
+      "brackets",
+      "square"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1316,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 1028,
+      "s": "The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B."
+    }
+  },
+  {
+    "score": 0.1633,
+    "w": [
+      "brackets",
+      "square"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1457,
+      "s": "Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 1028,
+      "s": "The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B."
+    }
+  },
+  {
+    "score": 0.1585,
+    "w": [
+      "consular",
+      "diplomatic"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 1494,
+      "s": "the importation, under diplomatic and consular arrangements, of goods which are exempt from customs duties;"
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 93,
+      "s": "Supplies of goods and services under diplomatic and consular arrangements, or to recognised international bodies, or to certain armed forces are exempt from VAT subject to certain limits and conditions. In order that a taxable person making such a supply from another Member State can establish that the conditions and limits for this exemption are met, an exemption certificate should be established."
+    }
+  },
+  {
+    "score": 0.1569,
+    "w": [
+      "decimal",
+      "figure"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 1498,
+      "s": "The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at that particular decimal place shall be increased by one."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 968,
+      "s": "The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at the preceding decimal place shall be increased by one."
+    }
+  },
+  {
+    "score": 0.1538,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "f-gas.txt",
+      "n": 1785,
+      "s": "Reference values and quota for placing hydrofluorocarbons on the market referred to in Articles 16 and 17 shall be calculated as the aggregated quantities of all hydrofluorocarbons, expressed in tonne(s) of CO2 equivalent rounded to the nearest tonne."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2344,
+      "s": "The percentages may be rounded up or down to the nearest half-point. Member States may also reduce such percentages to a nil rate."
+    }
+  },
+  {
+    "score": 0.151,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 2344,
+      "s": "The percentages may be rounded up or down to the nearest half-point. Member States may also reduce such percentages to a nil rate."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 488,
+      "s": "Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted."
+    }
+  },
+  {
+    "score": 0.1415,
+    "w": [
+      "invest",
+      "spreading"
+    ],
+    "a": {
+      "f": "accounting-directive.txt",
+      "n": 190,
+      "s": "undertakings the sole object of which is to invest their funds in various securities, real property and other assets, with the sole aim of spreading investment risks and giving their shareholders the benefit of the results of the management of their assets,"
+    },
+    "b": {
+      "f": "company-law.txt",
+      "n": 310,
+      "s": "the exclusive object of which is to invest their funds in various stocks and shares, land or other assets with the sole aim of spreading investment risks and giving their shareholders the benefit of the results of the management of their assets,"
+    }
+  },
+  {
+    "score": 0.1411,
+    "w": [
+      "invest",
+      "spreading"
+    ],
+    "a": {
+      "f": "accounting-directive.txt",
+      "n": 190,
+      "s": "undertakings the sole object of which is to invest their funds in various securities, real property and other assets, with the sole aim of spreading investment risks and giving their shareholders the benefit of the results of the management of their assets,"
+    },
+    "b": {
+      "f": "company-law.txt",
+      "n": 830,
+      "s": "the exclusive object of which is to invest their funds in various stocks and shares, land or other assets with the sole aim of spreading investment risks and giving their shareholders the benefit of the results of the management of their assets; and"
+    }
+  },
+  {
+    "score": 0.14,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 167,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    },
+    "b": {
+      "f": "late-payment.txt",
+      "n": 91,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    }
+  },
+  {
+    "score": 0.1393,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 167,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    },
+    "b": {
+      "f": "rohs.txt",
+      "n": 70,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directive. The obligation to transpose the provisions which are unchanged arises under the earlier Directive."
+    }
+  },
+  {
+    "score": 0.1393,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 405,
+      "s": "EIOPA shall develop draft regulatory technical standards which adapt the base amount in euro referred to in paragraphs 4 and 6 by the percentage change in the index referred to in the first subparagraph of this paragraph over the period between 1 January 2013 and 31 December 2017 or between the last review date and the new review date and rounded up to the nearest multiple of EUR 10."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2344,
+      "s": "The percentages may be rounded up or down to the nearest half-point. Member States may also reduce such percentages to a nil rate."
+    }
+  },
+  {
+    "score": 0.1391,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 167,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 84,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose the provisions which are unchanged arises under the earlier Directives."
+    }
+  },
+  {
+    "score": 0.1389,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 91,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    },
+    "b": {
+      "f": "rohs.txt",
+      "n": 70,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directive. The obligation to transpose the provisions which are unchanged arises under the earlier Directive."
+    }
+  },
+  {
+    "score": 0.1387,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 91,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 84,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose the provisions which are unchanged arises under the earlier Directives."
+    }
+  },
+  {
+    "score": 0.1385,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "f-gas.txt",
+      "n": 1785,
+      "s": "Reference values and quota for placing hydrofluorocarbons on the market referred to in Articles 16 and 17 shall be calculated as the aggregated quantities of all hydrofluorocarbons, expressed in tonne(s) of CO2 equivalent rounded to the nearest tonne."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 488,
+      "s": "Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted."
+    }
+  },
+  {
+    "score": 0.1384,
+    "w": [
+      "packed",
+      "securely"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2536,
+      "s": "the record shall be fixed securely but not permanently on either the used battery itself, if the used battery has not been packed, or on the packaging, so it can be read without removing the packaging;"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 700,
+      "s": "The record shall be fixed securely but not permanently on either the EEE itself (if not packed) or on the packaging so it can be read without unpacking the equipment."
+    }
+  },
+  {
+    "score": 0.138,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "rohs.txt",
+      "n": 70,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directive. The obligation to transpose the provisions which are unchanged arises under the earlier Directive."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 84,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose the provisions which are unchanged arises under the earlier Directives."
+    }
+  },
+  {
+    "score": 0.1376,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 167,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 147,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose into national law the provisions which are unchanged arises under the earlier Directives."
+    }
+  },
+  {
+    "score": 0.1372,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 91,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 147,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose into national law the provisions which are unchanged arises under the earlier Directives."
+    }
+  },
+  {
+    "score": 0.1365,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "rohs.txt",
+      "n": 70,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directive. The obligation to transpose the provisions which are unchanged arises under the earlier Directive."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 147,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose into national law the provisions which are unchanged arises under the earlier Directives."
+    }
+  },
+  {
+    "score": 0.1363,
+    "w": [
+      "arises",
+      "confined",
+      "transpose"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 147,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose into national law the provisions which are unchanged arises under the earlier Directives."
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 84,
+      "s": "The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose the provisions which are unchanged arises under the earlier Directives."
+    }
+  },
+  {
+    "score": 0.1345,
+    "w": [
+      "herself",
+      "himself"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 353,
+      "s": "those two agreements form, from an objective point of view, a commercial unit; a commercial unit shall be deemed to exist where the supplier of goods or the provider of services himself or herself finances the credit for the consumer or, if it is financed by a third party, where the creditor uses the services of the supplier of goods or the provider of services in connection with the marketing, conclusion or preparation of the credit agreement, or where the specific goods or the provision of a specific service are explicitly specified in the credit agreement;"
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 1768,
+      "s": "Visibility from the driving position shall be such that the driver can, in complete safety for himself or herself and the exposed persons operate the machinery or related product and its tools in their reasonably foreseeable conditions of use. Where necessary, appropriate devices shall be provided to remedy risks due to inadequate direct vision."
+    }
+  },
+  {
+    "score": 0.1324,
+    "w": [
+      "rationalisation",
+      "recast"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 19,
+      "s": "A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 17,
+      "s": "A number of substantial changes are to be made to Council Regulation (EC) No 1777/2005 of 17 October 2005 laying down implementing measures for Directive 77/388/EEC on the common system of value added tax (2). It is desirable, for reasons of clarity and rationalisation, that the provisions in question should be recast."
+    }
+  },
+  {
+    "score": 0.1297,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "f-gas.txt",
+      "n": 1785,
+      "s": "Reference values and quota for placing hydrofluorocarbons on the market referred to in Articles 16 and 17 shall be calculated as the aggregated quantities of all hydrofluorocarbons, expressed in tonne(s) of CO2 equivalent rounded to the nearest tonne."
+    },
+    "b": {
+      "f": "insurance-distribution.txt",
+      "n": 405,
+      "s": "EIOPA shall develop draft regulatory technical standards which adapt the base amount in euro referred to in paragraphs 4 and 6 by the percentage change in the index referred to in the first subparagraph of this paragraph over the period between 1 January 2013 and 31 December 2017 or between the last review date and the new review date and rounded up to the nearest multiple of EUR 10."
+    }
+  },
+  {
+    "score": 0.1281,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 405,
+      "s": "EIOPA shall develop draft regulatory technical standards which adapt the base amount in euro referred to in paragraphs 4 and 6 by the percentage change in the index referred to in the first subparagraph of this paragraph over the period between 1 January 2013 and 31 December 2017 or between the last review date and the new review date and rounded up to the nearest multiple of EUR 10."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 488,
+      "s": "Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted."
+    }
+  },
+  {
+    "score": 0.1276,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "public-procurement.txt",
+      "n": 811,
+      "s": "In accordance with the calculation method set out in the GPA, the Commission shall calculate the value of these thresholds on the basis of the average daily value of the euro in terms of the special drawing rights (SDRs), over a period of 24 months terminating on 31 August preceding the revision with effect from 1 January. The value of the thresholds thus revised shall, where necessary, be rounded down to the nearest thousand euros so as to ensure that the thresholds in force provided for by the GPA, expressed in SDRs, are observed."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2344,
+      "s": "The percentages may be rounded up or down to the nearest half-point. Member States may also reduce such percentages to a nil rate."
+    }
+  },
+  {
+    "score": 0.1272,
+    "w": [
+      "belong",
+      "segregated"
+    ],
+    "a": {
+      "f": "instant-payments.txt",
+      "n": 251,
+      "s": "funds shall be covered by an insurance policy or some other comparable guarantee from an insurance company or a credit institution, which does not belong to the same group as the payment institution or electronic money institution itself, for an amount equivalent to that which would have been segregated in the absence of the insurance policy or other comparable guarantee, payable in the event that the payment institution or electronic money institution is unable to meet its financial obligations.’"
+    },
+    "b": {
+      "f": "payment-services.txt",
+      "n": 587,
+      "s": "funds shall be covered by an insurance policy or some other comparable guarantee from an insurance company or a credit institution, which does not belong to the same group as the payment institution itself, for an amount equivalent to that which would have been segregated in the absence of the insurance policy or other comparable guarantee, payable in the event that the payment institution is unable to meet its financial obligations."
+    }
+  },
+  {
+    "score": 0.1266,
+    "w": [
+      "rationalisation",
+      "recast"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 19,
+      "s": "A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 17,
+      "s": "Council Directive 77/388/EEC of 17 May 1977 on the harmonisation of the laws of the Member States relating to turnover taxes - Common system of value added tax: uniform basis of assessment (1) has been significantly amended on several occasions. Now that new amendments are being made to the said Directive, it is desirable, for reasons of clarity and rationalisation that the Directive should be recast."
+    }
+  },
+  {
+    "score": 0.125,
+    "w": [
+      "rationalisation",
+      "recast"
+    ],
+    "a": {
+      "f": "vat-directive.txt",
+      "n": 17,
+      "s": "Council Directive 77/388/EEC of 17 May 1977 on the harmonisation of the laws of the Member States relating to turnover taxes - Common system of value added tax: uniform basis of assessment (1) has been significantly amended on several occasions. Now that new amendments are being made to the said Directive, it is desirable, for reasons of clarity and rationalisation that the Directive should be recast."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 17,
+      "s": "A number of substantial changes are to be made to Council Regulation (EC) No 1777/2005 of 17 October 2005 laying down implementing measures for Directive 77/388/EEC on the common system of value added tax (2). It is desirable, for reasons of clarity and rationalisation, that the provisions in question should be recast."
+    }
+  },
+  {
+    "score": 0.1234,
+    "w": [
+      "manuals",
+      "orderly"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 1501,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 2434,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    }
+  },
+  {
+    "score": 0.1234,
+    "w": [
+      "manuals",
+      "orderly"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 1501,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 778,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    }
+  },
+  {
+    "score": 0.1234,
+    "w": [
+      "manuals",
+      "orderly"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 2434,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 778,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    }
+  },
+  {
+    "score": 0.1223,
+    "w": [
+      "manuals",
+      "orderly"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2112,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. The quality system documentation shall make it possible to have a consistent interpretation of the quality programmes, plans, manuals and records."
+    },
+    "b": {
+      "f": "cyber-resilience-act.txt",
+      "n": 1501,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    }
+  },
+  {
+    "score": 0.1223,
+    "w": [
+      "manuals",
+      "orderly"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2112,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. The quality system documentation shall make it possible to have a consistent interpretation of the quality programmes, plans, manuals and records."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 2434,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    }
+  },
+  {
+    "score": 0.1223,
+    "w": [
+      "manuals",
+      "orderly"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2112,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. The quality system documentation shall make it possible to have a consistent interpretation of the quality programmes, plans, manuals and records."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 778,
+      "s": "All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records."
+    }
+  },
+  {
+    "score": 0.1203,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "f-gas.txt",
+      "n": 1785,
+      "s": "Reference values and quota for placing hydrofluorocarbons on the market referred to in Articles 16 and 17 shall be calculated as the aggregated quantities of all hydrofluorocarbons, expressed in tonne(s) of CO2 equivalent rounded to the nearest tonne."
+    },
+    "b": {
+      "f": "public-procurement.txt",
+      "n": 811,
+      "s": "In accordance with the calculation method set out in the GPA, the Commission shall calculate the value of these thresholds on the basis of the average daily value of the euro in terms of the special drawing rights (SDRs), over a period of 24 months terminating on 31 August preceding the revision with effect from 1 January. The value of the thresholds thus revised shall, where necessary, be rounded down to the nearest thousand euros so as to ensure that the thresholds in force provided for by the GPA, expressed in SDRs, are observed."
+    }
+  },
+  {
+    "score": 0.1191,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "public-procurement.txt",
+      "n": 811,
+      "s": "In accordance with the calculation method set out in the GPA, the Commission shall calculate the value of these thresholds on the basis of the average daily value of the euro in terms of the special drawing rights (SDRs), over a period of 24 months terminating on 31 August preceding the revision with effect from 1 January. The value of the thresholds thus revised shall, where necessary, be rounded down to the nearest thousand euros so as to ensure that the thresholds in force provided for by the GPA, expressed in SDRs, are observed."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 488,
+      "s": "Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted."
+    }
+  },
+  {
+    "score": 0.1164,
+    "w": [
+      "refunded",
+      "refunds"
+    ],
+    "a": {
+      "f": "ecommerce-vat-package.txt",
+      "n": 214,
+      "s": "The taxable person not established within the Community making use of this special scheme may not deduct VAT pursuant to Article 168 of this Directive. Notwithstanding point (1) of Article 1 of Directive 86/560/EEC, the taxable person in question shall be refunded in accordance with that Directive. Article 2(2) and (3) and Article 4(2) of Directive 86/560/EEC shall not apply to refunds relating to services covered by this special scheme."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2677,
+      "s": "The non-established taxable person making use of this special scheme may not deduct VAT pursuant to Article 168 of this Directive. Notwithstanding Article 1(1) of Directive 86/560/EEC, the taxable person in question shall be refunded in accordance with the said Directive. Articles 2(2) and (3) and Article 4(2) of Directive 86/560/EEC shall not apply to refunds relating to electronic services covered by this special scheme."
+    }
+  },
+  {
+    "score": 0.1163,
+    "w": [
+      "assesses",
+      "federation"
+    ],
+    "a": {
+      "f": "radio-equipment.txt",
+      "n": 436,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 363,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.1161,
+    "w": [
+      "obligatory",
+      "uniformly"
+    ],
+    "a": {
+      "f": "radio-equipment.txt",
+      "n": 115,
+      "s": "Experience has shown that the criteria set out in Directive 1999/5/EC that conformity assessment bodies have to fulfil to be notified to the Commission are not sufficient to ensure a uniformly high level of performance of notified bodies throughout the Union. It is, however, essential that all notified bodies perform their functions to the same level and under conditions of fair competition. That requires the setting of obligatory requirements for conformity assessment bodies wishing to be notified in order to provide conformity assessment services."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 88,
+      "s": "Since it is necessary to ensure a uniformly high level of performance of bodies performing conformity assessment of toys throughout the Community, and since all such bodies should perform their functions to the same level and under conditions of fair competition, obligatory requirements should be set for conformity assessment bodies wishing to be notified in order to provide conformity assessment services under this Directive."
+    }
+  },
+  {
+    "score": 0.1157,
+    "w": [
+      "dominant",
+      "memorandum"
+    ],
+    "a": {
+      "f": "accounting-directive.txt",
+      "n": 622,
+      "s": "has the right to exercise a dominant influence over an undertaking (a subsidiary undertaking) of which it is a shareholder or member, pursuant to a contract entered into with that undertaking or to a provision in its memorandum or articles of association, where the law governing that subsidiary undertaking permits its being subject to such contracts or provisions."
+    },
+    "b": {
+      "f": "sme-definition.txt",
+      "n": 79,
+      "s": "(c) an enterprise has the right to exercise a dominant influence over another enterprise pursuant to a contract entered into with that enterprise or to a provision in its memorandum or articles of association;"
+    }
+  },
+  {
+    "score": 0.1143,
+    "w": [
+      "assesses",
+      "federation"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 659,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 363,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.1138,
+    "w": [
+      "assesses",
+      "federation"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 828,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 363,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.1137,
+    "w": [
+      "assesses",
+      "federation"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 659,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 436,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.1137,
+    "w": [
+      "nearest",
+      "rounded"
+    ],
+    "a": {
+      "f": "insurance-distribution.txt",
+      "n": 405,
+      "s": "EIOPA shall develop draft regulatory technical standards which adapt the base amount in euro referred to in paragraphs 4 and 6 by the percentage change in the index referred to in the first subparagraph of this paragraph over the period between 1 January 2013 and 31 December 2017 or between the last review date and the new review date and rounded up to the nearest multiple of EUR 10."
+    },
+    "b": {
+      "f": "public-procurement.txt",
+      "n": 811,
+      "s": "In accordance with the calculation method set out in the GPA, the Commission shall calculate the value of these thresholds on the basis of the average daily value of the euro in terms of the special drawing rights (SDRs), over a period of 24 months terminating on 31 August preceding the revision with effect from 1 January. The value of the thresholds thus revised shall, where necessary, be rounded down to the nearest thousand euros so as to ensure that the thresholds in force provided for by the GPA, expressed in SDRs, are observed."
+    }
+  },
+  {
+    "score": 0.1132,
+    "w": [
+      "assesses",
+      "federation"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 828,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 436,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body."
+    }
+  },
+  {
+    "score": 0.1114,
+    "w": [
+      "assesses",
+      "federation"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 828,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 659,
+      "s": "A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body."
+    }
+  },
+  {
+    "score": 0.1113,
+    "w": [
+      "behind",
+      "rationale"
+    ],
+    "a": {
+      "f": "ai-act.txt",
+      "n": 1496,
+      "s": "a complete and detailed description of the process and rationale behind the training, testing and validation of the AI system is kept together with the testing results as part of the technical documentation referred to in Annex IV;"
+    },
+    "b": {
+      "f": "aml-regulation.txt",
+      "n": 938,
+      "s": "For each outsourced task, the obliged entity shall be able to demonstrate to the supervisor that it understands the rationale behind the activities carried out by the service provider and the approach followed in their implementation, and that such activities mitigate the specific risks to which the obliged entity is exposed."
+    }
+  },
+  {
+    "score": 0.1109,
+    "w": [
+      "expressions",
+      "facial"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 1177,
+      "s": "where relevant, adapting machinery or a related product with intended fully or partially self-evolving behaviour or logic that is designed to operate with varying levels of autonomy to respond to people adequately and appropriately (such as verbally through words and non-verbally through gestures, facial expressions or body movement) and to communicate its planned actions (such as what it is going to do and why) to operators in a comprehensible manner."
+    },
+    "b": {
+      "f": "platform-work.txt",
+      "n": 104,
+      "s": "Biometrics-based data are personal data which result from specific technical processing relating to the physical, physiological or behavioural features, signals or characteristics of a natural person, such as facial expressions, movements, pulse frequency, voice, keystrokes or gait, which may or may not allow or confirm the identification of a natural person."
+    }
+  },
+  {
+    "score": 0.1104,
+    "w": [
+      "conforming",
+      "recalls",
+      "sample"
+    ],
+    "a": {
+      "f": "radio-equipment.txt",
+      "n": 301,
+      "s": "When deemed appropriate with regard to the risks presented by radio equipment, manufacturers shall, to protect the health and safety of end-users, carry out sample testing of radio equipment made available on the market, investigate, and, if necessary, keep a register of complaints, of non-conforming radio equipment and radio equipment recalls, and shall keep distributors informed of any such monitoring."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 204,
+      "s": "When deemed appropriate with regard to the risks presented by a toy, manufacturers shall, to protect the health and safety of consumers, carry out sample testing of marketed toys, investigate, and, if necessary, keep a register of complaints, of non-conforming toys and toy recalls, and shall keep distributors informed of any such monitoring."
+    }
+  },
+  {
+    "score": 0.1102,
+    "w": [
+      "refunded",
+      "refunds"
+    ],
+    "a": {
+      "f": "ecommerce-vat-package.txt",
+      "n": 380,
+      "s": "The taxable person making use of this special scheme may not, in respect of his taxable activities covered by this special scheme, deduct VAT incurred in the Member States of consumption pursuant to Article 168 of this Directive. Notwithstanding point (1) of Article 1 of Directive 86/560/EEC and point (1) of Article 2 and Article 3 of Directive 2008/9/EC, the taxable person in question shall be refunded in accordance with those Directives. Article 2(2) and (3) and Article 4(2) of Directive 86/560/EEC shall not apply to refunds relating to goods covered by this special scheme."
+    },
+    "b": {
+      "f": "vat-directive.txt",
+      "n": 2677,
+      "s": "The non-established taxable person making use of this special scheme may not deduct VAT pursuant to Article 168 of this Directive. Notwithstanding Article 1(1) of Directive 86/560/EEC, the taxable person in question shall be refunded in accordance with the said Directive. Articles 2(2) and (3) and Article 4(2) of Directive 86/560/EEC shall not apply to refunds relating to electronic services covered by this special scheme."
+    }
+  },
+  {
+    "score": 0.1088,
+    "w": [
+      "illustrate",
+      "tables"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 151,
+      "s": "In accordance with point 34 of the Interinstitutional agreement on better law-making (17), Member States are encouraged to draw up, for themselves and in the interests of the Union, their own tables, which will, as far as possible, illustrate the correlation between this Directive and the transposition measures, and to make them public,"
+    },
+    "b": {
+      "f": "services-directive.txt",
+      "n": 252,
+      "s": "In accordance with paragraph 34 of the Interinstitutional Agreement on better law-making (22), Member States are encouraged to draw up, for themselves and in the interest of the Community, their own tables, which will, as far as possible, illustrate the correlation between the Directive and the transposition measures, and to make them public,"
+    }
+  },
+  {
+    "score": 0.1087,
+    "w": [
+      "illustrate",
+      "tables"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 151,
+      "s": "In accordance with point 34 of the Interinstitutional agreement on better law-making (17), Member States are encouraged to draw up, for themselves and in the interests of the Union, their own tables, which will, as far as possible, illustrate the correlation between this Directive and the transposition measures, and to make them public,"
+    },
+    "b": {
+      "f": "late-payment.txt",
+      "n": 95,
+      "s": "In accordance with point 34 of the Interinstitutional Agreement on better law-making (16), Member States are encouraged to draw up, for themselves and in the interest of the Union, their own tables which will, as far as possible, illustrate the correlation between this Directive and their transposition measures, and to make those tables public,"
+    }
+  },
+  {
+    "score": 0.1084,
+    "w": [
+      "illustrate",
+      "tables"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 151,
+      "s": "In accordance with point 34 of the Interinstitutional agreement on better law-making (17), Member States are encouraged to draw up, for themselves and in the interests of the Union, their own tables, which will, as far as possible, illustrate the correlation between this Directive and the transposition measures, and to make them public,"
+    },
+    "b": {
+      "f": "rohs.txt",
+      "n": 76,
+      "s": "In accordance with paragraph 34 of the Interinstitutional Agreement on better law-making (18), Member States are encouraged to draw up, for themselves and in the interests of the Union, their own tables, which will, as far as possible, illustrate the correlation between this Directive and their transposition measures, and to make those tables public."
+    }
+  },
+  {
+    "score": 0.1084,
+    "w": [
+      "illustrate",
+      "tables"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 95,
+      "s": "In accordance with point 34 of the Interinstitutional Agreement on better law-making (16), Member States are encouraged to draw up, for themselves and in the interest of the Union, their own tables which will, as far as possible, illustrate the correlation between this Directive and their transposition measures, and to make those tables public,"
+    },
+    "b": {
+      "f": "services-directive.txt",
+      "n": 252,
+      "s": "In accordance with paragraph 34 of the Interinstitutional Agreement on better law-making (22), Member States are encouraged to draw up, for themselves and in the interest of the Community, their own tables, which will, as far as possible, illustrate the correlation between the Directive and the transposition measures, and to make them public,"
+    }
+  },
+  {
+    "score": 0.1081,
+    "w": [
+      "illustrate",
+      "tables"
+    ],
+    "a": {
+      "f": "rohs.txt",
+      "n": 76,
+      "s": "In accordance with paragraph 34 of the Interinstitutional Agreement on better law-making (18), Member States are encouraged to draw up, for themselves and in the interests of the Union, their own tables, which will, as far as possible, illustrate the correlation between this Directive and their transposition measures, and to make those tables public."
+    },
+    "b": {
+      "f": "services-directive.txt",
+      "n": 252,
+      "s": "In accordance with paragraph 34 of the Interinstitutional Agreement on better law-making (22), Member States are encouraged to draw up, for themselves and in the interest of the Community, their own tables, which will, as far as possible, illustrate the correlation between the Directive and the transposition measures, and to make them public,"
+    }
+  },
+  {
+    "score": 0.108,
+    "w": [
+      "illustrate",
+      "tables"
+    ],
+    "a": {
+      "f": "late-payment.txt",
+      "n": 95,
+      "s": "In accordance with point 34 of the Interinstitutional Agreement on better law-making (16), Member States are encouraged to draw up, for themselves and in the interest of the Union, their own tables which will, as far as possible, illustrate the correlation between this Directive and their transposition measures, and to make those tables public,"
+    },
+    "b": {
+      "f": "rohs.txt",
+      "n": 76,
+      "s": "In accordance with paragraph 34 of the Interinstitutional Agreement on better law-making (18), Member States are encouraged to draw up, for themselves and in the interests of the Union, their own tables, which will, as far as possible, illustrate the correlation between this Directive and their transposition measures, and to make those tables public."
+    }
+  },
+  {
+    "score": 0.1064,
+    "w": [
+      "attain",
+      "securing"
+    ],
+    "a": {
+      "f": "product-liability.txt",
+      "n": 408,
+      "s": "proportionate in that they are suitable for securing the attainment of the objectives pursued and do not go beyond what is necessary to attain those objectives."
+    },
+    "b": {
+      "f": "services-directive.txt",
+      "n": 505,
+      "s": "proportionality: requirements must be suitable for securing the attainment of the objective pursued; they must not go beyond what is necessary to attain that objective and it must not be possible to replace those requirements with other, less restrictive measures which attain the same result."
+    }
+  },
+  {
+    "score": 0.1059,
+    "w": [
+      "unexpected",
+      "visit"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 2476,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out product tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 820,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out radio equipment tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    }
+  },
+  {
+    "score": 0.1059,
+    "w": [
+      "conforming",
+      "recalls",
+      "sample"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 435,
+      "s": "When deemed appropriate with regard to the risks presented by machinery or related products, manufacturers shall, in order to protect the health and safety of users, carry out sample testing of machinery or related products made available on the market and investigate their results. If necessary, manufacturers shall keep a register of complaints, of non-conforming machinery or related products and machinery or related product recalls, and shall keep distributors informed of any such monitoring."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 204,
+      "s": "When deemed appropriate with regard to the risks presented by a toy, manufacturers shall, to protect the health and safety of consumers, carry out sample testing of marketed toys, investigate, and, if necessary, keep a register of complaints, of non-conforming toys and toy recalls, and shall keep distributors informed of any such monitoring."
+    }
+  },
+  {
+    "score": 0.1035,
+    "w": [
+      "unexpected",
+      "visit"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2154,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out examinations, calculations, measurements and tests, or have them carried out, in order to verify that the quality system is functioning correctly. The notified body shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 2476,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out product tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    }
+  },
+  {
+    "score": 0.1032,
+    "w": [
+      "unexpected",
+      "visit"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2154,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out examinations, calculations, measurements and tests, or have them carried out, in order to verify that the quality system is functioning correctly. The notified body shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 820,
+      "s": "In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out radio equipment tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report."
+    }
+  },
+  {
+    "score": 0.1032,
+    "w": [
+      "conforming",
+      "recalls",
+      "sample"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 435,
+      "s": "When deemed appropriate with regard to the risks presented by machinery or related products, manufacturers shall, in order to protect the health and safety of users, carry out sample testing of machinery or related products made available on the market and investigate their results. If necessary, manufacturers shall keep a register of complaints, of non-conforming machinery or related products and machinery or related product recalls, and shall keep distributors informed of any such monitoring."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 301,
+      "s": "When deemed appropriate with regard to the risks presented by radio equipment, manufacturers shall, to protect the health and safety of end-users, carry out sample testing of radio equipment made available on the market, investigate, and, if necessary, keep a register of complaints, of non-conforming radio equipment and radio equipment recalls, and shall keep distributors informed of any such monitoring."
+    }
+  },
+  {
+    "score": 0.1007,
+    "w": [
+      "dual",
+      "predominant"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 51,
+      "s": "The definition of consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, in the case of dual purpose contracts, where the contract is concluded for purposes partly within and partly outside the person’s trade and the trade purpose is so limited as not to be predominant in the overall context of the contract, that person should also be considered as a consumer."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 42,
+      "s": "The definition of consumer should cover natural persons who are acting outside their trade, business or profession. However, in the case of dual purpose contracts, where the contract is concluded for purposes partly within and partly outside the person’s trade, business or profession and the trade, business or professional purpose is so limited as not to be predominant in the overall context of the contract, that person should also be considered as a consumer."
+    }
+  },
+  {
+    "score": 0.0984,
+    "w": [
+      "dual",
+      "predominant"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 51,
+      "s": "The definition of consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, in the case of dual purpose contracts, where the contract is concluded for purposes partly within and partly outside the person’s trade and the trade purpose is so limited as not to be predominant in the overall context of the contract, that person should also be considered as a consumer."
+    },
+    "b": {
+      "f": "digital-content.txt",
+      "n": 51,
+      "s": "The definition of a consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, Member States should also remain free to determine, in the case of dual purpose contracts, where the contract is concluded for purposes that are partly within and partly outside the person's trade, and where the trade purpose is so limited as not to be predominant in the overall context of the contract, whether and under which conditions that person should also be considered a consumer."
+    }
+  },
+  {
+    "score": 0.0984,
+    "w": [
+      "dual",
+      "predominant"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 51,
+      "s": "The definition of consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, in the case of dual purpose contracts, where the contract is concluded for purposes partly within and partly outside the person’s trade and the trade purpose is so limited as not to be predominant in the overall context of the contract, that person should also be considered as a consumer."
+    },
+    "b": {
+      "f": "sale-of-goods.txt",
+      "n": 61,
+      "s": "The definition of a consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, Member States should also remain free to determine in the case of dual purpose contracts, where the contract is concluded for purposes that are partly within and partly outside the person's trade, and where the trade purpose is so limited as not to be predominant in the overall context of the contract, whether, and under which conditions, that person should also be considered a consumer."
+    }
+  },
+  {
+    "score": 0.0968,
+    "w": [
+      "dual",
+      "predominant"
+    ],
+    "a": {
+      "f": "digital-content.txt",
+      "n": 51,
+      "s": "The definition of a consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, Member States should also remain free to determine, in the case of dual purpose contracts, where the contract is concluded for purposes that are partly within and partly outside the person's trade, and where the trade purpose is so limited as not to be predominant in the overall context of the contract, whether and under which conditions that person should also be considered a consumer."
+    },
+    "b": {
+      "f": "mortgage-credit.txt",
+      "n": 42,
+      "s": "The definition of consumer should cover natural persons who are acting outside their trade, business or profession. However, in the case of dual purpose contracts, where the contract is concluded for purposes partly within and partly outside the person’s trade, business or profession and the trade, business or professional purpose is so limited as not to be predominant in the overall context of the contract, that person should also be considered as a consumer."
+    }
+  },
+  {
+    "score": 0.0968,
+    "w": [
+      "dual",
+      "predominant"
+    ],
+    "a": {
+      "f": "mortgage-credit.txt",
+      "n": 42,
+      "s": "The definition of consumer should cover natural persons who are acting outside their trade, business or profession. However, in the case of dual purpose contracts, where the contract is concluded for purposes partly within and partly outside the person’s trade, business or profession and the trade, business or professional purpose is so limited as not to be predominant in the overall context of the contract, that person should also be considered as a consumer."
+    },
+    "b": {
+      "f": "sale-of-goods.txt",
+      "n": 61,
+      "s": "The definition of a consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, Member States should also remain free to determine in the case of dual purpose contracts, where the contract is concluded for purposes that are partly within and partly outside the person's trade, and where the trade purpose is so limited as not to be predominant in the overall context of the contract, whether, and under which conditions, that person should also be considered a consumer."
+    }
+  },
+  {
+    "score": 0.0961,
+    "w": [
+      "destined",
+      "invoice"
+    ],
+    "a": {
+      "f": "batteries.txt",
+      "n": 2512,
+      "s": "a copy of the invoice and contract relating to the sale or transfer of ownership of the batteries which states that the batteries are destined for direct re-use and that they are fully functional;"
+    },
+    "b": {
+      "f": "weee.txt",
+      "n": 676,
+      "s": "a copy of the invoice and contract relating to the sale and/or transfer of ownership of the EEE which states that the equipment is destined for direct re-use and that it is fully functional;"
+    }
+  },
+  {
+    "score": 0.0948,
+    "w": [
+      "dual",
+      "predominant"
+    ],
+    "a": {
+      "f": "digital-content.txt",
+      "n": 51,
+      "s": "The definition of a consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, Member States should also remain free to determine, in the case of dual purpose contracts, where the contract is concluded for purposes that are partly within and partly outside the person's trade, and where the trade purpose is so limited as not to be predominant in the overall context of the contract, whether and under which conditions that person should also be considered a consumer."
+    },
+    "b": {
+      "f": "sale-of-goods.txt",
+      "n": 61,
+      "s": "The definition of a consumer should cover natural persons who are acting outside their trade, business, craft or profession. However, Member States should also remain free to determine in the case of dual purpose contracts, where the contract is concluded for purposes that are partly within and partly outside the person's trade, and where the trade purpose is so limited as not to be predominant in the overall context of the contract, whether, and under which conditions, that person should also be considered a consumer."
+    }
+  },
+  {
+    "score": 0.0939,
+    "w": [
+      "manager",
+      "senior"
+    ],
+    "a": {
+      "f": "digital-markets-act.txt",
+      "n": 727,
+      "s": "The management body of the gatekeeper shall also ensure that such head of the compliance function is an independent senior manager with distinct responsibility for the compliance function."
+    },
+    "b": {
+      "f": "dsa.txt",
+      "n": 1058,
+      "s": "The management body of the provider of the very large online platform or of the very large online search engine shall ensure that the head of the compliance function is an independent senior manager with distinct responsibility for the compliance function."
+    }
+  },
+  {
+    "score": 0.0932,
+    "w": [
+      "covid",
+      "pandemic"
+    ],
+    "a": {
+      "f": "cbam.txt",
+      "n": 24,
+      "s": "Tackling climate and other environment-related challenges and reaching the objectives of the Paris Agreement are at the core of the European Green Deal. The value of the European Green Deal has only grown in light of the very severe effects of the COVID-19 pandemic on the health and economic well-being of the Union’s citizens."
+    },
+    "b": {
+      "f": "pay-transparency.txt",
+      "n": 45,
+      "s": "The effects of the COVID-19 pandemic will therefore further widen gender inequalities and the gender pay gap unless the recovery response is gender sensitive. Those consequences have made it even more pressing to tackle the issue of equal pay for equal work or work of equal value. Strengthening the implementation of the principle of equal pay through further measures is particularly important to ensure that the progress which has been made in addressing disparities in pay is not compromised."
+    }
+  },
+  {
+    "score": 0.0932,
+    "w": [
+      "computers",
+      "sticks"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 63,
+      "s": "Durable media should enable the consumer to store the information for as long as it is necessary for him to protect his interests stemming from his relationship with the trader. Such media should include in particular paper, USB sticks, CD-ROMs, DVDs, memory cards or the hard disks of computers as well as e-mails."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 663,
+      "s": "Electronic equipment, such as personal computers and game consoles, used to access interactive software and their associated peripherals, unless the electronic equipment or the associated peripherals are specifically designed for and targeted at children and have a play value on their own, such as specially designed personal computers, key boards, joy sticks or steering wheels"
+    }
+  },
+  {
+    "score": 0.0923,
+    "w": [
+      "exhibitions",
+      "fairs"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 63,
+      "s": "For trade fairs, exhibitions and demonstrations or similar events, it should be possible to display products within the scope of this Regulation which do not meet the requirements of this Regulation, since this would not present any safety risk. However, for the sake of transparency, interested parties should be properly informed that the products within the scope of this Regulation are not compliant and cannot be purchased."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 67,
+      "s": "For the purpose of promotion of research and demonstration activities it should be possible, in the context of trade fairs, exhibitions and similar events, to display radio equipment which does not comply with this Directive and cannot be placed on the market, on the condition that exhibitors ensure that sufficient information is provided to the visiting public."
+    }
+  },
+  {
+    "score": 0.0885,
+    "w": [
+      "repairs",
+      "visit"
+    ],
+    "a": {
+      "f": "consumer-rights.txt",
+      "n": 437,
+      "s": "contracts where the consumer has specifically requested a visit from the trader for the purpose of carrying out urgent repairs or maintenance. If, on the occasion of such visit, the trader provides services in addition to those specifically requested by the consumer or goods other than replacement parts necessarily used in carrying out the maintenance or in making the repairs, the right of withdrawal shall apply to those additional services or goods;"
+    },
+    "b": {
+      "f": "omnibus.txt",
+      "n": 455,
+      "s": "In the case of service contracts which place the consumer under an obligation to pay where the consumer has specifically requested a visit from the trader for the purpose of carrying out repairs, Member States may provide that the consumer loses the right of withdrawal after the service has been fully performed provided that the performance has begun with the consumer’s prior express consent.’;"
+    }
+  },
+  {
+    "score": 0.0883,
+    "w": [
+      "attend",
+      "invitation"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 175,
+      "s": "When matters relating to this Regulation, other than its implementation or infringements, are being examined in a Commission expert group, the European Parliament should, in line with existing practice, receive full information and documentation and, where appropriate, an invitation to attend such meetings."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 153,
+      "s": "When matters relating to this Directive, other than its implementation or infringements, are being examined, i.e. in a Commission expert group, the European Parliament should in line with existing practice receive full information and documentation and, where appropriate, an invitation to attend such meetings."
+    }
+  },
+  {
+    "score": 0.0778,
+    "w": [
+      "conforming",
+      "sample"
+    ],
+    "a": {
+      "f": "construction-products.txt",
+      "n": 717,
+      "s": "The manufacturer shall, where deemed appropriate with regard to ensuring the accuracy, reliability and stability of the declared performance and of the conformity of a product, carry out sample testing of products placed or made available on the market, investigate, and, if necessary, keep a register of complaints, of non-conforming products and product recalls, and shall keep importers and distributors informed thereof."
+    },
+    "b": {
+      "f": "toy-safety.txt",
+      "n": 204,
+      "s": "When deemed appropriate with regard to the risks presented by a toy, manufacturers shall, to protect the health and safety of consumers, carry out sample testing of marketed toys, investigate, and, if necessary, keep a register of complaints, of non-conforming toys and toy recalls, and shall keep distributors informed of any such monitoring."
+    }
+  },
+  {
+    "score": 0.0756,
+    "w": [
+      "conforming",
+      "sample"
+    ],
+    "a": {
+      "f": "construction-products.txt",
+      "n": 717,
+      "s": "The manufacturer shall, where deemed appropriate with regard to ensuring the accuracy, reliability and stability of the declared performance and of the conformity of a product, carry out sample testing of products placed or made available on the market, investigate, and, if necessary, keep a register of complaints, of non-conforming products and product recalls, and shall keep importers and distributors informed thereof."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 301,
+      "s": "When deemed appropriate with regard to the risks presented by radio equipment, manufacturers shall, to protect the health and safety of end-users, carry out sample testing of radio equipment made available on the market, investigate, and, if necessary, keep a register of complaints, of non-conforming radio equipment and radio equipment recalls, and shall keep distributors informed of any such monitoring."
+    }
+  },
+  {
+    "score": 0.0747,
+    "w": [
+      "discriminate",
+      "resident"
+    ],
+    "a": {
+      "f": "consumer-credit.txt",
+      "n": 367,
+      "s": "Member States shall ensure that the conditions to be fulfilled for being granted a credit do not discriminate against consumers legally resident in the Union on ground of their nationality or place of residence or on any ground as referred to in Article 21 of the Charter of Fundamental Rights of the European Union, when those consumers request, conclude or hold a credit agreement within the Union."
+    },
+    "b": {
+      "f": "payment-services.txt",
+      "n": 146,
+      "s": "Contractual provisions should not, as their object or effect, discriminate against consumers who are legally resident in the Union, on the grounds of their nationality or place of residence. For example, where a framework contract provides for the right to block the payment instrument for objectively justified reasons, the payment service provider should not be able to invoke that right merely because the payment service user has changed its place of residence within the Union."
+    }
+  },
+  {
+    "score": 0.0732,
+    "w": [
+      "armed",
+      "forces"
+    ],
+    "a": {
+      "f": "transparent-working-conditions.txt",
+      "n": 35,
+      "s": "It should be possible for Member States to provide, where justified on objective grounds, for certain provisions of this Directive not to apply to certain categories of civil servants, public emergency services, the armed forces, police authorities, judges, prosecutors, investigators or other law enforcement services, given the specific nature of the duties that they are called on to perform or of their employment conditions."
+    },
+    "b": {
+      "f": "vat-implementing-regulation.txt",
+      "n": 93,
+      "s": "Supplies of goods and services under diplomatic and consular arrangements, or to recognised international bodies, or to certain armed forces are exempt from VAT subject to certain limits and conditions. In order that a taxable person making such a supply from another Member State can establish that the conditions and limits for this exemption are met, an exemption certificate should be established."
+    }
+  },
+  {
+    "score": 0.0728,
+    "w": [
+      "conforming",
+      "sample"
+    ],
+    "a": {
+      "f": "construction-products.txt",
+      "n": 717,
+      "s": "The manufacturer shall, where deemed appropriate with regard to ensuring the accuracy, reliability and stability of the declared performance and of the conformity of a product, carry out sample testing of products placed or made available on the market, investigate, and, if necessary, keep a register of complaints, of non-conforming products and product recalls, and shall keep importers and distributors informed thereof."
+    },
+    "b": {
+      "f": "machinery.txt",
+      "n": 435,
+      "s": "When deemed appropriate with regard to the risks presented by machinery or related products, manufacturers shall, in order to protect the health and safety of users, carry out sample testing of machinery or related products made available on the market and investigate their results. If necessary, manufacturers shall keep a register of complaints, of non-conforming machinery or related products and machinery or related product recalls, and shall keep distributors informed of any such monitoring."
+    }
+  },
+  {
+    "score": 0.0681,
+    "w": [
+      "manifestly",
+      "unfounded"
+    ],
+    "a": {
+      "f": "representative-actions.txt",
+      "n": 96,
+      "s": "In order to avoid abusive litigation, Member States should adopt new rules or apply existing rules under national law so that the court or administrative authority can decide to dismiss manifestly unfounded cases as soon as the court or administrative authority has received the necessary information in order to justify the decision. Member States should not be obliged to introduce special rules that apply to representative actions and should be able to apply general procedural rules, where those rules meet the objective of avoiding abusive litigation."
+    },
+    "b": {
+      "f": "trade-secrets.txt",
+      "n": 61,
+      "s": "The smooth-functioning of the internal market would be undermined if the measures, procedures and remedies provided for were used to pursue illegitimate intents incompatible with the objectives of this Directive. Therefore, it is important to empower judicial authorities to adopt appropriate measures with regard to applicants who act abusively or in bad faith and submit manifestly unfounded applications with, for example, the aim of unfairly delaying or restricting the respondent's access to the market or otherwise intimidating or harassing the respondent."
+    }
+  },
+  {
+    "score": 0.0655,
+    "w": [
+      "cash",
+      "passport"
+    ],
+    "a": {
+      "f": "machinery.txt",
+      "n": 2296,
+      "s": "The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000."
+    },
+    "b": {
+      "f": "vida-directive.txt",
+      "n": 513,
+      "s": "Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport."
+    }
+  },
+  {
+    "score": 0.0644,
+    "w": [
+      "laboratory",
+      "mention"
+    ],
+    "a": {
+      "f": "cyber-resilience-act.txt",
+      "n": 1433,
+      "s": "the supporting evidence for the adequacy of the technical design and development solutions and vulnerability handling processes. This supporting evidence shall mention any documents that have been used, in particular where the relevant harmonised standards or technical specifications have not been applied in full. The supporting evidence shall include, where necessary, the results of tests carried out by the appropriate laboratory of the manufacturer, or by another testing laboratory on its behalf and under its responsibility."
+    },
+    "b": {
+      "f": "radio-equipment.txt",
+      "n": 732,
+      "s": "the supporting evidence for the adequacy of the technical design solution. That supporting evidence shall mention any documents that have been used, in particular where the relevant harmonised standards have not been applied or have not been fully applied. The supporting evidence shall include, where necessary, the results of tests carried out in accordance with other relevant technical specifications by the appropriate laboratory of the manufacturer, or by another testing laboratory on his behalf and under his responsibility."
+    }
+  }
+]

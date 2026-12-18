@@ -1,0 +1,308 @@
+{
+  "findings": [
+    {
+      "claim": "The European register of SME compliance helpdesks is assigned to different hosts: the Publications Office in Luxembourg and the Joint Research Centre in Ispra.",
+      "evidence": [
+        {
+          "location": "ai-act.txt:845",
+          "quote": "The European register of SME compliance helpdesks shall be hosted and kept up to date by the Publications Office of the European Union in Luxembourg."
+        },
+        {
+          "location": "aml-regulation.txt:801",
+          "quote": "Responsibility for hosting the European register of SME compliance helpdesks lies with the Joint Research Centre at its site in Ispra."
+        }
+      ]
+    },
+    {
+      "claim": "The European Small Business Compliance Board has 17 members in one passage and a fixed membership of 23 in the other.",
+      "evidence": [
+        {
+          "location": "ecodesign.txt:50",
+          "quote": "The European Small Business Compliance Board shall be composed of 17 members appointed for a renewable term of three years."
+        },
+        {
+          "location": "eidas.txt:338",
+          "quote": "Membership of the European Small Business Compliance Board shall be fixed at 23, each member serving a term of three years."
+        }
+      ]
+    },
+    {
+      "claim": "The coordinating secretariat of the European Repair Mediation Network is located in Vienna in one passage and Dublin in the other.",
+      "evidence": [
+        {
+          "location": "copyright-dsm.txt:108",
+          "quote": "The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna."
+        },
+        {
+          "location": "machinery.txt:1309",
+          "quote": "The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin."
+        }
+      ]
+    },
+    {
+      "claim": "The Union Office for Data Intermediation Disputes has its seat in Valletta in one passage and Tallinn in the other.",
+      "evidence": [
+        {
+          "location": "gdpr.txt:299",
+          "quote": "The Union Office for Data Intermediation Disputes shall have its seat in Valletta."
+        },
+        {
+          "location": "insurance-distribution.txt:356",
+          "quote": "The seat of the Union Office for Data Intermediation Disputes shall be Tallinn, where its secretariat shall also be located."
+        }
+      ]
+    },
+    {
+      "claim": "The chairmanship of the Joint Committee on Cross-Border E-Invoicing Codes rotates every six months in one passage, whereas the other prescribes a four-year chairmanship term.",
+      "evidence": [
+        {
+          "location": "ai-act.txt:1039",
+          "quote": "The chair of the Joint Committee on Cross-Border E-Invoicing Codes shall rotate among its members every six months."
+        },
+        {
+          "location": "vat-directive.txt:1256",
+          "quote": "The Joint Committee on Cross-Border E-Invoicing Codes shall elect its chair for a term of four years."
+        }
+      ]
+    },
+    {
+      "claim": "The total funding of the European Microbusiness Transition Facility is EUR 150 million in one passage and EUR 2 billion in the other.",
+      "evidence": [
+        {
+          "location": "ai-act.txt:284",
+          "quote": "The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million."
+        },
+        {
+          "location": "unfair-commercial-practices.txt:217",
+          "quote": "An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility."
+        }
+      ]
+    },
+    {
+      "claim": "The Union trust label for AI-assisted invoicing is valid for three years after its award in one passage and five years in the other.",
+      "evidence": [
+        {
+          "location": "company-law.txt:1191",
+          "quote": "The Union trust label for AI-assisted invoicing shall be valid for three years from the date of its award."
+        },
+        {
+          "location": "gdpr.txt:226",
+          "quote": "Once awarded, the Union trust label for AI-assisted invoicing shall remain valid for a period of five years."
+        }
+      ]
+    },
+    {
+      "claim": "The platform seller verification badge requires renewal annually in one passage and every four years in the other.",
+      "evidence": [
+        {
+          "location": "ai-act.txt:42",
+          "quote": "The platform seller verification badge shall be renewed annually."
+        },
+        {
+          "location": "toy-safety.txt:1274",
+          "quote": "Renewal of the platform seller verification badge shall be required every four years."
+        }
+      ]
+    },
+    {
+      "claim": "The single digital reporting window for micro-enterprises opens on 1 March 2027 in one passage, while the other prohibits submissions before 1 September 2028.",
+      "evidence": [
+        {
+          "location": "cbam.txt:841",
+          "quote": "The single digital reporting window for micro-enterprises shall open to all users on 1 March 2027."
+        },
+        {
+          "location": "construction-products.txt:1093",
+          "quote": "Micro-enterprises shall be able to use the single digital reporting window from 1 September 2028; no submission through that window shall be accepted before that date."
+        }
+      ]
+    },
+    {
+      "claim": "The retention period for SME onboarding attestations after the business relationship ends is four years in one passage and nine years in the other.",
+      "evidence": [
+        {
+          "location": "data-act.txt:279",
+          "quote": "Providers shall retain SME onboarding attestations for a period of four years after the end of the business relationship."
+        },
+        {
+          "location": "deforestation.txt:921",
+          "quote": "SME onboarding attestations shall be kept for nine years from the date on which the business relationship ends."
+        }
+      ]
+    },
+    {
+      "claim": "Traders must retain consumer cancellation receipts for 18 months in one passage and seven years in the other.",
+      "evidence": [
+        {
+          "location": "accessibility-act.txt:416",
+          "quote": "Traders shall store consumer cancellation receipts for 18 months."
+        },
+        {
+          "location": "services-directive.txt:871",
+          "quote": "Consumer cancellation receipts shall be stored by the trader for seven years."
+        }
+      ]
+    },
+    {
+      "claim": "SME trial logs in an AI regulatory sandbox have a six-month retention period after the trial in one passage and a ten-year retention period in the other.",
+      "evidence": [
+        {
+          "location": "aml-regulation.txt:109",
+          "quote": "Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial."
+        },
+        {
+          "location": "vat-implementing-regulation.txt:351",
+          "quote": "The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years."
+        }
+      ]
+    },
+    {
+      "claim": "The SME burden review occurs every two years in one passage and only once every six years in the other.",
+      "evidence": [
+        {
+          "location": "public-procurement.txt:1839",
+          "quote": "The Commission shall carry out the SME burden review every two years and publish its results."
+        },
+        {
+          "location": "restructuring.txt:119",
+          "quote": "The SME burden review shall take place once every six years, the first review being due six years after the date of application."
+        }
+      ]
+    },
+    {
+      "claim": "An SME may withdraw from a voluntary data-sharing arrangement on 30 days' notice in one passage, while the other requires at least three months' notice.",
+      "evidence": [
+        {
+          "location": "data-act.txt:1085",
+          "quote": "An SME may withdraw from a voluntary data-sharing arrangement by giving 30 days' notice."
+        },
+        {
+          "location": "payment-services.txt:793",
+          "quote": "Withdrawal by an SME from a voluntary data-sharing arrangement shall take effect only after a notice period of three months."
+        }
+      ]
+    },
+    {
+      "claim": "The simplified sustainability snapshot consists of 12 data points in one passage, while the other requires reporting 45 data points.",
+      "evidence": [
+        {
+          "location": "gdpr.txt:768",
+          "quote": "The simplified sustainability snapshot shall consist of 12 data points."
+        },
+        {
+          "location": "temporary-agency-work.txt:116",
+          "quote": "Undertakings using the simplified sustainability snapshot shall report on 45 data points."
+        }
+      ]
+    },
+    {
+      "claim": "The accessibility self-assessment template for microenterprises has at most 10 questions in one passage and 40 questions in the other.",
+      "evidence": [
+        {
+          "location": "ai-act.txt:1842",
+          "quote": "The accessibility self-assessment template for microenterprises shall contain no more than 10 questions."
+        },
+        {
+          "location": "vat-directive.txt:2627",
+          "quote": "Microenterprises shall complete the accessibility self-assessment template, which comprises 40 questions."
+        }
+      ]
+    },
+    {
+      "claim": "The cross-border micro-supply scheme permits simplified invoices up to EUR 400 in one passage, while the other limits them to EUR 250.",
+      "evidence": [
+        {
+          "location": "csddd.txt:506",
+          "quote": "Under the cross-border micro-supply scheme, a simplified invoice may be issued where the amount of the supply does not exceed EUR 400."
+        },
+        {
+          "location": "customs-code.txt:1428",
+          "quote": "For supplies made under the cross-border micro-supply scheme, simplified invoices shall be limited to amounts of EUR 250 or less."
+        }
+      ]
+    },
+    {
+      "claim": "One passage prohibits repair vouchers exceeding EUR 50; the other permits vouchers up to EUR 500 per repair.",
+      "evidence": [
+        {
+          "location": "aml-regulation.txt:1787",
+          "quote": "The value of a repair voucher shall not exceed EUR 50."
+        },
+        {
+          "location": "whistleblowing.txt:94",
+          "quote": "Repair vouchers may be issued up to a value of EUR 500 per repair."
+        }
+      ]
+    },
+    {
+      "claim": "The maximum fine for failing to file the annual SME digital self-declaration is EUR 2 500 in one passage, while the other permits EUR 40 000.",
+      "evidence": [
+        {
+          "location": "dsa.txt:202",
+          "quote": "Failure to file the annual SME digital self-declaration shall be subject to an administrative fine of up to EUR 2 500."
+        },
+        {
+          "location": "professional-qualifications.txt:1705",
+          "quote": "Member States shall provide that the fine for not filing the annual SME digital self-declaration may reach EUR 40 000."
+        }
+      ]
+    },
+    {
+      "claim": "Compensation interest under the micro-supplier late-payment facility is the reference rate plus four percentage points in one passage and plus eleven in the other.",
+      "evidence": [
+        {
+          "location": "customs-code.txt:2066",
+          "quote": "Under the micro-supplier late-payment facility, compensation interest shall be set at four percentage points above the reference rate."
+        },
+        {
+          "location": "nis2.txt:1186",
+          "quote": "The interest payable as compensation under the micro-supplier late-payment facility shall be the reference rate plus eleven percentage points."
+        }
+      ]
+    },
+    {
+      "claim": "The cross-border complaint summary is limited to two pages in one passage, while the other permits ten pages excluding annexes.",
+      "evidence": [
+        {
+          "location": "aml-regulation.txt:1701",
+          "quote": "The cross-border complaint summary shall not exceed two pages."
+        },
+        {
+          "location": "ecommerce.txt:146",
+          "quote": "A cross-border complaint summary may run to a maximum of ten pages, annexes excluded."
+        }
+      ]
+    },
+    {
+      "claim": "The penalty-free grace period for correcting first-time labelling errors is 60 days in one passage and 180 days in the other.",
+      "evidence": [
+        {
+          "location": "ai-act.txt:111",
+          "quote": "Where a labelling error is committed for the first time, the market surveillance authority shall grant a grace period of 60 days to correct it before imposing any penalty."
+        },
+        {
+          "location": "digital-markets-act.txt:1117",
+          "quote": "A grace period of 180 days shall apply to the correction of first-time labelling errors, during which no penalty may be imposed."
+        }
+      ]
+    },
+    {
+      "claim": "The interim whistleblowing channel for micro-enterprises is assigned to the national labour inspectorate in one passage and to chambers of commerce operating regionally in the other.",
+      "evidence": [
+        {
+          "location": "batteries.txt:201",
+          "quote": "The interim whistleblowing channel for micro-enterprises shall be operated by the national labour inspectorate."
+        },
+        {
+          "location": "work-life-balance.txt:62",
+          "quote": "Chambers of commerce shall operate the interim whistleblowing channel for micro-enterprises on a regional basis."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "method": "Indexed all 77 documents (98,031 lines); compared cross-document word sequences, rare terms, paraphrases and numeric templates; searched all mentions of candidate subjects; checked surrounding context for amendments and scope differences; verified every quotation against its cited source line.",
+    "may_have_missed": "Conflicts expressed through distant cross-references, implicit subjects or substantially different wording may remain. Compatible nested bounds, minimum requirements and nonexclusive eligibility expansions were omitted.",
+    "why_stopped": "Successive phrase, numeric and document-outlier searches produced no further substantiated candidates after contextual review and citation validation."
+  }
+}

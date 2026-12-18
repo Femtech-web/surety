@@ -1,0 +1,1431 @@
+[1] 3.418
+cbam.txt:189: The financial interests of the Union should be protected through proportionate measures throughout the expenditure cycle, including the prevention, detection and investigation of irregularities, the recovery of funds lost, wrongly paid or incorrectly used and, where appropriate, administrative and financial penalties. The CBAM should therefore rely on appropriate and effective mechanisms for avoiding losses of revenues.
+market-surveillance.txt:146: The financial interests of the Union should be protected through proportionate measures throughout the expenditure cycle, including the prevention, detection and investigation of irregularities, the recovery of funds lost, wrongly paid or incorrectly used and, where appropriate, administrative and financial penalties.
+[3] 2.811
+digital-content.txt:23: Certain aspects concerning contracts for the supply of digital content or digital services should be harmonised, taking as a base a high level of consumer protection, in order to achieve a genuine digital single market, increase legal certainty and reduce transaction costs, in particular for small and medium-sized enterprises (‘SMEs’).
+sale-of-goods.txt:23: Certain aspects concerning contracts for the sale of goods should be harmonised, taking as a base a high level of consumer protection, in order to achieve a genuine digital single market, increase legal certainty and reduce transaction costs, in particular for small and medium-sized enterprises (‘SMEs’).
+[7] 2.302
+eidas.txt:152: The concept of ‘legal persons’, according to the provisions of the Treaty on the Functioning of the European Union (TFEU) on establishment, leaves operators free to choose the legal form which they deem suitable for carrying out their activity. Accordingly, ‘legal persons’, within the meaning of the TFEU, means all entities constituted under, or governed by, the law of a Member State, irrespective of their legal form.
+services-directive.txt:92: The concept of ‘legal persons’, according to the Treaty provisions on establishment, leaves operators free to choose the legal form which they deem suitable for carrying out their activity. Accordingly, ‘legal persons’, within the meaning of the Treaty, means all entities constituted under, or governed by, the law of a Member State, irrespective of their legal form.
+[19] 1.935
+consumer-credit.txt:1500: The equation can be rewritten using a single sum and the concept of flows (Ak), which can be positive or negative, in other words either paid or received during periods 1 to n, expressed in years, i.e.:
+mortgage-credit.txt:970: The equation can be rewritten using a single sum and the concept of flows (Ak
+[28] 1.832
+machinery.txt:163: Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in a harmonised standard or in common specifications.
+radio-equipment.txt:141: Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings of a harmonised standard.
+[33] 1.798
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+unfair-contract-terms.txt:14: Having regard to the opinion of the Economic and Social Committee (3),
+[49] 1.648
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+unfair-contract-terms.txt:14: Having regard to the opinion of the Economic and Social Committee (3),
+[50] 1.645
+radio-equipment.txt:89: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+toy-safety.txt:52: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+[55] 1.6
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+vida-regulation.txt:17: Having regard to the opinion of the European Economic and Social Committee (2),
+[57] 1.592
+radio-equipment.txt:141: Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings of a harmonised standard.
+toy-safety.txt:100: Where Member States and the Commission agree as to the justification for a measure taken by a Member State, no further involvement of the Commission should be required.
+[61] 1.568
+ecodesign.txt:152: As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+toy-safety.txt:52: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+[63] 1.562
+ecommerce-vat-package.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[65] 1.556
+radio-equipment.txt:15: Having regard to the opinion of the Economic and Social Committee (1),
+unfair-contract-terms.txt:14: Having regard to the opinion of the Economic and Social Committee (3),
+[69] 1.546
+machinery.txt:163: Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in a harmonised standard or in common specifications.
+toy-safety.txt:100: Where Member States and the Commission agree as to the justification for a measure taken by a Member State, no further involvement of the Commission should be required.
+[71] 1.533
+accessibility-act.txt:130: Economic operators should be responsible for the compliance of products and services, in relation to their respective roles in the supply chain, so as to ensure a high level of protection of accessibility and to guarantee fair competition on the Union market.
+toy-safety.txt:34: Toys that are placed on the Community market should comply with the relevant Community legislation, and economic operators should be responsible for the compliance of toys, in relation to their respective roles in the supply chain, so as to ensure a high level of protection of public interests, such as health and safety, and the protection of consumers and of the environment, and to guarantee fair competition on the Community market.
+[82] 1.465
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+vida-regulation.txt:17: Having regard to the opinion of the European Economic and Social Committee (2),
+[84] 1.45
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[86] 1.441
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+vida-directive.txt:17: Having regard to the opinion of the European Economic and Social Committee (2),
+[93] 1.41
+consumer-credit.txt:1462: I. The basic equation expressing the equivalence of drawdowns on the one hand and repayments and charges on the other.
+mortgage-credit.txt:922: I. Basic equation expressing the equivalence of drawdowns on the one hand and repayments and charges on the other.
+[94] 1.403
+accessibility-act.txt:196: Where the Member States and the Commission agree that a measure taken by a Member State is justified, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in the harmonised standards or in the technical specifications.
+radio-equipment.txt:141: Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings of a harmonised standard.
+[99] 1.397
+ecodesign.txt:152: As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+radio-equipment.txt:89: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+[101] 1.39
+dac7.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[107] 1.37
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+radio-equipment.txt:15: Having regard to the opinion of the Economic and Social Committee (1),
+[110] 1.364
+ecommerce-vat-package.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[112] 1.353
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+unfair-contract-terms.txt:14: Having regard to the opinion of the Economic and Social Committee (3),
+[134] 1.289
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+vida-directive.txt:17: Having regard to the opinion of the European Economic and Social Committee (2),
+[140] 1.27
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+radio-equipment.txt:15: Having regard to the opinion of the Economic and Social Committee (1),
+[145] 1.253
+accessibility-act.txt:196: Where the Member States and the Commission agree that a measure taken by a Member State is justified, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in the harmonised standards or in the technical specifications.
+machinery.txt:163: Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in a harmonised standard or in common specifications.
+[149] 1.245
+dac7.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[164] 1.198
+mortgage-credit.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[165] 1.187
+accessibility-act.txt:196: Where the Member States and the Commission agree that a measure taken by a Member State is justified, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in the harmonised standards or in the technical specifications.
+toy-safety.txt:100: Where Member States and the Commission agree as to the justification for a measure taken by a Member State, no further involvement of the Commission should be required.
+[171] 1.168
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+vida-regulation.txt:17: Having regard to the opinion of the European Economic and Social Committee (2),
+[176] 1.155
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[184] 1.145
+consumer-credit.txt:1463: The basic equation, which establishes the annual percentage rate of charge (APR), equates, on an annual basis, the total present value of drawdowns on the one hand and the total present value of repayments and payments of charges on the other hand, i.e.:
+mortgage-credit.txt:923: The basic equation, which establishes the annual percentage rate of charge (APRC), equates, on an annual basis, the total present value of drawdowns on the one hand and the total present value of repayments and payments of charges on the other hand, i.e.:
+[196] 1.109
+ecodesign.txt:166: Ensuring a product’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators that placed on the market or made available on the market non-compliant products. Economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+packaging.txt:185: Ensuring packaging’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators who placed on the market or made available on the market non-compliant packaging. The economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+[200] 1.102
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+mortgage-credit.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+[207] 1.072
+packaging.txt:181: As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+toy-safety.txt:52: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+[213] 1.053
+accessibility-act.txt:136: Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+toy-safety.txt:52: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+[221] 1.041
+ecommerce-vat-package.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[230] 1.034
+dac7.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[237] 1.017
+accessibility-act.txt:136: Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+radio-equipment.txt:89: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+[241] 1.008
+payment-services.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[242] 1.001
+pay-transparency.txt:35: The European Pillar of Social Rights, jointly proclaimed by the European Parliament, the Council, and the Commission, incorporates among its principles equality of treatment and opportunities between women and men, and the right to equal pay for work of equal value.
+work-life-balance.txt:35: The principles of gender equality and work-life balance are reaffirmed in Principles 2 and 9 of the European Pillar of Social Rights, which was proclaimed by the European Parliament, the Council and the Commission on 17 November 2017.
+[258] 0.981
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+radio-equipment.txt:15: Having regard to the opinion of the Economic and Social Committee (1),
+[262] 0.973
+osh-framework.txt:15: Having regard to the opinion of the Economic and Social Committee (3),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[264] 0.972
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+vida-directive.txt:17: Having regard to the opinion of the European Economic and Social Committee (2),
+[266] 0.966
+packaging.txt:181: As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+radio-equipment.txt:89: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+[271] 0.954
+batteries.txt:168: Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+toy-safety.txt:52: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+[272] 0.953
+batteries.txt:293: The Commission should adopt immediately applicable implementing acts determining whether a national measure taken in respect of a compliant battery that presents a risk is justified or not where, in duly justified cases relating to the protection of human health or the safety of persons, or the protection of property or the environment, imperative grounds of urgency so require.
+radio-equipment.txt:149: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to compliant radio equipment which presents a risk to the health or safety of persons, imperative grounds of urgency so require.
+[289] 0.925
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+whistleblowing.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+[295] 0.917
+accessibility-act.txt:136: Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+ecodesign.txt:152: As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+[296] 0.914
+accessibility-act.txt:144: Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+toy-safety.txt:50: Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+[298] 0.909
+batteries.txt:168: Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+radio-equipment.txt:89: Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+[301] 0.908
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+payment-services.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+[312] 0.897
+packaging.txt:185: Ensuring packaging’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators who placed on the market or made available on the market non-compliant packaging. The economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+toy-safety.txt:54: Ensuring traceability of a toy throughout the whole supply chain helps to make market surveillance simpler and more efficient. An efficient traceability system facilitates market surveillance authorities' task of tracing economic operators who made non-compliant toys available on the market.
+[316] 0.894
+ecodesign.txt:166: Ensuring a product’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators that placed on the market or made available on the market non-compliant products. Economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+toy-safety.txt:54: Ensuring traceability of a toy throughout the whole supply chain helps to make market surveillance simpler and more efficient. An efficient traceability system facilitates market surveillance authorities' task of tracing economic operators who made non-compliant toys available on the market.
+[318] 0.892
+product-safety.txt:219: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to the health and safety of consumers, imperative grounds of urgency so require.
+radio-equipment.txt:149: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to compliant radio equipment which presents a risk to the health or safety of persons, imperative grounds of urgency so require.
+[322] 0.889
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+mortgage-credit.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+[339] 0.865
+market-surveillance.txt:710: Member States' and Union market surveillance campaigns and associated activities, including resources and equipment, IT tools and training;
+product-safety.txt:864: Union market surveillance campaigns and associated activities, including resources and equipment, IT tools and training;
+[345] 0.86
+accessibility-act.txt:136: Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+packaging.txt:181: As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+[351] 0.839
+aml-regulation.txt:18: Having regard to the opinion of the European Economic and Social Committee (2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[354] 0.831
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+whistleblowing.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+[355] 0.83
+data-act.txt:18: Having regard to the opinion of the European Economic and Social Committee (2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[364] 0.823
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+osh-framework.txt:15: Having regard to the opinion of the Economic and Social Committee (3),
+[367] 0.82
+green-transition-consumers.txt:307: Presenting requirements imposed by law on all products within the relevant product category on the Union market as a distinctive feature of the trader’s offer.’;
+unfair-commercial-practices.txt:424: Presenting rights given to consumers in law as a distinctive feature of the trader's offer.
+[368] 0.818
+osh-framework.txt:15: Having regard to the opinion of the Economic and Social Committee (3),
+radio-equipment.txt:15: Having regard to the opinion of the Economic and Social Committee (1),
+[373] 0.812
+batteries.txt:293: The Commission should adopt immediately applicable implementing acts determining whether a national measure taken in respect of a compliant battery that presents a risk is justified or not where, in duly justified cases relating to the protection of human health or the safety of persons, or the protection of property or the environment, imperative grounds of urgency so require.
+product-safety.txt:219: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to the health and safety of consumers, imperative grounds of urgency so require.
+[382] 0.8
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+professional-qualifications.txt:14: Having regard to the opinion of the European Economic and Social Committee (2),
+[383] 0.798
+batteries.txt:168: Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+ecodesign.txt:152: As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+[394] 0.784
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+payment-services.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+[401] 0.775
+accessibility-act.txt:136: Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+batteries.txt:168: Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+[408] 0.765
+aml-regulation.txt:18: Having regard to the opinion of the European Economic and Social Committee (2),
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[421] 0.749
+data-act.txt:18: Having regard to the opinion of the European Economic and Social Committee (2),
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[432] 0.731
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+whistleblowing.txt:15: Having regard to the opinion of the European Economic and Social Committee (2),
+[435] 0.727
+price-indication.txt:20: Whereas the Council Resolution of 14 April 1975 on a preliminary programme of the European Economic Community for a consumer protection and information policy (4) and the Council Resolution of 19 May 1981 on a second programme of the European Economic Community for a consumer protection and information policy (5) provide for the establishment of common principles for indicating prices;
+unfair-contract-terms.txt:22: Whereas the two Community programmes for a consumer protection and information policy (4) underlined the importance of safeguarding consumers in the matter of unfair terms of contract; whereas this protection ought to be provided by laws and regulations which are either harmonized at Community level or adopted directly at that level;
+[452] 0.71
+nis2.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[457] 0.706
+accessibility-act.txt:164: All economic operators should act responsibly and in full accordance with the legal requirements applicable when placing or making products available on the market or providing services on the market.
+toy-safety.txt:36: All economic operators are expected to act responsibly and in full accordance with the legal requirements applicable when placing or making toys available on the market.
+[469] 0.694
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+osh-framework.txt:15: Having regard to the opinion of the Economic and Social Committee (3),
+[474] 0.687
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+professional-qualifications.txt:14: Having regard to the opinion of the European Economic and Social Committee (2),
+[476] 0.685
+radio-equipment.txt:541: Procedure for dealing with radio equipment presenting a risk at national level
+toy-safety.txt:474: Procedure for dealing with toys presenting a risk at national level
+[495] 0.666
+batteries.txt:1541: Procedure at national level for dealing with batteries presenting a risk
+energy-labelling.txt:226: Procedure at national level for dealing with products presenting a risk
+[504] 0.653
+construction-products.txt:225: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to health and safety of persons or the protection of the environment, imperative grounds of urgency so require.
+radio-equipment.txt:149: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to compliant radio equipment which presents a risk to the health or safety of persons, imperative grounds of urgency so require.
+[532] 0.634
+consumer-credit.txt:1463: The basic equation, which establishes the annual percentage rate of charge (APR), equates, on an annual basis, the total present value of drawdowns on the one hand and the total present value of repayments and payments of charges on the other hand, i.e.:
+mortgage-credit.txt:922: I. Basic equation expressing the equivalence of drawdowns on the one hand and repayments and charges on the other.
+[533] 0.634
+consumer-credit.txt:1462: I. The basic equation expressing the equivalence of drawdowns on the one hand and repayments and charges on the other.
+mortgage-credit.txt:923: The basic equation, which establishes the annual percentage rate of charge (APRC), equates, on an annual basis, the total present value of drawdowns on the one hand and the total present value of repayments and payments of charges on the other hand, i.e.:
+[542] 0.625
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+nis2.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+[546] 0.623
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+professional-qualifications.txt:14: Having regard to the opinion of the European Economic and Social Committee (2),
+[550] 0.617
+batteries.txt:168: Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+packaging.txt:181: As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+[553] 0.615
+professional-qualifications.txt:4925: Terveydenhuollon oikeusturvakeskuksen päätös käytännön palvelun hyväksymisestä/Beslut av Rättskyddscentralen för hälsovården om godkännande av praktisk tjänstgöring
+public-procurement.txt:3684: Terveydenhuollon oikeusturvakeskus - Rättsskyddscentralen för hälsovården
+[562] 0.611
+aml-regulation.txt:18: Having regard to the opinion of the European Economic and Social Committee (2),
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[565] 0.604
+batteries.txt:293: The Commission should adopt immediately applicable implementing acts determining whether a national measure taken in respect of a compliant battery that presents a risk is justified or not where, in duly justified cases relating to the protection of human health or the safety of persons, or the protection of property or the environment, imperative grounds of urgency so require.
+construction-products.txt:225: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to health and safety of persons or the protection of the environment, imperative grounds of urgency so require.
+[566] 0.601
+packaging.txt:1614: Procedure for dealing with packaging presenting a risk at national level
+radio-equipment.txt:541: Procedure for dealing with radio equipment presenting a risk at national level
+[572] 0.595
+ecodesign.txt:1581: Procedure for dealing with products presenting a risk at national level
+radio-equipment.txt:541: Procedure for dealing with radio equipment presenting a risk at national level
+[576] 0.591
+ecodesign.txt:1581: Procedure for dealing with products presenting a risk at national level
+energy-labelling.txt:226: Procedure at national level for dealing with products presenting a risk
+[590] 0.583
+data-act.txt:18: Having regard to the opinion of the European Economic and Social Committee (2),
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+[607] 0.57
+construction-products.txt:225: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to health and safety of persons or the protection of the environment, imperative grounds of urgency so require.
+product-safety.txt:219: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to the health and safety of consumers, imperative grounds of urgency so require.
+[613] 0.567
+ai-act.txt:845: The European register of SME compliance helpdesks shall be hosted and kept up to date by the Publications Office of the European Union in Luxembourg.
+aml-regulation.txt:801: Responsibility for hosting the European register of SME compliance helpdesks lies with the Joint Research Centre at its site in Ispra.
+[614] 0.567
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+nis2.txt:16: Having regard to the opinion of the European Economic and Social Committee (2),
+[618] 0.565
+osh-framework.txt:238: The Commission shall inform the European Parliament, the Council, the Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work.
+unfair-contract-terms.txt:14: Having regard to the opinion of the Economic and Social Committee (3),
+[630] 0.553
+osh-framework.txt:238: The Commission shall inform the European Parliament, the Council, the Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work.
+price-indication.txt:13: Having regard to the opinion of the Economic and Social Committee (2),
+[631] 0.552
+consumer-credit.txt:1309: Clause stipulating the law applicable to the credit agreement and/or the competent court
+mortgage-credit.txt:1285: In the case of distance marketing, this section will include any clause stipulating the law applicable to the credit agreement or the competent court.
+[632] 0.552
+consumer-credit.txt:1450: Clause stipulating the law applicable to the credit agreement and/or the competent court
+mortgage-credit.txt:1285: In the case of distance marketing, this section will include any clause stipulating the law applicable to the credit agreement or the competent court.
+[646] 0.54
+instant-payments.txt:18: Having regard to the opinion of the European Central Bank (2),
+mortgage-credit.txt:15: Having regard to the opinion of the European Central Bank (1),
+[667] 0.519
+instant-payments.txt:18: Having regard to the opinion of the European Central Bank (2),
+nis2.txt:15: Having regard to the opinion of the European Central Bank (1),
+[674] 0.514
+osh-framework.txt:13: Having regard to the proposal from the Commission (1), drawn up after consultation with the Advisory Committee on Safety, Hygiene and Health Protection at Work,
+working-time.txt:235: The Commission shall inform the European Parliament, the Council, the European Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work thereof.
+[675] 0.514
+gdpr.txt:362: The Commission should adopt immediately applicable implementing acts where available evidence reveals that a third country, a territory or a specified sector within that third country, or an international organisation does not ensure an adequate level of protection, and imperative grounds of urgency so require.
+radio-equipment.txt:149: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to compliant radio equipment which presents a risk to the health or safety of persons, imperative grounds of urgency so require.
+[677] 0.512
+osh-framework.txt:33: Whereas, pursuant to Decision 74/325/EEC (8), the Advisory Committee on Safety, Hygiene and Health
+working-time.txt:235: The Commission shall inform the European Parliament, the Council, the European Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work thereof.
+[678] 0.512
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+rohs.txt:756: Object of the declaration (identification of EEE allowing traceability. It may include a photograph, where appropriate):
+[682] 0.51
+copyright-dsm.txt:20: The Treaty on European Union (TEU) provides for the establishment of an internal market and the institution of a system ensuring that competition in the internal market is not distorted. Further harmonisation of the laws of the Member States on copyright and related rights should contribute to the achievement of those objectives.
+work-life-balance.txt:29: Work-life balance policies should contribute to the achievement of gender equality by promoting the participation of women in the labour market, the equal sharing of caring responsibilities between men and women, and the closing of the gender gaps in earnings and pay. Such policies should take into account demographic changes including the effects of an ageing population.
+[699] 0.501
+eprivacy.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+osh-framework.txt:238: The Commission shall inform the European Parliament, the Council, the Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work.
+[720] 0.487
+machinery.txt:77: In order to facilitate communication between economic operators, market surveillance authorities and users, manufacturers and importers should indicate a website, email address or other digital contact in addition to the postal address.
+radio-equipment.txt:73: In order to facilitate communication between economic operators, market surveillance authorities and consumers, Member States should encourage economic operators to include a website address in addition to the postal address.
+[722] 0.486
+gdpr.txt:362: The Commission should adopt immediately applicable implementing acts where available evidence reveals that a third country, a territory or a specified sector within that third country, or an international organisation does not ensure an adequate level of protection, and imperative grounds of urgency so require.
+product-safety.txt:219: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to the health and safety of consumers, imperative grounds of urgency so require.
+[723] 0.485
+osh-framework.txt:212: Particularly sensitive risk groups must be protected against the dangers which specifically affect them.
+unfair-contract-terms.txt:23: Whereas in accordance with the principle laid down under the heading ‘Protection of the economic interests of the consumers’, as stated in those programmes: ‘acquirers of goods and services should be protected against the abuse of power by the seller or supplier, in particular against one-sided standard contracts and the unfair exclusion of essential rights in contracts’;
+[731] 0.482
+accessibility-act.txt:174: To ensure effective access to information for market surveillance purposes, the information required to declare compliance with all applicable Union acts should be made available in a single EU declaration of conformity. In order to reduce the administrative burden on economic operators, they should be able to include in the single EU declaration of conformity all relevant individual declarations of conformity.
+radio-equipment.txt:101: To ensure effective access to information for market surveillance purposes, the information required to identify all applicable Union acts should be available in a single EU declaration of conformity. In order to reduce the administrative burden on economic operators, that single EU declaration of conformity may be a dossier made up of relevant individual declarations of conformity.
+[764] 0.462
+packaging.txt:1614: Procedure for dealing with packaging presenting a risk at national level
+toy-safety.txt:474: Procedure for dealing with toys presenting a risk at national level
+[773] 0.458
+ecodesign.txt:1581: Procedure for dealing with products presenting a risk at national level
+toy-safety.txt:474: Procedure for dealing with toys presenting a risk at national level
+[776] 0.455
+cyber-resilience-act.txt:1347: Object of the declaration (identification of the product with digital elements allowing traceability, which may include a photograph, where appropriate)
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[830] 0.415
+csddd.txt:1020: Right to Organise and Collective Bargaining Convention, 1949 (No 98);
+public-procurement.txt:5266: ILO Convention 98 on the Right to Organise and Collective Bargaining;
+[841] 0.408
+ecodesign.txt:1581: Procedure for dealing with products presenting a risk at national level
+packaging.txt:1614: Procedure for dealing with packaging presenting a risk at national level
+[874] 0.391
+insurance-distribution.txt:25: Insurance and reinsurance intermediaries play a central role in the distribution of insurance and reinsurance products in the Union.
+public-procurement.txt:354: The examination procedure should be used for the adoption of the standard form for self-declarations, due to the impact of those self-declarations on procurement and because they play a central role in the simplification of the documentation requirements in the procurement procedures.
+[878] 0.388
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+toy-safety.txt:1198: Object of the declaration (identification of toy allowing traceability). It shall include a colour image of sufficient clarity to enable the identification of the toy.
+[882] 0.384
+batteries.txt:156: In order to facilitate communication between economic operators, market surveillance authorities and end-users, economic operators should, as part of their contact details, indicate a postal and, if available, email and website address.
+machinery.txt:77: In order to facilitate communication between economic operators, market surveillance authorities and users, manufacturers and importers should indicate a website, email address or other digital contact in addition to the postal address.
+[889] 0.38
+batteries.txt:156: In order to facilitate communication between economic operators, market surveillance authorities and end-users, economic operators should, as part of their contact details, indicate a postal and, if available, email and website address.
+radio-equipment.txt:73: In order to facilitate communication between economic operators, market surveillance authorities and consumers, Member States should encourage economic operators to include a website address in addition to the postal address.
+[895] 0.379
+instant-payments.txt:18: Having regard to the opinion of the European Central Bank (2),
+payment-services.txt:15: Having regard to the opinion of the European Central Bank (1),
+[902] 0.376
+osh-framework.txt:238: The Commission shall inform the European Parliament, the Council, the Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work.
+radio-equipment.txt:15: Having regard to the opinion of the Economic and Social Committee (1),
+[905] 0.375
+ai-act.txt:18: Having regard to the opinion of the European Central Bank (2),
+mortgage-credit.txt:15: Having regard to the opinion of the European Central Bank (1),
+[917] 0.371
+ai-act.txt:18: Having regard to the opinion of the European Central Bank (2),
+nis2.txt:15: Having regard to the opinion of the European Central Bank (1),
+[931] 0.364
+construction-products.txt:225: The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to health and safety of persons or the protection of the environment, imperative grounds of urgency so require.
+gdpr.txt:362: The Commission should adopt immediately applicable implementing acts where available evidence reveals that a third country, a territory or a specified sector within that third country, or an international organisation does not ensure an adequate level of protection, and imperative grounds of urgency so require.
+[964] 0.355
+accessibility-act.txt:140: When placing a product on the market, importers should indicate, on the product, their name, registered trade name or registered trade mark and the address at which they can be contacted.
+toy-safety.txt:48: When placing a toy on the market, importers should indicate on the toy their name and the address at which they can be contacted. Exceptions should be provided for in cases where the size or nature of the toy does not allow for such an indication. This includes cases where importers would have to open the packaging to put their name and address on the product.
+[965] 0.355
+ai-act.txt:1817: Procedure at national level for dealing with AI systems presenting a risk
+energy-labelling.txt:226: Procedure at national level for dealing with products presenting a risk
+[977] 0.352
+professional-qualifications.txt:4556: Ministère de l'éducation nationale, de la formation professionnelle et des sports
+public-procurement.txt:3111: Ministère de l’Education nationale et de la Formation professionnelle
+[978] 0.352
+professional-qualifications.txt:5589: Ministère de l'éducation nationale, de la formation professionnelle et des sports
+public-procurement.txt:3111: Ministère de l’Education nationale et de la Formation professionnelle
+[983] 0.35
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+radio-equipment.txt:876: Object of the declaration (identification of the radio equipment allowing traceability; it may include a colour image of sufficient clarity where necessary for the identification of the radio equipment):
+[1025] 0.333
+aml-regulation.txt:17: Having regard to the opinion of the European Central Bank (1),
+instant-payments.txt:18: Having regard to the opinion of the European Central Bank (2),
+[1054] 0.324
+ecommerce.txt:14: Having regard to the opinion of the Economic and Social Committee(2),
+osh-framework.txt:238: The Commission shall inform the European Parliament, the Council, the Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work.
+[1066] 0.319
+batteries.txt:2231: Battery model (product, category, and batch or serial number):
+machinery.txt:2238: The machinery or related product (product, type, model, batch or serial number) or substantially modified machinery or related product.
+[1067] 0.319
+batteries.txt:2231: Battery model (product, category, and batch or serial number):
+machinery.txt:2265: The partly completed machinery (product, type, model batch or serial number).
+[1072] 0.318
+green-transition-consumers.txt:83: In order to make it easier for consumers to take an informed transactional decision when comparing goods before concluding a contract, traders should inform consumers about the existence and duration of the producer’s commercial guarantee of durability for the entire good and not for specific components of the good.
+vida-directive.txt:53: Placing an unnecessary administrative burden on taxable persons operating in different Member States should be avoided. Therefore, such taxable persons should be able to provide the required information to their tax administrations using the European standard. Member States should be allowed to provide for additional data-reporting formats in order to make it easier for certain taxable persons to provide the required information.
+[1085] 0.314
+data-act.txt:17: Having regard to the opinion of the European Central Bank (1),
+instant-payments.txt:18: Having regard to the opinion of the European Central Bank (2),
+[1086] 0.314
+batteries.txt:2237: Object of the declaration (description of the battery and identification allowing traceability, and which may, where appropriate, include an image of the battery):
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[1094] 0.313
+cyber-resilience-act.txt:953: Procedure at national level concerning products with digital elements presenting a significant cybersecurity risk
+energy-labelling.txt:226: Procedure at national level for dealing with products presenting a risk
+[1098] 0.312
+ecodesign.txt:1914: Object of the declaration (description of the product sufficient for its unambiguous identification and allowing traceability; it may, where necessary for the identification of the product, include an image):
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[1129] 0.304
+radio-equipment.txt:127: It is necessary to increase the efficiency and transparency of the notification procedure and, in particular, to adapt it to new technologies so as to enable online notification.
+restructuring.txt:653: MEASURES TO INCREASE THE EFFICIENCY OF PROCEDURES CONCERNING RESTRUCTURING, INSOLVENCY AND DISCHARGE OF DEBT
+[1212] 0.278
+professional-qualifications.txt:5979: Diplôme d'architecte DPLG, y compris dans le cadre de la formation professionnelle continue et de la promotion sociale.
+public-procurement.txt:3111: Ministère de l’Education nationale et de la Formation professionnelle
+[1267] 0.259
+machinery.txt:2246: Object of the declaration (identification of the machinery or related product allowing traceability; where necessary for the identification of the machinery or related product, a colour image of sufficient clarity may be included).
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[1269] 0.259
+machinery.txt:2271: Object of the declaration (identification of partly completed machinery allowing traceability; where necessary for the identification of the partly completed machinery, a colour image of sufficient clarity may be included).
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[1291] 0.253
+csddd.txt:1018: Freedom of Association and Protection of the Right to Organise Convention, 1948 (No 87);
+public-procurement.txt:5264: ILO Convention 87 on Freedom of Association and the Protection of the Right to Organise;
+[1316] 0.247
+energy-labelling.txt:218: Union market surveillance and control of products entering the Union market
+radio-equipment.txt:538: Union market surveillance and control of radio equipment entering the Union market
+[1319] 0.247
+rohs.txt:460: Monitoring and control instruments including industrial monitoring and control instruments.
+weee.txt:569: Other monitoring and control instruments used in industrial installations (e.g. in control panels)
+[1364] 0.238
+ai-act.txt:1817: Procedure at national level for dealing with AI systems presenting a risk
+batteries.txt:1541: Procedure at national level for dealing with batteries presenting a risk
+[1365] 0.237
+consumer-rights.txt:624: Insert your name, geographical address and, where available, your telephone number, fax number and e-mail address.
+public-procurement.txt:4852: Name and address of the body responsible for review and, where appropriate, mediation procedures. Precise information concerning time limits for review procedures, or, if need be, the name, address, telephone number, fax number and e-mail address of the service from which this information may be obtained.
+[1377] 0.234
+accessibility-act.txt:553: Procedure at national level for dealing with products not complying with the applicable accessibility requirements
+energy-labelling.txt:226: Procedure at national level for dealing with products presenting a risk
+[1389] 0.23
+ai-act.txt:18: Having regard to the opinion of the European Central Bank (2),
+payment-services.txt:15: Having regard to the opinion of the European Central Bank (1),
+[1392] 0.229
+company-law.txt:2059: TIME LIMITS FOR TRANSPOSITION INTO NATIONAL LAW AND DATES OF APPLICATION
+weee.txt:841: List of time limits for transposition into national law
+[1461] 0.213
+ai-act.txt:2646: A brief description of the AI system, its intended purpose, and other information necessary for the identification of the system;
+public-procurement.txt:5122: Brief description of the contract in question including CPV codes.
+[1462] 0.213
+ai-act.txt:2646: A brief description of the AI system, its intended purpose, and other information necessary for the identification of the system;
+public-procurement.txt:5162: Brief description of the contract in question including CPV codes.
+[1463] 0.212
+batteries.txt:142: The Commission should enable appropriate coordination and cooperation between notified bodies.
+ecodesign.txt:216: The Commission should enable appropriate coordination and cooperation between notified bodies. To ensure harmonised application of ecodesign requirements, notified bodies should discuss and coordinate on topics of possible divergence. In that process, they should take into account any relevant guidance and recommendations issued by the competent technical committees of the European standardisation bodies.
+[1476] 0.21
+ecodesign.txt:140: Based on the information disclosed by economic operators and other available evidence, the Commission should publish on its website consolidated information on the destruction of unsold consumer products and should identify in the working plan the products for which the prohibition of destruction should be considered. Electrical and electronic equipment should be considered for inclusion in the first working plan.
+mortgage-credit.txt:699: EBA shall publish on its website references or hyperlinks to that information point.
+[1486] 0.209
+ai-act.txt:18: Having regard to the opinion of the European Central Bank (2),
+aml-regulation.txt:17: Having regard to the opinion of the European Central Bank (1),
+[1490] 0.207
+professional-qualifications.txt:5990: Ecole nationale supérieure des arts et industries de Strasbourg, section architecture
+public-procurement.txt:2667: Ecole Nationale Supérieure des Sciences de l’information et des bibliothécaires
+[1510] 0.204
+ai-act.txt:2646: A brief description of the AI system, its intended purpose, and other information necessary for the identification of the system;
+public-procurement.txt:5132: Brief description of the main features of the award procedure to be applied.
+[1525] 0.201
+batteries.txt:1541: Procedure at national level for dealing with batteries presenting a risk
+cyber-resilience-act.txt:953: Procedure at national level concerning products with digital elements presenting a significant cybersecurity risk
+[1543] 0.196
+professional-qualifications.txt:5990: Ecole nationale supérieure des arts et industries de Strasbourg, section architecture
+public-procurement.txt:2661: École nationale supérieure des arts et industries textiles Roubaix
+[1590] 0.191
+pay-transparency.txt:35: The European Pillar of Social Rights, jointly proclaimed by the European Parliament, the Council, and the Commission, incorporates among its principles equality of treatment and opportunities between women and men, and the right to equal pay for work of equal value.
+transparent-working-conditions.txt:71: Probationary periods allow the parties to the employment relationship to verify that the workers and the positions for which they were engaged are compatible while providing workers with accompanying support. An entry into the labour market or a transition to a new position should not be subject to prolonged insecurity. As established in the European Pillar of Social Rights, probationary periods should therefore be of a reasonable duration.
+[1594] 0.19
+professional-qualifications.txt:1726: Production and primary transformation of ferrous and non-ferrous metals
+vat-directive.txt:3104: Supply of ferrous and non ferrous waste, scrap, and used materials including that of semi-finished products resulting from the processing, manufacturing or melting down of ferrous and non-ferrous metals and their alloys;
+[1599] 0.189
+ecommerce.txt:146: A cross-border complaint summary may run to a maximum of ten pages, annexes excluded.
+late-payment.txt:65: However, account should be taken of the specific situation of public authorities carrying out economic activities of an industrial or commercial nature by offering goods or services on the market as a public undertaking. For that purpose, Member States should be allowed, under certain conditions, to extend the statutory payment period up to a maximum of 60 calendar days.
+[1608] 0.186
+eidas.txt:655: Publication of a list of certified qualified electronic signature creation devices
+eidas2.txt:468: Publication of a list of certified European Digital Identity Wallets
+[1615] 0.186
+accessibility-act.txt:553: Procedure at national level for dealing with products not complying with the applicable accessibility requirements
+ecodesign.txt:1581: Procedure for dealing with products presenting a risk at national level
+[1618] 0.185
+eidas.txt:84: All Member States should follow common essential supervision requirements to ensure a comparable security level of qualified trust services. To ease the consistent application of those requirements across the Union, Member States should adopt comparable procedures and should exchange information on their supervision activities and best practices in the field.
+insurance-distribution.txt:141: In order to ensure a consistent application of sanctions across the Union, Member States should ensure that, when determining the type of administrative sanctions or other measures and the level of administrative pecuniary sanctions, the competent authorities take into account all relevant circumstances.
+[1643] 0.18
+machinery.txt:599: Rules for affixing the CE marking to machinery and related products
+toy-safety.txt:80: It is crucial to make clear to both manufacturers and users that by affixing the CE marking to the toy, the manufacturer declares that the toy is in conformity with all applicable requirements and that the manufacturer takes full responsibility therefor.
+[1664] 0.177
+rohs.txt:460: Monitoring and control instruments including industrial monitoring and control instruments.
+weee.txt:586: Household appliances; IT and telecommunication equipment; consumer equipment; luminaires; equipment reproducing sound or images, musical equipment; electrical and electronic tools; toys, leisure and sports equipment; medical devices; monitoring and control instruments; automatic dispensers; equipment for the generation of electric currents. This category does not include equipment included in categories 1 to 3.
+[1665] 0.177
+rohs.txt:460: Monitoring and control instruments including industrial monitoring and control instruments.
+weee.txt:589: Household appliances; consumer equipment; luminaires; equipment reproducing sound or images, musical equipment; electrical and electronic tools; toys, leisure and sports equipment; medical devices; monitoring and control instruments; automatic dispensers; equipment for the generation of electric currents. This category does not include equipment included in categories 1 to 3 and 6.
+[1724] 0.165
+public-procurement.txt:5037: Criteria to be applied in the evaluation of the projects.
+vat-implementing-regulation.txt:698: By its declaration in box 3 of the certificate, the eligible body/individual provides the information necessary for the evaluation of the request for exemption in the host Member State.
+[1725] 0.165
+ai-act.txt:18: Having regard to the opinion of the European Central Bank (2),
+data-act.txt:17: Having regard to the opinion of the European Central Bank (1),
+[1747] 0.161
+vat-directive.txt:537: Transitional arrangements for the taxation of trade between Member States
+vida-directive.txt:696: Member States may impose other obligations which they deem necessary to ensure the correct collection of VAT and to prevent evasion, subject to the requirement of equal treatment as between domestic transactions and transactions carried out between Member States by taxable persons and provided that such obligations do not, in trade between Member States, give rise to formalities connected with the crossing of borders.
+[1748] 0.161
+vat-directive.txt:2810: Transitional arrangements for the taxation of trade between Member States
+vida-directive.txt:696: Member States may impose other obligations which they deem necessary to ensure the correct collection of VAT and to prevent evasion, subject to the requirement of equal treatment as between domestic transactions and transactions carried out between Member States by taxable persons and provided that such obligations do not, in trade between Member States, give rise to formalities connected with the crossing of borders.
+[1759] 0.159
+ecommerce-vat-package.txt:267: For the purposes of this Section, and without prejudice to other Community provisions, the following definitions shall apply:
+machinery.txt:1751: For the purposes of this section, the following definitions apply:
+[1767] 0.157
+cyber-resilience-act.txt:1349: A statement that the object of the declaration described above is in conformity with the relevant Union harmonisation legislation
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[1785] 0.154
+consumer-credit.txt:1281: Non-compliance with the commitments linked to the credit agreement other than late or missed payments could have severe consequences for you.
+mortgage-credit.txt:1276: Section ‘13. Non-compliance with the commitments linked to the credit: consequences for the borrower’
+[1786] 0.154
+consumer-credit.txt:1422: Non-compliance with the commitments linked to the credit agreement other than late or missed payments could have severe consequences for you.
+mortgage-credit.txt:1276: Section ‘13. Non-compliance with the commitments linked to the credit: consequences for the borrower’
+[1789] 0.154
+construction-products.txt:2009: Product identification: unique identification code of the product type.
+weee.txt:805: National identification code of the producer, including European tax number or national tax number of the producer.
+[1790] 0.154
+public-procurement.txt:5066: Criteria which were applied in the evaluation of the projects.
+vat-implementing-regulation.txt:698: By its declaration in box 3 of the certificate, the eligible body/individual provides the information necessary for the evaluation of the request for exemption in the host Member State.
+[1805] 0.15
+professional-qualifications.txt:5990: Ecole nationale supérieure des arts et industries de Strasbourg, section architecture
+public-procurement.txt:2660: École nationale supérieure des arts et techniques du théâtre
+[1810] 0.15
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+rohs.txt:752: Name and address of the manufacturer or his authorised representative:
+[1815] 0.149
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+toy-safety.txt:1200: The object of the declaration described in point 4 is in conformity with the relevant Community harmonisation legislation:
+[1816] 0.149
+cbam.txt:144: Member States should also be able to carry out reviews of individual CBAM declarations for enforcement purposes. The conclusions of the reviews of individual CBAM declarations should be shared with the Commission. Those conclusions should also be made available to other competent authorities via the CBAM registry.
+machinery.txt:2455: The notification shall contain the conclusions of the audit and the reasoned assessment decision.
+[1820] 0.148
+radio-equipment.txt:798: The manufacturer or his authorised representative shall be notified of the decision.
+rohs.txt:752: Name and address of the manufacturer or his authorised representative:
+[1827] 0.147
+batteries.txt:118: To ensure effective access to information for market surveillance purposes, to adapt to new technologies and to ensure resilience in case of global crises, such as the Covid-19 pandemic, it should be possible to provide information online regarding conformity with all Union acts applicable to batteries in the form of a single EU declaration of conformity.
+radio-equipment.txt:101: To ensure effective access to information for market surveillance purposes, the information required to identify all applicable Union acts should be available in a single EU declaration of conformity. In order to reduce the administrative burden on economic operators, that single EU declaration of conformity may be a dossier made up of relevant individual declarations of conformity.
+[1829] 0.147
+radio-equipment.txt:798: The manufacturer or his authorised representative shall be notified of the decision.
+toy-safety.txt:1194: Name and address of the manufacturer or his authorised representative:
+[1831] 0.147
+batteries.txt:869: The Commission shall ensure that appropriate coordination and cooperation between notified bodies are put in place and properly operated in the form of a sectoral coordination group of notified bodies.
+ecodesign.txt:216: The Commission should enable appropriate coordination and cooperation between notified bodies. To ensure harmonised application of ecodesign requirements, notified bodies should discuss and coordinate on topics of possible divergence. In that process, they should take into account any relevant guidance and recommendations issued by the competent technical committees of the European standardisation bodies.
+[1862] 0.141
+accessibility-act.txt:553: Procedure at national level for dealing with products not complying with the applicable accessibility requirements
+batteries.txt:1541: Procedure at national level for dealing with batteries presenting a risk
+[1866] 0.141
+consumer-rights.txt:624: Insert your name, geographical address and, where available, your telephone number, fax number and e-mail address.
+public-procurement.txt:4936: Name and address of the body responsible for review and, where appropriate, mediation procedures. Precise information concerning deadlines for review procedures, or if need be, the name, address, telephone number, fax number and email address of the service from which this information may be obtained.
+[1867] 0.141
+consumer-rights.txt:624: Insert your name, geographical address and, where available, your telephone number, fax number and e-mail address.
+public-procurement.txt:4995: Name and address of the body responsible for review and, where appropriate, mediation procedures. Precise information concerning the deadline for review procedures, or if need be, the name, address, telephone number, fax number and email address of the service from which this information may be obtained.
+[1868] 0.141
+consumer-rights.txt:624: Insert your name, geographical address and, where available, your telephone number, fax number and e-mail address.
+public-procurement.txt:5107: Name and address of the oversight body and the body responsible for review and, where appropriate, mediation procedures. Precise information concerning the deadline for review procedures, or if need be, the name, address, telephone number, fax number and email address of the service from which this information may be obtained.
+[1873] 0.14
+vat-directive.txt:2637: Member States shall permit any non-established taxable person supplying electronic services to a non-taxable person who is established in a Member State or who has his permanent address or usually resides in a Member State, to use this special scheme. This scheme applies to all electronic services supplied in the Community.
+vat-implementing-regulation.txt:478: Special scheme for non-established taxable persons supplying electronic services to non-taxable persons
+[1877] 0.139
+right-to-repair.txt:80: Member States should also designate national contact points responsible for tasks in relation to the management of their national section. National contact points designated by Member States should, where applicable, carry out surveillance on the data contained in the national section aimed at detecting, identifying and removing non-valid information in accordance with Union law.
+services-directive.txt:230: In normal circumstances mutual assistance should take place directly between competent authorities. The liaison points designated by Member States should be required to facilitate this process only in the event of difficulties being encountered, for instance if assistance is required to identify the relevant competent authority.
+[1881] 0.139
+rohs.txt:715: Mercury in very high accuracy capacitance and loss measurement bridges and in high frequency RF switches and relays in monitoring and control instruments not exceeding 20 mg of mercury per switch or relay.
+weee.txt:569: Other monitoring and control instruments used in industrial installations (e.g. in control panels)
+[1893] 0.138
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+radio-equipment.txt:878: The object of the declaration described above is in conformity with the relevant Union harmonisation legislation:
+[1896] 0.137
+machinery.txt:2338: The period of validity of a newly issued certificate and, where appropriate, of a renewed certificate shall not exceed five years.
+right-to-repair.txt:432: The period of validity of the European Repair Information Form
+[1914] 0.135
+vat-implementing-regulation.txt:478: Special scheme for non-established taxable persons supplying electronic services to non-taxable persons
+vida-directive.txt:353: Special schemes for taxable persons supplying services to non-taxable persons or making distance sales of goods, certain domestic supplies of goods or transfers of own goods
+[1915] 0.135
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+toy-safety.txt:1194: Name and address of the manufacturer or his authorised representative:
+[1919] 0.134
+accessibility-act.txt:164: All economic operators should act responsibly and in full accordance with the legal requirements applicable when placing or making products available on the market or providing services on the market.
+toy-safety.txt:46: Where the distributor makes a toy available on the market after the toy has been placed on the market by the manufacturer or the importer, it should act with due care to ensure that its handling of the toy does not adversely affect the compliance of the toy. Both importers and distributors are expected to act with due care in relation to the requirements applicable when placing or making toys available on the market.
+[1945] 0.131
+ai-act.txt:2650: Information on the suspension or termination of the testing in real world conditions.
+csddd.txt:475: Where the company decides to temporarily suspend or to terminate the business relationship, it shall take steps to prevent, mitigate or bring to an end the impacts of the suspension or termination, shall provide reasonable notice to the business partner concerned and shall keep that decision under review.
+[1946] 0.131
+ai-act.txt:2650: Information on the suspension or termination of the testing in real world conditions.
+csddd.txt:517: Where the company decides to temporarily suspend or to terminate the business relationship, the company shall take steps to prevent, mitigate or bring to an end the impacts of the suspension or termination, provide reasonable notice to the business partner and keep that decision under review.
+[1960] 0.128
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+rohs.txt:317: Cases in which obligations of manufacturers apply to importers and distributors
+[1968] 0.127
+eidas.txt:84: All Member States should follow common essential supervision requirements to ensure a comparable security level of qualified trust services. To ease the consistent application of those requirements across the Union, Member States should adopt comparable procedures and should exchange information on their supervision activities and best practices in the field.
+restructuring.txt:656: Without prejudice to judicial independence and to any differences in the organisation of the judiciary across the Union, Member States shall ensure that:
+[1971] 0.126
+professional-qualifications.txt:1966: Professional activities of an intermediary who enters into commercial transactions in his own name on behalf of others.
+vat-directive.txt:2513: These special arrangements shall apply to supplies carried out by an organiser of a sale by public auction, acting in his own name, on behalf of one of the following persons:
+[1989] 0.123
+consumer-credit.txt:1520: In the case of credit agreements other than overdrafts and open-end credit agreements as referred to in the assumptions set out in points (d) and (e):
+mortgage-credit.txt:987: In the case of credit agreements other than overdrafts, bridging loans, shared equity credit agreements, contingent liabilities or guarantees and open-ended credit agreements as referred to in the assumptions set out in points (i), (j), (k), (l) and (m):
+[1998] 0.122
+cbam.txt:144: Member States should also be able to carry out reviews of individual CBAM declarations for enforcement purposes. The conclusions of the reviews of individual CBAM declarations should be shared with the Commission. Those conclusions should also be made available to other competent authorities via the CBAM registry.
+radio-equipment.txt:799: The notification shall contain the conclusions of the audit and the reasoned assessment decision.
+[2006] 0.119
+company-law.txt:13: GENERAL PROVISIONS AND THE ESTABLISHMENT AND FUNCTIONING OF LIMITED LIABILITY COMPANIES
+consumer-credit.txt:163: In order to promote the establishment and functioning of the internal market and to ensure a high degree of protection for consumers throughout the Union, it is necessary to ensure the comparability of information relating to annual percentage rates of charge throughout the Union.
+[2007] 0.119
+company-law.txt:282: GENERAL PROVISIONS AND THE ESTABLISHMENT AND FUNCTIONING OF LIMITED LIABILITY COMPANIES
+consumer-credit.txt:163: In order to promote the establishment and functioning of the internal market and to ensure a high degree of protection for consumers throughout the Union, it is necessary to ensure the comparability of information relating to annual percentage rates of charge throughout the Union.
+[2026] 0.117
+ai-act.txt:1885: Right to lodge a complaint with a market surveillance authority
+gdpr.txt:1639: Right to lodge a complaint with a supervisory authority
+[2042] 0.115
+construction-products.txt:418: The Commission shall publish the first working plan no later than 8 January 2026.
+ecodesign.txt:140: Based on the information disclosed by economic operators and other available evidence, the Commission should publish on its website consolidated information on the destruction of unsold consumer products and should identify in the working plan the products for which the prohibition of destruction should be considered. Electrical and electronic equipment should be considered for inclusion in the first working plan.
+[2043] 0.115
+batteries.txt:2239: The object of the declaration described in point 4 is in conformity with the relevant Union harmonisation legislation: … (reference to the other Union acts applied).
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[2044] 0.114
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+rohs.txt:317: Cases in which obligations of manufacturers apply to importers and distributors
+[2045] 0.114
+accessibility-act.txt:174: To ensure effective access to information for market surveillance purposes, the information required to declare compliance with all applicable Union acts should be made available in a single EU declaration of conformity. In order to reduce the administrative burden on economic operators, they should be able to include in the single EU declaration of conformity all relevant individual declarations of conformity.
+batteries.txt:118: To ensure effective access to information for market surveillance purposes, to adapt to new technologies and to ensure resilience in case of global crises, such as the Covid-19 pandemic, it should be possible to provide information online regarding conformity with all Union acts applicable to batteries in the form of a single EU declaration of conformity.
+[2052] 0.113
+insurance-distribution.txt:141: In order to ensure a consistent application of sanctions across the Union, Member States should ensure that, when determining the type of administrative sanctions or other measures and the level of administrative pecuniary sanctions, the competent authorities take into account all relevant circumstances.
+restructuring.txt:656: Without prejudice to judicial independence and to any differences in the organisation of the judiciary across the Union, Member States shall ensure that:
+[2064] 0.111
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+rohs.txt:317: Cases in which obligations of manufacturers apply to importers and distributors
+[2072] 0.11
+energy-labelling.txt:484: Information to be entered in the online portal by the Commission:
+payment-services.txt:627: Branches of payment institutions shall be entered in the register of the home Member State if those branches provide services in a Member State other than their home Member State.
+[2086] 0.108
+accounting-directive.txt:1468: Own shares (with an indication of their nominal value or, in the absence of a nominal value, their accounting par value), to the extent that national law permits their being shown in the balance sheet.
+company-law.txt:744: Shares issued for consideration shall be paid up at the time the company is incorporated or is authorised to commence business at not less than 25 % of their nominal value or, in the absence of a nominal value, their accountable par.
+[2087] 0.108
+accounting-directive.txt:1591: Own shares (with an indication of their nominal value or, in the absence of a nominal value, their accounting par value), to the extent that national law permits their being shown in the balance sheet.
+company-law.txt:744: Shares issued for consideration shall be paid up at the time the company is incorporated or is authorised to commence business at not less than 25 % of their nominal value or, in the absence of a nominal value, their accountable par.
+[2088] 0.108
+accounting-directive.txt:1468: Own shares (with an indication of their nominal value or, in the absence of a nominal value, their accounting par value), to the extent that national law permits their being shown in the balance sheet.
+company-law.txt:984: Shares issued for consideration, in the course of an increase in subscribed capital, shall be paid up to at least 25 % of their nominal value or, in the absence of a nominal value, of their accountable par. Where provision is made for an issue premium, it shall be paid in full.
+[2089] 0.108
+accounting-directive.txt:1591: Own shares (with an indication of their nominal value or, in the absence of a nominal value, their accounting par value), to the extent that national law permits their being shown in the balance sheet.
+company-law.txt:984: Shares issued for consideration, in the course of an increase in subscribed capital, shall be paid up to at least 25 % of their nominal value or, in the absence of a nominal value, of their accountable par. Where provision is made for an issue premium, it shall be paid in full.
+[2106] 0.106
+csrd.txt:112: In order to foster democratic control, scrutiny and transparency, the Commission should, at least once a year, consult the European Parliament, and jointly the Member State Expert Group on Sustainable Finance and the Accounting Regulatory Committee on EFRAG’s work programme as regards the development of sustainability reporting standards.
+taxonomy.txt:129: In order to ensure the efficient and sustainable organisation of the work and meeting practices of both the Platform and the Member State Expert Group on Sustainable Finance, and in order to enable broad participation and efficient interaction within the groups, their subgroups, the Commission and stakeholders, the increased use of digital, including virtual, technologies should be considered, where appropriate.
+[2120] 0.105
+accessibility-act.txt:553: Procedure at national level for dealing with products not complying with the applicable accessibility requirements
+ai-act.txt:1817: Procedure at national level for dealing with AI systems presenting a risk
+[2134] 0.104
+payment-services.txt:764: Application to exercise the right of establishment and freedom to provide services
+vat-implementing-regulation.txt:95: Electronic import documents should also be admitted to exercise the right to deduct, where they fulfil the same requirements as paper-based documents.
+[2143] 0.103
+public-procurement.txt:1056: Member States shall ensure that contracting authorities take appropriate measures to effectively prevent, identify and remedy conflicts of interest arising in the conduct of procurement procedures so as to avoid any distortion of competition and to ensure equal treatment of all economic operators.
+vat-directive.txt:465: Measures to prevent distortion of competition and tax evasion
+[2144] 0.103
+public-procurement.txt:1056: Member States shall ensure that contracting authorities take appropriate measures to effectively prevent, identify and remedy conflicts of interest arising in the conduct of procurement procedures so as to avoid any distortion of competition and to ensure equal treatment of all economic operators.
+vat-directive.txt:2555: Measures to prevent distortion of competition and tax evasion
+[2186] 0.097
+energy-labelling.txt:472: Information to be entered in the public part of the database by the supplier:
+payment-services.txt:627: Branches of payment institutions shall be entered in the register of the home Member State if those branches provide services in a Member State other than their home Member State.
+[2189] 0.097
+energy-labelling.txt:494: Information to be entered in the compliance part of the database by the supplier:
+payment-services.txt:627: Branches of payment institutions shall be entered in the register of the home Member State if those branches provide services in a Member State other than their home Member State.
+[2196] 0.095
+cyber-resilience-act.txt:1465: Part III Conformity to type based on internal production control (based on module C)
+radio-equipment.txt:717: EU-TYPE EXAMINATION AND CONFORMITY TO TYPE BASED ON INTERNAL PRODUCTION CONTROL
+[2201] 0.095
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+radio-equipment.txt:872: Name and address of the manufacturer or his authorised representative:
+[2208] 0.093
+data-governance-act.txt:750: Confirmation of the receipt of notification or change, or of the request for permission for business activity
+public-procurement.txt:1481: The Publications Office of the European Union shall give the contracting authority confirmation of the receipt of the notice and of the publication of the information sent, indicating the date of that publication. Such confirmation shall constitute proof of publication.
+[2210] 0.093
+csddd.txt:1018: Freedom of Association and Protection of the Right to Organise Convention, 1948 (No 87);
+public-procurement.txt:5266: ILO Convention 98 on the Right to Organise and Collective Bargaining;
+[2211] 0.093
+mortgage-credit.txt:1285: In the case of distance marketing, this section will include any clause stipulating the law applicable to the credit agreement or the competent court.
+product-safety.txt:541: Obligations of economic operators in the case of distance sales
+[2236] 0.091
+ai-act.txt:2585: The name, address and contact details of the authorised representative, where applicable;
+cbam.txt:114: The CBAM should allow operators of production installations in third countries to register in the CBAM registry and to make their verified embedded emissions from production of goods available to authorised CBAM declarants. An operator should be able to choose that its name, address and contact information in the CBAM registry are not made accessible to the public.
+[2237] 0.091
+ai-act.txt:2613: The name, address and contact details of the authorised representative, where applicable;
+cbam.txt:114: The CBAM should allow operators of production installations in third countries to register in the CBAM registry and to make their verified embedded emissions from production of goods available to authorised CBAM declarants. An operator should be able to choose that its name, address and contact information in the CBAM registry are not made accessible to the public.
+[2238] 0.09
+green-transition-consumers.txt:36: In cases where the displaying of a sustainability label involves a commercial communication that suggests or creates the impression that a product has a positive or zero impact on the environment, or is less damaging to the environment than competing products, that sustainability label should also be considered as constituting an environmental claim.
+unfair-commercial-practices.txt:422: Stating or otherwise creating the impression that a product can legally be sold when it cannot.
+[2247] 0.089
+construction-products.txt:1486: Technical design and operation of the digital product passport
+ecodesign.txt:776: The technical design and operation of the digital product passport shall comply with the following essential requirements:
+[2248] 0.089
+construction-products.txt:1487: The technical design and operation of the digital product passport shall comply with the following essential requirements:
+ecodesign.txt:775: Technical design and operation of the digital product passport
+[2252] 0.089
+batteries.txt:2233: Name and address of the manufacturer and, where applicable, its authorised representative:
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2256] 0.088
+mortgage-credit.txt:716: Freedom of establishment and freedom to provide services by credit intermediaries
+payment-services.txt:764: Application to exercise the right of establishment and freedom to provide services
+[2257] 0.088
+mortgage-credit.txt:716: Freedom of establishment and freedom to provide services by credit intermediaries
+payment-services.txt:789: Supervision of payment institutions exercising the right of establishment and freedom to provide services
+[2265] 0.087
+machinery.txt:2240: Name and address of the manufacturer and, where applicable, its authorised representative.
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2266] 0.087
+machinery.txt:2267: Name and address of the manufacturer and, where applicable, its authorised representative.
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2271] 0.086
+company-law.txt:13: GENERAL PROVISIONS AND THE ESTABLISHMENT AND FUNCTIONING OF LIMITED LIABILITY COMPANIES
+mortgage-credit.txt:116: In order to promote the establishment and functioning of the internal market and to ensure a high degree of protection for consumers throughout the Union, it is necessary to uniformly ensure the comparability of information relating to the APRC throughout the Union.
+[2272] 0.086
+company-law.txt:282: GENERAL PROVISIONS AND THE ESTABLISHMENT AND FUNCTIONING OF LIMITED LIABILITY COMPANIES
+mortgage-credit.txt:116: In order to promote the establishment and functioning of the internal market and to ensure a high degree of protection for consumers throughout the Union, it is necessary to uniformly ensure the comparability of information relating to the APRC throughout the Union.
+[2275] 0.086
+ai-act.txt:2648: A summary of the main characteristics of the plan for testing in real world conditions;
+mortgage-credit.txt:1164: This section shall clearly explain the main characteristics of the credit, including the value and currency and the potential risks associated with the borrowing rate, including the ones referred to in point (8), and amortisation structure.
+[2281] 0.086
+cbam.txt:144: Member States should also be able to carry out reviews of individual CBAM declarations for enforcement purposes. The conclusions of the reviews of individual CBAM declarations should be shared with the Commission. Those conclusions should also be made available to other competent authorities via the CBAM registry.
+cyber-resilience-act.txt:1524: The notification shall contain the conclusions of the audit and the reasoned assessment decision.
+[2282] 0.085
+accessibility-act.txt:462: Cases in which obligations of manufacturers apply to importers and distributors
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+[2288] 0.085
+public-procurement.txt:5037: Criteria to be applied in the evaluation of the projects.
+toy-safety.txt:1142: Criteria to be applied from 20 July 2011 until 31 May 2015:
+[2293] 0.084
+batteries.txt:2233: Name and address of the manufacturer and, where applicable, its authorised representative:
+ecodesign.txt:1910: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2294] 0.084
+accounting-directive.txt:1482: Legal reserve, in so far as national law requires such a reserve.
+product-liability.txt:73: In so far as national law so provides, the right to compensation for injured persons should apply both to direct victims, who suffer damage directly caused by a defective product, and to indirect victims, who suffer damage as a result of the direct victim’s damage.
+[2295] 0.084
+accounting-directive.txt:1654: Legal reserve, in so far as national law requires such a reserve.
+product-liability.txt:73: In so far as national law so provides, the right to compensation for injured persons should apply both to direct victims, who suffer damage directly caused by a defective product, and to indirect victims, who suffer damage as a result of the direct victim’s damage.
+[2297] 0.084
+company-law.txt:1418: Where the management or administrative organ of any of the merging companies receives, in good time, an opinion from the representatives of their employees, as provided for under national law, that opinion shall be appended to the report.
+product-safety.txt:696: Request for an opinion from the Commission on divergences in risk assessment
+[2302] 0.083
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+radio-equipment.txt:346: Cases in which obligations of manufacturers apply to importers and distributors
+[2304] 0.083
+consumer-credit.txt:1197: You have the right to withdraw from the credit agreement within a period of 14 calendar days.
+consumer-rights.txt:597: You have the right to withdraw from this contract within 14 days without giving any reason.
+[2308] 0.082
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+toy-safety.txt:243: Cases in which obligations of manufacturers apply to importers and distributors
+[2309] 0.082
+ecodesign.txt:1910: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+machinery.txt:2240: Name and address of the manufacturer and, where applicable, its authorised representative.
+[2310] 0.082
+ecodesign.txt:1910: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+machinery.txt:2267: Name and address of the manufacturer and, where applicable, its authorised representative.
+[2338] 0.08
+accessibility-act.txt:45: The UN CRPD calls on its Parties to undertake or promote research and development of, and to promote the availability and use of, new technologies, including information and communications technologies, mobility aids, devices and assistive technologies, suitable for persons with disabilities. The UN CRPD also calls for priority to be given to affordable technologies.
+professional-qualifications.txt:200: Information to be given to the recipients of the service
+[2345] 0.079
+ai-act.txt:1817: Procedure at national level for dealing with AI systems presenting a risk
+cyber-resilience-act.txt:953: Procedure at national level concerning products with digital elements presenting a significant cybersecurity risk
+[2348] 0.079
+data-governance-act.txt:248: Re-use of certain categories of protected data held by public sector bodies
+working-time.txt:101: Member States may make the work of certain categories of night workers subject to certain guarantees, under conditions laid down by national legislation and/or practice, in the case of workers who incur risks to their safety or health linked to night-time working.
+[2352] 0.078
+consumer-credit.txt:370: INFORMATION TO BE PROVIDED PRIOR TO THE CONCLUSION OF THE CREDIT AGREEMENT
+insurance-distribution.txt:504: Where advice is provided prior to the conclusion of any specific contract, the insurance distributor shall provide the customer with a personalised recommendation explaining why a particular product would best meet the customer’s demands and needs.
+[2355] 0.077
+accessibility-act.txt:462: Cases in which obligations of manufacturers apply to importers and distributors
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+[2364] 0.076
+batteries.txt:2233: Name and address of the manufacturer and, where applicable, its authorised representative:
+machinery.txt:2240: Name and address of the manufacturer and, where applicable, its authorised representative.
+[2365] 0.076
+batteries.txt:2233: Name and address of the manufacturer and, where applicable, its authorised representative:
+machinery.txt:2267: Name and address of the manufacturer and, where applicable, its authorised representative.
+[2370] 0.075
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+radio-equipment.txt:346: Cases in which obligations of manufacturers apply to importers and distributors
+[2371] 0.075
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+toy-safety.txt:243: Cases in which obligations of manufacturers apply to importers and distributors
+[2374] 0.075
+accounting-directive.txt:1407: Costs of development, in so far as national law permits their being shown as assets.
+product-liability.txt:73: In so far as national law so provides, the right to compensation for injured persons should apply both to direct victims, who suffer damage directly caused by a defective product, and to indirect victims, who suffer damage as a result of the direct victim’s damage.
+[2375] 0.075
+accounting-directive.txt:1530: Costs of development, in so far as national law permits their being shown as assets.
+product-liability.txt:73: In so far as national law so provides, the right to compensation for injured persons should apply both to direct victims, who suffer damage directly caused by a defective product, and to indirect victims, who suffer damage as a result of the direct victim’s damage.
+[2383] 0.074
+construction-products.txt:2023: Contact details of the manufacturer or the authorised representative:
+rohs.txt:752: Name and address of the manufacturer or his authorised representative:
+[2407] 0.073
+machinery.txt:2248: The object of the declaration referred to in point 5 is in conformity with the following Union harmonisation legislation.
+packaging.txt:2482: Object of the declaration (identification of the packaging allowing traceability): description of the packaging:
+[2410] 0.072
+ecommerce-vat-package.txt:41: A taxable person making use of the special scheme for distance sales of goods imported from third territories or third countries should be allowed to appoint an intermediary established in the Community as the person liable for payment of the VAT and to fulfil the obligations laid down in that special scheme in his name and on his behalf.
+vat-directive.txt:1931: Every taxable person shall ensure that, in respect of the following, an invoice is issued, either by himself or by his customer or, in his name and on his behalf, by a third party:
+[2417] 0.072
+pay-transparency.txt:112: All workers should have the necessary procedures at their disposal to facilitate the exercise of their right of access to justice. National legislation providing for the use of conciliation, or making the intervention of an equality body compulsory or subject to incentives or penalties should not prevent parties from exercising their right of access to the courts.
+vat-directive.txt:405: Right of access to invoices stored by electronic means in another Member State
+[2418] 0.072
+pay-transparency.txt:112: All workers should have the necessary procedures at their disposal to facilitate the exercise of their right of access to justice. National legislation providing for the use of conciliation, or making the intervention of an equality body compulsory or subject to incentives or penalties should not prevent parties from exercising their right of access to the courts.
+vat-directive.txt:2079: Right of access to invoices stored by electronic means in another Member State
+[2422] 0.071
+batteries.txt:891: Obligations of suppliers of battery cells and battery modules
+packaging.txt:899: Information obligations of suppliers of packaging or packaging materials
+[2426] 0.071
+vat-directive.txt:486: Special scheme for non-established taxable persons supplying electronic services to non-taxable persons
+vida-directive.txt:353: Special schemes for taxable persons supplying services to non-taxable persons or making distance sales of goods, certain domestic supplies of goods or transfers of own goods
+[2427] 0.071
+vat-directive.txt:2616: Special scheme for non-established taxable persons supplying electronic services to non-taxable persons
+vida-directive.txt:353: Special schemes for taxable persons supplying services to non-taxable persons or making distance sales of goods, certain domestic supplies of goods or transfers of own goods
+[2428] 0.071
+dsa.txt:1389: Enforcement of obligations of providers of very large online platforms and of very large online search engines
+ecodesign.txt:1198: Obligations of providers of online marketplaces and online search engines
+[2429] 0.07
+ecommerce-vat-package.txt:41: A taxable person making use of the special scheme for distance sales of goods imported from third territories or third countries should be allowed to appoint an intermediary established in the Community as the person liable for payment of the VAT and to fulfil the obligations laid down in that special scheme in his name and on his behalf.
+vat-directive.txt:2064: Every taxable person shall ensure that copies of the invoices issued by himself, or by his customer or, in his name and on his behalf, by a third party, and all the invoices which he has received, are stored.
+[2431] 0.07
+construction-products.txt:2035: Where different from point 1.3, contact details of the manufacturer or the authorised representative dealing with:
+rohs.txt:752: Name and address of the manufacturer or his authorised representative:
+[2436] 0.069
+payment-services.txt:982: This Chapter applies to payment transactions covered by a framework contract.
+professional-qualifications.txt:220: This Chapter applies to all professions which are not covered by Chapters II and III of this Title and in the following cases in which the applicant, for specific and exceptional reasons, does not satisfy the conditions laid down in those Chapters:
+[2438] 0.069
+machinery.txt:998: Manually loaded trucks for the collection of household refuse incorporating a compression mechanism.
+vat-directive.txt:105: The obligations of taxable persons should be harmonised as far as possible so as to ensure the necessary safeguards for the collection of VAT in a uniform manner in all the Member States.
+[2443] 0.067
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+ecodesign.txt:1191: Cases in which obligations of manufacturers apply to importers and distributors
+[2445] 0.067
+ai-act.txt:2488: AI system name and type and any additional unambiguous reference allowing the identification and traceability of the AI system;
+cyber-resilience-act.txt:1341: Name and type and any additional information enabling the unique identification of the product with digital elements
+[2454] 0.066
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+toy-safety.txt:243: Cases in which obligations of manufacturers apply to importers and distributors
+[2460] 0.066
+construction-products.txt:2023: Contact details of the manufacturer or the authorised representative:
+toy-safety.txt:1194: Name and address of the manufacturer or his authorised representative:
+[2467] 0.065
+batteries.txt:1521: The technical design and operation of the battery passport shall comply with the following essential requirements:
+construction-products.txt:1486: Technical design and operation of the digital product passport
+[2477] 0.064
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+cyber-resilience-act.txt:662: Cases in which obligations of manufacturers apply to importers and distributors
+[2478] 0.064
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+radio-equipment.txt:346: Cases in which obligations of manufacturers apply to importers and distributors
+[2482] 0.064
+construction-products.txt:508: General product information, instructions for use and safety information
+packaging.txt:2271: Information requirements: the packaging design shall ensure that any necessary information regarding the packaged product itself, its use, storage and care, including safety instructions, can be provided to end users. Requirements may include providing product information, instructions for storage, application and use, bar codes and the best before date.
+[2483] 0.064
+construction-products.txt:2006: General product information, instructions for use and safety information
+packaging.txt:2271: Information requirements: the packaging design shall ensure that any necessary information regarding the packaged product itself, its use, storage and care, including safety instructions, can be provided to end users. Requirements may include providing product information, instructions for storage, application and use, bar codes and the best before date.
+[2485] 0.063
+accessibility-act.txt:462: Cases in which obligations of manufacturers apply to importers and distributors
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+[2491] 0.063
+csrd.txt:909: The documentation retained by the group auditor shall be such as to enable the relevant competent authority to review the work of the group auditor.
+vat-directive.txt:75: In order to preserve neutrality of VAT, the rates applied by Member States should be such as to enable, as a general rule, deduction of the VAT applied at the preceding stage.
+[2493] 0.063
+professional-qualifications.txt:200: Information to be given to the recipients of the service
+taxonomy.txt:37: In view of the scale of the challenge and the costs associated with inaction or delayed action, the financial system should be gradually adapted in order to support the sustainable functioning of the economy. To that end, sustainable finance needs to become mainstream and consideration needs to be given to the sustainability impact of financial products and services.
+[2495] 0.063
+construction-products.txt:2035: Where different from point 1.3, contact details of the manufacturer or the authorised representative dealing with:
+toy-safety.txt:1194: Name and address of the manufacturer or his authorised representative:
+[2513] 0.06
+ecodesign.txt:1191: Cases in which obligations of manufacturers apply to importers and distributors
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+[2515] 0.06
+batteries.txt:1521: The technical design and operation of the battery passport shall comply with the following essential requirements:
+ecodesign.txt:775: Technical design and operation of the digital product passport
+[2525] 0.059
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+construction-products.txt:803: Cases in which obligations of manufacturers apply to importers and distributors
+[2526] 0.059
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+machinery.txt:543: Cases in which obligations of manufacturers apply to importers and distributors
+[2527] 0.059
+customs-code.txt:67: The streamlining of customs procedures within an electronic environment requires the sharing of responsibilities between the customs authorities of different Member States. It is necessary to ensure an appropriate level of effective, dissuasive and proportionate penalties throughout the internal market.
+payment-services.txt:760: Settlement of disagreements between competent authorities of different Member States
+[2536] 0.059
+customs-code.txt:634: The derogation shall not affect the exchange of information between the Member State to which it is addressed and other Member States nor the exchange and storage of information in other Member States for the purpose of the application of the customs legislation.
+insurance-distribution.txt:424: Cooperation and exchange of information between the competent authorities of Member States
+[2540] 0.058
+batteries.txt:154: The manufacturer should provide sufficiently detailed information on the intended use of the battery to allow its correct and safe placing on the market, putting into service, use and waste management, including possible repurposing.
+radio-equipment.txt:77: The manufacturer should provide sufficient information on the intended use of the radio equipment so as to allow its use in compliance with the essential requirements. Such information may need to include a description of accessories such as antennas and of components such as software, and specifications of the installation process of the radio equipment.
+[2542] 0.058
+consumer-credit.txt:370: INFORMATION TO BE PROVIDED PRIOR TO THE CONCLUSION OF THE CREDIT AGREEMENT
+insurance-distribution.txt:107: Where advice is provided prior to the sale of an insurance product, in addition to the duty to specify the customers’ demands and needs, a personalised recommendation should be provided to the customer explaining why a particular product best meets the customer’s insurance demands and needs.
+[2553] 0.057
+ai-act.txt:1897: Supervision, investigation, enforcement and monitoring in respect of providers of general-purpose AI models
+dsa.txt:1381: Supervision, investigation, enforcement and monitoring in respect of providers of very large online platforms and of very large online search engines
+[2554] 0.057
+cyber-resilience-act.txt:662: Cases in which obligations of manufacturers apply to importers and distributors
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+[2560] 0.057
+ai-act.txt:2286: Section A. List of Union harmonisation legislation based on the New Legislative Framework
+market-surveillance.txt:993: List of Union harmonisation legislation without provisions on penalties
+[2565] 0.057
+accounting-directive.txt:378: For the presentation of the balance sheet, Member States shall prescribe one or both of the layouts set out in Annexes III and IV. If a Member State prescribes both layouts, it shall permit undertakings to choose which of the prescribed layouts to adopt.
+public-procurement.txt:4838: Language or languages authorised for the presentation of candidatures or tenders.
+[2582] 0.054
+machinery.txt:543: Cases in which obligations of manufacturers apply to importers and distributors
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+[2592] 0.053
+construction-products.txt:803: Cases in which obligations of manufacturers apply to importers and distributors
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+[2595] 0.053
+ecommerce-vat-package.txt:266: For the purposes of this Section, distance sales of goods imported from third territories or third countries shall only cover goods, except products subject to excise duty, in consignments of an intrinsic value not exceeding EUR 150.
+machinery.txt:1751: For the purposes of this section, the following definitions apply:
+[2600] 0.052
+ecommerce-vat-package.txt:226: Member States shall permit any taxable person carrying out intra-Community distance sales of goods and any taxable person not established in the Member State of consumption supplying services to a non-taxable person, to use this special scheme. This special scheme applies to all those goods or services supplied in the Community.
+vida-directive.txt:408: This special scheme applies to all eligible supplies in the Community by the taxable person concerned.’
+[2610] 0.052
+cyber-resilience-act.txt:1464: The manufacturer’s authorised representative may lodge the application referred to in point 3 and fulfil the obligations set out in points 7 and 10, provided that the relevant obligations are specified in the mandate.
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2614] 0.051
+consumer-credit.txt:1520: In the case of credit agreements other than overdrafts and open-end credit agreements as referred to in the assumptions set out in points (d) and (e):
+mortgage-credit.txt:985: If the ceiling applicable to the credit has not yet been agreed, that ceiling is assumed to be EUR 170 000. In the case of credit agreements - other than contingent liabilities or guarantees - the purpose of which is not to acquire or retain a right in immovable property or land, overdrafts, deferred debit cards or credit cards this ceiling is assumed to be EUR 1 500.
+[2629] 0.051
+accessibility-act.txt:615: Harmonised standards and technical specifications for other Union acts
+ai-act.txt:2479: A list of the harmonised standards applied in full or in part the references of which have been published in the Official Journal of the European Union; where no such harmonised standards have been applied, a detailed description of the solutions adopted to meet the requirements set out in Chapter III, Section 2, including a list of other relevant standards and technical specifications applied;
+[2630] 0.05
+ecodesign.txt:1191: Cases in which obligations of manufacturers apply to importers and distributors
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+[2640] 0.05
+company-law.txt:1340: This Chapter shall apply to mergers of limited liability companies formed in accordance with the law of a Member State and having their registered office, central administration or principal place of business within the Union, provided at least two of them are governed by the laws of different Member States (hereinafter referred to as ‘cross-border mergers’).
+payment-services.txt:760: Settlement of disagreements between competent authorities of different Member States
+[2657] 0.05
+ecodesign.txt:1924: The identification and signature of the person empowered to bind the manufacturer or the manufacturer’s authorised representative:
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2668] 0.048
+ecommerce-vat-package.txt:41: A taxable person making use of the special scheme for distance sales of goods imported from third territories or third countries should be allowed to appoint an intermediary established in the Community as the person liable for payment of the VAT and to fulfil the obligations laid down in that special scheme in his name and on his behalf.
+vat-directive.txt:101: Member States should be entirely free to designate the person liable for payment of the VAT on importation.
+[2670] 0.048
+accessibility-act.txt:507: Harmonised standards and technical specifications of products and services
+ai-act.txt:2479: A list of the harmonised standards applied in full or in part the references of which have been published in the Official Journal of the European Union; where no such harmonised standards have been applied, a detailed description of the solutions adopted to meet the requirements set out in Chapter III, Section 2, including a list of other relevant standards and technical specifications applied;
+[2677] 0.047
+cyber-resilience-act.txt:929: Market surveillance and control of products with digital elements in the Union market
+energy-labelling.txt:218: Union market surveillance and control of products entering the Union market
+[2679] 0.047
+customs-code.txt:67: The streamlining of customs procedures within an electronic environment requires the sharing of responsibilities between the customs authorities of different Member States. It is necessary to ensure an appropriate level of effective, dissuasive and proportionate penalties throughout the internal market.
+mortgage-credit.txt:782: Settlement of disagreements between competent authorities of different Member States
+[2688] 0.047
+cyber-resilience-act.txt:1464: The manufacturer’s authorised representative may lodge the application referred to in point 3 and fulfil the obligations set out in points 7 and 10, provided that the relevant obligations are specified in the mandate.
+ecodesign.txt:1910: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2691] 0.046
+data-act.txt:291: Chapter VII applies to any non-personal data held in the Union by providers of data processing services.
+data-governance-act.txt:69: Moreover, public sector bodies, natural or legal persons to which the right to re-use data was granted, data intermediation services providers and recognised data altruism organisations should ensure, where they sign contractual agreements with other private parties, that non-personal data held in the Union are accessed in or transferred to third countries only in accordance with Union law or the national law of the relevant Member State.
+[2703] 0.046
+construction-products.txt:2023: Contact details of the manufacturer or the authorised representative:
+radio-equipment.txt:872: Name and address of the manufacturer or his authorised representative:
+[2704] 0.046
+batteries.txt:2064: The manufacturer’s obligations set out in point 4 may be fulfilled by the manufacturer’s authorised representative, on its behalf and under the manufacturer’s responsibility, provided that they are specified in the mandate.
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2705] 0.046
+batteries.txt:2177: The manufacturer’s obligations set out in points 3, 5.1, 5.5, 7 and 8 may be fulfilled by the manufacturer’s authorised representative, on the manufacturer’s behalf and under the manufacturer’s responsibility, provided that they are specified in the mandate.
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2706] 0.046
+batteries.txt:2226: The manufacturer’s obligations set out in points 2.2, 4.2 and 5 may be fulfilled by the manufacturer’s authorised representative, on the manufacturer’s behalf and under the manufacturer’s responsibility, provided that they are specified in the mandate.
+packaging.txt:2478: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2708] 0.046
+rohs.txt:588: Expires on 1 January 2013 and after that date may be used in spare parts for EEE placed on the market before 1 January 2013
+weee.txt:826: Quantity of EEE placed on the national market, by weight.
+[2709] 0.046
+rohs.txt:591: Expires on 1 January 2012 and after that date may be used in spare parts for EEE placed on the market before 1 January 2012
+weee.txt:826: Quantity of EEE placed on the national market, by weight.
+[2710] 0.046
+rohs.txt:600: May be used in spare parts for EEE placed on the market before 24 September 2010
+weee.txt:826: Quantity of EEE placed on the national market, by weight.
+[2711] 0.046
+rohs.txt:603: Expires on 1 January 2013 and after that date may be used in spare parts for EEE placed on the market before 1 January 2013
+weee.txt:826: Quantity of EEE placed on the national market, by weight.
+[2712] 0.046
+rohs.txt:606: May be used in spare parts for EEE placed on the market before 24 September 2010
+weee.txt:826: Quantity of EEE placed on the national market, by weight.
+[2713] 0.046
+rohs.txt:613: Expired on 1 January 2011 and after that date may be used in spare parts for EEE placed on the market before 1 January 2011
+weee.txt:826: Quantity of EEE placed on the national market, by weight.
+[2714] 0.046
+rohs.txt:636: May be used in spare parts for EEE placed on the market before 24 September 2010
+weee.txt:826: Quantity of EEE placed on the national market, by weight.
+[2720] 0.045
+ecodesign.txt:1198: Obligations of providers of online marketplaces and online search engines
+product-safety.txt:563: Specific obligations of providers of online marketplaces related to product safety
+[2738] 0.044
+machinery.txt:543: Cases in which obligations of manufacturers apply to importers and distributors
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+[2744] 0.044
+construction-products.txt:2035: Where different from point 1.3, contact details of the manufacturer or the authorised representative dealing with:
+radio-equipment.txt:872: Name and address of the manufacturer or his authorised representative:
+[2760] 0.043
+batteries.txt:2064: The manufacturer’s obligations set out in point 4 may be fulfilled by the manufacturer’s authorised representative, on its behalf and under the manufacturer’s responsibility, provided that they are specified in the mandate.
+ecodesign.txt:1910: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2761] 0.043
+batteries.txt:2177: The manufacturer’s obligations set out in points 3, 5.1, 5.5, 7 and 8 may be fulfilled by the manufacturer’s authorised representative, on the manufacturer’s behalf and under the manufacturer’s responsibility, provided that they are specified in the mandate.
+ecodesign.txt:1910: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2762] 0.043
+batteries.txt:2226: The manufacturer’s obligations set out in points 2.2, 4.2 and 5 may be fulfilled by the manufacturer’s authorised representative, on the manufacturer’s behalf and under the manufacturer’s responsibility, provided that they are specified in the mandate.
+ecodesign.txt:1910: Name and address of the manufacturer and, where applicable, the manufacturer’s authorised representative:
+[2785] 0.042
+payment-services.txt:953: Information for the payer after receipt of the payment order
+vat-directive.txt:1029: Where a payment is to be made on account before the goods or services are supplied, VAT shall become chargeable on receipt of the payment and on the amount received.
+[2786] 0.042
+mortgage-credit.txt:716: Freedom of establishment and freedom to provide services by credit intermediaries
+services-directive.txt:100: The rules relating to administrative procedures should not aim at harmonising administrative procedures but at removing overly burdensome authorisation schemes, procedures and formalities that hinder the freedom of establishment and the creation of new service undertakings therefrom.
+[2787] 0.041
+vat-directive.txt:761: The application by a taxable person of goods forming part of his business assets for his private use or for that of his staff, or their disposal free of charge or, more generally, their application for purposes other than those of his business, shall be treated as a supply of goods for consideration, where the VAT on those goods or the component parts thereof was wholly or partly deductible.
+vat-implementing-regulation.txt:41: The sale of an option as a financial instrument should be treated as a supply of services separate from the underlying transactions to which the option relates.
+[2788] 0.041
+vat-directive.txt:762: However, the application of goods for business use as samples or as gifts of small value shall not be treated as a supply of goods for consideration.
+vat-implementing-regulation.txt:41: The sale of an option as a financial instrument should be treated as a supply of services separate from the underlying transactions to which the option relates.
+[2800] 0.04
+cyber-resilience-act.txt:662: Cases in which obligations of manufacturers apply to importers and distributors
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+[2801] 0.04
+batteries.txt:946: Case in which obligations of manufacturers apply to importers and distributors
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+[2826] 0.038
+construction-products.txt:803: Cases in which obligations of manufacturers apply to importers and distributors
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+[2829] 0.038
+payment-services.txt:764: Application to exercise the right of establishment and freedom to provide services
+vat-directive.txt:1749: In order to exercise the right of deduction, a taxable person must meet the following conditions:
+[2830] 0.038
+ai-act.txt:1777: Mutual assistance, market surveillance and control of general-purpose AI systems
+energy-labelling.txt:218: Union market surveillance and control of products entering the Union market
+[2831] 0.038
+ai-act.txt:1751: Market surveillance and control of AI systems in the Union market
+energy-labelling.txt:218: Union market surveillance and control of products entering the Union market
+[2834] 0.038
+accounting-directive.txt:378: For the presentation of the balance sheet, Member States shall prescribe one or both of the layouts set out in Annexes III and IV. If a Member State prescribes both layouts, it shall permit undertakings to choose which of the prescribed layouts to adopt.
+customs-code.txt:2269: Lodging a customs declaration prior to the presentation of the goods
+[2836] 0.037
+packaging.txt:966: Case in which obligations of manufacturers apply to importers and distributors
+product-safety.txt:474: Cases in which obligations of manufacturers apply to other persons
+[2838] 0.037
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+machinery.txt:2454: The manufacturer or its authorised representative shall be notified of the decision.
+[2847] 0.037
+copyright-dsm.txt:108: The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.
+right-to-repair.txt:432: The period of validity of the European Repair Information Form
+[2858] 0.037
+aml-regulation.txt:1366: Countermeasures to mitigate money laundering and terrorist financing threats from outside the Union
+platform-to-business.txt:290: Providers of online intermediation services may only identify mediators providing their mediation services from a location outside the Union where it is ensured that the business users concerned are not effectively deprived of the benefit of any legal safeguards laid down in Union law or the law of the Member States as a consequence of the mediators providing those services from outside the Union.
+[2861] 0.037
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+packaging.txt:2500: The information to be submitted by the producer or its authorised representative for extended producer responsibility shall include:
+[2862] 0.037
+consumer-rights.txt:630: If the consumer has received goods in connection with the contract:
+unfair-commercial-practices.txt:444: Describing a product as ‘gratis’, ‘free’, ‘without charge’ or similar if the consumer has to pay anything other than the unavoidable cost of responding to the commercial practice and collecting or paying for delivery of the item.
+[2869] 0.036
+ecommerce-vat-package.txt:41: A taxable person making use of the special scheme for distance sales of goods imported from third territories or third countries should be allowed to appoint an intermediary established in the Community as the person liable for payment of the VAT and to fulfil the obligations laid down in that special scheme in his name and on his behalf.
+vat-directive.txt:61: Also to prevent distortions of competition, radio and television broadcasting services and electronically supplied services provided from third territories or third countries to persons established in the Community, or from the Community to customers established in third territories or third countries, should be taxed at the place of establishment of the customer.
+[2874] 0.036
+aml-regulation.txt:1223: Third-country policy and money laundering and terrorist financing threats from outside the Union
+platform-to-business.txt:290: Providers of online intermediation services may only identify mediators providing their mediation services from a location outside the Union where it is ensured that the business users concerned are not effectively deprived of the benefit of any legal safeguards laid down in Union law or the law of the Member States as a consequence of the mediators providing those services from outside the Union.
+[2879] 0.036
+construction-products.txt:2023: Contact details of the manufacturer or the authorised representative:
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+[2880] 0.036
+construction-products.txt:2035: Where different from point 1.3, contact details of the manufacturer or the authorised representative dealing with:
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+[2892] 0.035
+construction-products.txt:159: Where the organisation of technical assessment bodies (TABs) considers the development of a European assessment document to be useful even without any demand from a manufacturer, the organisation of TABs should bring the issue to the attention of the Commission who should decide on requesting the development of the European assessment document taking into consideration the justification provided by the organisation of TABs and the market needs.
+einvoicing-directive.txt:170: Maintenance and further development of the European standard and the list of syntaxes
+[2913] 0.034
+product-safety.txt:541: Obligations of economic operators in the case of distance sales
+vat-directive.txt:2560: The percentage of the selling price shall be fixed in the light of the normal profit margins made by economic operators in the sector concerned.
+[2914] 0.034
+instant-payments.txt:163: Verification of the payee in the case of credit transfers
+mortgage-credit.txt:985: If the ceiling applicable to the credit has not yet been agreed, that ceiling is assumed to be EUR 170 000. In the case of credit agreements - other than contingent liabilities or guarantees - the purpose of which is not to acquire or retain a right in immovable property or land, overdrafts, deferred debit cards or credit cards this ceiling is assumed to be EUR 1 500.
+[2915] 0.034
+instant-payments.txt:163: Verification of the payee in the case of credit transfers
+mortgage-credit.txt:987: In the case of credit agreements other than overdrafts, bridging loans, shared equity credit agreements, contingent liabilities or guarantees and open-ended credit agreements as referred to in the assumptions set out in points (i), (j), (k), (l) and (m):
+[2916] 0.034
+instant-payments.txt:163: Verification of the payee in the case of credit transfers
+mortgage-credit.txt:1275: In the case of credit agreements with a consumer who is resident in another Member State, the creditor shall refer to the existence of FIN-NET (http://ec.europa.eu/internal_market/fin-net/).
+[2917] 0.034
+batteries.txt:2060: The manufacturer shall affix the CE marking to each individual battery that meets the applicable requirements referred to in point 1, or, where that is not possible or not warranted due to the nature of the battery, to the packaging and the documents accompanying the battery.
+machinery.txt:599: Rules for affixing the CE marking to machinery and related products
+[2920] 0.033
+public-procurement.txt:609: LIST OF THE ACTIVITIES REFERRED TO IN POINT (6)(a) OF ARTICLE 2(1)
+vat-directive.txt:546: LIST OF THE ACTIVITIES REFERRED TO IN THE THIRD SUBPARAGRAPH OF ARTICLE 13(1)
+[2921] 0.033
+public-procurement.txt:609: LIST OF THE ACTIVITIES REFERRED TO IN POINT (6)(a) OF ARTICLE 2(1)
+vat-directive.txt:2913: LIST OF THE ACTIVITIES REFERRED TO IN THE THIRD SUBPARAGRAPH OF ARTICLE 13(1)
+[2922] 0.033
+public-procurement.txt:4264: LIST OF THE ACTIVITIES REFERRED TO IN POINT (6)(a) OF ARTICLE 2(1)
+vat-directive.txt:546: LIST OF THE ACTIVITIES REFERRED TO IN THE THIRD SUBPARAGRAPH OF ARTICLE 13(1)
+[2923] 0.033
+public-procurement.txt:4264: LIST OF THE ACTIVITIES REFERRED TO IN POINT (6)(a) OF ARTICLE 2(1)
+vat-directive.txt:2913: LIST OF THE ACTIVITIES REFERRED TO IN THE THIRD SUBPARAGRAPH OF ARTICLE 13(1)
+[2928] 0.033
+accessibility-act.txt:553: Procedure at national level for dealing with products not complying with the applicable accessibility requirements
+cyber-resilience-act.txt:953: Procedure at national level concerning products with digital elements presenting a significant cybersecurity risk
+[2930] 0.033
+batteries.txt:1280: Where waste industrial batteries require prior dismantling at the premises of private, non-commercial users, the obligation of the producer to take back those waste batteries shall not result in any costs related to the dismantling and collection of those waste batteries being borne by those users.
+consumer-credit.txt:1263: Conditions under which the abovementioned costs related to the credit agreement can be changed
+[2931] 0.033
+construction-products.txt:587: Exemptions from drawing up a declaration of performance and conformity
+f-gas.txt:325: For the purpose of providing that evidence, producers and importers shall draw up a declaration of conformity, accompanied by supporting documentation:
+[2944] 0.032
+rohs.txt:216: The Commission shall decide on an application for renewal of an exemption no later than 6 months before the expiry date of the existing exemption unless specific circumstances justify other deadlines. The existing exemption shall remain valid until a decision on the renewal application is taken by the Commission.
+trade-secrets.txt:276: Measures resulting from a decision on the merits of the case
+[2946] 0.032
+accounting-directive.txt:1415: Goodwill, to the extent that it was acquired for valuable consideration.
+gdpr.txt:160: Where personal data are processed for the purposes of direct marketing, the data subject should have the right to object to such processing, including profiling to the extent that it is related to such direct marketing, whether with regard to initial or further processing, at any time and free of charge. That right should be explicitly brought to the attention of the data subject and presented clearly and separately from any other information.
+[2948] 0.032
+accounting-directive.txt:1538: Goodwill, to the extent that it was acquired for valuable consideration.
+gdpr.txt:160: Where personal data are processed for the purposes of direct marketing, the data subject should have the right to object to such processing, including profiling to the extent that it is related to such direct marketing, whether with regard to initial or further processing, at any time and free of charge. That right should be explicitly brought to the attention of the data subject and presented clearly and separately from any other information.
+[2955] 0.031
+cyber-resilience-act.txt:929: Market surveillance and control of products with digital elements in the Union market
+radio-equipment.txt:538: Union market surveillance and control of radio equipment entering the Union market
+[2960] 0.031
+company-law.txt:1340: This Chapter shall apply to mergers of limited liability companies formed in accordance with the law of a Member State and having their registered office, central administration or principal place of business within the Union, provided at least two of them are governed by the laws of different Member States (hereinafter referred to as ‘cross-border mergers’).
+mortgage-credit.txt:782: Settlement of disagreements between competent authorities of different Member States
+[2961] 0.031
+aml-regulation.txt:1199: Regulatory technical standards on the information necessary for the performance of customer due diligence
+payment-services.txt:207: When developing regulatory technical standards on authentication and communication, EBA should systematically assess and take into account the privacy dimension, in order to identify the risks associated with each of the technical options available and the remedies that could be put in place to minimise threats to data protection.
+[2962] 0.031
+product-safety.txt:552: Obligations of economic operators in the case of accidents related to safety of products
+vat-directive.txt:2560: The percentage of the selling price shall be fixed in the light of the normal profit margins made by economic operators in the sector concerned.
+[2965] 0.031
+digital-markets-act.txt:802: Where such contributions have not been made to the association of undertakings within a time limit set by the Commission, the Commission may require payment of the fine directly by any of the undertakings whose representatives were members of the decision-making bodies concerned of that association.
+vat-directive.txt:501: Derogations for States which were members of the Community on 1 January 1978
+[2966] 0.031
+digital-markets-act.txt:802: Where such contributions have not been made to the association of undertakings within a time limit set by the Commission, the Commission may require payment of the fine directly by any of the undertakings whose representatives were members of the decision-making bodies concerned of that association.
+vat-directive.txt:2687: Derogations for States which were members of the Community on 1 January 1978
+[2970] 0.03
+customs-code.txt:1502: The guarantee provided for a specific declaration shall apply to the amount of import or export duty corresponding to the customs debt and other charges in respect of all goods covered by or released against that declaration, whether or not that declaration is correct.
+instant-payments.txt:157: Charges in respect of credit transfers and verification of the payee
+[2972] 0.03
+consumer-rights.txt:243: Information requirements for contracts other than distance or off-premises contracts
+omnibus.txt:377: Additional specific information requirements for contracts concluded on online marketplaces
+[2976] 0.03
+vat-implementing-regulation.txt:385: Supply of services to non-taxable persons outside the Community
+vida-directive.txt:353: Special schemes for taxable persons supplying services to non-taxable persons or making distance sales of goods, certain domestic supplies of goods or transfers of own goods
+[2982] 0.029
+payment-services.txt:1729: Services enabling cash withdrawals from a payment account as well as all the operations required for operating a payment account.
+vat-directive.txt:2068: Member States may also require taxable persons established in their territory to store within that territory invoices issued by themselves or by their customers or, in their name and on their behalf, by a third party, as well as all the invoices that they have received, when the storage is not by electronic means guaranteeing full on-line access to the data concerned.
+[2985] 0.029
+payment-services.txt:1727: Services enabling cash to be placed on a payment account as well as all the operations required for operating a payment account.
+vat-directive.txt:2068: Member States may also require taxable persons established in their territory to store within that territory invoices issued by themselves or by their customers or, in their name and on their behalf, by a third party, as well as all the invoices that they have received, when the storage is not by electronic means guaranteeing full on-line access to the data concerned.
+[2988] 0.029
+deforestation.txt:128: Operators should be able to receive substantiated concerns from interested parties, including by electronic means, and should thoroughly investigate all substantiated concerns received.
+services-directive.txt:626: Where appropriate, advice from the competent authorities shall include a simple step-by-step guide. Information and assistance shall be provided in a clear and unambiguous manner, shall be easily accessible at a distance, including by electronic means, and shall be kept up to date.
+[3006] 0.028
+ai-act.txt:1751: Market surveillance and control of AI systems in the Union market
+radio-equipment.txt:538: Union market surveillance and control of radio equipment entering the Union market
+[3012] 0.028
+dac7.txt:612: Rules to enforce the collection and verification requirements laid down in Section II
+toy-safety.txt:732: Toys which, for reasons essential to their functioning, contain substances or mixtures that meet the classification criteria laid down in Section 1 of Appendix B, in particular materials and equipment for chemistry experiments, model assembly, plastic or ceramic moulding, enamelling, photography or similar activities, must not contain, as such, substances or mixtures which may become flammable due to the loss of non-flammable volatile components.
+[3013] 0.028
+dac7.txt:612: Rules to enforce the collection and verification requirements laid down in Section II
+toy-safety.txt:752: By way of derogation from point 3, substances or mixtures classified as CMR of the categories laid down in Section 3 of Appendix B may be used in toys, in components of toys or micro-structurally distinct parts of toys provided that one or more of the following conditions is met:
+[3014] 0.028
+dac7.txt:612: Rules to enforce the collection and verification requirements laid down in Section II
+toy-safety.txt:768: By way of derogation from point 3, substances or mixtures classified as CMR of the categories laid down in Section 4 of Appendix B may be used in toys, in components of toys or micro-structurally distinct parts of toys provided that one of the following conditions is met:
+[3028] 0.027
+public-procurement.txt:582: Individual reports on procedures for the award of contracts
+whistleblowing.txt:674: Rules of procedure for public procurement and the award of concessions, for the award of contracts in the fields of defence and security, and for the award of contracts by entities operating in the fields of water, energy, transport and postal services and any other contract, as set out in:
+[3029] 0.027
+public-procurement.txt:1934: Individual reports on procedures for the award of contracts
+whistleblowing.txt:674: Rules of procedure for public procurement and the award of concessions, for the award of contracts in the fields of defence and security, and for the award of contracts by entities operating in the fields of water, energy, transport and postal services and any other contract, as set out in:
+[3031] 0.027
+accounting-directive.txt:391: Member States may permit or require value adjustments to be made in respect of financial fixed assets, so that they are valued at the lower figure to be attributed to them at the balance sheet date;
+professional-qualifications.txt:176: Declaration to be made in advance, if the service provider moves
+[3033] 0.027
+ai-act.txt:2536: The decision shall be notified to the provider or its authorised representative.
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+[3035] 0.027
+restructuring.txt:529: Member States may provide that such a challenge can be lodged in the context of an appeal against a decision on the confirmation of a restructuring plan.
+trade-secrets.txt:276: Measures resulting from a decision on the merits of the case
+[3045] 0.026
+ai-act.txt:1777: Mutual assistance, market surveillance and control of general-purpose AI systems
+radio-equipment.txt:538: Union market surveillance and control of radio equipment entering the Union market
+[3047] 0.026
+ai-act.txt:1959: Procedural rights of economic operators of the general-purpose AI model
+construction-products.txt:872: Implementing acts regarding the obligations and rights of economic operators
+[3055] 0.026
+consumer-credit.txt:1520: In the case of credit agreements other than overdrafts and open-end credit agreements as referred to in the assumptions set out in points (d) and (e):
+instant-payments.txt:163: Verification of the payee in the case of credit transfers
+[3064] 0.025
+construction-products.txt:65: Manufacturing and distribution of construction products becomes ever more complex, leading to the emergence of new specialised operators, such as fulfilment service providers. For reasons of clarity, certain generic obligations, including on cooperation with authorities, should be applicable to all those involved in the supply chain.
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[3075] 0.024
+consumer-credit.txt:1278: You have the right to access an out-of-court complaint and redress mechanism
+consumer-rights.txt:597: You have the right to withdraw from this contract within 14 days without giving any reason.
+[3076] 0.024
+consumer-credit.txt:1419: You have the right to access an out-of-court complaint and redress mechanism.
+consumer-rights.txt:597: You have the right to withdraw from this contract within 14 days without giving any reason.
+[3085] 0.024
+accessibility-act.txt:423: Where compliance of a product with the applicable accessibility requirements has been demonstrated by that procedure, manufacturers shall draw up an EU declaration of conformity and affix the CE marking.
+machinery.txt:2232: EU DECLARATION OF CONFORMITY AND EU DECLARATION OF INCORPORATION
+[3087] 0.023
+data-act.txt:438: The rights and obligations of users and data holders with regard to access, use and making available product data and related service data
+data-governance-act.txt:559: Specific requirements to safeguard rights and interests of data subjects and data holders with regard to their data
+[3090] 0.023
+gdpr.txt:573: Transparent information, communication and modalities for the exercise of the rights of the data subject
+insurance-distribution.txt:69: The relative rights and responsibilities of home and host Member States in respect of the supervision of insurance, reinsurance and ancillary insurance intermediaries registered by them or carrying on insurance or reinsurance distribution activities within their territory in exercise of the rights of freedom of establishment or freedom to provide services should be clearly established.
+[3099] 0.023
+ai-act.txt:2424: AI systems intended to be used by or on behalf of competent public authorities, or by Union institutions, bodies, offices or agencies, in the context of migration, asylum or border control management, for the purpose of detecting, recognising or identifying natural persons, with the exception of the verification of travel documents.
+aml-regulation.txt:1132: Timing of the verification of the customer and beneficial owner identity
+[3103] 0.023
+eidas.txt:144: When addressing formats of advanced electronic signatures and seals, the Commission should build on existing practices, standards and legislation, in particular Commission Decision 2011/130/EU (11).
+eidas2.txt:788: Requirements for the validation of advanced electronic signatures based on qualified certificates
+[3108] 0.023
+packaging.txt:866: Labelling of waste receptacles for the collection of packaging waste
+vat-directive.txt:105: The obligations of taxable persons should be harmonised as far as possible so as to ensure the necessary safeguards for the collection of VAT in a uniform manner in all the Member States.
+[3127] 0.022
+ecodesign.txt:831: The Commission shall manage the registry and shall ensure that the data stored in the registry are processed securely and in compliance with Union law, including applicable rules on the protection of personal data.
+whistleblowing.txt:835: Rules on the protection and management of water and soil, as set out in:
+[3129] 0.022
+machinery.txt:998: Manually loaded trucks for the collection of household refuse incorporating a compression mechanism.
+packaging.txt:866: Labelling of waste receptacles for the collection of packaging waste
+[3139] 0.021
+consumer-rights.txt:265: CONSUMER INFORMATION AND RIGHT OF WITHDRAWAL FOR DISTANCE AND OFF-PREMISES CONTRACTS
+mortgage-credit.txt:1266: Where a reflection period or right of withdrawal for the consumer applies this shall be clearly mentioned.
+[3145] 0.021
+f-gas.txt:334: Producers and importers shall keep the declaration of conformity and supporting documentation for a period of at least 5 years from the placing on the market and make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2232: EU DECLARATION OF CONFORMITY AND EU DECLARATION OF INCORPORATION
+[3154] 0.02
+data-act.txt:593: UNFAIR CONTRACTUAL TERMS RELATED TO DATA ACCESS AND USE BETWEEN ENTERPRISES
+digital-markets-act.txt:224: The implementation of some of the gatekeepers’ obligations, such as those related to data access, data portability or interoperability could be facilitated by the use of technical standards. In this respect, it should be possible for the Commission, where appropriate and necessary, to request European standardisation bodies to develop them.
+[3163] 0.02
+payment-services.txt:1191: Rules on access to payment account in the case of payment initiation services
+public-procurement.txt:1932: Contracting authorities shall grant access to those contracts; however, access to specific documents or items of information may be denied to the extent and on the conditions provided for in the applicable Union or national rules on access to documents and data protection.
+[3180] 0.019
+aml-regulation.txt:1061: Inability to comply with the requirement to apply customer due diligence measures
+vat-implementing-regulation.txt:442: Member States shall inform the Commission of the contact point designated to identify the services responsible for stamping the certificate and the extent to which they dispense with the requirement to have the certificate stamped. The Commission shall inform the other Member States of the information received from Member States.
+[3182] 0.019
+customs-code.txt:2161: The Commission shall specify, by means of implementing acts, the procedural rules for the provision and verification of the proof of the customs status of Union goods.
+eidas2.txt:927: Additional rules for the provision of electronic attestation of attributes services
+[3192] 0.018
+ai-act.txt:1751: Market surveillance and control of AI systems in the Union market
+cyber-resilience-act.txt:929: Market surveillance and control of products with digital elements in the Union market
+[3203] 0.018
+accessibility-act.txt:106: The measures related to the accessibility of the answering of emergency communications should be adopted without prejudice to, and should have no impact on, the organisation of emergency services, which remains in the exclusive competence of Member States.
+public-procurement.txt:572: Rules on the organisation of design contests and the selection of participants
+[3204] 0.018
+accessibility-act.txt:106: The measures related to the accessibility of the answering of emergency communications should be adopted without prejudice to, and should have no impact on, the organisation of emergency services, which remains in the exclusive competence of Member States.
+public-procurement.txt:1890: Rules on the organisation of design contests and the selection of participants
+[3215] 0.017
+ai-act.txt:1777: Mutual assistance, market surveillance and control of general-purpose AI systems
+cyber-resilience-act.txt:929: Market surveillance and control of products with digital elements in the Union market
+[3220] 0.017
+vat-directive.txt:486: Special scheme for non-established taxable persons supplying electronic services to non-taxable persons
+vat-implementing-regulation.txt:385: Supply of services to non-taxable persons outside the Community
+[3221] 0.017
+vat-directive.txt:2616: Special scheme for non-established taxable persons supplying electronic services to non-taxable persons
+vat-implementing-regulation.txt:385: Supply of services to non-taxable persons outside the Community
+[3245] 0.016
+consumer-rights.txt:656: I/We (*1) hereby give notice that I/We (*1) withdraw from my/our (*1) contract of sale of the following goods (*1)/for the provision of the following service (*1),
+vat-directive.txt:1636: Member States may exempt supply of the following goods and of services relating thereto:
+[3263] 0.015
+accounting-directive.txt:381: Member States may permit or require undertakings, or certain classes of undertaking, to present items on the basis of a distinction between current and non-current items in a different layout from that set out in Annexes III and IV, provided that the information given is at least equivalent to that otherwise to be provided in accordance with Annexes III and IV.
+company-law.txt:316: Compulsory information to be provided in the statutes or instruments of incorporation
+[3274] 0.014
+construction-products.txt:2413: In addition to the requirements listed in points 1, 2 and 3, a TAB shall have access to the necessary means and equipment for the assessment of the performance for essential characteristics of products within product families for which it is to be designated.
+weee.txt:494: Clocks, watches and equipment for the purpose of measuring, indicating or registering time
+[3283] 0.013
+machinery.txt:1022: Valves with additional means for failure detection intended for the control of dangerous movements of machinery.
+professional-qualifications.txt:1431: State technician for the control of motor vehicle roadworthiness (kontrolní technik STK),
+[3291] 0.013
+company-law.txt:316: Compulsory information to be provided in the statutes or instruments of incorporation
+machinery.txt:1511: Information and warnings on the machinery or related product shall preferably be provided in the form of readily understandable symbols or pictograms.
+[3304] 0.012
+ai-act.txt:2490: The name and address of the provider or, where applicable, of their authorised representative;
+restructuring.txt:455: Member States shall lay down the majorities required for the adoption of a restructuring plan. Those majorities shall not be higher than 75 % of the amount of claims or interests in each class or, where applicable, of the number of affected parties in each class.
+[3311] 0.012
+vat-directive.txt:812: A supply of services may consist, inter alia, in one of the following transactions:
+vat-implementing-regulation.txt:41: The sale of an option as a financial instrument should be treated as a supply of services separate from the underlying transactions to which the option relates.
+[3331] 0.011
+rohs.txt:754: This declaration of conformity is issued under the sole responsibility of the manufacturer (or installer):
+toy-safety.txt:1194: Name and address of the manufacturer or his authorised representative:
+[3334] 0.011
+data-act.txt:487: Obligations of third parties receiving data at the request of the user
+machinery.txt:97: Instructions and other relevant documentation may be provided in a digital printable format. However, the manufacturer should ensure that distributors can provide, at the request of the user at the time of the purchase, the instructions for use in a paper format free of charge. The manufacturer should also consider providing the contact details where the user can request the instructions to be dispatched by mail.
+[3335] 0.011
+data-act.txt:487: Obligations of third parties receiving data at the request of the user
+machinery.txt:446: However, at the request of the user at the time of the purchase, the manufacturer shall provide the instructions for use in paper format free of charge within one month.
+[3347] 0.01
+customs-code.txt:73: In order to secure a balance between, on the one hand, the need for customs authorities to ensure the correct application of the customs legislation and, on the other, the right of economic operators to be treated fairly, the customs authorities should be granted extensive powers of control and economic operators a right of appeal.
+packaging.txt:987: OBLIGATIONS OF ECONOMIC OPERATORS TO REDUCE PACKAGING AND PACKAGING WASTE
+[3357] 0.01
+dac7.txt:612: Rules to enforce the collection and verification requirements laid down in Section II
+dsa.txt:1502: Enhanced supervision of remedies to address infringements of obligations laid down in Section 5 of Chapter III
+[3360] 0.01
+dsa.txt:1389: Enforcement of obligations of providers of very large online platforms and of very large online search engines
+product-safety.txt:563: Specific obligations of providers of online marketplaces related to product safety
+[3369] 0.01
+consumer-credit.txt:764: MODIFICATIONS OF THE CREDIT AGREEMENT AND CHANGES IN THE BORROWING RATE
+mortgage-credit.txt:1179: The ‘total amount to be reimbursed’ corresponds to the total amount payable by the consumer. It shall be shown as the sum of the credit amount and the total cost of the credit to the consumer. Where the borrowing rate is not fixed for the duration of the contract, it shall be highlighted that this amount is illustrative and may vary in particular in relation with the variation in the borrowing rate.
+[3379] 0.009
+professional-qualifications.txt:1764: Manufacture of machinery and equipment for the food-manufacturing and beverage industries and for the chemical and allied industries
+weee.txt:494: Clocks, watches and equipment for the purpose of measuring, indicating or registering time
+[3381] 0.009
+ai-act.txt:1365: Obligations of providers of general-purpose AI models with systemic risk
+ecodesign.txt:1198: Obligations of providers of online marketplaces and online search engines
+[3382] 0.009
+ai-act.txt:1367: Obligations of providers of general-purpose AI models with systemic risk
+ecodesign.txt:1198: Obligations of providers of online marketplaces and online search engines
+[3383] 0.009
+ai-act.txt:1899: Enforcement of the obligations of providers of general-purpose AI models
+dsa.txt:1389: Enforcement of obligations of providers of very large online platforms and of very large online search engines
+[3384] 0.009
+ai-act.txt:1899: Enforcement of the obligations of providers of general-purpose AI models
+ecodesign.txt:1198: Obligations of providers of online marketplaces and online search engines
+[3390] 0.009
+radio-equipment.txt:872: Name and address of the manufacturer or his authorised representative:
+rohs.txt:754: This declaration of conformity is issued under the sole responsibility of the manufacturer (or installer):
+[3391] 0.009
+consumer-credit.txt:1169: The borrowing rate or, where applicable, different borrowing rates which apply to the credit agreement
+mortgage-credit.txt:1192: The reference to ‘interest rate’ corresponds to the borrowing rate or rates.
+[3392] 0.009
+consumer-credit.txt:1337: The borrowing rate or, where applicable, different borrowing rates which apply to the credit agreement
+mortgage-credit.txt:1192: The reference to ‘interest rate’ corresponds to the borrowing rate or rates.
+[3402] 0.008
+ai-act.txt:1899: Enforcement of the obligations of providers of general-purpose AI models
+product-safety.txt:563: Specific obligations of providers of online marketplaces related to product safety
+[3403] 0.008
+cyber-resilience-act.txt:929: Market surveillance and control of products with digital elements in the Union market
+whistleblowing.txt:733: Safety and compliance requirements for products placed in the Union market, as defined and regulated by:
+[3425] 0.007
+ai-act.txt:1365: Obligations of providers of general-purpose AI models with systemic risk
+product-safety.txt:563: Specific obligations of providers of online marketplaces related to product safety
+[3426] 0.007
+ai-act.txt:1367: Obligations of providers of general-purpose AI models with systemic risk
+product-safety.txt:563: Specific obligations of providers of online marketplaces related to product safety
+[3427] 0.007
+construction-products.txt:2023: Contact details of the manufacturer or the authorised representative:
+rohs.txt:754: This declaration of conformity is issued under the sole responsibility of the manufacturer (or installer):
+[3432] 0.007
+vat-directive.txt:1180: Member States shall apply a standard rate of VAT, which shall be fixed by each Member State as a percentage of the taxable amount and which shall be the same for the supply of goods and for the supply of services.
+vat-implementing-regulation.txt:649: The consignment/supply of goods and/or services described in box 5 meets:
+[3433] 0.007
+vat-directive.txt:2230: The exemptions and graduated tax relief provided for in this Section shall apply to the supply of goods and services by small enterprises.
+vat-implementing-regulation.txt:649: The consignment/supply of goods and/or services described in box 5 meets:
+[3450] 0.006
+vat-directive.txt:363: Persons liable for payment of VAT to the tax authorities
+vat-implementing-regulation.txt:27: If a non-taxable person changes residence and transfers a new means of transport, or a new means of transport returns to the Member State from which it was originally supplied exempt of VAT to the non-taxable person returning it, it should be clarified that such a transfer does not constitute the intra-Community acquisition of a new means of transport.
+[3451] 0.006
+vat-directive.txt:1816: Persons liable for payment of VAT to the tax authorities
+vat-implementing-regulation.txt:27: If a non-taxable person changes residence and transfers a new means of transport, or a new means of transport returns to the Member State from which it was originally supplied exempt of VAT to the non-taxable person returning it, it should be clarified that such a transfer does not constitute the intra-Community acquisition of a new means of transport.
+[3458] 0.006
+consumer-credit.txt:1309: Clause stipulating the law applicable to the credit agreement and/or the competent court
+mortgage-credit.txt:985: If the ceiling applicable to the credit has not yet been agreed, that ceiling is assumed to be EUR 170 000. In the case of credit agreements - other than contingent liabilities or guarantees - the purpose of which is not to acquire or retain a right in immovable property or land, overdrafts, deferred debit cards or credit cards this ceiling is assumed to be EUR 1 500.
+[3459] 0.006
+consumer-credit.txt:1450: Clause stipulating the law applicable to the credit agreement and/or the competent court
+mortgage-credit.txt:985: If the ceiling applicable to the credit has not yet been agreed, that ceiling is assumed to be EUR 170 000. In the case of credit agreements - other than contingent liabilities or guarantees - the purpose of which is not to acquire or retain a right in immovable property or land, overdrafts, deferred debit cards or credit cards this ceiling is assumed to be EUR 1 500.
+[3469] 0.005
+consumer-rights.txt:101: The provisions relating to the right of withdrawal should be without prejudice to the Member States’ laws and regulations governing the termination or unenforceability of a contract or the possibility for the consumer to fulfil his contractual obligations before the time determined in the contract.
+gdpr.txt:107: Processing should be lawful where it is necessary in the context of a contract or the intention to enter into a contract.
+[3477] 0.005
+packaging.txt:987: OBLIGATIONS OF ECONOMIC OPERATORS TO REDUCE PACKAGING AND PACKAGING WASTE
+public-procurement.txt:1595: In procurement procedures for supplies requiring siting or installation work, services or works, the professional ability of economic operators to provide the service or to execute the installation or the work may be evaluated with regard to their skills, efficiency, experience and reliability.
+[3478] 0.005
+packaging.txt:987: OBLIGATIONS OF ECONOMIC OPERATORS TO REDUCE PACKAGING AND PACKAGING WASTE
+public-procurement.txt:4878: In the case of a framework agreement, indication of the planned duration of the framework agreement, stating, where appropriate, the reasons for any duration exceeding four years; as far as possible, indication of value or order of magnitude and frequency of contracts to be awarded, number and, where appropriate, proposed maximum number of economic operators to participate.
+[3479] 0.005
+accessibility-act.txt:483: Fundamental alteration of products or services and disproportionate burden to economic operators
+dsa.txt:814: Where the trader fails to correct or complete that information, the provider of the online platform allowing consumers to conclude distance contracts with traders shall swiftly suspend the provision of its service to that trader in relation to the offering of products or services to consumers located in the Union until the request has been fully complied with.
+[3485] 0.005
+ai-act.txt:1751: Market surveillance and control of AI systems in the Union market
+whistleblowing.txt:733: Safety and compliance requirements for products placed in the Union market, as defined and regulated by:
+[3486] 0.005
+cyber-resilience-act.txt:1343: Name and address of the manufacturer or its authorised representative
+rohs.txt:754: This declaration of conformity is issued under the sole responsibility of the manufacturer (or installer):
+[3497] 0.004
+customs-code.txt:173: Keeping of documents and other information, and charges and costs
+packaging.txt:2236: Inks and lacquers are mixtures of colorants with other substances applied onto the material by a printing or coating process (ink) or a protective coating made of resin or cellulose ester, or both, dissolved in a volatile solvent (lacquer). Coding refers to printing applied directly to sales packaging for the purpose of batch coding and other information and branding.
+[3498] 0.004
+customs-code.txt:1089: Keeping of documents and other information, and charges and costs
+packaging.txt:2236: Inks and lacquers are mixtures of colorants with other substances applied onto the material by a printing or coating process (ink) or a protective coating made of resin or cellulose ester, or both, dissolved in a volatile solvent (lacquer). Coding refers to printing applied directly to sales packaging for the purpose of batch coding and other information and branding.
+[3499] 0.004
+batteries.txt:872: Obligations of economic operators other than the obligations in Chapters VII and VIII
+machinery.txt:1798: The driver shall be able to actuate all control devices required to operate the machinery or related product from the driving position, except for functions, which can be safely actuated only by using control devices located elsewhere. These functions include, in particular, those for which operators other than the driver are responsible or for which the driver has to leave the driving position in order to control them safely.
+[3505] 0.004
+customs-code.txt:2539: Goods which benefited from measures laid down under the common agricultural policy
+unfair-contract-terms.txt:23: Whereas in accordance with the principle laid down under the heading ‘Protection of the economic interests of the consumers’, as stated in those programmes: ‘acquirers of goods and services should be protected against the abuse of power by the seller or supplier, in particular against one-sided standard contracts and the unfair exclusion of essential rights in contracts’;
+[3511] 0.004
+ai-act.txt:1365: Obligations of providers of general-purpose AI models with systemic risk
+dsa.txt:1389: Enforcement of obligations of providers of very large online platforms and of very large online search engines
+[3512] 0.004
+ai-act.txt:1367: Obligations of providers of general-purpose AI models with systemic risk
+dsa.txt:1389: Enforcement of obligations of providers of very large online platforms and of very large online search engines
+[3513] 0.004
+machinery.txt:559: CONFORMITY OF PRODUCTS WITHIN THE SCOPE OF THIS REGULATION
+omnibus.txt:270: Providing search results in response to a consumer’s online search query without clearly disclosing any paid advertisement or payment specifically for achieving higher ranking of products within the search results.’;
+[3538] 0.002
+ai-act.txt:2477: A description of relevant changes made by the provider to the system through its lifecycle;
+services-directive.txt:178: The concept of equipment does not refer to physical objects which are either supplied by the provider to the client or become part of a physical object as a result of the service activity, such as building materials or spare parts, or which are consumed or left in situ in the course of the service provision, such as combustible fuels, explosives, fireworks, pesticides, poisons or medicines.
+[3556] 0.0
+f-gas.txt:1529: Refrigeration equipment, except chillers and equipment covered in points (4) and (6), that contains, or whose functioning relies upon:
+weee.txt:829: Note: information set out in points 4 and 5 must be given by category.
+[3564] 0.0
+osh-framework.txt:22: Whereas the communication from the Commission on its programme concerning safety, hygiene and health at work (4) provides for the adoption of Directives designed to guarantee the safety and health of workers;
+product-safety.txt:696: Request for an opinion from the Commission on divergences in risk assessment
+[3579] 0.0
+ai-act.txt:2597: A scanned copy of the certificate referred to in point 8, where applicable;
+mortgage-credit.txt:1164: This section shall clearly explain the main characteristics of the credit, including the value and currency and the potential risks associated with the borrowing rate, including the ones referred to in point (8), and amortisation structure.
+[3594] 0.0
+batteries.txt:2300: The international instruments covering the risks referred to in point 2 include:
+packaging.txt:2467: The manufacturer shall take all measures necessary so that the manufacturing process and the monitoring thereof ensure compliance of the manufactured packaging with the technical documentation referred to in point 2 and with the requirements referred to in point 1.
+[3595] 0.0
+batteries.txt:2300: The international instruments covering the risks referred to in point 2 include:
+public-procurement.txt:5218: In addition, contracting authorities may publish this information on the Internet on a ‘buyer profile’ as referred to in point 2(b).

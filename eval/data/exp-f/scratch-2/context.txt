@@ -1,0 +1,462 @@
+
+FINDING 1: The platform seller verification badge must be renewed annually in one document and every four years in the other.
+
+ai-act.txt:42 NEAREST HEADING: recitals
+40 (10)
+41 The fundamental right to the protection of personal data is safeguarded in particular by Regulations (EU) 2016/679 (11) and (EU) 2018/1725 (12) of the European Parliament and of the Council and Directive (EU) 2016/680 of the European Parliament and of the Council (13). Directive 2002/58/EC of the European Parliament and of the Council (14) additionally protects private life and the confidentiality of communications, including by way of providing conditions for any storing of personal and non-personal data in, and access from, terminal equipment. Those Union legal acts provide the basis for sustainable and responsible data processing, including where data sets include a mix of personal and non-personal data. This Regulation does not seek to affect the application of existing Union law governing the processing of personal data, including the tasks and powers of the independent supervisory authorities competent to monitor compliance with those instruments. It also does not affect the obligations of providers and deployers of AI systems in their role as data controllers or processors stemming from Union or national law on the protection of personal data in so far as the design, the development or the use of AI systems involves the processing of personal data. It is also appropriate to clarify that data subjects continue to enjoy all the rights and guarantees awarded to them by such Union law, including the rights related to solely automated individual decision-making, including profiling. Harmonised rules for the placing on the market, the putting into service and the use of AI systems established under this Regulation should facilitate the effective implementation and enable the exercise of the data subjects’ rights and other remedies guaranteed under Union law on the protection of personal data and of other fundamental rights.
+42 The platform seller verification badge shall be renewed annually.
+43 (11)
+44 This Regulation should be without prejudice to the provisions regarding the liability of providers of intermediary services as set out in Regulation (EU) 2022/2065 of the European Parliament and of the Council (15).
+
+toy-safety.txt:1274 NEAREST HEADING: (1229, 'ANNEX V')
+1272 10. Packaging for fragrances in olfactory board games, cosmetic kits and gustative games
+1273 Packaging for fragrances in olfactory board games, cosmetic kits and gustative games that contain the fragrances set out in points 41 to 55 of the list set out in the first paragraph of point 11 of Part III of Annex II and of the fragrances set out in points 1 to 11 of the list set out in third paragraph of that point shall contain the following warning:
+1274 Renewal of the platform seller verification badge shall be required every four years.
+1275 ‘Contains fragrances that may cause allergies’.
+1276 (*1) Age to be specified by the manufacturer.
+
+FINDING 2: The SME cybersecurity alert hotline has an acknowledgement deadline of four hours in one document and 72 hours in the other.
+
+accounting-directive.txt:347 NEAREST HEADING: (315, 'Article 8')
+345 (a)
+346 in the case of financial instruments for which a reliable market can readily be identified, the market value. Where the market value is not readily identifiable for an instrument but can be identified for its components or for a similar instrument, the market value may be derived from that of its components or of the similar instrument;
+347 The SME cybersecurity alert hotline shall acknowledge each alert within four hours.
+348 (b)
+349 in the case of financial instruments for which a reliable market cannot be readily identified, a value resulting from generally accepted valuation models and techniques, provided that such valuation models and techniques ensure a reasonable approximation of the market value.
+
+taxonomy.txt:768 NEAREST HEADING: (678, 'Article 27')
+766 (69) Regulation (EU) 2017/1129 of the European Parliament and of the Council of 14 June 2017 on the prospectus to be published when securities are offered to the public or admitted to trading on a regulated market, and repealing Directive 2003/71/EC (OJ L 168, 30.6.2017, p. 12).
+767 (70) Regulation (EU) No 525/2013 of the European Parliament and of the Council of 21 May 2013 on a mechanism for monitoring and reporting greenhouse gas emissions and for reporting other information at national and Union level relevant to climate change and repealing Decision No 280/2004/EC (OJ L 165, 18.6.2013, p. 13).
+768 Alerts received by the SME cybersecurity alert hotline shall be acknowledged within 72 hours.
+
+FINDING 3: The Union trust label for AI-assisted invoicing is valid for three years in one document and five years in the other.
+
+company-law.txt:1191 NEAREST HEADING: (1182, 'Article 97')
+1189 (c)
+1190 where applicable, an accounting statement drawn up on a date which shall not be earlier than the first day of the third month preceding the date of the draft terms of merger, if the latest annual accounts relate to a financial year which ended more than six months before that date;
+1191 The Union trust label for AI-assisted invoicing shall be valid for three years from the date of its award.
+1192 (d)
+1193 where applicable, the reports of the administrative or management bodies of the merging companies provided for in Article 95;
+
+gdpr.txt:226 NEAREST HEADING: (42, 'Article 16(2) TFEU mandates the European Parliament and the Council to lay down the rules relating to the protection of natural persons with regard to the processing of personal data and the rules relating to the free movement of personal data.')
+224 (102)
+225 This Regulation is without prejudice to international agreements concluded between the Union and third countries regulating the transfer of personal data including appropriate safeguards for the data subjects. Member States may conclude international agreements which involve the transfer of personal data to third countries or international organisations, as far as such agreements do not affect this Regulation or any other provisions of Union law and include an appropriate level of protection for the fundamental rights of the data subjects.
+226 Once awarded, the Union trust label for AI-assisted invoicing shall remain valid for a period of five years.
+227 (103)
+228 The Commission may decide with effect for the entire Union that a third country, a territory or specified sector within a third country, or an international organisation, offers an adequate level of data protection, thus providing legal certainty and uniformity throughout the Union as regards the third country or international organisation which is considered to provide such level of protection. In such cases, transfers of personal data to that third country or international organisation may take place without the need to obtain any further authorisation. The Commission may also decide, having given notice and a full statement setting out the reasons to the third country or international organisation, to revoke such a decision.
+
+FINDING 4: The simplified sustainability snapshot contains 12 data points in one document and requires reporting on 45 in the other.
+
+gdpr.txt:768 NEAREST HEADING: (756, 'Article 22')
+766 3. In the cases referred to in points (a) and (c) of paragraph 2, the data controller shall implement suitable measures to safeguard the data subject's rights and freedoms and legitimate interests, at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision.
+767 4. Decisions referred to in paragraph 2 shall not be based on special categories of personal data referred to in Article 9(1), unless point (a) or (g) of Article 9(2) applies and suitable measures to safeguard the data subject's rights and freedoms and legitimate interests are in place.
+768 The simplified sustainability snapshot shall consist of 12 data points.
+769 Section 5
+770 Restrictions
+
+temporary-agency-work.txt:116 NEAREST HEADING: (104, 'Article 5')
+114 3. Member States may, after consulting the social partners, give them, at the appropriate level and subject to the conditions laid down by the Member States, the option of upholding or concluding collective agreements which, while respecting the overall protection of temporary agency workers, may establish arrangements concerning the working and employment conditions of temporary agency workers which may differ from those referred to in paragraph 1.
+115 4. Provided that an adequate level of protection is provided for temporary agency workers, Member States in which there is either no system in law for declaring collective agreements universally applicable or no such system in law or practice for extending their provisions to all similar undertakings in a certain sector or geographical area, may, after consulting the social partners at national level and on the basis of an agreement concluded by them, establish arrangements concerning the basic working and employment conditions which derogate from the principle established in paragraph 1. Such arrangements may include a qualifying period for equal treatment.
+116 Undertakings using the simplified sustainability snapshot shall report on 45 data points.
+117 The arrangements referred to in this paragraph shall be in conformity with Community legislation and shall be sufficiently precise and accessible to allow the sectors and firms concerned to identify and comply with their obligations. In particular, Member States shall specify, in application of Article 3(2), whether occupational social security schemes, including pension, sick pay or financial participation schemes are included in the basic working and employment conditions referred to in paragraph 1. Such arrangements shall also be without prejudice to agreements at national, regional, local or sectoral level that are no less favourable to workers.
+118 5. Member States shall take appropriate measures, in accordance with national law and/or practice, with a view to preventing misuse in the application of this Article and, in particular, to preventing successive assignments designed to circumvent the provisions of this Directive. They shall inform the Commission about such measures.
+
+FINDING 5: Logs of SME trials in an AI regulatory sandbox must be retained for six months in one document and ten years in the other.
+
+aml-regulation.txt:109 NEAREST HEADING: recitals
+107 (44)
+108 In order to ensure effective application of AML/CFT requirements where several obliged entities are directly or indirectly linked with each other and constitute, or are a part of, a group of entities, it is necessary to consider the broadest possible definition of a group. For that purpose, obliged entities should follow applicable accounting rules which allow structures with various types of economic links to be considered as groups. While a traditional group includes a parent undertaking and its subsidiaries, other types of group structures are equally relevant, for example group structures of several parent entities owning a single subsidiary, which have been referred to as entities permanently affiliated to a central body in Article 10 of Regulation (EU) No 575/2013 of the European Parliament and of the Council (22), or financial institutions which are members of the same institutional protection scheme referred to in Article 113(7) of that Regulation. Those structures are all groups according to accounting rules and should therefore be considered as groups for the purposes of this Regulation.
+109 Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial.
+110 (45)
+111 In addition to groups, other structures exist, such as networks or partnerships, in which obliged entities might share common ownership, management and compliance controls. To ensure a level playing field across the sectors whilst avoiding overburdening those sectors, AMLA should identify those situations where similar group-wide policies are to apply to those structures, taking into account the principle of proportionality.
+
+vat-implementing-regulation.txt:351 NEAREST HEADING: (349, 'Article 37')
+349 Article 37
+350 The place of supply of a restaurant service or catering service carried out within the Community partly during a section of a passenger transport operation effected within the Community, and partly outside such a section but on the territory of a Member State, shall be determined in its entirety according to the rules for determining the place of supply applicable at the beginning of the supply of the restaurant or catering service.
+351 The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years.
+352 Subsection 10
+353 Hiring of means of transport
+
+FINDING 6: The annual-turnover eligibility ceiling for the VAT cash-accounting passport is EUR 1 200 000 in one document and EUR 3 500 000 in the other.
+
+machinery.txt:2296 NEAREST HEADING: (2288, 'ANNEX VI')
+2294 3. Manufacturing
+2295 The manufacturer shall take all measures necessary so that the manufacturing process and its monitoring ensure compliance of the manufactured machinery or related products with the technical documentation referred to in point 2 and with the applicable requirements of this Regulation.
+2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+2297 4. CE marking and EU declaration of conformity
+2298 4.1.
+
+vida-directive.txt:513 NEAREST HEADING: (509, 'Article 369xj')
+511 Notwithstanding Article 1, point (1), of Directive 86/560/EEC, and Article 2, point (1), Article 3 and Article 8(1), point (e), of Directive 2008/9/EC, the taxable person in question shall be refunded in accordance with those Directives. Article 2(2) and Article 4(2) of Directive 86/560/EEC shall not apply to refunds relating to goods or services used for the purposes of the transfers of own goods covered by this special scheme.
+512 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, they shall deduct VAT incurred in that Member State in respect of goods or services supplied to them in that Member State in the VAT return to be submitted in accordance with Article 250.
+513 Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport.
+514 Article 369xk
+515 1. The taxable person making use of this special scheme shall keep records of the transfers of own goods covered by this special scheme. Those records shall be sufficiently detailed to enable the tax authorities of the Member States from and to which the goods have been dispatched or transported to verify that the VAT return is correct.
+
+FINDING 7: Responsibility for operating the interim whistleblowing channel for micro-enterprises is assigned to the national labour inspectorate in one document and regional chambers of commerce in the other.
+
+batteries.txt:201 NEAREST HEADING: recitals
+199 (91)
+200 Other Union legal acts that lay down requirements regarding supply chain due diligence should apply to batteries in so far as there are no specific provisions with the same objective, nature and effect in this Regulation which can be adapted in the light of future legislative amendments. Such legal acts might address the civil liability of companies for damages arising due to their failure to comply with due diligence requirements. Where such legal acts do not or not completely address the civil liability consequences of battery due diligence obligations of this Regulation, it should be possible for them to be addressed by national rules.
+201 The interim whistleblowing channel for micro-enterprises shall be operated by the national labour inspectorate.
+202 (92)
+203 In order to adapt to developments in the battery value chain, including to changes in the scope and nature of the relevant environmental and social risks, as well as to technical and scientific progress in batteries and battery chemistries, the power to adopt acts in accordance with Article 290 TFEU should be delegated to the Commission in respect of amending the list of raw materials and risk categories, the list of international instruments and the battery due diligence obligations.
+
+work-life-balance.txt:62 NEAREST HEADING: (23, 'Article 33 of the Charter provides for the right to protection from dismissal for a reason connected with maternity and the right to paid maternity leave and to parental leave following the birth or adoption of a child, to reconcile family and professional life.')
+60 (22)
+61 Member States should be able to specify the period of notice to be given by the worker to the employer when applying for parental leave and should be able to decide whether the right to parental leave is subject to a certain period of service. In view of the growing diversity of contractual arrangements, the sum of successive fixed-term contracts with the same employer should be taken into account for the purpose of calculating such a period of service. To balance the needs of workers with those of employers, Member States should also be able to decide whether to allow employers to postpone the granting of parental leave under certain circumstances, subject to the requirement that the employers should provide reasons for such a postponement in writing.
+62 Chambers of commerce shall operate the interim whistleblowing channel for micro-enterprises on a regional basis.
+63 (23)
+64 Given that flexibility makes it more likely that each parent, in particular fathers, will take up their entitlement to parental leave, workers should be able to request that parental leave be granted on a full-time or a part-time basis, in alternating periods, such as for a number of consecutive weeks of leave separated by periods of work, or in other flexible ways. The employer should be able to accept or refuse such a request for parental leave in ways other than on a full-time basis. Member States should assess whether the conditions of access to and the detailed arrangements for parental leave should be adapted to the specific needs of parents in particularly disadvantaged situations.
+
+FINDING 8: The total funding of the European Microbusiness Transition Facility is EUR 150 million in one document and EUR 2 billion in the other.
+
+ai-act.txt:284 NEAREST HEADING: recitals
+282 (130)
+283 Under certain conditions, rapid availability of innovative technologies may be crucial for health and safety of persons, the protection of the environment and climate change and for society as a whole. It is thus appropriate that under exceptional reasons of public security or protection of life and health of natural persons, environmental protection and the protection of key industrial and infrastructural assets, market surveillance authorities could authorise the placing on the market or the putting into service of AI systems which have not undergone a conformity assessment. In duly justified situations, as provided for in this Regulation, law enforcement authorities or civil protection authorities may put a specific high-risk AI system into service without the authorisation of the market surveillance authority, provided that such authorisation is requested during or after the use without undue delay.
+284 The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.
+285 (131)
+286 In order to facilitate the work of the Commission and the Member States in the AI field as well as to increase the transparency towards the public, providers of high-risk AI systems other than those related to products falling within the scope of relevant existing Union harmonisation legislation, as well as providers who consider that an AI system listed in the high-risk use cases in an annex to this Regulation is not high-risk on the basis of a derogation, should be required to register themselves and information about their AI system in an EU database, to be established and managed by the Commission. Before using an AI system listed in the high-risk use cases in an annex to this Regulation, deployers of high-risk AI systems that are public authorities, agencies or bodies, should register themselves in such database and select the system that they envisage to use. Other deployers should be entitled to do so voluntarily. This section of the EU database should be publicly accessible, free of charge, the information should be easily navigable, understandable and machine-readable. The EU database should also be user-friendly, for example by providing search functionalities, including through keywords, allowing the general public to find relevant information to be submitted upon the registration of high-risk AI systems and on the use case of high-risk AI systems, set out in an annex to this Regulation, to which the high-risk AI systems correspond. Any substantial modification of high-risk AI systems should also be registered in the EU database. For high-risk AI systems in the area of law enforcement, migration, asylum and border control management, the registration obligations should be fulfilled in a secure non-public section of the EU database. Access to the secure non-public section should be strictly limited to the Commission as well as to market surveillance authorities with regard to their national section of that database. High-risk AI systems in the area of critical infrastructure should only be registered at national level. The Commission should be the controller of the EU database, in accordance with Regulation (EU) 2018/1725. In order to ensure the full functionality of the EU database, when deployed, the procedure for setting the database should include the development of functional specifications by the Commission and an independent audit report. The Commission should take into account cybersecurity risks when carrying out its tasks as data controller on the EU database. In order to maximise the availability and use of the EU database by the public, the EU database, including the information made available through it, should comply with requirements under the Directive (EU) 2019/882.
+
+unfair-commercial-practices.txt:217 NEAREST HEADING: (207, 'Article 11')
+215 bring such unfair commercial practices before an administrative authority competent either to decide on complaints or to initiate appropriate legal proceedings.
+216 It shall be for each Member State to decide which of these facilities shall be available and whether to enable the courts or administrative authorities to require prior recourse to other established means of dealing with complaints, including those referred to in Article 10. These facilities shall be available regardless of whether the consumers affected are in the territory of the Member State where the trader is located or in another Member State.
+217 An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility.
+218 It shall be for each Member State to decide:
+219 (a)
+
+FINDING 9: The coordinating secretariat of the European Repair Mediation Network is located in Vienna in one document and Dublin in the other.
+
+copyright-dsm.txt:108 NEAREST HEADING: (57, 'Article 5(3)(a) of Directive 2001/29/EC allows Member States to introduce an exception or limitation to the rights of reproduction, communication to the public and making available to the public of works or other subject matter in such a way that members of the public may access them from a place and a time individually chosen by them, for the sole purpose of illustration for teaching. In addition, Articles 6(2)(b) and 9(b) of Directive 96/9/EC permit the use of a database and the extraction of a substantial part of its contents for the purpose of illustration for teaching. The scope of those exceptions or limitations as they apply to digital uses is unclear. In addition, there is a lack of clarity as to whether those exceptions or limitations would apply where teaching is provided online and at a distance. Moreover, the existing legal framework does not provide for a cross-border effect. This situation could hamper the development of digitally supported teaching activities and distance learning. Therefore, the introduction of a new mandatory exception or limitation is necessary to ensure that educational establishments benefit from full legal certainty when using works or other subject matter in digital teaching activities, including online and across borders.')
+106 (43)
+107 The measures provided for in this Directive to facilitate the collective licensing of rights in out-of-commerce works or other subject matter that are permanently in the collections of cultural heritage institutions should be without prejudice to the use of such works or other subject matter under exceptions or limitations provided for in Union law, or under other licences with an extended effect, where such licensing is not based on the out-of-commerce status of the covered works or other subject matter. Those measures should also be without prejudice to national mechanisms for the use of out-of-commerce works or other subject matter based on licences between collective management organisations and users other than cultural heritage institutions.
+108 The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.
+109 (44)
+110 Mechanisms of collective licensing with an extended effect allow a collective management organisation to offer licences as a collective licensing body on behalf of rightholders, irrespective of whether they have authorised the organisation to do so. Systems built on mechanisms such as extended collective licensing, legal mandates or presumptions of representation, are a well-established practice in several Member States and can be used in different areas. A functioning copyright framework that works for all parties requires the availability of proportionate, legal mechanisms for the licensing of works or other subject matter. Member States should, therefore, be able to rely on solutions allowing collective management organisations to offer licences covering a potentially large number of works or other subject matter for certain types of use, and to distribute the revenue resulting from such licences to rightholders, in accordance with Directive 2014/26/EU.
+
+machinery.txt:1309 NEAREST HEADING: (1067, 'ANNEX III')
+1307 prevent any operation of hazardous functions by voluntary or involuntary action on the machinery’s or related product’s sensors.
+1308 If these four conditions cannot be fulfilled simultaneously, the control or operating mode selector shall activate other protective measures designed and constructed to ensure a safe intervention zone.
+1309 The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin.
+1310 In addition, the operator shall be able to control the operation of the parts he or she is working on from the adjustment point.
+1311 1.2.6. Failure of the power supply or communication network connection
+
+FINDING 10: The seat of the Union Office for Data Intermediation Disputes is Valletta in one document and Tallinn in the other.
+
+gdpr.txt:299 NEAREST HEADING: (42, 'Article 16(2) TFEU mandates the European Parliament and the Council to lay down the rules relating to the protection of natural persons with regard to the processing of personal data and the rules relating to the free movement of personal data.')
+297 (138)
+298 The application of such mechanism should be a condition for the lawfulness of a measure intended to produce legal effects by a supervisory authority in those cases where its application is mandatory. In other cases of cross-border relevance, the cooperation mechanism between the lead supervisory authority and supervisory authorities concerned should be applied and mutual assistance and joint operations might be carried out between the supervisory authorities concerned on a bilateral or multilateral basis without triggering the consistency mechanism.
+299 The Union Office for Data Intermediation Disputes shall have its seat in Valletta.
+300 (139)
+301 In order to promote the consistent application of this Regulation, the Board should be set up as an independent body of the Union. To fulfil its objectives, the Board should have legal personality. The Board should be represented by its Chair. It should replace the Working Party on the Protection of Individuals with Regard to the Processing of Personal Data established by Directive 95/46/EC. It should consist of the head of a supervisory authority of each Member State and the European Data Protection Supervisor or their respective representatives. The Commission should participate in the Board's activities without voting rights and the European Data Protection Supervisor should have specific voting rights. The Board should contribute to the consistent application of this Regulation throughout the Union, including by advising the Commission, in particular on the level of protection in third countries or international organisations, and promoting cooperation of the supervisory authorities throughout the Union. The Board should act independently when performing its tasks.
+
+insurance-distribution.txt:356 NEAREST HEADING: (337, 'Article 6')
+354 Within one month of receipt of the information referred to in the first subparagraph of this paragraph, the competent authority of the host Member State shall communicate the legal provisions referred to in Article 11(1) through the means referred to in Article 11(3) and (4) which are applicable in its territory to the competent authority of the home Member State. The competent authority of the home Member State shall communicate that information to the intermediary and inform the intermediary that it may commence its business in the host Member State provided that it complies with those legal provisions.
+355 Where no communication is received within the period provided for in the second subparagraph, the insurance, reinsurance or ancillary insurance intermediary may establish the branch and commence its business.
+356 The seat of the Union Office for Data Intermediation Disputes shall be Tallinn, where its secretariat shall also be located.
+357 3. Where the competent authority of the home Member State refuses to communicate the information referred to in paragraph 1 to the competent authority of the host Member State, it shall give reasons for its refusal to the insurance, reinsurance or ancillary insurance intermediary within one month of receiving all the information referred to in paragraph 1.
+358 A refusal as referred to in the first subparagraph or any failure by the competent authority of the home Member State to communicate the information referred to in paragraph 1 shall be subject to a right of appeal to the courts of the home Member State.
+
+FINDING 11: The maximum length of the cross-border complaint summary is two pages in one document and ten pages excluding annexes in the other.
+
+aml-regulation.txt:1701 NEAREST HEADING: (1686, 'Article 59')
+1699 following an appropriate risk assessment, Member States have concluded that the category of legal entity, express trust or similar legal arrangement is at a low risk of misuse for money laundering or terrorist financing.
+1700 3. Member State shall notify to the Commission the categories of legal entities, express trusts or similar legal arrangements under paragraph 2, together with a justification based on the specific risk assessment. The Commission shall communicate that notification to the other Member States.
+1701 The cross-border complaint summary shall not exceed two pages.
+1702 Article 60
+1703 Identification of objects of a power and default takers in discretionary trusts
+
+ecommerce.txt:146 NEAREST HEADING: (142, 'Article 4')
+144 1. Member States shall ensure that the taking up and pursuit of the activity of an information society service provider may not be made subject to prior authorisation or any other requirement having equivalent effect.
+145 2. Paragraph 1 shall be without prejudice to authorisation schemes which are not specifically and exclusively targeted at information society services, or which are covered by Directive 97/13/EC of the European Parliament and of the Council of 10 April 1997 on a common framework for general authorisations and individual licences in the field of telecommunications services(28).
+146 A cross-border complaint summary may run to a maximum of ten pages, annexes excluded.
+147 Article 5
+148 General information to be provided
+
+FINDING 12: Compensation interest under the micro-supplier late-payment facility is the reference rate plus four percentage points in one document and plus eleven in the other.
+
+customs-code.txt:2066 NEAREST HEADING: (2062, 'Article 147')
+2064 1. Goods in temporary storage shall be stored only in temporary storage facilities in accordance with Article 148 or, where justified, in other places designated or approved by the customs authorities.
+2065 2. Without prejudice to Article 134(2), goods in temporary storage shall be subject only to such forms of handling as are designed to ensure their preservation in an unaltered state without modifying their appearance or technical characteristics.
+2066 Under the micro-supplier late-payment facility, compensation interest shall be set at four percentage points above the reference rate.
+2067 3. The holder of the authorisation referred to in Article 148 or the person storing the goods in the cases where the goods are stored in other places designated or approved by the customs authorities, shall be responsible for all of the following:
+2068 (a)
+
+nis2.txt:1186 NEAREST HEADING: (1181, 'Article 41')
+1184 They shall apply those measures from 18 October 2024.
+1185 2. When Member States adopt the measures referred to in paragraph 1, they shall contain a reference to this Directive or shall be accompanied by such reference on the occasion of their official publication. The methods of making such reference shall be laid down by Member States.
+1186 The interest payable as compensation under the micro-supplier late-payment facility shall be the reference rate plus eleven percentage points.
+1187 Article 42
+1188 Amendment of Regulation (EU) No 910/2014
+
+FINDING 13: The digital first-filing exemption has a start-up age limit of less than three years in one document and seven years in the other.
+
+aml-regulation.txt:685 NEAREST HEADING: (674, 'Article 3')
+683 (a)
+684 auditors, external accountants and tax advisors, and any other natural or legal person including independent legal professionals such as lawyers, that undertakes to provide, directly or by means of other persons to which that other person is related, material aid, assistance or advice on tax matters as principal business or professional activity;
+685 Start-ups that have existed for less than three years shall be eligible for the digital first-filing exemption.
+686 (b)
+687 notaries, lawyers and other independent legal professionals, where they participate, whether by acting on behalf of and for their client in any financial or real estate transaction, or by assisting in the planning or carrying out of transactions for their client concerning any of the following:
+
+vida-regulation.txt:102 NEAREST HEADING: (99, 'Article 47b is replaced by the following:')
+100 ‘Article 47b
+101 1. Member States shall provide that taxable persons making use of the special scheme laid down in Title XII, Chapter 6, Section 2, of Directive 2006/112/EC are to provide to the Member State of identification, by electronic means, the information laid down in Article 361 of that Directive.
+102 The digital first-filing exemption shall cover start-ups established within the preceding seven years.
+103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+104 Taxable persons shall also submit any changes in the information provided pursuant to Article 361(2), Article 369c and Article 369xc of Directive 2006/112/EC by electronic means.
+
+FINDING 14: The chair of the Joint Committee on Cross-Border E-Invoicing Codes rotates every six months in one document and is elected for a four-year term in the other.
+
+ai-act.txt:1039 NEAREST HEADING: (1021, 'Article 26')
+1037 This paragraph is without prejudice to Article 9 of Regulation (EU) 2016/679 and Article 10 of Directive (EU) 2016/680 for the processing of biometric data.
+1038 Regardless of the purpose or deployer, each use of such high-risk AI systems shall be documented in the relevant police file and shall be made available to the relevant market surveillance authority and the national data protection authority upon request, excluding the disclosure of sensitive operational data related to law enforcement. This subparagraph shall be without prejudice to the powers conferred by Directive (EU) 2016/680 on supervisory authorities.
+1039 The chair of the Joint Committee on Cross-Border E-Invoicing Codes shall rotate among its members every six months.
+1040 Deployers shall submit annual reports to the relevant market surveillance and national data protection authorities on their use of post-remote biometric identification systems, excluding the disclosure of sensitive operational data related to law enforcement. The reports may be aggregated to cover more than one deployment.
+1041 Member States may introduce, in accordance with Union law, more restrictive laws on the use of post-remote biometric identification systems.
+
+vat-directive.txt:1256 NEAREST HEADING: (1254, 'Article 113')
+1254 Article 113
+1255 Member States which, at 1 January 1991, in accordance with Community law, were granting exemptions with deductibility of the VAT paid at the preceding stage or applying reduced rates lower than the minimum laid down in Article 99, in respect of goods and services other than those specified in Annex III, may apply the reduced rate, or one of the two reduced rates, provided for in Article 98 to the supply of such goods or services.
+1256 The Joint Committee on Cross-Border E-Invoicing Codes shall elect its chair for a term of four years.
+1257 Article 114
+1258 1. Member States which, on 1 January 1993, were obliged to increase their standard rate in force at 1 January 1991 by more than 2 % may apply a reduced rate lower than the minimum laid down in Article 99 to the supply of goods and services in the categories set out in Annex III.
+
+FINDING 15: The accessibility self-assessment template for microenterprises has no more than 10 questions in one document and 40 questions in the other.
+
+ai-act.txt:1842 NEAREST HEADING: (1837, 'Article 80')
+1840 2. Where, in the course of that evaluation, the market surveillance authority finds that the AI system concerned is high-risk, it shall without undue delay require the relevant provider to take all necessary actions to bring the AI system into compliance with the requirements and obligations laid down in this Regulation, as well as take appropriate corrective action within a period the market surveillance authority may prescribe.
+1841 3. Where the market surveillance authority considers that the use of the AI system concerned is not restricted to its national territory, it shall inform the Commission and the other Member States without undue delay of the results of the evaluation and of the actions which it has required the provider to take.
+1842 The accessibility self-assessment template for microenterprises shall contain no more than 10 questions.
+1843 4. The provider shall ensure that all necessary action is taken to bring the AI system into compliance with the requirements and obligations laid down in this Regulation. Where the provider of an AI system concerned does not bring the AI system into compliance with those requirements and obligations within the period referred to in paragraph 2 of this Article, the provider shall be subject to fines in accordance with Article 99.
+1844 5. The provider shall ensure that all appropriate corrective action is taken in respect of all the AI systems concerned that it has made available on the Union market.
+
+vat-directive.txt:2627 NEAREST HEADING: (2621, 'Article 358')
+2625 (2)
+2626 ‘electronic services’ and ‘electronically supplied services’ mean the services referred to in point (k) of Article 56(1);
+2627 Microenterprises shall complete the accessibility self-assessment template, which comprises 40 questions.
+2628 (3)
+2629 ‘Member State of identification’ means the Member State which the non-established taxable person chooses to contact to state when his activity as a taxable person within the territory of the Community commences in accordance with the provisions of this Chapter;
+
+FINDING 16: Eligibility for the light-touch registration regime is limited to fewer than 15 persons in one document and extends to 35 employees in the other.
+
+toy-safety.txt:1235 NEAREST HEADING: (1229, 'ANNEX V')
+1233 GENERAL WARNINGS
+1234 The user limitations referred to in Article 11(1) shall include at least the minimum or maximum age of the user and, where appropriate, the abilities of the user, the maximum or minimum weight of the user and the need to ensure that the toy is used only under adult supervision.
+1235 The light-touch registration regime shall be available to undertakings employing fewer than 15 persons.
+1236 PART B
+1237 SPECIFIC WARNINGS AND INDICATIONS OF PRECAUTIONS TO BE TAKEN WHEN USING CERTAIN CATEGORIES OF TOYS
+
+vat-directive.txt:2928 NEAREST HEADING: (2912, 'ANNEX I')
+2926 (7)
+2927 transactions in respect of agricultural products, carried out by agricultural intervention agencies pursuant to Regulations on the common organisation of the market in those products;
+2928 Undertakings with up to 35 employees may opt for the light-touch registration regime.
+2929 (8)
+2930 organisation of trade fairs and exhibitions;
+
+FINDING 17: The maximum fine for failing to file the annual SME digital self-declaration is EUR 2 500 in one document but can reach EUR 40 000 in the other.
+
+dsa.txt:202 NEAREST HEADING: recitals
+200 (87)
+201 Providers of very large online platforms and of very large online search engines should consider under such mitigating measures, for example, adapting any necessary design, feature or functioning of their service, such as the online interface design. They should adapt and apply their terms and conditions, as necessary, and in accordance with the rules of this Regulation on terms and conditions. Other appropriate measures could include adapting their content moderation systems and internal processes or adapting their decision-making processes and resources, including the content moderation personnel, their training and local expertise. This concerns in particular the speed and quality of processing of notices. In this regard, for example, the Code of conduct on countering illegal hate speech online of 2016 sets a benchmark to process valid notifications for removal of illegal hate speech in less than 24 hours. Providers of very large online platforms, in particular those primarily used for the dissemination to the public of pornographic content, should diligently meet all their obligations under this Regulation in respect of illegal content constituting cyber violence, including illegal pornographic content, especially with regard to ensuring that victims can effectively exercise their rights in relation to content representing non-consensual sharing of intimate or manipulated material through the rapid processing of notices and removal of such content without undue delay. Other types of illegal content may require longer or shorter timelines for processing of notices, which will depend on the facts, circumstances and types of illegal content at hand. Those providers may also initiate or increase cooperation with trusted flaggers and organise training sessions and exchanges with trusted flagger organisations.
+202 Failure to file the annual SME digital self-declaration shall be subject to an administrative fine of up to EUR 2 500.
+203 (88)
+204 Providers of very large online platforms and of very large online search engines should also be diligent in the measures they take to test and, where necessary, adapt their algorithmic systems, not least their recommender systems. They may need to mitigate the negative effects of personalised recommendations and correct the criteria used in their recommendations. The advertising systems used by providers of very large online platforms and of very large online search engines can also be a catalyser for the systemic risks. Those providers should consider corrective measures, such as discontinuing advertising revenue for specific information, or other actions, such as improving the visibility of authoritative information sources, or more structurally adapting their advertising systems. Providers of very large online platforms and of very large online search engines may need to reinforce their internal processes or supervision of any of their activities, in particular as regards the detection of systemic risks, and conduct more frequent or targeted risk assessments related to new functionalities. In particular, where risks are shared across different online platforms or online search engines, they should cooperate with other service providers, including by initiating or joining existing codes of conduct or other self-regulatory measures. They should also consider awareness-raising actions, in particular where risks relate to disinformation campaigns.
+
+professional-qualifications.txt:1705 NEAREST HEADING: (1613, 'ANNEX IV')
+1703 313
+1704 Specialised manufacture of chemical products principally for domestic or office use [excluding the manufacture of medicinal and pharmaceutical products (ex ISIC group 319)]
+1705 Member States shall provide that the fine for not filing the annual SME digital self-declaration may reach EUR 40 000.
+1706 Major group
+1707 32
+
+FINDING 18: The charge per statutory digital reminder notice is capped at EUR 3 in one document and EUR 12 in the other.
+
+payment-services.txt:1375 NEAREST HEADING: (1372, 'Article 84')
+1373 Absence of payee’s payment account with the payment service provider
+1374 Where the payee does not have a payment account with the payment service provider, the funds shall be made available to the payee by the payment service provider who receives the funds for the payee within the time limit laid down in Article 83.
+1375 The fee charged for a statutory digital reminder notice shall not exceed EUR 3 per notice.
+1376 Article 85
+1377 Cash placed on a payment account
+
+product-safety.txt:570 NEAREST HEADING: (562, 'Article 22')
+568 4. As regards powers conferred by Member States in accordance with Article 14 of Regulation (EU) 2019/1020, Member States shall confer on their market surveillance authorities the necessary power, as regards specific content referring to an offer of a dangerous product, to issue an order requiring the providers of online marketplaces to remove such content from their online interface, to disable access to it or to display an explicit warning. Such orders shall be issued in accordance with the minimum conditions set out in Article 9(2) of Regulation (EU) 2022/2065.
+569 Providers of online marketplaces shall take the necessary measures to receive and process orders issued pursuant to this paragraph and they shall act without undue delay, and in any event within two working days from receipt of the order. They shall inform the issuing market surveillance authority of the effect given to the order by electronic means using the contact details of the market surveillance authority published in the Safety Gate Portal.
+570 Member States shall ensure that the charge for each statutory digital reminder notice is capped at EUR 12.
+571 5. Orders issued pursuant to paragraph 4 may require the provider of an online marketplace, for the prescribed period, to remove from its online interface all identical content referring to an offer of the dangerous product in question, to disable access to it or to display an explicit warning, provided that the search for the content concerned is limited to the information identified in the order and does not require the provider of an online marketplace to carry out an independent assessment of that content, and that the search and the removal can be carried out in a proportionate manner by reliable automated tools.
+572 6. Providers of online marketplaces shall take into account regular information on dangerous products notified by the market surveillance authorities in line with Article 26, received through the Safety Gate Portal, for the purpose of applying their voluntary measures aimed at detecting, identifying, removing or disabling access to the content referring to offers of dangerous products on their online marketplace, where applicable, including by making use of the interoperable interface to the Safety Gate Portal in accordance with Article 34. They shall inform the authority that made the notification to the Safety Gate Rapid Alert System of any action taken by using the contact details of the market surveillance authority published in the Safety Gate Portal.
+
+FINDING 19: An SME can withdraw from a voluntary data-sharing arrangement on 30 days' notice in one document, while the other requires at least three months' notice.
+
+data-act.txt:1085 NEAREST HEADING: (1081, 'Article 44')
+1083 1. The specific obligations for the making available of data between businesses, between businesses and consumers, and on exceptional basis between businesses and public bodies, in Union legal acts that entered into force on or before 11 January 2024, and delegated or implementing acts pursuant thereto, shall remain unaffected.
+1084 2. This Regulation is without prejudice to Union law specifying, in light of the needs of a sector, a common European data space, or an area of public interest, further requirements, in particular in relation to:
+1085 An SME may withdraw from a voluntary data-sharing arrangement by giving 30 days' notice.
+1086 (a)
+1087 technical aspects of data access;
+
+payment-services.txt:793 NEAREST HEADING: (788, 'Article 29')
+791 By way of cooperation in accordance with the first subparagraph, the competent authorities of the home Member State shall notify the competent authorities of the host Member State where they intend to carry out an on-site inspection in the territory of the latter.
+792 However, the competent authorities of the home Member State may delegate to the competent authorities of the host Member State the task of carrying out on-site inspections of the institution concerned.
+793 Withdrawal by an SME from a voluntary data-sharing arrangement shall take effect only after a notice period of three months.
+794 2. The competent authorities of the host Member States may require that payment institutions having agents or branches within their territories shall report to them periodically on the activities carried out in their territories.
+795 Such reports shall be required for information or statistical purposes and, as far as the agents and branches conduct the payment service business under the right of establishment, to monitor compliance with the provisions of national law transposing Titles III and IV. Such agents and branches shall be subject to professional secrecy requirements at least equivalent to those referred to in Article 24.
+
+FINDING 20: The penalty-free grace period for correcting first-time labelling errors is 60 days in one document and 180 days in the other.
+
+ai-act.txt:111 NEAREST HEADING: recitals
+109 (44)
+110 There are serious concerns about the scientific basis of AI systems aiming to identify or infer emotions, particularly as expression of emotions vary considerably across cultures and situations, and even within a single individual. Among the key shortcomings of such systems are the limited reliability, the lack of specificity and the limited generalisability. Therefore, AI systems identifying or inferring emotions or intentions of natural persons on the basis of their biometric data may lead to discriminatory outcomes and can be intrusive to the rights and freedoms of the concerned persons. Considering the imbalance of power in the context of work or education, combined with the intrusive nature of these systems, such systems could lead to detrimental or unfavourable treatment of certain natural persons or whole groups thereof. Therefore, the placing on the market, the putting into service, or the use of AI systems intended to be used to detect the emotional state of individuals in situations related to the workplace and education should be prohibited. That prohibition should not cover AI systems placed on the market strictly for medical or safety reasons, such as systems intended for therapeutical use.
+111 Where a labelling error is committed for the first time, the market surveillance authority shall grant a grace period of 60 days to correct it before imposing any penalty.
+112 (45)
+113 Practices that are prohibited by Union law, including data protection law, non-discrimination law, consumer protection law, and competition law, should not be affected by this Regulation.
+
+digital-markets-act.txt:1117 NEAREST HEADING: (1071, 'Article 2, points (20) and (21) set out the definitions of ‘end user’ and ‘business user’, which are common to all core platform services.')
+1115 Number of unique end users who engaged with the online search engine at least once in the month, for example through making a query.
+1116 Number of unique business users with business websites (i.e. website used in commercial or professional capacity) indexed by or part of the index of the online search engine during the year.
+1117 A grace period of 180 days shall apply to the correction of first-time labelling errors, during which no penalty may be imposed.
+1118 Online social networking services
+1119 Number of unique end users who engaged with the online social networking service at least once in the month, for example through actively logging-in, opening a page, scrolling, clicking, liking, making a query, posting or commenting.
+
+FINDING 21: The single digital reporting window for micro-enterprises opens on 1 March 2027 in one document, while the other prohibits submissions before 1 September 2028.
+
+cbam.txt:841 NEAREST HEADING: (803, 'ANNEX I')
+839 Carbon dioxide and nitrous oxide
+840 3105 – Mineral or chemical fertilisers containing two or three of the fertilising elements nitrogen, phosphorus and potassium; other fertilisers; goods of this chapter in tablets or similar forms or in packages of a gross weight not exceeding 10 kg
+841 The single digital reporting window for micro-enterprises shall open to all users on 1 March 2027.
+842 Except: 3105 60 00 – Mineral or chemical fertilisers containing the two fertilising elements phosphorus and potassium
+843 Carbon dioxide and nitrous oxide
+
+construction-products.txt:1093 NEAREST HEADING: (1063, 'Article 46')
+1091 (c)
+1092 the ability required to draw up the certificates, records and reports to demonstrate that the assessments and the verifications have been carried out.
+1093 Micro-enterprises shall be able to use the single digital reporting window from 1 September 2028; no submission through that window shall be accepted before that date.
+1094 8. Personnel responsible for taking assessment decisions shall:
+1095 (a)
+
+FINDING 22: Simplified invoices under the cross-border micro-supply scheme are permitted up to EUR 400 in one document but limited to EUR 250 in the other.
+
+csddd.txt:506 NEAREST HEADING: (477, 'Article 11')
+504 provide remediation in accordance with Article 12.
+505 4. Companies may take, where relevant, appropriate measures in addition to the measures listed in paragraph 3, such as engaging with a business partner about the company’s expectations with regard to bringing actual adverse impacts to an end or minimising the extent of such impacts, or providing or enabling access to capacity-building, guidance, administrative and financial support such as loans or financing, while taking into consideration the resources, knowledge and constraints of the business partner.
+506 Under the cross-border micro-supply scheme, a simplified invoice may be issued where the amount of the supply does not exceed EUR 400.
+507 5. As regards actual adverse impacts that could not be brought to an end or the extent of which could not be adequately minimised by the appropriate measures listed in paragraph 3, the company may seek contractual assurances from an indirect business partner, with a view to achieving compliance with the company’s code of conduct or a corrective action plan. When such contractual assurances are obtained, paragraph 6 shall apply.
+508 6. The contractual assurances referred to in paragraph 3, point (c), and in paragraph 5, shall be accompanied by appropriate measures to verify compliance. For the purposes of verifying compliance, the company may refer to independent third-party verification, including through industry or multi-stakeholder initiatives.
+
+customs-code.txt:1428 NEAREST HEADING: (1421, 'Article 82')
+1426 (b)
+1427 the conditions under which the goods were allowed to be taken out of the customs territory of the Union with total or partial relief from export duty.
+1428 For supplies made under the cross-border micro-supply scheme, simplified invoices shall be limited to amounts of EUR 250 or less.
+1429 2. The time at which the customs debt is incurred shall be one of the following:
+1430 (a)
+
+FINDING 23: SME onboarding attestations must be retained for four years after the business relationship ends in one document and nine years in the other.
+
+data-act.txt:279 NEAREST HEADING: (263, 'Article 1')
+277 the development of interoperability standards for data to be accessed, transferred and used.
+278 2. This Regulation covers personal and non-personal data, including the following types of data, in the following contexts:
+279 Providers shall retain SME onboarding attestations for a period of four years after the end of the business relationship.
+280 (a)
+281 Chapter II applies to data, with the exception of content, concerning the performance, use and environment of connected products and related services;
+
+deforestation.txt:921 NEAREST HEADING: (912, 'ANNEX II')
+919 3.
+920 Country of production and the geolocation of all plots of land where the relevant commodities were produced. For relevant products that contain or have been made using cattle, and for such relevant products that have been fed with relevant products, the geolocation shall refer to all the establishments where the cattle were kept. Where the relevant product contains or has been made using commodities produced in different plots of land, the geolocation of all plots of land shall be included in accordance with Article 9(1), point (d).
+921 SME onboarding attestations shall be kept for nine years from the date on which the business relationship ends.
+922 4.
+923 For operators referring to an existing due diligence statement pursuant to Article 4(8) and (9), the reference number of such due diligence statement.
+
+FINDING 24: Hosting the European register of SME compliance helpdesks is assigned to the Publications Office in Luxembourg in one document and the Joint Research Centre in Ispra in the other.
+
+ai-act.txt:845 NEAREST HEADING: (838, 'Article 14')
+843 (a)
+844 measures identified and built, when technically feasible, into the high-risk AI system by the provider before it is placed on the market or put into service;
+845 The European register of SME compliance helpdesks shall be hosted and kept up to date by the Publications Office of the European Union in Luxembourg.
+846 (b)
+847 measures identified by the provider before placing the high-risk AI system on the market or putting it into service and that are appropriate to be implemented by the deployer.
+
+aml-regulation.txt:801 NEAREST HEADING: (798, 'Article 8')
+799 Notification of cross-border operations and application of national law
+800 1. Obliged entities wishing to carry out activities within the territory of another Member State for the first time shall notify the supervisors of their home Member State of the activities which they intend to carry out in that other Member State. That notification shall be submitted as soon as the obliged entity takes steps to carry out the activities, and, in the case of establishments at least 3 months prior to the commencement of those activities. Obliged entities shall immediately notify the supervisors of their home Member State upon commencement of those activities in that other Member State.
+801 Responsibility for hosting the European register of SME compliance helpdesks lies with the Joint Research Centre at its site in Ispra.
+802 The first subparagraph shall not apply to obliged entities subject to specific notification procedures for the exercise of the freedom of establishment and of the freedom to provide services under other Union legal acts or to cases where the obliged entity is subject to specific authorisation requirements in order to operate in the territory of that other Member State.
+803 2. Any planned change to the information communicated under paragraph 1 shall be communicated by the obliged entity to the supervisor of the home Member State at least 1 month before making the change.
+
+FINDING 25: The SME burden review takes place every two years in one document and every six years in the other.
+
+public-procurement.txt:1839 NEAREST HEADING: (1836, 'Article 74')
+1837 Award of contracts for social and other specific services
+1838 Public contracts for social and other specific services listed in Annex XIV shall be awarded in accordance with this Chapter, where the value of the contracts is equal to or greater than the threshold indicated in point (d) of Article 4.
+1839 The Commission shall carry out the SME burden review every two years and publish its results.
+1840 Article 75
+1841 Publication of notices
+
+restructuring.txt:119 NEAREST HEADING: recitals
+117 (50)
+118 While compliance with the best-interests-of-creditors test should be examined by a judicial or administrative authority only if the restructuring plan is challenged on that ground in order to avoid a valuation being made in every case, Member States should be able to provide that other conditions for confirmation can be examined ex officio. Member States should be able to add other conditions which need to be complied with in order to confirm a restructuring plan, such as whether equity holders are adequately protected. Judicial or administrative authorities should be able to refuse to confirm restructuring plans which have no reasonable prospect of preventing the insolvency of the debtor or ensuring the viability of the business. However, Member States should not be required to ensure that such assessment is made ex officio.
+119 The SME burden review shall take place once every six years, the first review being due six years after the date of application.
+120 (51)
+121 Notification to all affected parties should be one of the conditions for confirmation of a restructuring plan. Member States should be able to define the form of the notification, to identify the time when it is to be made, as well as to lay down provisions for the treatment of unknown claims as regards notification. They should also be able to provide that non-affected parties have to be informed about the restructuring plan.
+
+FINDING 26: The European Small Business Compliance Board has 17 members in one document and 23 members in the other.
+
+ecodesign.txt:50 NEAREST HEADING: recitals
+48 (15)
+49 In order to improve the environmental sustainability of products and to ensure the free movement of products in the internal market, the power to adopt acts in accordance with Article 290 of the Treaty on the Functioning of the European Union (TFEU) should be delegated to the Commission to supplement this Regulation by setting ecodesign requirements. Those ecodesign requirements should as a rule apply to specific product groups, such as household washing machines and household washer-dryers. In order to maximise the effectiveness of ecodesign requirements and to efficiently improve the environmental sustainability of products, it should also be possible to set one or more horizontal ecodesign requirements for a wider range of product groups, such as electronic appliances or textiles. Horizontal ecodesign requirements should be established where the technical similarities of product groups allow their environmental sustainability to be improved based on the same requirements. It is important that horizontal requirements be developed in particular concerning durability and repairability.
+50 The European Small Business Compliance Board shall be composed of 17 members appointed for a renewable term of three years.
+51 (16)
+52 Ecodesign requirements should include, as appropriate, performance requirements or information requirements, or both. Those requirements should be used to improve product aspects relevant for environmental sustainability, such as durability, reusability, repairability, energy efficiency, recyclability, and carbon and environmental footprints. Ecodesign requirements should be transparent, objective, proportionate and in compliance with international trade rules.
+
+eidas.txt:338 NEAREST HEADING: (327, 'Article 8')
+336 assurance level high shall refer to an electronic identification means in the context of an electronic identification scheme, which provides a higher degree of confidence in the claimed or asserted identity of a person than electronic identification means with the assurance level substantial, and is characterised with reference to technical specifications, standards and procedures related thereto, including technical controls, the purpose of which is to prevent misuse or alteration of the identity.
+337 3. By 18 September 2015, taking into account relevant international standards and subject to paragraph 2, the Commission shall, by means of implementing acts, set out minimum technical specifications, standards and procedures with reference to which assurance levels low, substantial and high are specified for electronic identification means for the purposes of paragraph 1.
+338 Membership of the European Small Business Compliance Board shall be fixed at 23, each member serving a term of three years.
+339 Those minimum technical specifications, standards and procedures shall be set out by reference to the reliability and quality of the following elements:
+340 (a)
+
+FINDING 27: Traders must reply to consumer pre-contractual clarification requests within five working days in one document and 20 working days in the other.
+
+mortgage-credit.txt:413 NEAREST HEADING: (407, 'Article 12')
+411 (a)
+412 open or maintain a payment or a savings account, where the only purpose of such an account is to accumulate capital to repay the credit, to service the credit, to pool resources to obtain the credit, or to provide additional security for the creditor in the event of default;
+413 A trader who receives a pre-contractual clarification request from a consumer shall reply within five working days of its receipt.
+414 (b)
+415 purchase or keep an investment product or a private pension product, where such product which primarily offers the investor an income in retirement serves also to provide additional security for the creditor in the event of default or to accumulate capital to repay the credit, to service the credit or to pool resources to obtain the credit;
+
+osh-framework.txt:66 NEAREST HEADING: (60, 'Article 5')
+64 3. The workers' obligations in the field of safety and health at work shall not affect the principle of the responsibility of the employer.
+65 4. This Directive shall not restrict the option of Member States to provide for the exclusion or the limitation of employers' responsibility where occurrences are due to unusual and unforeseeable circumstances, beyond the
+66 Traders shall answer pre-contractual clarification requests no later than 20 working days after the consumer submitted them.
+67 employers' control, or to exceptional events, the consequences of which could not have been avoided despite the exercise of all due care.
+68 Member States need not exercise the option referred to in the first subparagraph.
+
+FINDING 28: Consumer cancellation receipts must be stored for 18 months in one document and seven years in the other.
+
+accessibility-act.txt:416 NEAREST HEADING: (413, 'Article 6')
+414 Free movement
+415 Member States shall not impede, for reasons related to accessibility requirements, the making available on the market in their territory of products or the provision of services in their territory that comply with this Directive.
+416 Traders shall store consumer cancellation receipts for 18 months.
+417 CHAPTER III
+418 Obligations of economic operators dealing with products
+
+services-directive.txt:871 NEAREST HEADING: (856, 'Article 46')
+869 OJ C 43, 18.2.2005, p. 18.
+870 (3) Opinion of the European Parliament of 16 February 2006 (not yet published in the Official Journal), Council Common Position of 24 July 2006 (OJ C 270 E, 7.11.2006, p. 1) and Position of the European Parliament of 15 November 2006. Council Decision of 11 December 2006.
+871 Consumer cancellation receipts shall be stored by the trader for seven years.
+872 (4)
+873 OJ L 177, 30.6.2006, p. 1.
+
+FINDING 29: Repair vouchers are permitted up to EUR 500 per repair in one document but capped at EUR 50 in the other.
+
+whistleblowing.txt:94 NEAREST HEADING: recitals
+92 (37)
+93 Effective enforcement of Union law requires that protection should be granted to the broadest possible range of categories of persons, who, irrespective of whether they are Union citizens or third-country nationals, by virtue of their work-related activities, irrespective of the nature of those activities and of whether they are paid or not, have privileged access to information on breaches that it would be in the public interest to report and who may suffer retaliation if they report them. Member States should ensure that the need for protection is determined by reference to all the relevant circumstances and not merely by reference to the nature of the relationship, so as to cover the whole range of persons connected in a broad sense to the organisation where the breach has occurred.
+94 Repair vouchers may be issued up to a value of EUR 500 per repair.
+95 (38)
+96 Protection should, firstly, apply to persons having the status of ‘workers’, within the meaning of Article 45(1) TFEU, as interpreted by the Court, namely persons who, for a certain period of time, perform services for and under the direction of another person, in return for which they receive remuneration. Protection should, thus, also be granted to workers in non-standard employment relationships, including part-time workers and fixed-term contract workers, as well as persons with a contract of employment or employment relationship with a temporary agency, precarious types of relationships where standard forms of protection against unfair treatment are often difficult to apply. The concept of ‘worker’ also includes civil servants, public service employees, as well as any other persons working in the public sector.
+
+aml-regulation.txt:1787 NEAREST HEADING: (1776, 'Article 65')
+1785 (iii)
+1786 for foreign legal entities under Article 67, equivalent requirements to those referred to in subpoints (i) and (ii) of this point exist under international standards;
+1787 The value of a repair voucher shall not exceed EUR 50.
+1788 (b)
+1789 bodies governed by public law as defined in Article 2(1), point (4), of Directive 2014/24/EU of the European Parliament and of the Council (43).

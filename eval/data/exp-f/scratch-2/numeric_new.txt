@@ -1,0 +1,796 @@
+
+0 score=0.5618 J=0.848
+machinery.txt:801 On duly justified imperative grounds of urgency relating to the protection of the health and safety of persons, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 48(4).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+1 score=0.5195 J=0.841
+construction-products.txt:571 On duly justified imperative grounds of urgency relating to health and safety of persons or the protection of the environment, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 90(4).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+2 score=0.4809 J=0.778
+construction-products.txt:571 On duly justified imperative grounds of urgency relating to health and safety of persons or the protection of the environment, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 90(4).
+machinery.txt:801 On duly justified imperative grounds of urgency relating to the protection of the health and safety of persons, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 48(4).
+
+3 score=0.3835 J=0.566
+ecommerce-vat-package.txt:385 Those records must be kept for a period of 10 years from the end of the year during which the transaction was carried out.
+vida-directive.txt:517 Those records shall be kept for a period of 10 years from 31 December of the year during which the transfer of own goods was carried out.’.
+
+4 score=0.3637 J=0.6
+ecodesign.txt:1100 Where the customer so requests at the time of the purchase, or up to six months after that purchase, the manufacturer shall provide the digital instructions in a paper format, free of charge, within one month of receiving the request.
+machinery.txt:446 However, at the request of the user at the time of the purchase, the manufacturer shall provide the instructions for use in paper format free of charge within one month.
+
+5 score=0.3079 J=0.562
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+radio-equipment.txt:825 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment type for which it has been drawn up.
+
+6 score=0.3079 J=0.562
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+radio-equipment.txt:754 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment type for which it has been drawn up.
+
+7 score=0.2942 J=0.537
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+machinery.txt:2410 The manufacturer shall draw up an EU declaration of conformity for a machinery or related product model and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product for which it has been drawn up.
+
+8 score=0.2925 J=0.534
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+machinery.txt:2526 The manufacturer shall draw up a written EU declaration of conformity and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product for which it has been drawn up.
+
+9 score=0.2828 J=0.468
+vat-directive.txt:1449 Nor shall that exemption apply to the supply of goods to taxable persons, or non-taxable legal persons, whose intra-Community acquisitions of goods are not subject to VAT pursuant to Article 3(1).
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+10 score=0.2796 J=0.511
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+machinery.txt:2481 The manufacturer shall draw up a written EU declaration of conformity for each machinery or related product model and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product model for which it has been drawn up.
+
+11 score=0.2735 J=0.489
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+machinery.txt:2410 The manufacturer shall draw up an EU declaration of conformity for a machinery or related product model and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product for which it has been drawn up.
+
+12 score=0.2724 J=0.498
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+radio-equipment.txt:711 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it together with the technical documentation at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment for which it has been drawn up.
+
+13 score=0.2679 J=0.422
+batteries.txt:970 This Chapter does not apply to economic operators that had a net turnover of less than EUR 40 million in the financial year preceding the last financial year, and that are not part of a group, consisting of parent and subsidiary undertakings, which, on a consolidated basis, exceeds the limit of EUR 40 million.
+csrd.txt:612 The rule referred to in the third subparagraph shall only apply to a branch where the third-country undertaking does not have a subsidiary undertaking as referred to in the first subparagraph, and where the branch generated a net turnover of more than EUR 40 million in the preceding financial year.
+
+14 score=0.2649 J=0.391
+vat-directive.txt:2681 Those records must be kept for a period of ten years from the end of the year during which the transaction was carried out.
+vida-directive.txt:517 Those records shall be kept for a period of 10 years from 31 December of the year during which the transfer of own goods was carried out.’.
+
+15 score=0.2597 J=0.449
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+radio-equipment.txt:754 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment type for which it has been drawn up.
+
+16 score=0.2569 J=0.469
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+machinery.txt:2481 The manufacturer shall draw up a written EU declaration of conformity for each machinery or related product model and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product model for which it has been drawn up.
+
+17 score=0.2543 J=0.449
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+radio-equipment.txt:825 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment type for which it has been drawn up.
+
+18 score=0.2489 J=0.455
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+cyber-resilience-act.txt:1550 The manufacturer shall draw up a written declaration of conformity for each product model and keep it at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer. The declaration of conformity shall identify the product model for which it has been drawn up.
+
+19 score=0.2434 J=0.409
+vat-directive.txt:1888 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the payment obligations set out in this Section.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+20 score=0.2412 J=0.431
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+machinery.txt:2526 The manufacturer shall draw up a written EU declaration of conformity and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product for which it has been drawn up.
+
+21 score=0.2392 J=0.407
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+radio-equipment.txt:711 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it together with the technical documentation at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment for which it has been drawn up.
+
+22 score=0.2387 J=0.412
+cyber-resilience-act.txt:1462 The manufacturer shall keep a copy of the EU-type examination certificate, its annexes and additions together with the technical documentation at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer.
+machinery.txt:2397 The notified body shall keep a copy of the EU type-examination certificate, its annexes and additions, as well as the technical file including the documentation submitted by the manufacturer, for a period of five years after the expiry of the validity of that certificate.
+
+23 score=0.237 J=0.423
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+cyber-resilience-act.txt:1550 The manufacturer shall draw up a written declaration of conformity for each product model and keep it at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer. The declaration of conformity shall identify the product model for which it has been drawn up.
+
+24 score=0.2272 J=0.375
+vat-directive.txt:2112 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the obligations relating to submission of a VAT return, as laid down in this Chapter.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+25 score=0.227 J=0.35
+vat-directive.txt:1992 Member States may require taxable persons established in their territory and supplying goods or services there to indicate the VAT identification number, referred to in Article 214, of the customer in cases other than those referred to in point (4) of Article 226.
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+26 score=0.2265 J=0.381
+ecodesign.txt:1100 Where the customer so requests at the time of the purchase, or up to six months after that purchase, the manufacturer shall provide the digital instructions in a paper format, free of charge, within one month of receiving the request.
+machinery.txt:471 However, at the request of the person who incorporates the partly completed machinery at the time of purchase, the manufacturer shall provide the assembly instructions in paper format free of charge within one month.
+
+27 score=0.2167 J=0.337
+vat-directive.txt:2160 Member States may require that taxable persons who, in their territory, make intra-Community acquisitions of goods, or transactions treated as such, pursuant to Articles 21 or 22, submit statements giving details of such acquisitions, provided, however, that such statements are not required in respect of a period of less than one month.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+28 score=0.2093 J=0.319
+late-payment.txt:19 A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast.
+vat-implementing-regulation.txt:17 A number of substantial changes are to be made to Council Regulation (EC) No 1777/2005 of 17 October 2005 laying down implementing measures for Directive 77/388/EEC on the common system of value added tax (2). It is desirable, for reasons of clarity and rationalisation, that the provisions in question should be recast.
+
+29 score=0.2079 J=0.338
+batteries.txt:970 This Chapter does not apply to economic operators that had a net turnover of less than EUR 40 million in the financial year preceding the last financial year, and that are not part of a group, consisting of parent and subsidiary undertakings, which, on a consolidated basis, exceeds the limit of EUR 40 million.
+csrd.txt:613 The first and third subparagraphs shall only apply to the subsidiary undertakings or branches referred to in those subparagraphs where the third-country undertaking, at its group level, or, if not applicable, the individual level, generated a net turnover of more than EUR 150 million in the Union for each of the last two consecutive financial years.
+
+30 score=0.2058 J=0.241
+price-indication.txt:91 The Commission shall, not later than three years after the date referred to in Article 11(1), submit to the European Parliament and the Council a comprehensive report on the application of this Directive, in particular on the application of Article 6, accompanied by a proposal.
+unfair-contract-terms.txt:72 The Commission shall present a report to the European Parliament and to the Council concerning the application of this Directive five years at the latest after the date in Article 10 (1).
+
+31 score=0.2051 J=0.365
+consumer-credit.txt:1511 In the case of an overdraft facility, the total amount of credit shall be deemed to be drawn down in full and for the whole duration of the credit agreement. If the duration of the overdraft facility is not known, the APR shall be calculated on the assumption that the duration of the credit is three months.
+mortgage-credit.txt:1005 In the case of a bridging loan, the total amount of credit shall be deemed to be drawn down in full and for the whole duration of the credit agreement. If the duration of the credit agreement is not known the APRC shall be calculated on the assumption that the duration of the credit is 12 months.
+
+32 score=0.1974 J=0.259
+vat-implementing-regulation.txt:425 The exemption provided for in Article 151 of Directive 2006/112/EC shall also apply to electronic services where these are provided by a taxable person to whom the special scheme for electronically supplied services provided for in Articles 357 to 369 of that Directive applies.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+33 score=0.1912 J=0.285
+ecommerce-vat-package.txt:381 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, he shall deduct VAT incurred in that Member State in respect of his taxable activities which are covered by this special scheme in the VAT return to be submitted pursuant to Article 250 of this Directive.
+vida-directive.txt:510 The taxable person making use of this special scheme may not, in respect of their taxable activities covered by this special scheme, declare in the VAT return of this special scheme the VAT deductible pursuant to Article 168 in the Member States to or from which the goods are dispatched or transported.
+
+34 score=0.1772 J=0.267
+vat-directive.txt:899 If VAT is applied to the acquisition in accordance with the first paragraph and subsequently applied, pursuant to Article 40, to the acquisition in the Member State in which dispatch or transport of the goods ends, the taxable amount shall be reduced accordingly in the Member State which issued the VAT identification number under which the person acquiring the goods made the acquisition.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+35 score=0.1749 J=0.261
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+vat-directive.txt:2245 Member States which have not exercised the option under Article 14 of Directive 67/228/EEC may exempt taxable persons whose annual turnover is no higher than EUR 5 000 or the equivalent in national currency.
+
+36 score=0.174 J=0.254
+vat-directive.txt:1874 However, Member States may not apply the option referred to in the second subparagraph to a non-established taxable person, within the meaning of point (1) of Article 358, who has opted for the special scheme for electronically supplied services.
+vat-implementing-regulation.txt:425 The exemption provided for in Article 151 of Directive 2006/112/EC shall also apply to electronic services where these are provided by a taxable person to whom the special scheme for electronically supplied services provided for in Articles 357 to 369 of that Directive applies.
+
+37 score=0.1661 J=0.252
+consumer-credit.txt:1536 Where the ceiling applicable to the credit has not yet been agreed, it is assumed to be EUR 1 500.
+mortgage-credit.txt:985 If the ceiling applicable to the credit has not yet been agreed, that ceiling is assumed to be EUR 170 000. In the case of credit agreements - other than contingent liabilities or guarantees - the purpose of which is not to acquire or retain a right in immovable property or land, overdrafts, deferred debit cards or credit cards this ceiling is assumed to be EUR 1 500.
+
+38 score=0.1643 J=0.3
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+machinery.txt:2521 The manufacturer shall keep the certificates at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+39 score=0.1627 J=0.235
+ecommerce-vat-package.txt:381 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, he shall deduct VAT incurred in that Member State in respect of his taxable activities which are covered by this special scheme in the VAT return to be submitted pursuant to Article 250 of this Directive.
+vat-implementing-regulation.txt:101 It should be clarified that every taxable person is required to communicate his VAT identification number, as soon as he has one, for certain taxable transactions in order to ensure fairer collection of the tax.
+
+40 score=0.1622 J=0.233
+vat-directive.txt:2666 The non-established taxable person shall submit by electronic means to the Member State of identification a VAT return for each calendar quarter, whether or not electronic services have been supplied. The VAT return shall be submitted within 20 days following the end of the tax period covered by the return.
+vat-implementing-regulation.txt:101 It should be clarified that every taxable person is required to communicate his VAT identification number, as soon as he has one, for certain taxable transactions in order to ensure fairer collection of the tax.
+
+41 score=0.159 J=0.211
+vat-directive.txt:2609 Taxable persons who produce investment gold or transform gold into investment gold shall be entitled to deduct the VAT due or paid by them in respect of the supply, intra-Community acquisition or importation of goods or services linked to the production or transformation of that gold, as if the subsequent supply of the gold exempted pursuant to Article 346 were taxed.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+42 score=0.1581 J=0.229
+vat-directive.txt:1992 Member States may require taxable persons established in their territory and supplying goods or services there to indicate the VAT identification number, referred to in Article 214, of the customer in cases other than those referred to in point (4) of Article 226.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+43 score=0.158 J=0.28
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+radio-equipment.txt:711 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it together with the technical documentation at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment for which it has been drawn up.
+
+44 score=0.1577 J=0.226
+vat-directive.txt:1768 Member States may authorise a taxable person who does not hold an invoice drawn up in accordance with Articles 220 to 236 to make the deduction referred to in Article 168(c) in respect of his intra-Community acquisitions of goods.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+45 score=0.1571 J=0.291
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+machinery.txt:2515 The manufacturer shall keep the technical documentation at the disposal of the relevant national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+46 score=0.1549 J=0.227
+vat-directive.txt:1000 However, this provision shall not apply to the services referred to in point (k) of Article 56(1), where those services are rendered to non-taxable persons.
+vat-implementing-regulation.txt:387 The supply of services of translation of texts to a non-taxable person established outside the Community shall be covered by point (c) of the first paragraph of Article 59 of Directive 2006/112/EC.
+
+47 score=0.1506 J=0.225
+construction-products.txt:419 The Commission shall renew and update the working plan at least every three years. It shall publish the working plan for the following three-year period one year before the expiration of the working plan in force.
+ecodesign.txt:901 The working plan shall cover a period of at least three years and shall be regularly updated.
+
+48 score=0.1473 J=0.207
+vat-directive.txt:2666 The non-established taxable person shall submit by electronic means to the Member State of identification a VAT return for each calendar quarter, whether or not electronic services have been supplied. The VAT return shall be submitted within 20 days following the end of the tax period covered by the return.
+vat-implementing-regulation.txt:461 Where a taxable person has established his place of business within the territory of the Member State where the VAT is due, Article 192a of Directive 2006/112/EC shall not apply whether or not that place of business intervenes in the supply of goods or services he makes within that Member State.
+
+49 score=0.1428 J=0.201
+vat-directive.txt:1992 Member States may require taxable persons established in their territory and supplying goods or services there to indicate the VAT identification number, referred to in Article 214, of the customer in cases other than those referred to in point (4) of Article 226.
+vat-implementing-regulation.txt:101 It should be clarified that every taxable person is required to communicate his VAT identification number, as soon as he has one, for certain taxable transactions in order to ensure fairer collection of the tax.
+
+50 score=0.1426 J=0.235
+vat-directive.txt:2666 The non-established taxable person shall submit by electronic means to the Member State of identification a VAT return for each calendar quarter, whether or not electronic services have been supplied. The VAT return shall be submitted within 20 days following the end of the tax period covered by the return.
+vat-implementing-regulation.txt:490 A Member State of identification which receives a payment in excess of that resulting from the VAT return submitted for electronically supplied services under Article 364 of Directive 2006/112/EC shall reimburse the overpaid amount directly to the taxable person concerned.
+
+51 score=0.1423 J=0.177
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+vat-directive.txt:2248 Member States which, at 17 May 1977, exempted taxable persons whose annual turnover was equal to or higher than the equivalent in national currency of 5 000 European units of account at the conversion rate on that date, may raise that ceiling in order to maintain the value of the exemption in real terms.
+
+52 score=0.1416 J=0.209
+vat-directive.txt:1449 Nor shall that exemption apply to the supply of goods to taxable persons, or non-taxable legal persons, whose intra-Community acquisitions of goods are not subject to VAT pursuant to Article 3(1).
+vat-implementing-regulation.txt:285 Where a supply of services to a taxable person, or a non-taxable legal person deemed to be a taxable person, falls within the scope of Article 44 of Directive 2006/112/EC, and the taxable person is established in more than one country, that supply shall be taxable in the country where that taxable person has established his business.
+
+53 score=0.1409 J=0.208
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+vat-directive.txt:1449 Nor shall that exemption apply to the supply of goods to taxable persons, or non-taxable legal persons, whose intra-Community acquisitions of goods are not subject to VAT pursuant to Article 3(1).
+
+54 score=0.1384 J=0.191
+vat-directive.txt:1893 In particular, Member States may provide that, in the case of the importation of goods by taxable persons or certain categories thereof, or by persons liable for payment of VAT or certain categories thereof, the VAT due by reason of the importation need not be paid at the time of importation, on condition that it is entered as such in the VAT return to be submitted in accordance with Article 250.
+vida-directive.txt:510 The taxable person making use of this special scheme may not, in respect of their taxable activities covered by this special scheme, declare in the VAT return of this special scheme the VAT deductible pursuant to Article 168 in the Member States to or from which the goods are dispatched or transported.
+
+55 score=0.1375 J=0.177
+vat-implementing-regulation.txt:224 For the application of Directive 2006/112/EC, the ‘permanent address’ of a natural person, whether or not a taxable person, shall be the address entered in the population or similar register, or the address indicated by that person to the relevant tax authorities, unless there is evidence that this address does not reflect reality.
+vida-regulation.txt:104 Taxable persons shall also submit any changes in the information provided pursuant to Article 361(2), Article 369c and Article 369xc of Directive 2006/112/EC by electronic means.
+
+56 score=0.1375 J=0.161
+vat-directive.txt:2597 Member States which, pursuant to Article 352, tax transactions between taxable persons who are members of a regulated gold bullion market shall, for the purposes of simplification, authorise suspension of the tax to be collected and relieve taxable persons of the accounting requirements in respect of VAT.
+vat-implementing-regulation.txt:101 It should be clarified that every taxable person is required to communicate his VAT identification number, as soon as he has one, for certain taxable transactions in order to ensure fairer collection of the tax.
+
+57 score=0.1369 J=0.191
+vat-directive.txt:2386 If transactions entrusted by the travel agent to other taxable persons are performed by such persons outside the Community, the supply of services carried out by the travel agent shall be treated as an intermediary activity exempted pursuant to Article 153.
+vat-implementing-regulation.txt:387 The supply of services of translation of texts to a non-taxable person established outside the Community shall be covered by point (c) of the first paragraph of Article 59 of Directive 2006/112/EC.
+
+58 score=0.1366 J=0.233
+cyber-resilience-act.txt:506 Without prejudice to the second subparagraph, the support period shall be at least five years. Where the product with digital elements is expected to be in use for less than five years, the support period shall correspond to the expected use time.
+vat-directive.txt:2612 Traders shall keep the information referred to in the first subparagraph for a period of at least five years.
+
+59 score=0.1354 J=0.198
+vat-directive.txt:1449 Nor shall that exemption apply to the supply of goods to taxable persons, or non-taxable legal persons, whose intra-Community acquisitions of goods are not subject to VAT pursuant to Article 3(1).
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+60 score=0.1344 J=0.238
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+radio-equipment.txt:825 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment type for which it has been drawn up.
+
+61 score=0.1344 J=0.238
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+radio-equipment.txt:754 The manufacturer shall draw up a written EU declaration of conformity for each radio equipment type and keep it at the disposal of the national authorities for 10 years after the radio equipment has been placed on the market. The EU declaration of conformity shall identify the radio equipment type for which it has been drawn up.
+
+62 score=0.1337 J=0.241
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+machinery.txt:2521 The manufacturer shall keep the certificates at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+63 score=0.1336 J=0.248
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2515 The manufacturer shall keep the technical documentation at the disposal of the relevant national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+64 score=0.1336 J=0.171
+vat-directive.txt:720 After consulting the advisory committee on value added tax (hereafter, the ‘VAT Committee’), each Member State may regard as a single taxable person any persons established in the territory of that Member State who, while legally independent, are closely bound to one another by financial, economic and organisational links.
+vat-implementing-regulation.txt:461 Where a taxable person has established his place of business within the territory of the Member State where the VAT is due, Article 192a of Directive 2006/112/EC shall not apply whether or not that place of business intervenes in the supply of goods or services he makes within that Member State.
+
+65 score=0.1334 J=0.217
+vat-directive.txt:1823 VAT shall be payable by any person who is identified for VAT purposes in the Member State in which the tax is due and to whom goods are supplied in the circumstances specified in Articles 38 or 39, if the supplies are carried out by a taxable person not established within that Member State.
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+66 score=0.1317 J=0.213
+vat-directive.txt:1825 VAT shall be payable by any taxable person to whom the services referred to in Article 56 are supplied or by any person identified for VAT purposes in the Member State in which the tax is due to whom the services referred to in Articles 44, 47, 50, 53, 54 and 55 are supplied, if the services are supplied by a taxable person not established in that Member State.
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+67 score=0.1314 J=0.181
+vat-directive.txt:1764 However, Member States may require that taxable persons who carry out occasional transactions, as defined in Article 12, exercise their right of deduction only at the time of supply.
+vat-implementing-regulation.txt:285 Where a supply of services to a taxable person, or a non-taxable legal person deemed to be a taxable person, falls within the scope of Article 44 of Directive 2006/112/EC, and the taxable person is established in more than one country, that supply shall be taxable in the country where that taxable person has established his business.
+
+68 score=0.1305 J=0.183
+vat-directive.txt:899 If VAT is applied to the acquisition in accordance with the first paragraph and subsequently applied, pursuant to Article 40, to the acquisition in the Member State in which dispatch or transport of the goods ends, the taxable amount shall be reduced accordingly in the Member State which issued the VAT identification number under which the person acquiring the goods made the acquisition.
+vat-implementing-regulation.txt:101 It should be clarified that every taxable person is required to communicate his VAT identification number, as soon as he has one, for certain taxable transactions in order to ensure fairer collection of the tax.
+
+69 score=0.1282 J=0.187
+vat-directive.txt:1079 In respect of the supply by a taxable person of a service for the purposes of his business, as referred to in Article 27, the taxable amount shall be the open market value of the service supplied.
+vat-implementing-regulation.txt:425 The exemption provided for in Article 151 of Directive 2006/112/EC shall also apply to electronic services where these are provided by a taxable person to whom the special scheme for electronically supplied services provided for in Articles 357 to 369 of that Directive applies.
+
+70 score=0.1278 J=0.167
+construction-products.txt:419 The Commission shall renew and update the working plan at least every three years. It shall publish the working plan for the following three-year period one year before the expiration of the working plan in force.
+energy-labelling.txt:359 The Commission shall update the working plan periodically after consulting the Consultation Forum. The working plan may be combined with the working plan required by Article 16 of Directive 2009/125/EC and shall be reviewed every three years.
+
+71 score=0.1275 J=0.226
+instant-payments.txt:185 PSPs located in a Member State whose currency is not the euro shall comply with this Article by 9 July 2027.
+public-procurement.txt:818 At the same time, the Commission shall determine the value, in the national currencies of the Member States, whose currency is not the euro, of the threshold referred to in point (d) of Article 4.
+
+72 score=0.127 J=0.236
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+machinery.txt:2515 The manufacturer shall keep the technical documentation at the disposal of the relevant national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+73 score=0.1255 J=0.213
+customs-code.txt:1457 Where several persons are liable for payment of the amount of import or export duty corresponding to one customs debt, they shall be jointly and severally liable for payment of that amount.
+vat-directive.txt:1884 Member States shall also take the measures necessary to ensure that those persons who, in accordance with Article 205, are held to be jointly and severally liable for payment of the VAT comply with these payment obligations.
+
+74 score=0.1253 J=0.174
+vat-directive.txt:1000 However, this provision shall not apply to the services referred to in point (k) of Article 56(1), where those services are rendered to non-taxable persons.
+vat-implementing-regulation.txt:275 For the purpose of applying the rules concerning the place of supply of services laid down in Articles 44 and 45 of Directive 2006/112/EC, a taxable person, or a non-taxable legal person deemed to be a taxable person, who receives services exclusively for private use, including use by his staff, shall be regarded as a non-taxable person.
+
+75 score=0.125 J=0.224
+instant-payments.txt:161 PSPs located in a Member State whose currency is not the euro shall comply with this Article by 9 January 2027.
+public-procurement.txt:818 At the same time, the Commission shall determine the value, in the national currencies of the Member States, whose currency is not the euro, of the threshold referred to in point (d) of Article 4.
+
+76 score=0.1245 J=0.173
+vat-directive.txt:899 If VAT is applied to the acquisition in accordance with the first paragraph and subsequently applied, pursuant to Article 40, to the acquisition in the Member State in which dispatch or transport of the goods ends, the taxable amount shall be reduced accordingly in the Member State which issued the VAT identification number under which the person acquiring the goods made the acquisition.
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+77 score=0.1242 J=0.222
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2410 The manufacturer shall draw up an EU declaration of conformity for a machinery or related product model and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product for which it has been drawn up.
+
+78 score=0.124 J=0.145
+eidas.txt:807 In addition, the Commission shall submit a report to the European Parliament and the Council every four years after the report referred to in the first paragraph on the progress towards achieving the objectives of this Regulation.
+price-indication.txt:91 The Commission shall, not later than three years after the date referred to in Article 11(1), submit to the European Parliament and the Council a comprehensive report on the application of this Directive, in particular on the application of Article 6, accompanied by a proposal.
+
+79 score=0.1234 J=0.14
+vat-implementing-regulation.txt:226 The place where a natural person ‘usually resides’, whether or not a taxable person, as referred to in Directive 2006/112/EC shall be the place where that natural person usually lives as a result of personal and occupational ties.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+80 score=0.1232 J=0.168
+vat-implementing-regulation.txt:101 It should be clarified that every taxable person is required to communicate his VAT identification number, as soon as he has one, for certain taxable transactions in order to ensure fairer collection of the tax.
+vida-directive.txt:512 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, they shall deduct VAT incurred in that Member State in respect of goods or services supplied to them in that Member State in the VAT return to be submitted in accordance with Article 250.
+
+81 score=0.1229 J=0.215
+vat-directive.txt:2116 Member States may require persons who make intra-Community acquisitions of new means of transport as referred to in Article 2(1)(b)(ii), to provide, when submitting the VAT return, all the information needed for VAT to be applied and its application checked by the tax authorities.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+82 score=0.1225 J=0.169
+vat-directive.txt:1000 However, this provision shall not apply to the services referred to in point (k) of Article 56(1), where those services are rendered to non-taxable persons.
+vat-implementing-regulation.txt:39 It is necessary, on the one hand, to establish that a transaction which consists solely of assembling the various parts of a machine provided by a customer must be considered as a supply of services, and, on the other hand, to establish the place of such supply when the service is supplied to a non-taxable person.
+
+83 score=0.1217 J=0.179
+vat-directive.txt:1888 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the payment obligations set out in this Section.
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+84 score=0.1207 J=0.159
+vat-directive.txt:1837 If the customer who is not a member of the regulated gold bullion market is a taxable person required to be identified for VAT purposes in the Member State in which the tax is due solely in respect of the transactions referred to in Article 352, the vendor shall fulfil the tax obligations on behalf of the customer, in accordance with the law of that Member State.
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+85 score=0.1202 J=0.16
+vat-directive.txt:1874 However, Member States may not apply the option referred to in the second subparagraph to a non-established taxable person, within the meaning of point (1) of Article 358, who has opted for the special scheme for electronically supplied services.
+vat-implementing-regulation.txt:387 The supply of services of translation of texts to a non-taxable person established outside the Community shall be covered by point (c) of the first paragraph of Article 59 of Directive 2006/112/EC.
+
+86 score=0.1199 J=0.149
+vat-implementing-regulation.txt:461 Where a taxable person has established his place of business within the territory of the Member State where the VAT is due, Article 192a of Directive 2006/112/EC shall not apply whether or not that place of business intervenes in the supply of goods or services he makes within that Member State.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+87 score=0.1196 J=0.188
+packaging.txt:1107 That period of 5 years may be renewed by the Member State provided that all the conditions are fulfilled.
+rohs.txt:204 For the exemptions listed in Annex IV as at 21 July 2011, the maximum validity period, which may be renewed, shall be 7 years from the relevant dates laid down in Article 4(3), unless a shorter period is specified.
+
+88 score=0.1193 J=0.218
+batteries.txt:2222 The manufacturer shall draw up an EU declaration of conformity in accordance with Article 18 for each battery and keep it at the disposal of the national authorities for 10 years after the battery has been placed on the market. The EU declaration of conformity shall identify the battery for which it has been drawn up.
+cyber-resilience-act.txt:1462 The manufacturer shall keep a copy of the EU-type examination certificate, its annexes and additions together with the technical documentation at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer.
+
+89 score=0.118 J=0.166
+vat-directive.txt:1449 Nor shall that exemption apply to the supply of goods to taxable persons, or non-taxable legal persons, whose intra-Community acquisitions of goods are not subject to VAT pursuant to Article 3(1).
+vat-implementing-regulation.txt:275 For the purpose of applying the rules concerning the place of supply of services laid down in Articles 44 and 45 of Directive 2006/112/EC, a taxable person, or a non-taxable legal person deemed to be a taxable person, who receives services exclusively for private use, including use by his staff, shall be regarded as a non-taxable person.
+
+90 score=0.1176 J=0.156
+vat-directive.txt:1764 However, Member States may require that taxable persons who carry out occasional transactions, as defined in Article 12, exercise their right of deduction only at the time of supply.
+vat-implementing-regulation.txt:275 For the purpose of applying the rules concerning the place of supply of services laid down in Articles 44 and 45 of Directive 2006/112/EC, a taxable person, or a non-taxable legal person deemed to be a taxable person, who receives services exclusively for private use, including use by his staff, shall be regarded as a non-taxable person.
+
+91 score=0.117 J=0.213
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2481 The manufacturer shall draw up a written EU declaration of conformity for each machinery or related product model and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product model for which it has been drawn up.
+
+92 score=0.1169 J=0.169
+vat-directive.txt:2112 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the obligations relating to submission of a VAT return, as laid down in this Chapter.
+vat-implementing-regulation.txt:466 For the transactions referred to in Article 262 of Directive 2006/112/EC, taxable persons to whom a VAT identification number has been attributed in accordance with Article 214 of that Directive and non-taxable legal persons identified for VAT purposes shall be required, when acting as such, to communicate their VAT identification number forthwith to those supplying goods and services to them.
+
+93 score=0.1158 J=0.164
+vat-directive.txt:1079 In respect of the supply by a taxable person of a service for the purposes of his business, as referred to in Article 27, the taxable amount shall be the open market value of the service supplied.
+vat-implementing-regulation.txt:341 Except where the goods being assembled become part of immovable property, the place of the supply of services to a non-taxable person consisting only of the assembly by a taxable person of the various parts of a machine, all of which were provided to him by his customer, shall be established in accordance with Article 54 of Directive 2006/112/EC.
+
+94 score=0.1158 J=0.153
+ecommerce-vat-package.txt:381 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, he shall deduct VAT incurred in that Member State in respect of his taxable activities which are covered by this special scheme in the VAT return to be submitted pursuant to Article 250 of this Directive.
+vat-directive.txt:1837 If the customer who is not a member of the regulated gold bullion market is a taxable person required to be identified for VAT purposes in the Member State in which the tax is due solely in respect of the transactions referred to in Article 352, the vendor shall fulfil the tax obligations on behalf of the customer, in accordance with the law of that Member State.
+
+95 score=0.1157 J=0.195
+accounting-directive.txt:252 For the purposes of conversion into the national currencies of those Member States which have not adopted the euro, the amounts in euro specified in paragraphs 1, 3, 4, 6 and 7 may be increased or decreased by not more than 5 % in order to produce round sum amounts in the national currencies.
+public-procurement.txt:818 At the same time, the Commission shall determine the value, in the national currencies of the Member States, whose currency is not the euro, of the threshold referred to in point (d) of Article 4.
+
+96 score=0.1156 J=0.155
+vat-directive.txt:2245 Member States which have not exercised the option under Article 14 of Directive 67/228/EEC may exempt taxable persons whose annual turnover is no higher than EUR 5 000 or the equivalent in national currency.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+97 score=0.1154 J=0.195
+data-act.txt:509 The same shall apply to data generated through the use of connected products manufactured by or related services provided by an enterprise that has qualified as a medium-sized enterprise under Article 2 of the Annex to Recommendation 2003/361/EC for less than one year and to connected products for one year after the date on which they were placed on the market by a medium-sized enterprise.
+dsa.txt:636 This Section, with the exception of Article 24(3) thereof, shall not apply to providers of online platforms that previously qualified for the status of a micro or small enterprise as defined in Recommendation 2003/361/EC during the 12 months following their loss of that status pursuant to Article 4(2) thereof, except when they are very large online platforms in accordance with Article 33.
+
+98 score=0.1149 J=0.154
+vat-directive.txt:1837 If the customer who is not a member of the regulated gold bullion market is a taxable person required to be identified for VAT purposes in the Member State in which the tax is due solely in respect of the transactions referred to in Article 352, the vendor shall fulfil the tax obligations on behalf of the customer, in accordance with the law of that Member State.
+vida-directive.txt:512 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, they shall deduct VAT incurred in that Member State in respect of goods or services supplied to them in that Member State in the VAT return to be submitted in accordance with Article 250.
+
+99 score=0.1148 J=0.151
+ecommerce-vat-package.txt:381 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, he shall deduct VAT incurred in that Member State in respect of his taxable activities which are covered by this special scheme in the VAT return to be submitted pursuant to Article 250 of this Directive.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+100 score=0.1146 J=0.15
+vat-directive.txt:1874 However, Member States may not apply the option referred to in the second subparagraph to a non-established taxable person, within the meaning of point (1) of Article 358, who has opted for the special scheme for electronically supplied services.
+vat-implementing-regulation.txt:39 It is necessary, on the one hand, to establish that a transaction which consists solely of assembling the various parts of a machine provided by a customer must be considered as a supply of services, and, on the other hand, to establish the place of such supply when the service is supplied to a non-taxable person.
+
+101 score=0.1146 J=0.182
+packaging.txt:1107 That period of 5 years may be renewed by the Member State provided that all the conditions are fulfilled.
+rohs.txt:203 For the exemptions listed in Annex III as at 21 July 2011, the maximum validity period, which may be renewed, shall, for categories 1 to 7 and 10 of Annex I, be 5 years from 21 July 2011 and, for categories 8 and 9 of Annex I, 7 years from the relevant dates laid down in Article 4(3), unless a shorter period is specified.
+
+102 score=0.1144 J=0.204
+cyber-resilience-act.txt:1550 The manufacturer shall draw up a written declaration of conformity for each product model and keep it at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer. The declaration of conformity shall identify the product model for which it has been drawn up.
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+
+103 score=0.114 J=0.152
+vida-directive.txt:512 If the taxable person making use of this special scheme is required to be registered in a Member State for activities not covered by this special scheme, they shall deduct VAT incurred in that Member State in respect of goods or services supplied to them in that Member State in the VAT return to be submitted in accordance with Article 250.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+104 score=0.1134 J=0.149
+vat-directive.txt:1956 Member States may impose specific conditions on taxable persons supplying goods or services in their territory in cases where the third party, or the customer, who issues invoices is established in a country with which no legal instrument exists relating to mutual assistance similar in scope to that provided for in Directive 76/308/EEC and Regulation (EC) No 1798/2003.
+vat-implementing-regulation.txt:285 Where a supply of services to a taxable person, or a non-taxable legal person deemed to be a taxable person, falls within the scope of Article 44 of Directive 2006/112/EC, and the taxable person is established in more than one country, that supply shall be taxable in the country where that taxable person has established his business.
+
+105 score=0.1121 J=0.146
+vat-directive.txt:2666 The non-established taxable person shall submit by electronic means to the Member State of identification a VAT return for each calendar quarter, whether or not electronic services have been supplied. The VAT return shall be submitted within 20 days following the end of the tax period covered by the return.
+vida-regulation.txt:104 Taxable persons shall also submit any changes in the information provided pursuant to Article 361(2), Article 369c and Article 369xc of Directive 2006/112/EC by electronic means.
+
+106 score=0.1118 J=0.147
+vat-directive.txt:1992 Member States may require taxable persons established in their territory and supplying goods or services there to indicate the VAT identification number, referred to in Article 214, of the customer in cases other than those referred to in point (4) of Article 226.
+vat-implementing-regulation.txt:387 The supply of services of translation of texts to a non-taxable person established outside the Community shall be covered by point (c) of the first paragraph of Article 59 of Directive 2006/112/EC.
+
+107 score=0.1113 J=0.132
+vat-directive.txt:2299 Subject to the application of Article 281, taxable persons enjoying graduated relief shall be regarded as taxable persons subject to the normal VAT arrangements.
+vat-implementing-regulation.txt:275 For the purpose of applying the rules concerning the place of supply of services laid down in Articles 44 and 45 of Directive 2006/112/EC, a taxable person, or a non-taxable legal person deemed to be a taxable person, who receives services exclusively for private use, including use by his staff, shall be regarded as a non-taxable person.
+
+108 score=0.1098 J=0.141
+vida-directive.txt:510 The taxable person making use of this special scheme may not, in respect of their taxable activities covered by this special scheme, declare in the VAT return of this special scheme the VAT deductible pursuant to Article 168 in the Member States to or from which the goods are dispatched or transported.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+109 score=0.1087 J=0.187
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+cyber-resilience-act.txt:1462 The manufacturer shall keep a copy of the EU-type examination certificate, its annexes and additions together with the technical documentation at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer.
+
+110 score=0.1084 J=0.167
+vat-directive.txt:1825 VAT shall be payable by any taxable person to whom the services referred to in Article 56 are supplied or by any person identified for VAT purposes in the Member State in which the tax is due to whom the services referred to in Articles 44, 47, 50, 53, 54 and 55 are supplied, if the services are supplied by a taxable person not established in that Member State.
+vat-implementing-regulation.txt:425 The exemption provided for in Article 151 of Directive 2006/112/EC shall also apply to electronic services where these are provided by a taxable person to whom the special scheme for electronically supplied services provided for in Articles 357 to 369 of that Directive applies.
+
+111 score=0.1082 J=0.154
+vat-directive.txt:1888 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the payment obligations set out in this Section.
+vat-implementing-regulation.txt:285 Where a supply of services to a taxable person, or a non-taxable legal person deemed to be a taxable person, falls within the scope of Article 44 of Directive 2006/112/EC, and the taxable person is established in more than one country, that supply shall be taxable in the country where that taxable person has established his business.
+
+112 score=0.1076 J=0.195
+batteries.txt:2208 The manufacturer shall keep the technical documentation at the disposal of the national authorities for 10 years after the battery has been placed on the market.
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+
+113 score=0.1073 J=0.177
+professional-qualifications.txt:1962 Professional activities of an intermediary who is empowered and instructed by one or more persons to negotiate or enter into commercial transactions in the name of and on behalf of those persons.
+vat-directive.txt:917 The place of supply of services by an intermediary acting in the name and on behalf of another person, other than those referred to in Articles 50 and 54 and in Article 56(1), shall be the place where the underlying transaction is supplied in accordance with this Directive.
+
+114 score=0.1072 J=0.142
+vat-directive.txt:2160 Member States may require that taxable persons who, in their territory, make intra-Community acquisitions of goods, or transactions treated as such, pursuant to Articles 21 or 22, submit statements giving details of such acquisitions, provided, however, that such statements are not required in respect of a period of less than one month.
+vat-implementing-regulation.txt:285 Where a supply of services to a taxable person, or a non-taxable legal person deemed to be a taxable person, falls within the scope of Article 44 of Directive 2006/112/EC, and the taxable person is established in more than one country, that supply shall be taxable in the country where that taxable person has established his business.
+
+115 score=0.1071 J=0.195
+batteries.txt:2093 The manufacturer shall keep the technical documentation at the disposal of the national authorities for 10 years after the battery has been placed on the market.
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+
+116 score=0.1067 J=0.137
+vat-directive.txt:1075 In respect of the supply of services, as referred to in Article 26, where goods forming part of the assets of a business are used for private purposes or services are carried out free of charge, the taxable amount shall be the full cost to the taxable person of providing the services.
+vat-implementing-regulation.txt:341 Except where the goods being assembled become part of immovable property, the place of the supply of services to a non-taxable person consisting only of the assembly by a taxable person of the various parts of a machine, all of which were provided to him by his customer, shall be established in accordance with Article 54 of Directive 2006/112/EC.
+
+117 score=0.1067 J=0.136
+vat-directive.txt:2666 The non-established taxable person shall submit by electronic means to the Member State of identification a VAT return for each calendar quarter, whether or not electronic services have been supplied. The VAT return shall be submitted within 20 days following the end of the tax period covered by the return.
+vat-implementing-regulation.txt:224 For the application of Directive 2006/112/EC, the ‘permanent address’ of a natural person, whether or not a taxable person, shall be the address entered in the population or similar register, or the address indicated by that person to the relevant tax authorities, unless there is evidence that this address does not reflect reality.
+
+118 score=0.1056 J=0.147
+vat-directive.txt:2112 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the obligations relating to submission of a VAT return, as laid down in this Chapter.
+vat-implementing-regulation.txt:275 For the purpose of applying the rules concerning the place of supply of services laid down in Articles 44 and 45 of Directive 2006/112/EC, a taxable person, or a non-taxable legal person deemed to be a taxable person, who receives services exclusively for private use, including use by his staff, shall be regarded as a non-taxable person.
+
+119 score=0.1055 J=0.196
+batteries.txt:1704 The Commission shall publish a report containing the results of such assessment by 12 months after the date of entry into force of any of the legislative acts referred to in the first subparagraph, or by 30 June 2031, whichever is the earliest. Where appropriate, the Commission shall accompany its report with a legislative proposal amending Chapter VII.
+packaging.txt:629 Point (a) of the first subparagraph of this paragraph shall apply from 1 January 2030 or 24 months from the date of entry into force of the delegated acts adopted pursuant to the first subparagraph of paragraph 4, whichever is the latest.
+
+120 score=0.1054 J=0.178
+accounting-directive.txt:1177 Member States may provide that the provisions referred to in the first subparagraph are first to apply to financial statements for financial years beginning on 1 January 2016 or during the calendar year 2016.
+csrd.txt:1134 Member States shall apply the measures necessary to comply with Article 3 for financial years starting on or after 1 January 2024.
+
+121 score=0.1045 J=0.165
+aml-regulation.txt:2099 By 10 July 2032, and every 3 years thereafter, the Commission shall review the application of this Regulation and submit a report to the European Parliament and to the Council.
+eidas.txt:807 In addition, the Commission shall submit a report to the European Parliament and the Council every four years after the report referred to in the first paragraph on the progress towards achieving the objectives of this Regulation.
+
+122 score=0.1041 J=0.133
+vat-directive.txt:1764 However, Member States may require that taxable persons who carry out occasional transactions, as defined in Article 12, exercise their right of deduction only at the time of supply.
+vat-implementing-regulation.txt:132 However, if that taxable person communicates this VAT identification number to a supplier in respect of an intra-Community acquisition of goods, he shall be deemed to have exercised the option provided for in Article 3(3) of that Directive.
+
+123 score=0.1038 J=0.184
+aml-regulation.txt:1001 The first subparagraph of this paragraph shall not apply where Member States have in place, pursuant to Article 80(2) and (3), a limit to large cash payments of EUR 3 000 or less, or the equivalent in national currency, except in the cases covered by paragraph 4, point (b) of that Article.
+vat-directive.txt:2245 Member States which have not exercised the option under Article 14 of Directive 67/228/EEC may exempt taxable persons whose annual turnover is no higher than EUR 5 000 or the equivalent in national currency.
+
+124 score=0.1031 J=0.156
+vat-directive.txt:1823 VAT shall be payable by any person who is identified for VAT purposes in the Member State in which the tax is due and to whom goods are supplied in the circumstances specified in Articles 38 or 39, if the supplies are carried out by a taxable person not established within that Member State.
+vat-implementing-regulation.txt:425 The exemption provided for in Article 151 of Directive 2006/112/EC shall also apply to electronic services where these are provided by a taxable person to whom the special scheme for electronically supplied services provided for in Articles 357 to 369 of that Directive applies.
+
+125 score=0.1027 J=0.162
+csrd.txt:612 The rule referred to in the third subparagraph shall only apply to a branch where the third-country undertaking does not have a subsidiary undertaking as referred to in the first subparagraph, and where the branch generated a net turnover of more than EUR 40 million in the preceding financial year.
+digital-markets-act.txt:805 The financial liability of each undertaking in respect of the payment of the fine shall not exceed 20 % of its total worldwide turnover in the preceding financial year.
+
+126 score=0.1026 J=0.155
+vat-implementing-regulation.txt:306 A transaction whereby a body assigns television broadcasting rights in respect of football matches to taxable persons, shall be covered by Article 44 of Directive 2006/112/EC.
+vida-regulation.txt:104 Taxable persons shall also submit any changes in the information provided pursuant to Article 361(2), Article 369c and Article 369xc of Directive 2006/112/EC by electronic means.
+
+127 score=0.1024 J=0.141
+vat-directive.txt:2112 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the obligations relating to submission of a VAT return, as laid down in this Chapter.
+vat-implementing-regulation.txt:285 Where a supply of services to a taxable person, or a non-taxable legal person deemed to be a taxable person, falls within the scope of Article 44 of Directive 2006/112/EC, and the taxable person is established in more than one country, that supply shall be taxable in the country where that taxable person has established his business.
+
+128 score=0.1019 J=0.141
+professional-qualifications.txt:5219 Practical training may be in the form of a training period, provided that such training is full-time and under the direct control of the competent authority, and does not exceed six months within the aggregate training period of five years study.
+working-time.txt:171 With respect to Article 16(b) derogations referred to in the first subparagraph shall be permitted provided that the reference period does not exceed 12 months, during the first part of the transitional period specified in the fifth subparagraph, and six months thereafter.
+
+129 score=0.1018 J=0.128
+vat-directive.txt:1874 However, Member States may not apply the option referred to in the second subparagraph to a non-established taxable person, within the meaning of point (1) of Article 358, who has opted for the special scheme for electronically supplied services.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+130 score=0.1017 J=0.161
+customs-code.txt:1457 Where several persons are liable for payment of the amount of import or export duty corresponding to one customs debt, they shall be jointly and severally liable for payment of that amount.
+vat-directive.txt:1877 In the situations referred to in Articles 193 to 200 and Articles 202, 203 and 204, Member States may provide that a person other than the person liable for payment of VAT is to be held jointly and severally liable for payment of VAT.
+
+131 score=0.1009 J=0.126
+vat-directive.txt:2666 The non-established taxable person shall submit by electronic means to the Member State of identification a VAT return for each calendar quarter, whether or not electronic services have been supplied. The VAT return shall be submitted within 20 days following the end of the tax period covered by the return.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+132 score=0.1001 J=0.158
+batteries.txt:1476 The first reporting period shall concern the first full calendar year after the entry into force of the implementing act that establishes the format for reporting to the Commission, in accordance with paragraph 5.
+ecodesign.txt:856 That interconnection shall be operational within four years of the date of entry into force of the implementing act referred to in Article 13(5).
+
+133 score=0.1 J=0.15
+vat-directive.txt:1874 However, Member States may not apply the option referred to in the second subparagraph to a non-established taxable person, within the meaning of point (1) of Article 358, who has opted for the special scheme for electronically supplied services.
+vat-implementing-regulation.txt:490 A Member State of identification which receives a payment in excess of that resulting from the VAT return submitted for electronically supplied services under Article 364 of Directive 2006/112/EC shall reimburse the overpaid amount directly to the taxable person concerned.
+
+134 score=0.0996 J=0.176
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:450 Digital EU declarations of conformity shall be made accessible online for the expected lifetime of the machinery or related product and in any event for at least 10 years after the placing on the market or the putting into service of the machinery or related product.
+
+135 score=0.0992 J=0.137
+vat-directive.txt:1888 Member States shall take the measures necessary to ensure that non-taxable legal persons who are liable for payment of VAT due in respect of intra-Community acquisitions of goods, as referred to in Article 2(1)(b)(i), comply with the payment obligations set out in this Section.
+vat-implementing-regulation.txt:275 For the purpose of applying the rules concerning the place of supply of services laid down in Articles 44 and 45 of Directive 2006/112/EC, a taxable person, or a non-taxable legal person deemed to be a taxable person, who receives services exclusively for private use, including use by his staff, shall be regarded as a non-taxable person.
+
+136 score=0.099 J=0.127
+vat-directive.txt:1000 However, this provision shall not apply to the services referred to in point (k) of Article 56(1), where those services are rendered to non-taxable persons.
+vat-implementing-regulation.txt:341 Except where the goods being assembled become part of immovable property, the place of the supply of services to a non-taxable person consisting only of the assembly by a taxable person of the various parts of a machine, all of which were provided to him by his customer, shall be established in accordance with Article 54 of Directive 2006/112/EC.
+
+137 score=0.0988 J=0.178
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2521 The manufacturer shall keep the certificates at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+138 score=0.0988 J=0.148
+ecodesign.txt:901 The working plan shall cover a period of at least three years and shall be regularly updated.
+energy-labelling.txt:359 The Commission shall update the working plan periodically after consulting the Consultation Forum. The working plan may be combined with the working plan required by Article 16 of Directive 2009/125/EC and shall be reviewed every three years.
+
+139 score=0.0979 J=0.155
+aml-regulation.txt:2099 By 10 July 2032, and every 3 years thereafter, the Commission shall review the application of this Regulation and submit a report to the European Parliament and to the Council.
+unfair-contract-terms.txt:72 The Commission shall present a report to the European Parliament and to the Council concerning the application of this Directive five years at the latest after the date in Article 10 (1).
+
+140 score=0.0967 J=0.122
+vat-directive.txt:2158 Member States shall take the measures necessary to ensure that those persons who, in accordance with Articles 194 and 204, are regarded as liable for payment of VAT, in the stead of a taxable person who is not established in their territory, comply with the obligation to submit a recapitulative statement as provided for in this Chapter.
+vat-implementing-regulation.txt:275 For the purpose of applying the rules concerning the place of supply of services laid down in Articles 44 and 45 of Directive 2006/112/EC, a taxable person, or a non-taxable legal person deemed to be a taxable person, who receives services exclusively for private use, including use by his staff, shall be regarded as a non-taxable person.
+
+141 score=0.0967 J=0.18
+csrd.txt:518 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+packaging.txt:629 Point (a) of the first subparagraph of this paragraph shall apply from 1 January 2030 or 24 months from the date of entry into force of the delegated acts adopted pursuant to the first subparagraph of paragraph 4, whichever is the latest.
+
+142 score=0.0967 J=0.18
+csrd.txt:451 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+packaging.txt:629 Point (a) of the first subparagraph of this paragraph shall apply from 1 January 2030 or 24 months from the date of entry into force of the delegated acts adopted pursuant to the first subparagraph of paragraph 4, whichever is the latest.
+
+143 score=0.095 J=0.169
+batteries.txt:2218 The manufacturer shall keep the certificates of conformity at the disposal of the national authorities for 10 years after the battery has been placed on the market.
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+
+144 score=0.093 J=0.169
+accounting-directive.txt:1177 Member States may provide that the provisions referred to in the first subparagraph are first to apply to financial statements for financial years beginning on 1 January 2016 or during the calendar year 2016.
+csrd.txt:1112 Member States shall apply the measures necessary to comply with point (14) of Article 1 for financial years starting on or after 1 January 2028.
+
+145 score=0.0926 J=0.135
+vat-implementing-regulation.txt:490 A Member State of identification which receives a payment in excess of that resulting from the VAT return submitted for electronically supplied services under Article 364 of Directive 2006/112/EC shall reimburse the overpaid amount directly to the taxable person concerned.
+vida-regulation.txt:103 Taxable persons making use of the special schemes laid down in Title XII, Chapter 6, Sections 3 and 5, of Directive 2006/112/EC shall provide to the Member State of identification, by electronic means, details for their identification when their activities commence pursuant to Articles 369c and 369xc of that Directive.
+
+146 score=0.0924 J=0.124
+toy-safety.txt:780 The Commission shall mandate the relevant Scientific Committee to re-evaluate those substances or mixtures as soon as safety concerns arise and at the latest every five years from the date that a decision in accordance with Article 46(3) was taken.
+unfair-contract-terms.txt:72 The Commission shall present a report to the European Parliament and to the Council concerning the application of this Directive five years at the latest after the date in Article 10 (1).
+
+147 score=0.0924 J=0.124
+toy-safety.txt:766 The Commission shall mandate the relevant Scientific Committee to re-evaluate those substances or mixtures as soon as safety concerns arise and at the latest every five years from the date that a decision in accordance with Article 46(3) was taken.
+unfair-contract-terms.txt:72 The Commission shall present a report to the European Parliament and to the Council concerning the application of this Directive five years at the latest after the date in Article 10 (1).
+
+148 score=0.0918 J=0.149
+ai-act.txt:284 The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.
+csrd.txt:613 The first and third subparagraphs shall only apply to the subsidiary undertakings or branches referred to in those subparagraphs where the third-country undertaking, at its group level, or, if not applicable, the individual level, generated a net turnover of more than EUR 150 million in the Union for each of the last two consecutive financial years.
+
+149 score=0.0897 J=0.142
+csrd.txt:518 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+cyber-resilience-act.txt:453 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+
+150 score=0.0897 J=0.142
+csrd.txt:518 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+cyber-resilience-act.txt:460 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+
+151 score=0.0892 J=0.149
+ecodesign.txt:1462 The Commission shall update the list of notified bodies referred to in Article 57(2) within two weeks of the notification of the corrective measures taken by the notifying Member States in accordance with the first subparagraph of this paragraph.
+nis2.txt:397 The entities referred to in paragraph 3 shall notify any changes to the details submitted pursuant to the first subparagraph of this paragraph without delay, and, in any event, within two weeks of the date of the change.
+
+152 score=0.0888 J=0.157
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+
+153 score=0.0887 J=0.152
+f-gas.txt:334 Producers and importers shall keep the declaration of conformity and supporting documentation for a period of at least 5 years from the placing on the market and make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:450 Digital EU declarations of conformity shall be made accessible online for the expected lifetime of the machinery or related product and in any event for at least 10 years after the placing on the market or the putting into service of the machinery or related product.
+
+154 score=0.0886 J=0.142
+csrd.txt:451 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+cyber-resilience-act.txt:453 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+
+155 score=0.0886 J=0.142
+csrd.txt:451 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+cyber-resilience-act.txt:460 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+
+156 score=0.0873 J=0.157
+construction-products.txt:1615 Every three years, Member States shall report to the Commission about the use of this paragraph, in accordance with Article 83 of Directive 2014/24/EU.
+csrd.txt:1150 The report shall be published by 30 April 2029 and every three years thereafter, and shall be accompanied, if appropriate, by legislative proposals.
+
+157 score=0.0871 J=0.124
+vat-directive.txt:1825 VAT shall be payable by any taxable person to whom the services referred to in Article 56 are supplied or by any person identified for VAT purposes in the Member State in which the tax is due to whom the services referred to in Articles 44, 47, 50, 53, 54 and 55 are supplied, if the services are supplied by a taxable person not established in that Member State.
+vat-implementing-regulation.txt:341 Except where the goods being assembled become part of immovable property, the place of the supply of services to a non-taxable person consisting only of the assembly by a taxable person of the various parts of a machine, all of which were provided to him by his customer, shall be established in accordance with Article 54 of Directive 2006/112/EC.
+
+158 score=0.0864 J=0.135
+ecodesign.txt:1105 Manufacturers shall keep a register of complaints and concerns as long as it is necessary for the purposes of this Regulation, but no longer than five years after they have been submitted and make the register available at the request of a market surveillance authority.
+toy-safety.txt:333 When a market surveillance authority requests the technical documentation or a translation of parts thereof from a manufacturer, it may fix a deadline for receipt of such file or translation, which shall be 30 days, unless a shorter deadline is justified in the case of serious and immediate risk.
+
+159 score=0.0859 J=0.146
+batteries.txt:2160 The manufacturer shall draw up an EU declaration of conformity for each battery model in accordance with Article 18 and keep it at the disposal of the national authorities for 10 years after the last battery belonging to the respective battery model has been placed on the market. The EU declaration of conformity shall identify the battery model for which it has been drawn up.
+construction-products.txt:724 The obligation established by the delegated acts referred to in the first subparagraph of this paragraph shall apply for a period of 10 years after the last product of the respective type has been placed on the market, unless the delegated act sets a different period.
+
+160 score=0.0846 J=0.144
+csrd.txt:518 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+dsa.txt:1665 This Regulation shall apply to providers of very large online platforms and of very large online search engines designated pursuant to Article 33(4) from four months after the notification to the provider concerned referred to in Article 33(6) where that date is earlier than 17 February 2024.
+
+161 score=0.0846 J=0.144
+csrd.txt:451 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+dsa.txt:1665 This Regulation shall apply to providers of very large online platforms and of very large online search engines designated pursuant to Article 33(4) from four months after the notification to the provider concerned referred to in Article 33(6) where that date is earlier than 17 February 2024.
+
+162 score=0.0835 J=0.142
+construction-products.txt:724 The obligation established by the delegated acts referred to in the first subparagraph of this paragraph shall apply for a period of 10 years after the last product of the respective type has been placed on the market, unless the delegated act sets a different period.
+cyber-resilience-act.txt:453 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+
+163 score=0.0835 J=0.142
+construction-products.txt:724 The obligation established by the delegated acts referred to in the first subparagraph of this paragraph shall apply for a period of 10 years after the last product of the respective type has been placed on the market, unless the delegated act sets a different period.
+cyber-resilience-act.txt:460 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+
+164 score=0.0833 J=0.141
+accounting-directive.txt:213 Member States may define thresholds exceeding the thresholds in points (a) and (b) of the first subparagraph. However, the thresholds shall not exceed EUR 6 000 000 for the balance sheet total and EUR 12 000 000 for the net turnover.
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+
+165 score=0.0833 J=0.141
+accounting-directive.txt:235 Member States may define thresholds exceeding the thresholds in points (a) and (b) of the first subparagraph. However, the thresholds shall not exceed EUR 6 000 000 for the balance sheet total and EUR 12 000 000 for the net turnover.
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+
+166 score=0.0826 J=0.146
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2397 The notified body shall keep a copy of the EU type-examination certificate, its annexes and additions, as well as the technical file including the documentation submitted by the manufacturer, for a period of five years after the expiry of the validity of that certificate.
+
+167 score=0.0814 J=0.153
+platform-to-business.txt:184 The business user concerned shall have the right to terminate the contract with the provider of online intermediation services before the expiry of the notice period. Such termination shall take effect within 15 days from the receipt of the notice pursuant to the first subparagraph, unless a shorter period applies to the contract.
+public-procurement.txt:1091 The minimum time limit for the receipt of tenders shall be 35 days from the date on which the contract notice was sent.
+
+168 score=0.0808 J=0.144
+energy-labelling.txt:274 If, for a specific product group, those conditions are not met within eight years after the date of entry into force of the relevant delegated act, the Commission shall identify which barriers, if any, have prevented the label from fulfilling its role.
+packaging.txt:655 Economic operators shall comply with new or updated design for recycling criteria within 3 years of the date of entry into force of the relevant delegated act.
+
+169 score=0.0802 J=0.145
+ecodesign.txt:1105 Manufacturers shall keep a register of complaints and concerns as long as it is necessary for the purposes of this Regulation, but no longer than five years after they have been submitted and make the register available at the request of a market surveillance authority.
+machinery.txt:2521 The manufacturer shall keep the certificates at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+170 score=0.0792 J=0.132
+batteries.txt:1343 Where the competent authority communicates its observations on the draft corrective action plan, the producer or the producer responsibility organisations shall, within one month of receipt of those observations, draw up the corrective action plan, taking into account those observations, and shall implement it accordingly.
+construction-products.txt:2293 The Commission shall assess the submitted draft European assessment document and, within 30 working days of receipt, communicate its observations to the organisation of TABs. The organisation of TABs, after having been given the opportunity to comment, shall amend the draft accordingly and resend copies of the amended draft European assessment document in accordance with point 8.1(c) and 8.2(b).
+
+171 score=0.0789 J=0.158
+insurance-distribution.txt:406 EIOPA shall submit those draft regulatory technical standards to the Commission by 30 June 2018 and the successive draft regulatory technical standards every five years thereafter.
+toy-safety.txt:542 By 20 July 2014 and every five years thereafter, Member States shall send the Commission a report on the application of this Directive.
+
+172 score=0.0786 J=0.143
+batteries.txt:2208 The manufacturer shall keep the technical documentation at the disposal of the national authorities for 10 years after the battery has been placed on the market.
+ecodesign.txt:1105 Manufacturers shall keep a register of complaints and concerns as long as it is necessary for the purposes of this Regulation, but no longer than five years after they have been submitted and make the register available at the request of a market surveillance authority.
+
+173 score=0.0784 J=0.142
+f-gas.txt:426 The undertakings supplying the gases shall keep the records for at least 5 years and make those records available, upon request, to the competent authority of the Member State concerned or to the Commission.
+payment-services.txt:712 Member States shall require payment institutions to keep all appropriate records for the purpose of this Title for at least 5 years, without prejudice to Directive (EU) 2015/849 or other relevant Union law.
+
+174 score=0.0782 J=0.143
+batteries.txt:2093 The manufacturer shall keep the technical documentation at the disposal of the national authorities for 10 years after the battery has been placed on the market.
+ecodesign.txt:1105 Manufacturers shall keep a register of complaints and concerns as long as it is necessary for the purposes of this Regulation, but no longer than five years after they have been submitted and make the register available at the request of a market surveillance authority.
+
+175 score=0.0775 J=0.126
+public-procurement.txt:1839 The Commission shall carry out the SME burden review every two years and publish its results.
+vat-directive.txt:1195 On the basis of a report from the Commission, the Council shall, starting in 1994, review the scope of the reduced rates every two years.
+
+176 score=0.0774 J=0.138
+batteries.txt:2218 The manufacturer shall keep the certificates of conformity at the disposal of the national authorities for 10 years after the battery has been placed on the market.
+ecodesign.txt:1105 Manufacturers shall keep a register of complaints and concerns as long as it is necessary for the purposes of this Regulation, but no longer than five years after they have been submitted and make the register available at the request of a market surveillance authority.
+
+177 score=0.0773 J=0.137
+ecodesign.txt:1099 The manufacturer shall present the digital instructions in a format that makes it possible to download and save them on an electronic device so that the user can access them at all times and shall make them accessible online during the expected lifetime of the product, but in any event for at least 10 years after the placing on the market or putting into service of the product.
+f-gas.txt:749 Manufacturers and importers of products or equipment shall keep the documentation and the declaration of conformity for a period of at least 5 years from the placing on the market of those products or equipment and shall make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+
+178 score=0.077 J=0.13
+customs-code.txt:1705 For a Member State whose currency is the euro, the rate of credit interest shall be equal to the interest rate as published in the Official Journal of the European Union, C series, which the European Central Bank applied to its main refinancing operations, on the first day of the month in which the due date fell, increased by one percentage point.
+public-procurement.txt:818 At the same time, the Commission shall determine the value, in the national currencies of the Member States, whose currency is not the euro, of the threshold referred to in point (d) of Article 4.
+
+179 score=0.0762 J=0.129
+construction-products.txt:724 The obligation established by the delegated acts referred to in the first subparagraph of this paragraph shall apply for a period of 10 years after the last product of the respective type has been placed on the market, unless the delegated act sets a different period.
+csrd.txt:451 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+
+180 score=0.0762 J=0.129
+construction-products.txt:724 The obligation established by the delegated acts referred to in the first subparagraph of this paragraph shall apply for a period of 10 years after the last product of the respective type has been placed on the market, unless the delegated act sets a different period.
+csrd.txt:518 The reporting requirements laid down in the delegated acts referred to in the first subparagraph shall not enter into force earlier than four months after their adoption by the Commission.
+
+181 score=0.0758 J=0.141
+ecodesign.txt:1105 Manufacturers shall keep a register of complaints and concerns as long as it is necessary for the purposes of this Regulation, but no longer than five years after they have been submitted and make the register available at the request of a market surveillance authority.
+machinery.txt:2515 The manufacturer shall keep the technical documentation at the disposal of the relevant national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+182 score=0.0752 J=0.139
+batteries.txt:1704 The Commission shall publish a report containing the results of such assessment by 12 months after the date of entry into force of any of the legislative acts referred to in the first subparagraph, or by 30 June 2031, whichever is the earliest. Where appropriate, the Commission shall accompany its report with a legislative proposal amending Chapter VII.
+packaging.txt:630 Point (b) of the first subparagraph of this paragraph shall apply from 1 January 2035 or, as regards the recycled-at-scale requirement, from 1 January 2035 or five years from the date of entry into force of the implementing acts adopted pursuant to paragraph 5, whichever is the latest.
+
+183 score=0.0751 J=0.127
+aml-regulation.txt:1870 This paragraph shall not affect the protection that the persons referred to in the first subparagraph may be entitled to under Directive (EU) 2019/1937.
+payment-services.txt:1610 Any person referred to in the first subparagraph who has not, by 13 January 2019, been authorised or exempted under this Directive shall be prohibited from providing payment services in accordance with Article 37 of this Directive.
+
+184 score=0.074 J=0.136
+construction-products.txt:724 The obligation established by the delegated acts referred to in the first subparagraph of this paragraph shall apply for a period of 10 years after the last product of the respective type has been placed on the market, unless the delegated act sets a different period.
+ecodesign.txt:1511 The minimum requirements shall be set in relation to the product aspects addressed in the delegated act adopted pursuant to Article 4 applicable to the product groups in question, as relevant for those product groups.
+
+185 score=0.074 J=0.133
+construction-products.txt:1615 Every three years, Member States shall report to the Commission about the use of this paragraph, in accordance with Article 83 of Directive 2014/24/EU.
+public-procurement.txt:1918 The Commission may, not more than every three years, request Member States to provide information on the practical implementation of national strategic procurement policies.
+
+186 score=0.0737 J=0.124
+accounting-directive.txt:213 Member States may define thresholds exceeding the thresholds in points (a) and (b) of the first subparagraph. However, the thresholds shall not exceed EUR 6 000 000 for the balance sheet total and EUR 12 000 000 for the net turnover.
+consumer-credit.txt:161 Member States should have the right to provide that compensation for early repayment may be claimed by the creditor only on condition that the amount repaid over a 12-month period exceeds a threshold defined by Member States. When fixing that threshold, which should not exceed EUR 10 000, Member States should take into account the average amount of consumer credits in their market.
+
+187 score=0.0737 J=0.124
+accounting-directive.txt:235 Member States may define thresholds exceeding the thresholds in points (a) and (b) of the first subparagraph. However, the thresholds shall not exceed EUR 6 000 000 for the balance sheet total and EUR 12 000 000 for the net turnover.
+consumer-credit.txt:161 Member States should have the right to provide that compensation for early repayment may be claimed by the creditor only on condition that the amount repaid over a 12-month period exceeds a threshold defined by Member States. When fixing that threshold, which should not exceed EUR 10 000, Member States should take into account the average amount of consumer credits in their market.
+
+188 score=0.0716 J=0.121
+customs-code.txt:1715 For a Member State whose currency is the euro, the rate of interest on arrears shall be equal to the interest rate as published in the Official Journal of the European Union, C series, which the European Central Bank applied to its main refinancing operations, on the first day of the month in which the due date fell, increased by two percentage points.
+public-procurement.txt:818 At the same time, the Commission shall determine the value, in the national currencies of the Member States, whose currency is not the euro, of the threshold referred to in point (d) of Article 4.
+
+189 score=0.0715 J=0.133
+f-gas.txt:334 Producers and importers shall keep the declaration of conformity and supporting documentation for a period of at least 5 years from the placing on the market and make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2515 The manufacturer shall keep the technical documentation at the disposal of the relevant national authorities for at least 10 years after the machinery or related product has been placed on the market.
+
+190 score=0.0707 J=0.122
+cyber-resilience-act.txt:1462 The manufacturer shall keep a copy of the EU-type examination certificate, its annexes and additions together with the technical documentation at the disposal of the national authorities for 10 years after the product with digital elements has been placed on the market or for the support period, whichever is longer.
+ecodesign.txt:1105 Manufacturers shall keep a register of complaints and concerns as long as it is necessary for the purposes of this Regulation, but no longer than five years after they have been submitted and make the register available at the request of a market surveillance authority.
+
+191 score=0.0705 J=0.126
+f-gas.txt:334 Producers and importers shall keep the declaration of conformity and supporting documentation for a period of at least 5 years from the placing on the market and make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:2526 The manufacturer shall draw up a written EU declaration of conformity and keep it at the disposal of the national authorities for at least 10 years after the machinery or related product has been placed on the market or put into service. The EU declaration of conformity shall identify the machinery or related product for which it has been drawn up.
+
+192 score=0.0704 J=0.131
+construction-products.txt:724 The obligation established by the delegated acts referred to in the first subparagraph of this paragraph shall apply for a period of 10 years after the last product of the respective type has been placed on the market, unless the delegated act sets a different period.
+packaging.txt:629 Point (a) of the first subparagraph of this paragraph shall apply from 1 January 2030 or 24 months from the date of entry into force of the delegated acts adopted pursuant to the first subparagraph of paragraph 4, whichever is the latest.
+
+193 score=0.0693 J=0.125
+customs-code.txt:1757 In such cases, the interest shall be paid from the date of expiry of the three-month period until the date of repayment. The rate of interest shall be established in accordance with Article 112.
+osh-framework.txt:231 If, on the expiry of three months from the date of the referral to the Council, the Council has not acted, the proposed measures shall be adopted by the Commission.
+
+194 score=0.0689 J=0.124
+construction-products.txt:1615 Every three years, Member States shall report to the Commission about the use of this paragraph, in accordance with Article 83 of Directive 2014/24/EU.
+whistleblowing.txt:457 Member States shall ensure that competent authorities review their procedures for receiving reports, and their follow-up, regularly, and at least once every three years. In reviewing such procedures, competent authorities shall take account of their experience as well as that of other competent authorities and adapt their procedures accordingly.
+
+195 score=0.068 J=0.136
+accounting-directive.txt:1177 Member States may provide that the provisions referred to in the first subparagraph are first to apply to financial statements for financial years beginning on 1 January 2016 or during the calendar year 2016.
+dac7.txt:566 A Reporting Platform Operator shall also provide the information set out in subparagraphs B(2) and B(3) to the Reportable Seller to which it relates, no later than 31 January of the year following the calendar year in which the Seller is identified as a Reportable Seller.
+
+196 score=0.0678 J=0.12
+f-gas.txt:334 Producers and importers shall keep the declaration of conformity and supporting documentation for a period of at least 5 years from the placing on the market and make them available, upon request, to the competent authority of the Member State concerned or to the Commission.
+machinery.txt:474 Digital EU declarations of incorporation shall be made accessible online for at least 10 years after the placing on the market of the partly completed machinery.
+
+197 score=0.0678 J=0.126
+cyber-resilience-act.txt:460 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+packaging.txt:629 Point (a) of the first subparagraph of this paragraph shall apply from 1 January 2030 or 24 months from the date of entry into force of the delegated acts adopted pursuant to the first subparagraph of paragraph 4, whichever is the latest.
+
+198 score=0.0678 J=0.126
+cyber-resilience-act.txt:453 The delegated acts referred to in the first subparagraph shall provide for a minimum transitional period of six months, unless a shorter transitional period is justified for imperative reasons of urgency.
+packaging.txt:629 Point (a) of the first subparagraph of this paragraph shall apply from 1 January 2030 or 24 months from the date of entry into force of the delegated acts adopted pursuant to the first subparagraph of paragraph 4, whichever is the latest.

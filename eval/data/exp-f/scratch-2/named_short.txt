@@ -1,0 +1,603 @@
+temporary-agency-work.txt:14:After consulting the Committee of the Regions,
+temporary-agency-work.txt:116:Undertakings using the simplified sustainability snapshot shall report on 45 data points.
+radio-equipment.txt:607:Committee procedure
+taxonomy.txt:91:Regulation (EU) 2019/2088 should further be amended to mandate the ESAs to develop, through the Joint Committee, draft regulatory technical standards to supplement the rules on transparency of the promotion of environmental characteristics and of environmentally sustainable investments in pre-contractual disclosures and in periodic reports.
+taxonomy.txt:592:‘3. The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information to be disclosed pursuant to paragraphs 1 and 2 of this Article.’;
+taxonomy.txt:595:‘4. The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in paragraph 2a of this Article.
+taxonomy.txt:610:‘5. The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information to be disclosed pursuant to paragraphs 1 to 4 of this Article.’;
+taxonomy.txt:613:‘6. The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in paragraph 4a of this Article.
+taxonomy.txt:631:‘4. The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in points (a) and (b) of paragraph 1.’;
+taxonomy.txt:634:‘5. The ESAs shall, through the Joint Committee, develop draft regulatory technical standards to specify the details of the content and presentation of the information referred to in points (c) and (d) of paragraph 1.
+whistleblowing.txt:16:After consulting the Committee of the Regions,
+deforestation.txt:16:After consulting the Committee of the Regions,
+deforestation.txt:775:Committee procedure
+data-act.txt:531:5. The Commission shall adopt guidelines on the calculation of reasonable compensation, taking into account the advice of the European Data Innovation Board (EDIB) referred to in Article 42.
+data-act.txt:1102:Committee procedure
+data-act.txt:1117:1. By 12 September 2028, the Commission shall carry out an evaluation of this Regulation and submit a report on its main findings to the European Parliament and to the Council, and to the European Economic and Social Committee. That evaluation shall assess, in particular:
+mortgage-credit.txt:832:an assessment on the need for further measures, including a passport for non-credit institutions providing credit agreements relating to residential immovable property;
+customs-code.txt:3284:Committee procedure
+csddd.txt:754:European Network of Supervisory Authorities
+csddd.txt:756:The Commission may invite Union agencies with relevant expertise in the areas covered by this Directive to join the European Network of Supervisory Authorities.
+csddd.txt:764:8. The supervisory authority that is competent pursuant to Article 24(3) shall inform the European Network of Supervisory Authorities of that fact and of any request to change the competent supervisory authority.
+csddd.txt:765:9. When doubts exist as to the attribution of competence, the information on which that attribution is based will be shared with the European Network of Supervisory Authorities, which may coordinate efforts to find a solution.
+csddd.txt:766:10. The European Network of Supervisory Authorities shall publish:
+csddd.txt:832:Committee procedure
+product-safety.txt:77:Together with the adaptation of Regulation (EU) No 1025/2012, a specific procedure for the adoption of the specific safety requirements with the assistance of the specialised Committee provided for by this Regulation should be introduced.
+product-safety.txt:611:cooperate with law enforcement agencies at Union and national level, including the European Anti-Fraud Office (OLAF), through regular and structured exchange of information on offers that have been removed on the basis of this Article by providers of online marketplaces;
+product-safety.txt:629:references to ‘Network’ in Articles 11 to 13 and Article 21 of that Regulation shall be read as references to ‘Network and Consumer Safety Network referred to in Article 30 of this Regulation’;
+product-safety.txt:690:The Commission shall regularly evaluate the efficiency of the enforcement measures taken by Member States and inform the Consumer Safety Network of the outcome of that evaluation.
+product-safety.txt:701:5. The Commission shall periodically draw up a report on the application of this Article and shall present it to the Consumer Safety Network.
+product-safety.txt:703:Consumer Safety Network
+product-safety.txt:704:1. A European network of the authorities of the Member States competent for product safety (the ‘Consumer Safety Network’) is hereby established.
+product-safety.txt:705:The purpose of the Consumer Safety Network shall be to serve as a platform for structured coordination and cooperation between authorities of the Member States and the Commission in enhancing product safety in the Union.
+product-safety.txt:706:2. The Commission shall promote and take part in the operation of the Consumer Safety Network, in particular in the form of administrative cooperation.
+product-safety.txt:707:3. The tasks of the Consumer Safety Network shall be, in particular, to:
+product-safety.txt:720:4. The Consumer Safety Network shall coordinate its action with the other existing Union activities related to market surveillance and consumer safety and, where relevant, shall cooperate and exchange information with other Union networks, groups and bodies.
+product-safety.txt:721:5. The Consumer Safety Network shall adopt its work programme, which, inter alia, shall set out the priorities for safety of the products and for the risks covered by this Regulation, in the Union.
+product-safety.txt:722:The Consumer Safety Network shall meet at regular intervals and, where necessary, at the duly justified request of the Commission or a Member State.
+product-safety.txt:723:The Consumer Safety Network may invite experts and other third parties, including consumer organisations, to attend its meetings.
+product-safety.txt:843:performance of the tasks of the Consumer Safety Network;
+product-safety.txt:896:Committee procedure
+cyber-resilience-act.txt:18:After consulting the Committee of the Regions,
+cyber-resilience-act.txt:1049:Committee procedure
+cyber-resilience-act.txt:1291:Network management systems
+price-indication.txt:14:Acting in accordance with the procedure laid down in Article 189b of the Treaty (3), in the light of the joint text approved by the Conciliation Committee on 9 December 1997,
+public-procurement.txt:594:Committee procedure
+public-procurement.txt:849:The Member States shall communicate all legal instruments referred to in point (a) of the first subparagraph of this paragraph to the Commission, which may consult the Advisory Committee on Public Procurement referred to in Article 89.
+public-procurement.txt:878:financial services in connection with the issue, sale, purchase or transfer of securities or other financial instruments within the meaning of Directive 2004/39/EC of the European Parliament and of the Council (26), central bank services and operations conducted with the European Financial Stability Facility and the European Stability Mechanism;
+public-procurement.txt:983:All agreements or arrangements referred to in point (a) of the first subparagraph of this paragraph shall be communicated to the Commission, which may consult the Advisory Committee on Public Procurement referred to in Article 89.
+public-procurement.txt:1475:4. The Publications Office of the European Union shall ensure that the full text and the summary of prior information notices referred to in Article 48(2) and calls for competition setting up a dynamic purchasing system, as referred to in point (a) of Article 34(4) continue to be published:
+public-procurement.txt:1481:The Publications Office of the European Union shall give the contracting authority confirmation of the receipt of the notice and of the publication of the information sent, indicating the date of that publication. Such confirmation shall constitute proof of publication.
+public-procurement.txt:1482:6. Contracting authorities may publish notices for public contracts that are not subject to the publication requirement laid down in this Directive provided that those notices are sent to the Publications Office of the European Union by electronic means in accordance with the format and procedures for transmission indicated in Annex VIII.
+public-procurement.txt:1486:2. Notices published at national level shall not contain information other than that contained in the notices dispatched to the Publications Office of the European Union or published on a buyer profile, but shall indicate the date of dispatch of the notice to the Publications Office of the European Union or its publication on the buyer profile.
+public-procurement.txt:1487:3. Prior information notices shall not be published on a buyer profile before the dispatch to the Publications Office of the European Union of the notice of their publication in that form. They shall indicate the date of that dispatch.
+public-procurement.txt:1989:Committee procedure
+public-procurement.txt:2124:Office national de Sécurité sociale;
+public-procurement.txt:2130:Office national des Pensions;
+public-procurement.txt:2136:Office national de l’Emploi;
+public-procurement.txt:2406:Central Statistics Office
+public-procurement.txt:2408:Office of the Comptroller and Auditor General
+public-procurement.txt:2409:Office of the Revenue Commissioners
+public-procurement.txt:2410:Office of Public Works
+public-procurement.txt:2412:Office of the Attorney General
+public-procurement.txt:2413:Office of the Director of Public Prosecutions
+public-procurement.txt:2414:Valuation Office
+public-procurement.txt:2415:Office of the Commission for Public Service Appointments
+public-procurement.txt:2417:Office of the Ombudsman
+public-procurement.txt:2418:Chief State Solicitor’s Office
+public-procurement.txt:2422:Office of the Commissioners of Charitable Donations and Bequests
+public-procurement.txt:2728:Office français de protection des réfugiés et apatrides
+public-procurement.txt:2729:Office National des Anciens Combattants et des Victimes de Guerre (ONAC)
+public-procurement.txt:2730:Office national de la chasse et de la faune sauvage
+public-procurement.txt:2731:Office National de l’eau et des milieux aquatiques
+public-procurement.txt:2732:Office national d’information sur les enseignements et les professions (ONISEP)
+public-procurement.txt:2733:Office universitaire et culturel français pour l’Algérie
+public-procurement.txt:3139:Uffiċċju tal-Prim Ministru (Office of the Prime Minister)
+public-procurement.txt:3967:Registernämnden
+public-procurement.txt:4081:Cabinet Office
+public-procurement.txt:4082:Office of the Parliamentary Counsel
+public-procurement.txt:4083:Central Office of Information
+public-procurement.txt:4090:Office of Manpower Economics
+public-procurement.txt:4111:Agricultural Dwelling House Advisory Committees
+public-procurement.txt:4113:Agricultural Wages Board and Committees
+public-procurement.txt:4116:Plant Variety Rights Office
+public-procurement.txt:4120:Dental Practice Board
+public-procurement.txt:4127:Patent Office
+public-procurement.txt:4130:Legal Secretariat to the Law Officers
+public-procurement.txt:4134:Disability Living Allowance Advisory Board
+public-procurement.txt:4136:Medical Boards and Examining Medical Officers (War Pensions)
+public-procurement.txt:4139:Social Security Advisory Committee
+public-procurement.txt:4141:Foreign and Commonwealth Office
+public-procurement.txt:4145:Home Office
+public-procurement.txt:4151:Meteorological Office
+public-procurement.txt:4166:Office of the Social Security Commissioners
+public-procurement.txt:4167:Parole Board and Local Review Committees
+public-procurement.txt:4169:Public Trust Office
+public-procurement.txt:4173:National Audit Office
+public-procurement.txt:4182:Enforcement of Judgements Office
+public-procurement.txt:4196:Northern Ireland, Office of the First Minister and Deputy First Minister
+public-procurement.txt:4197:Northern Ireland Office
+public-procurement.txt:4198:Crown Solicitor’s Office
+public-procurement.txt:4201:Office of the Chief Electoral Officer for Northern Ireland
+public-procurement.txt:4203:Probation Board for Northern Ireland
+public-procurement.txt:4205:Office of Fair Trading
+public-procurement.txt:4206:Office for National Statistics
+public-procurement.txt:4207:National Health Service Central Register
+public-procurement.txt:4208:Office of the Parliamentary Commissioner for Administration and Health Service Commissioners
+public-procurement.txt:4209:Paymaster General’s Office
+public-procurement.txt:4210:Postal Business of the Post Office
+public-procurement.txt:4211:Privy Council Office
+public-procurement.txt:4212:Public Record Office
+public-procurement.txt:4214:The Revenue and Customs Prosecutions Office
+public-procurement.txt:4219:Scotland, Crown Office and Procurator Fiscal Service
+public-procurement.txt:4220:Scotland, General Register Office
+public-procurement.txt:4222:Scotland, Registers of Scotland
+public-procurement.txt:4223:The Scotland Office
+public-procurement.txt:4237:Special Health Boards
+public-procurement.txt:4238:Health Boards
+public-procurement.txt:4239:The Office of the Accountant of Court
+public-procurement.txt:4243:Parole Board for Scotland
+public-procurement.txt:4248:Office of the Social Security Commissioners
+public-procurement.txt:4249:The Private Rented Housing Panel and Private Rented Housing Committees
+public-procurement.txt:4253:Office of Government Commerce
+public-procurement.txt:4254:United Kingdom Debt Management Office
+public-procurement.txt:4255:The Wales Office (Office of the Secretary of State for Wales)
+public-procurement.txt:4261:Welsh National Health Service Trusts and Local Health Boards
+public-procurement.txt:5216:The notices referred to in Articles 48, 49, 50, 75 and 79 shall be sent by the contracting authorities to the Publications Office of the European Union and published in accordance with the following rules:
+public-procurement.txt:5217:Notices referred to in Articles 48, 49, 50, 75 and 79 shall be published by the Publications Office of the European Union or by the contracting authorities in the event of a prior information notice published on a buyer profile in accordance with Article 48(1).
+public-procurement.txt:5219:The Publications Office of the European Union shall give the contracting authority the confirmation referred to in Article 51(5), second subparagraph.
+csrd.txt:112:In order to foster democratic control, scrutiny and transparency, the Commission should, at least once a year, consult the European Parliament, and jointly the Member State Expert Group on Sustainable Finance and the Accounting Regulatory Committee on EFRAG’s work programme as regards the development of sustainability reporting standards.
+csrd.txt:666:The Commission shall consult jointly the Member State Expert Group on Sustainable Finance, referred to in Article 24 of Regulation (EU) 2020/852, and the Accounting Regulatory Committee, referred to in Article 6 of Regulation (EC) No 1606/2002, on the draft delegated acts prior to their adoption as referred to in Articles 29b and 29c of this Directive.
+nis2.txt:17:After consulting the Committee of the Regions,
+nis2.txt:951:Registry of entities
+nis2.txt:1172:Committee procedure
+f-gas.txt:18:After consulting the Committee of the Regions,
+f-gas.txt:961:Committee procedure
+dsa.txt:299:The Commission, through the Chair, should participate in the Board without voting rights. Through the Chair, the Commission should ensure that the agenda of the meetings is set in accordance with the requests of the members of the Board as laid down in the rules of procedure and in compliance with the duties of the Board laid down in this Regulation.
+dsa.txt:301:In view of the need to ensure support for the Board’s activities, the Board should be able to rely on the expertise and human resources of the Commission and of the competent national authorities. The specific operational arrangements for the internal functioning of the Board should be further specified in the rules of procedure of the Board.
+dsa.txt:542:Points of contact for Member States’ authorities, the Commission and the Board
+dsa.txt:543:1. Providers of intermediary services shall designate a single point of contact to enable them to communicate directly, by electronic means, with Member States’ authorities, the Commission and the Board referred to in Article 61 for the application of this Regulation.
+dsa.txt:720:4. Digital Services Coordinators shall communicate to the Commission and the Board the names, addresses and email addresses of the entities to which they have awarded the status of the trusted flagger in accordance with paragraph 2 or whose trusted flagger status they have suspended in accordance with paragraph 6 or revoked in accordance with paragraph 7.
+dsa.txt:724:8. The Commission, after consulting the Board, shall, where necessary, issue guidelines to assist providers of online platforms and Digital Services Coordinators in the application of paragraphs 2, 6 and 7.
+dsa.txt:790:4. The Commission, after consulting the Board, may issue guidelines to assist providers of online platforms in the application of paragraph 1.
+dsa.txt:854:6. The Commission shall notify its decisions pursuant to paragraphs 4 and 5, without undue delay, to the provider of the online platform or of the online search engine concerned, to the Board and to the Digital Services Coordinator of establishment.
+dsa.txt:907:2. The Board, in cooperation with the Commission, shall publish comprehensive reports, once a year. The reports shall include the following:
+dsa.txt:916:1. Where a crisis occurs, the Commission, acting upon a recommendation of the Board may adopt a decision, requiring one or more providers of very large online platforms or of very large online search engines to take one or more of the following actions:
+dsa.txt:938:inform the Board of the decision, invite it to submit its views thereon, and keep it informed of any subsequent developments relating to the decision.
+dsa.txt:942:Where the Commission considers that the intended or implemented specific measures pursuant to paragraph 1, point (b), are not effective or proportionate it may, after consulting the Board, adopt a decision requiring the provider to review the identification or application of those specific measures.
+dsa.txt:943:8. Where appropriate in view of the evolution of the crisis, the Commission, acting on the Board’s recommendation, may amend the decision referred to in paragraph 1 or in paragraph 7, second subparagraph, by:
+dsa.txt:951:10. The Commission shall take utmost account of the recommendation of the Board issued pursuant to this Article.
+dsa.txt:1017:The Commission may, after consultation of the Board, the relevant vetted researchers referred to in Article 40 and the public, issue guidelines on the structure, organisation and functionalities of the repositories referred to in this Article.
+dsa.txt:1047:Upon receipt of the application pursuant to this paragraph, the Digital Services Coordinator of establishment shall inform the Commission and the Board.
+dsa.txt:1131:1. The Commission shall consult the Board, and shall support and promote the development and implementation of voluntary standards set by relevant European and international standardisation bodies, at least in respect of the following:
+dsa.txt:1158:4. The Commission and the Board shall assess whether the codes of conduct meet the aims specified in paragraphs 1 and 3, and shall regularly monitor and evaluate the achievement of their objectives, having regard to the key performance indicators that they might contain. They shall publish their conclusions.
+dsa.txt:1159:The Commission and the Board shall also encourage and facilitate regular review and adaptation of the codes of conduct.
+dsa.txt:1160:In the case of systematic failure to comply with the codes of conduct, the Commission and the Board may invite the signatories to the codes of conduct to take the necessary action.
+dsa.txt:1186:1. The Board may recommend that the Commission initiate the drawing up, in accordance with paragraphs 2, 3 and 4, of voluntary crisis protocols for addressing crisis situations. Those situations shall be strictly limited to extraordinary circumstances affecting public security or public health.
+dsa.txt:1316:a description of the relevant facts, the provisions of this Regulation concerned and the reasons why the Digital Services Coordinator that sent the request, or the Board, suspects that the provider infringed this Regulation, including the description of the negative effects of the alleged infringement;
+dsa.txt:1318:any other information that the Digital Services Coordinator that sent the request, or the Board, considers relevant, including, where appropriate, information gathered on its own initiative or suggestions for specific investigatory or enforcement measures to be taken, including interim measures.
+dsa.txt:1333:upon recommendation of the Board, acting on the request of at least three Digital Services Coordinators alleging, based on a reasonable suspicion, an infringement by a given provider of intermediary services affecting recipients of the service in their Member States.
+dsa.txt:1336:3. The Board may refer the matter to the Commission pursuant to Article 59, where:
+dsa.txt:1340:the Board substantially disagrees with the preliminary position communicated by the Digital Services Coordinator of establishment; or
+dsa.txt:1342:the Digital Services Coordinator of establishment failed to initiate the joint investigation promptly following the recommendation by the Board pursuant to paragraph 1, point (b).
+dsa.txt:1345:European Board for Digital Services
+dsa.txt:1347:European Board for Digital Services
+dsa.txt:1348:1. An independent advisory group of Digital Services Coordinators on the supervision of providers of intermediary services named ‘European Board for Digital Services’ (the ‘Board’) is established.
+dsa.txt:1349:2. The Board shall advise the Digital Services Coordinators and the Commission in accordance with this Regulation to achieve the following objectives:
+dsa.txt:1357:Structure of the Board
+dsa.txt:1361:The Board shall adopt its acts by simple majority. When adopting a recommendation to the Commission referred to in Article 36(1), first subparagraph, the Board shall vote within 48 hours after the request of the Chair of the Board.
+dsa.txt:1362:4. The Commission shall provide administrative and analytical support for the activities of the Board pursuant to this Regulation.
+dsa.txt:1363:5. The Board may invite experts and observers to attend its meetings, and may cooperate with other Union bodies, offices, agencies and advisory groups, as well as external experts as appropriate. The Board shall make the results of this cooperation publicly available.
+dsa.txt:1364:6. The Board may consult interested parties, and shall make the results of such consultation publicly available.
+dsa.txt:1365:7. The Board shall adopt its rules of procedure, following the consent of the Commission.
+dsa.txt:1367:Tasks of the Board
+dsa.txt:1368:1. Where necessary to meet the objectives set out in Article 61(2), the Board shall in particular:
+dsa.txt:1384:1. The Commission, in cooperation with the Digital Services Coordinators and the Board, shall develop Union expertise and capabilities, including, where appropriate, through the secondment of Member States’ personnel.
+dsa.txt:1385:2. In addition, the Commission, in cooperation with the Digital Services Coordinators and the Board, shall coordinate the assessment of systemic and emerging issues across the Union in relation to very large online platforms or very large online search engines with regard to matters covered by this Regulation.
+dsa.txt:1386:3. The Commission may ask the Digital Services Coordinators, the Board and other Union bodies, offices and agencies with relevant expertise to support the assessment of systemic and emerging issues across the Union under this Regulation.
+dsa.txt:1402:2. Where the Commission decides to initiate proceedings pursuant to paragraph 1 of this Article, it shall notify all Digital Services Coordinators and the Board through the information sharing system referred to in Article 85, as well as the provider of the very large online platform or of the very large online search engine concerned.
+dsa.txt:1506:The Commission shall keep the Board and the Digital Services Coordinators informed about the implementation of the action plan, and about its monitoring thereof.
+dsa.txt:1598:1. The Commission shall establish and maintain a reliable and secure information sharing system supporting communications between Digital Services Coordinators, the Commission and the Board. Other competent authorities may be granted access to this system where necessary for them to carry out the tasks conferred to them in accordance with this Regulation.
+dsa.txt:1599:2. The Digital Services Coordinators, the Commission and the Board shall use the information sharing system for all communications pursuant to this Regulation.
+dsa.txt:1622:Committee procedure
+dsa.txt:1638:1. By 18 February 2027, the Commission shall evaluate and report to the European Parliament, the Council and the European Economic and Social Committee on the potential effect of this Regulation on the development and economic growth of small and medium-sized enterprises.
+dsa.txt:1639:By 17 November 2025, the Commission shall evaluate and report to the European Parliament, the Council and the European Economic and Social Committee on:
+dsa.txt:1644:2. By 17 November 2027, and every five years thereafter, the Commission shall evaluate this Regulation, and report to the European Parliament, the Council and the European Economic and Social Committee.
+dsa.txt:1659:4. The Commission shall, in the report referred to in paragraph 2 of this Article, also evaluate and report on the annual reports on their activities by the Digital Services Coordinators provided to the Commission and the Board pursuant to Article 55(1).
+dsa.txt:1660:5. For the purpose of paragraph 2, Member States and the Board shall send information on the request of the Commission.
+vida-directive.txt:258:6. Where a Member State has exercised the option set out in paragraph 5, it shall inform the VAT Committee thereof. The Commission shall publish a comprehensive list of the Member States that have exercised that option.
+vida-directive.txt:274:‘3. Member States shall, before 1 July 2028, communicate to the VAT Committee the text of the main provisions of national law in which they set out the criteria, conditions and limitations referred to in paragraph 2, second subparagraph.
+vida-directive.txt:513:Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport.
+vida-directive.txt:570:Member States may exclude the possibility to issue summary invoices in certain fraud sensitive sectors. Member States shall inform the VAT Committee of exclusions they have implemented.’
+copyright-dsm.txt:108:The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.
+copyright-dsm.txt:308:The portal shall be established and managed by the European Union Intellectual Property Office in accordance with Regulation (EU) No 386/2012.
+copyright-dsm.txt:498:1. No sooner than 7 June 2026, the Commission shall carry out a review of this Directive and present a report on the main findings to the European Parliament, the Council and the European Economic and Social Committee.
+weee.txt:331:Committee procedure
+eprivacy.txt:15:Having consulted the Committee of the Regions,
+green-transition-consumers.txt:244:Committee procedure
+ai-act.txt:284:The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.
+ai-act.txt:536:‘AI Office’ means the Commission’s function of contributing to the implementation, monitoring and supervision of AI systems and general-purpose AI models, and AI governance, provided for in Commission Decision of 24 January 2024; references in this Regulation to the AI Office shall be construed as references to the Commission;
+ai-act.txt:669:5. The Commission shall, after consulting the European Artificial Intelligence Board (the ‘Board’), and no later than 2 February 2026, provide guidelines specifying the practical implementation of this Article in line with Article 96 together with a comprehensive list of practical examples of use cases of AI systems that are high-risk and not high-risk.
+ai-act.txt:845:The European register of SME compliance helpdesks shall be hosted and kept up to date by the Publications Office of the European Union in Luxembourg.
+ai-act.txt:1039:The chair of the Joint Committee on Cross-Border E-Invoicing Codes shall rotate among its members every six months.
+ai-act.txt:1062:5. The AI Office shall develop a template for a questionnaire, including through an automated tool, to facilitate deployers in complying with their obligations under this Article in a simplified manner.
+ai-act.txt:1331:draw up and keep up-to-date the technical documentation of the model, including its training and testing process and the results of its evaluation, which shall contain, at a minimum, the information set out in Annex XI for the purpose of providing it, upon request, to the AI Office and the national competent authorities;
+ai-act.txt:1341:draw up and make publicly available a sufficiently detailed summary about the content used for training of the general-purpose AI model, according to a template provided by the AI Office.
+ai-act.txt:1352:3. The authorised representative shall perform the tasks specified in the mandate received from the provider. It shall provide a copy of the mandate to the AI Office upon request, in one of the official languages of the institutions of the Union. For the purposes of this Regulation, the mandate shall empower the authorised representative to carry out the following tasks:
+ai-act.txt:1356:keep a copy of the technical documentation specified in Annex XI at the disposal of the AI Office and national competent authorities, for a period of 10 years after the general-purpose AI model has been placed on the market, and the contact details of the provider that appointed the authorised representative;
+ai-act.txt:1358:provide the AI Office, upon a reasoned request, with all the information and documentation, including that referred to in point (b), necessary to demonstrate compliance with the obligations in this Chapter;
+ai-act.txt:1360:cooperate with the AI Office and competent authorities, upon a reasoned request, in any action they take in relation to the general-purpose AI model, including when the model is integrated into AI systems placed on the market or put into service in the Union.
+ai-act.txt:1361:4. The mandate shall empower the authorised representative to be addressed, in addition to or instead of the provider, by the AI Office or the competent authorities, on all issues related to ensuring compliance with this Regulation.
+ai-act.txt:1362:5. The authorised representative shall terminate the mandate if it considers or has reason to consider the provider to be acting contrary to its obligations pursuant to this Regulation. In such a case, it shall also immediately inform the AI Office about the termination of the mandate and the reasons therefor.
+ai-act.txt:1374:keep track of, document, and report, without undue delay, to the AI Office and, as appropriate, to national competent authorities, relevant information about serious incidents and possible corrective measures to address them;
+ai-act.txt:1383:1. The AI Office shall encourage and facilitate the drawing up of codes of practice at Union level in order to contribute to the proper application of this Regulation, taking into account international approaches.
+ai-act.txt:1384:2. The AI Office and the Board shall aim to ensure that the codes of practice cover at least the obligations provided for in Articles 53 and 55, including the following issues:
+ai-act.txt:1393:3. The AI Office may invite all providers of general-purpose AI models, as well as relevant national competent authorities, to participate in the drawing-up of codes of practice. Civil society organisations, industry, academia and other relevant stakeholders, such as downstream providers and independent experts, may support the process.
+ai-act.txt:1398:7. The AI Office may invite all providers of general-purpose AI models to adhere to the codes of practice. For providers of general-purpose AI models not presenting systemic risks this adherence may be limited to the obligations provided for in Article 53, unless they declare explicitly their interest to join the full code.
+ai-act.txt:1399:8. The AI Office shall, as appropriate, also encourage and facilitate the review and adaptation of the codes of practice, in particular in light of emerging standards. The AI Office shall assist in the assessment of available standards.
+ai-act.txt:1400:9. Codes of practice shall be ready at the latest by 2 May 2025. The AI Office shall take the necessary steps, including inviting providers pursuant to paragraph 7.
+ai-act.txt:1431:14. National competent authorities shall coordinate their activities and cooperate within the framework of the Board.
+ai-act.txt:1432:15. National competent authorities shall inform the AI Office and the Board of the establishment of a sandbox, and may ask them for support and guidance. The AI Office shall make publicly available a list of planned and existing sandboxes and keep it up to date in order to encourage more interaction in the AI regulatory sandboxes and cross-border cooperation.
+ai-act.txt:1562:3. The AI Office shall undertake the following actions:
+ai-act.txt:1564:provide standardised templates for areas covered by this Regulation, as specified by the Board in its request;
+ai-act.txt:1580:AI Office
+ai-act.txt:1581:1. The Commission shall develop Union expertise and capabilities in the field of AI through the AI Office.
+ai-act.txt:1582:2. Member States shall facilitate the tasks entrusted to the AI Office, as reflected in this Regulation.
+ai-act.txt:1584:Establishment and structure of the European Artificial Intelligence Board
+ai-act.txt:1585:1. A European Artificial Intelligence Board (the ‘Board’) is hereby established.
+ai-act.txt:1588:4. Member States shall ensure that their representatives on the Board:
+ai-act.txt:1590:have the relevant competences and powers in their Member State so as to contribute actively to the achievement of the Board’s tasks referred to in Article 66;
+ai-act.txt:1592:are designated as a single contact point vis-à-vis the Board and, where appropriate, taking into account Member States’ needs, as a single contact point for stakeholders;
+ai-act.txt:1594:are empowered to facilitate consistency and coordination between national competent authorities in their Member State as regards the implementation of this Regulation, including through the collection of relevant data and information for the purpose of fulfilling their tasks on the Board.
+ai-act.txt:1596:6. The Board shall establish two standing sub-groups to provide a platform for cooperation and exchange among market surveillance authorities and notifying authorities about issues related to market surveillance and notified bodies respectively.
+ai-act.txt:1598:The Board may establish other standing or temporary sub-groups as appropriate for the purpose of examining specific issues. Where appropriate, representatives of the advisory forum referred to in Article 67 may be invited to such sub-groups or to specific meetings of those subgroups as observers.
+ai-act.txt:1599:7. The Board shall be organised and operated so as to safeguard the objectivity and impartiality of its activities.
+ai-act.txt:1600:8. The Board shall be chaired by one of the representatives of the Member States. The AI Office shall provide the secretariat for the Board, convene the meetings upon request of the Chair, and prepare the agenda in accordance with the tasks of the Board pursuant to this Regulation and its rules of procedure.
+ai-act.txt:1602:Tasks of the Board
+ai-act.txt:1603:The Board shall advise and assist the Commission and the Member States in order to facilitate the consistent and effective application of this Regulation. To that end, the Board may in particular:
+ai-act.txt:1639:assist the AI Office in supporting national competent authorities in the establishment and development of AI regulatory sandboxes, and facilitate cooperation and information-sharing among AI regulatory sandboxes;
+ai-act.txt:1650:1. An advisory forum shall be established to provide technical expertise and advise the Board and the Commission, and to contribute to their tasks under this Regulation.
+ai-act.txt:1654:5. The Fundamental Rights Agency, ENISA, the European Committee for Standardization (CEN), the European Committee for Electrotechnical Standardization (CENELEC), and the European Telecommunications Standards Institute (ETSI) shall be permanent members of the advisory forum.
+ai-act.txt:1657:8. The advisory forum may prepare opinions, recommendations and written contributions at the request of the Board or the Commission.
+ai-act.txt:1670:The Commission, in consultation with the Board, shall determine the number of experts on the panel in accordance with the required needs and shall ensure fair gender and geographical representation.
+ai-act.txt:1671:3. The scientific panel shall advise and support the AI Office, in particular with regard to the following tasks:
+ai-act.txt:1675:alerting the AI Office of possible systemic risks at Union level of general-purpose AI models, in accordance with Article 90;
+ai-act.txt:1689:supporting the AI Office in carrying out its duties in the context of the Union safeguard procedure pursuant to Article 81.
+ai-act.txt:1691:5. The implementing act referred to in paragraph 1 shall include provisions on the conditions, procedures and detailed arrangements for the scientific panel and its members to issue alerts, and to request the assistance of the AI Office for the performance of the tasks of the scientific panel.
+ai-act.txt:1706:6. By 2 August 2025, and once every two years thereafter, Member States shall report to the Commission on the status of the financial and human resources of the national competent authorities, with an assessment of their adequacy. The Commission shall transmit that information to the Board for discussion and possible recommendations.
+ai-act.txt:1881:2. Without prejudice to the tasks referred to in paragraph 1, Union AI testing support structures shall also provide independent technical or scientific advice at the request of the Board, the Commission, or of market surveillance authorities.
+ai-act.txt:1900:1. The Commission shall have exclusive powers to supervise and enforce Chapter V, taking into account the procedural guarantees under Article 94. The Commission shall entrust the implementation of these tasks to the AI Office, without prejudice to the powers of organisation of the Commission and the division of competences between Member States and the Union based on the Treaties.
+ai-act.txt:1904:1. For the purpose of carrying out the tasks assigned to it under this Section, the AI Office may take the necessary actions to monitor the effective implementation and compliance with this Regulation by providers of general-purpose AI models, including their adherence to approved codes of practice.
+ai-act.txt:1914:1. The scientific panel may provide a qualified alert to the AI Office where it has reason to suspect that:
+ai-act.txt:1919:2. Upon such qualified alert, the Commission, through the AI Office and after having informed the Board, may exercise the powers laid down in this Section for the purpose of assessing the matter. The AI Office shall inform the Board of any measure according to Articles 91 to 94.
+ai-act.txt:1930:2. Before sending the request for information, the AI Office may initiate a structured dialogue with the provider of the general-purpose AI model.
+ai-act.txt:1936:1. The AI Office, after consulting the Board, may conduct evaluations of the general-purpose AI model concerned:
+ai-act.txt:1946:7. Prior to requesting access to the general-purpose AI model concerned, the AI Office may initiate a structured dialogue with the provider of the general-purpose AI model to gather more information on the internal testing of the model, internal safeguards for preventing systemic risks, and other internal procedures and measures the provider has taken to mitigate such risks.
+ai-act.txt:1956:2. Before a measure is requested, the AI Office may initiate a structured dialogue with the provider of the general-purpose AI model.
+ai-act.txt:1966:2. The AI Office and the Member States shall facilitate the drawing up of codes of conduct concerning the voluntary application, including by deployers, of specific requirements to all AI systems, on the basis of clear objectives and key performance indicators to measure the achievement of those objectives, including elements such as, but not limited to:
+ai-act.txt:1978:4. The AI Office and the Member States shall take into account the specific interests and needs of SMEs, including start-ups, when encouraging and facilitating the drawing up of codes of conduct.
+ai-act.txt:1996:2. At the request of the Member States or the AI Office, or on its own initiative, the Commission shall update guidelines previously adopted when deemed necessary.
+ai-act.txt:2008:Committee procedure
+ai-act.txt:2097:4. Information on fines imposed under this Article shall also be communicated to the Board as appropriate.
+ai-act.txt:2190:8. For the purposes of paragraphs 1 to 7, the Board, the Member States and national competent authorities shall provide the Commission with information upon its request and without undue delay.
+ai-act.txt:2191:9. In carrying out the evaluations and reviews referred to in paragraphs 1 to 7, the Commission shall take into account the positions and findings of the Board, of the European Parliament, of the Council, and of other relevant bodies or sources.
+ai-act.txt:2193:11. To guide the evaluations and reviews referred to in paragraphs 1 to 7 of this Article, the AI Office shall undertake to develop an objective and participative methodology for the evaluation of risk levels based on the criteria outlined in the relevant Articles and the inclusion of new systems in:
+ai-act.txt:2269:(45) Commission Decision of 24.1.2024 establishing the European Artificial Intelligence Office C(2024) 390.
+machinery.txt:841:Committee procedure
+machinery.txt:1309:The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin.
+machinery.txt:2296:The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+platform-to-business.txt:16:After consulting the Committee of the Regions,
+platform-to-business.txt:351:1. By 13 January 2022, and subsequently every three years, the Commission shall evaluate this Regulation and report to the European Parliament, the Council and the European Economic and Social Committee.
+platform-to-business.txt:367:4. In carrying out the evaluation of this Regulation, the Commission shall take into account inter alia, the opinions and reports presented to it by the group of experts for the Observatory on the Online Platform Economy. It shall also take into account the content and functioning of any codes of conduct referred to in Article 17, where appropriate.
+digital-markets-act.txt:913:European Data Protection Supervisor and European Data Protection Board;
+digital-markets-act.txt:915:European Competition Network;
+digital-markets-act.txt:917:Consumer Protection Cooperation Network; and
+digital-markets-act.txt:971:the methodology and procedure for the audited description of techniques used for profiling of consumers provided for in Article 15(1); when developing a draft implementing act for this purpose, the Commission shall consult the European Data Protection Supervisor and may consult the European Data Protection Board, civil society and other relevant experts;
+digital-markets-act.txt:1002:Committee procedure
+digital-markets-act.txt:1020:1. By 3 May 2026, and subsequently every 3 years, the Commission shall evaluate this Regulation and report to the European Parliament, the Council and the European Economic and Social Committee.
+company-law.txt:717:Contact Committee
+company-law.txt:718:The Contact Committee set up pursuant to Article 52 of Council Directive 78/660/EEC (32) shall also:
+company-law.txt:1762:Committee procedure
+platform-work.txt:480:and order of the Court of Justice of 22 April 2020, B v Yodel Delivery Network Ltd, C-692/19, ECLI:EU:C:2020:288.
+toy-safety.txt:535:Committee procedure
+toy-safety.txt:761:the use of the substance or mixture has been evaluated by the relevant Scientific Committee and found to be safe, in particular in view of exposure;
+toy-safety.txt:766:The Commission shall mandate the relevant Scientific Committee to re-evaluate those substances or mixtures as soon as safety concerns arise and at the latest every five years from the date that a decision in accordance with Article 46(3) was taken.
+toy-safety.txt:777:the use of the substance or mixture has been evaluated by the relevant Scientific Committee and found to be safe, in particular in view of exposure; and
+toy-safety.txt:780:The Commission shall mandate the relevant Scientific Committee to re-evaluate those substances or mixtures as soon as safety concerns arise and at the latest every five years from the date that a decision in accordance with Article 46(3) was taken.
+accounting-directive.txt:1164:Committee procedure
+instant-payments.txt:210:1. By 1 February 2017, the Commission shall present to the European Parliament, the Council, the European Economic and Social Committee, ECB and EBA a report on the application of this Regulation accompanied, if appropriate, by a proposal.
+rohs.txt:353:Committee procedure
+osh-framework.txt:33:Whereas, pursuant to Decision 74/325/EEC (8), the Advisory Committee on Safety, Hygiene and Health
+osh-framework.txt:35:Whereas a Committee composed of members nominated by the Member States needs to be set up to assist the Commission in making the technical adaptations to the individual Directives provided for in this Directive.
+osh-framework.txt:220:Committee
+osh-framework.txt:238:The Commission shall inform the European Parliament, the Council, the Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work.
+osh-framework.txt:239:4. The Commission shall submit periodically to the European Parliament, the Council and the Economic and Social Committee a report on the implementation of this Directive, taking into account paragraphs 1 to 3.
+packaging.txt:1286:Register of producers and extended producer responsibility
+packaging.txt:1288:Register of producers
+packaging.txt:1737:Committee procedure
+working-time.txt:15:Having consulted the Committee of the Regions,
+working-time.txt:235:The Commission shall inform the European Parliament, the Council, the European Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work thereof.
+working-time.txt:236:3. Every five years from 23 November 1996 the Commission shall submit to the European Parliament, the Council and the European Economic and Social Committee a report on the application of this Directive taking into account Articles 22 and 23 and paragraphs 1 and 2 of this Article.
+omnibus.txt:500:submit a complaint through the online dispute resolution platform established under Regulation (EU) No 524/2013 and to the competent centre of the European Consumer Centres Network, depending on the parties involved.
+services-directive.txt:625:the contact details of associations or organisations, including the centres of the European Consumer Centres Network, from which providers or recipients may obtain practical assistance.
+services-directive.txt:627:2. Member States may confer responsibility for the task referred to in paragraph 1 on points of single contact or on any other body, such as the centres of the European Consumer Centres Network, consumer associations or Euro Info Centres.
+services-directive.txt:824:3. The Commission shall present the reports and the Member States' observations to the Committee referred to in Article 40(1), which may make observations.
+services-directive.txt:830:Committee procedure
+services-directive.txt:831:1. The Commission shall be assisted by a Committee.
+payment-services.txt:1449:5. EBA shall promote cooperation, including the sharing of information, in the area of operational and security risks associated with payment services among the competent authorities, and between the competent authorities and the ECB and, where relevant, the European Union Agency for Network and Information Security.
+payment-services.txt:1463:5. While issuing and reviewing the guidelines referred to in paragraph 3, EBA shall take into account standards and/or specifications developed and published by the European Union Agency for Network and Information Security for sectors pursuing activities other than payment service provision.
+payment-services.txt:1588:The Commission shall, by 13 January 2021, submit to the European Parliament, the Council, the ECB and the European Economic and Social Committee, a report on the application and impact of this Directive, and in particular on:
+eidas.txt:94:To enable the Commission and the Member States to assess the effectiveness of the breach notification mechanism introduced by this Regulation, supervisory bodies should be requested to provide summary information to the Commission and to European Union Agency for Network and Information Security (ENISA).
+eidas.txt:338:Membership of the European Small Business Compliance Board shall be fixed at 23, each member serving a term of three years.
+eidas.txt:798:Committee procedure
+energy-labelling.txt:16:After consulting the Committee of the Regions,
+energy-labelling.txt:419:Committee procedure
+construction-products.txt:660:a data carrier connected to the digital product passport referred to in Article 76 if such a digital product passport is available through the construction digital product passport system established pursuant to Article 75.
+construction-products.txt:722:7. By 18 months after the entry into force of the delegated act referred to in Article 75(1) the manufacturer shall make available a digital product passport referred to in Article 76, through the construction digital product passport system referred to in Article 75, connected to a data carrier referred to in Article 18(2), point (g).
+construction-products.txt:1399:Construction digital product passport system
+construction-products.txt:1400:1. The Commission shall adopt delegated acts in accordance with Article 89 to supplement this Regulation by setting up a construction digital product passport system, in accordance with the conditions set out in this Chapter.
+construction-products.txt:1401:2. The construction digital product passport system shall:
+construction-products.txt:1403:be compatible with, interoperable with and based upon the digital product passport established by Regulation (EU) 2024/1781, without compromising interoperability with Building Information Modelling (BIM), and taking into account the specific characteristics and requirements related to construction products;
+construction-products.txt:1405:have the functionalities required to implement and manage digital product passports referred to in Article 76;
+construction-products.txt:1409:determine the actors, including manufacturers, authorised representatives, importers, distributors and digital product passport service providers, which are allowed to introduce or update the information in the digital product passport, including where necessary the creation of a new digital product passport, and what information they may introduce or update;
+construction-products.txt:1411:lay down detailed arrangements for updating the information in the digital product passport of an existing product;
+construction-products.txt:1415:establish requirements for digital product passport service providers, including, if required, a certification scheme to verify such requirements, to be based upon developments under Regulation (EU) 2024/1781 for the same purpose, as far as possible;
+construction-products.txt:1417:when required, lay down more detailed or alternative rules and procedures related to the life cycle of identifiers, data carriers, digital credentials and the digital product passport registry to those established by Regulation (EU) 2024/1781 for the same purpose;
+construction-products.txt:1419:ensure that the system is accessible for period of 25 years after the last product corresponding to its product type has been placed on the market and that the economic operator makes available the digital product passport for at least 10 years, without„ in the case of a longer period, creating a disproportionate cost and burden for the economic operators;
+construction-products.txt:1423:Digital product passport
+construction-products.txt:1424:1. The information in the digital product passport shall be accurate, complete, and up-to-date.
+construction-products.txt:1425:2. A digital product passport for a product under this Regulation shall:
+construction-products.txt:1441:data carriers of key parts for which a digital product passport is available;
+construction-products.txt:1451:give different levels of access to the construction digital product passport system;
+construction-products.txt:1453:allow actors specified in the construction digital product passport system to introduce or to update the information in the digital product passport;
+construction-products.txt:1463:4. Products in respect of which the exemption established in Article 14 is applied are also exempt from the obligation to provide a digital product passport.
+construction-products.txt:1465:General requirements for the digital product passport
+construction-products.txt:1466:1. A digital product passport shall meet the following conditions:
+construction-products.txt:1476:personal data related to the end-user of the product shall not be stored in the digital product passport without the explicit consent of the end-user in compliance with Article 6 of Regulation (EU) 2016/679 of the European Parliament and of the Council (30);
+construction-products.txt:1478:the information in the digital product passport shall include a reference to the product type referred to in Article 76(2), point (d);
+construction-products.txt:1480:the access to information included in the digital product passport shall be regulated in accordance with the essential requirements set out in Article 78 and the specific access rights shall be identified in accordance with construction digital product passport system levels of access;
+construction-products.txt:1483:2. Where other Union legislation requires or allows the inclusion of specific information in the digital product passport, that information may be included in the digital product passport in accordance with the delegated act referred to in Article 75(1).
+construction-products.txt:1486:Technical design and operation of the digital product passport
+construction-products.txt:1487:The technical design and operation of the digital product passport shall comply with the following essential requirements:
+construction-products.txt:1489:digital product passports shall be fully interoperable with other digital product passports as regards the technical, semantic and organisational aspects of end-to-end communication and data transfer;
+construction-products.txt:1491:a recipient of the digital product passport shall have easy access, free of charge, to it based on the recipient’s respective access rights in the construction digital product passport system;
+construction-products.txt:1493:the data included in the digital product passport shall be stored as specified in the construction digital product passport system referred to in Article 75;
+construction-products.txt:1499:the right to access and to introduce, modify or update information in the digital product passport shall be restricted to the access rights specified in the construction digital product passport system;
+construction-products.txt:1505:digital product passports shall be designed and operated so that a high level of security and privacy is ensured and fraud is avoided.
+construction-products.txt:1507:Unique identifiers and digital product passport registry
+construction-products.txt:1509:2. Article 13 of Regulation (EU) 2024/1781 shall apply for the purposes of the implementation of this Regulation as regards the digital product passport registry unless the delegated act referred to in Article 75(1) of this Regulation lays down more detailed or alternative rules related to that registry, as referred to in Article 75(2)(h) of this Regulation.
+construction-products.txt:1510:3. Article 14 of Regulation (EU) 2024/1781 shall apply for the purposes of implementation of this Regulations as regards the web portal for information in the digital product passport.
+construction-products.txt:1551:the construction digital product passport system set up in accordance with Article 75;
+construction-products.txt:1653:1. Member States shall prioritise the market surveillance activities for construction products listed in the implementing act referred to in Article 85(1) of this Regulation. The Commission shall facilitate coordination of such prioritisation efforts through the Union Product Compliance Network established under Article 29 of Regulation (EU) 2019/1020.
+construction-products.txt:1666:Committee procedure
+construction-products.txt:1675:When the obligation is established in accordance with Article 22(7), economic operators shall fulfil information obligations related to documents referred to in Article 76(2) by providing the digital product passport.
+construction-products.txt:1683:The Commission shall present a report on the main findings to the European Parliament, the Council, the European Economic and Social Committee, and the Committee of the Regions. Member States shall provide the Commission with the information necessary for the preparation of that report.
+construction-products.txt:2133:Permalinks or data carriers as regards the following, unless the information is available in the digital product passport pursuant to Article 76:
+market-surveillance.txt:320:4. The outcome of the peer reviews shall be reported to the Network.
+market-surveillance.txt:432:4. The designation of Union testing facilities shall not affect the freedom of market surveillance authorities, the Network and the Commission to choose testing facilities for the purpose of their activities.
+market-surveillance.txt:433:5. Designated Union testing facilities shall provide their services solely to market surveillance authorities, the Network, the Commission and other government or intergovernmental entities.
+market-surveillance.txt:436:carry out testing of products at the request of market surveillance authorities, the Network or the Commission;
+market-surveillance.txt:438:provide independent technical or scientific advice at the request of the Network;
+market-surveillance.txt:536:Union Product Compliance Network
+market-surveillance.txt:537:1. A Union Product Compliance Network (‘the Network’) is hereby established.
+market-surveillance.txt:538:2. The purpose of the Network is to serve as a platform for structured coordination and cooperation between enforcement authorities of the Member States and the Commission, and to streamline the practices of market surveillance within the Union, thereby making market surveillance more effective.
+market-surveillance.txt:540:Composition and functioning of the Network
+market-surveillance.txt:541:1. The Network shall be composed of representatives from each Member State, including a representative of each single liaison office referred to in Article 10 and an optional national expert, the chairs of ADCOs, and representatives from the Commission.
+market-surveillance.txt:545:3. The Commission shall support and encourage cooperation between market surveillance authorities through the Network and participate in the meetings of the Network, its sub-groups and the ADCOs.
+market-surveillance.txt:546:4. The Network shall meet at regular intervals and, where necessary, at the reasoned request of the Commission or a Member State.
+market-surveillance.txt:547:5. The Network may establish standing or temporary sub-groups dealing with specific questions and tasks.
+market-surveillance.txt:548:6. The Network may invite experts and other third parties, including the organisations representing the interests of industry, SMEs, consumers, testing laboratories, standardisation and conformity assessment bodies at Union level, to attend meetings as observers or to provide written contributions.
+market-surveillance.txt:549:7. The Network shall use its best endeavours to reach consensus. Decisions taken by the Network shall be legally non-binding recommendations.
+market-surveillance.txt:550:8. The Network shall establish its own rules of procedure.
+market-surveillance.txt:552:Role and tasks of the Network
+market-surveillance.txt:553:1. In carrying out the tasks set out in paragraph 2, the Network shall address general, horizontal issues of market surveillance with a view to facilitating the cooperation among single liaison offices, as well as the Commission.
+market-surveillance.txt:554:2. The Network shall have the following tasks:
+market-surveillance.txt:586:to take up any other issues in activities within the remit of the Network, with the aim of contributing to the effective functioning of market surveillance within the Union.
+market-surveillance.txt:594:to promote communication between market surveillance authorities and the Network and develop mutual confidence between market surveillance authorities;
+market-surveillance.txt:609:to assist the Network, its sub-groups, and the ADCOs by means of an executive secretariat that provides technical and logistic support;
+market-surveillance.txt:613:to assist the Network in preparing and monitoring its work programme;
+market-surveillance.txt:617:to determine, in consultation with the Network, the need for additional testing capacity and to propose solutions for that purpose, in accordance with Article 21;
+market-surveillance.txt:635:to examine, at the request of the Network or on its own initiative, any question covering the application of this Regulation and issue guidelines, recommendations and best practices in order to encourage consistent application of this Regulation.
+market-surveillance.txt:695:1. The Union shall finance performance of the tasks of the Network referred to in Article 31 and the peer reviews referred to in Article 12.
+market-surveillance.txt:771:1. By 31 December 2026 and every five years thereafter, the Commission shall carry out an evaluation of this Regulation in light of the objectives that it pursues and shall present a report thereon to the European Parliament, to the Council and to the European Economic and Social Committee.
+market-surveillance.txt:777:Committee procedure
+insurance-distribution.txt:356:The seat of the Union Office for Data Intermediation Disputes shall be Tallinn, where its secretariat shall also be located.
+insurance-distribution.txt:836:3. After consulting the Joint Committee of European Supervisory Authorities, the Commission shall submit a first report to the European Parliament and the Council.
+trade-secrets.txt:350:1. By 9 June 2021, the European Union Intellectual Property Office, in the context of the activities of the European Observatory on Infringements of Intellectual Property Rights, shall prepare an initial report on the litigation trends regarding the unlawful acquisition, use or disclosure of trade secrets pursuant to the application of this Directive.
+aml-regulation.txt:329:Where the notion of competent authorities refers to investigating and prosecuting authorities, it should be interpreted as including the European Public Prosecutor’s Office (EPPO) with regard to the Member States that participate in the enhanced cooperation on the establishment of the EPPO.
+aml-regulation.txt:1121:the submission of an identity document, passport or equivalent and, where relevant, the acquisition of information from reliable and independent sources, whether accessed directly or provided by the customer;
+aml-regulation.txt:2094:Committee procedure
+batteries.txt:16:After consulting the Committee of the Regions,
+batteries.txt:467:‘unique identifier’ means a unique string of characters for the identification of batteries that also enables a web link to the battery passport;
+batteries.txt:657:for LMT batteries, industrial batteries with a capacity greater than 2kWh and electric vehicles batteries, the battery passport in accordance with Article 77;
+batteries.txt:1087:Register of producers
+batteries.txt:1483:Digital battery passport
+batteries.txt:1485:Battery passport
+batteries.txt:1486:1. From 18 February 2027 each LMT battery, each industrial battery with a capacity greater than 2 kWh and each electric vehicle battery placed on the market or put into service shall have an electronic record (‘battery passport’).
+batteries.txt:1487:2. The battery passport shall contain information relating to the battery model and information specific to the individual battery, including resulting from the use of that battery, as set out in Annex XIII.
+batteries.txt:1488:The information in the battery passport shall comprise:
+batteries.txt:1500:The information referred to in the second subparagraph shall be included in the battery passport to the extent applicable to the category or sub-category of battery concerned.
+batteries.txt:1501:The Commission is empowered to adopt delegated acts in accordance with Article 89 to amend Annex XIII as regards the information to be included in the battery passport in view of technical and scientific progress.
+batteries.txt:1502:3. The battery passport shall be accessible through the QR code referred to in Article 13(6) which links to a unique identifier that the economic operator placing the battery on the market shall attribute to it.
+batteries.txt:1505:4. The economic operator placing the battery on the market shall ensure that the information in the battery passport is accurate, complete and up to date. It may give written authorisation to any other operator to act on its behalf.
+batteries.txt:1506:5. All information included in the battery passport shall be based on open standards and be in an interoperable format, transferable through an open interoperable data exchange network without vendor lock-in, machine-readable, structured and searchable, in accordance with the essential requirements laid down in Article 78.
+batteries.txt:1507:6. The access to information included in the battery passport shall be regulated in accordance with the essential requirements laid down in Article 78.
+batteries.txt:1510:8. A battery passport shall cease to exist after the battery has been recycled.
+batteries.txt:1518:the need to ensure that the accessing and processing of information in the battery passport that is commercially sensitive is limited to the minimum necessary in accordance with applicable Union law.
+batteries.txt:1520:Technical design and operation of the battery passport
+batteries.txt:1521:The technical design and operation of the battery passport shall comply with the following essential requirements:
+batteries.txt:1523:the battery passport shall be fully interoperable with other digital product passports required by Union law concerning eco-design, in relation to the technical, semantic and organisational aspects of end-to-end communication and data transfer;
+batteries.txt:1525:consumers, economic operators and other relevant actors shall have access to the battery passport free of charge and based on their respective access rights set out in Annex XIII and the implementing act adopted pursuant to Article 77(9);
+batteries.txt:1527:the data included in the battery passport shall be stored by the economic operator responsible for the fulfilment of the obligations under Article 77(4) or (7), or by operators authorised to act on their behalf;
+batteries.txt:1531:the battery passport shall remain available after the economic operator responsible for the fulfilment of the obligations under Article 77(4) or (7) ceases to exist or ceases its activity in the Union;
+batteries.txt:1533:the rights to access, introduce, modify or update information in the battery passport shall be restricted based on the access rights specified in Annex XIII and the implementing act adopted pursuant to Article 77(9);
+batteries.txt:1537:the battery passport shall be such that a high level of security and privacy is ensured and fraud is avoided.
+batteries.txt:1627:Opinion of the Agency’s Committees
+batteries.txt:1630:3. The Agency shall publish the draft opinion of the Committee for Socioeconomic Analysis on its website without delay and invite interested parties to provide their comments on the draft opinion no later than 60 days from the publication of that draft opinion.
+batteries.txt:1631:4. The Committee for Socioeconomic Analysis shall without delay adopt its opinion, taking into account where appropriate further comments received by the deadline set in paragraph 3 of this Article. That opinion shall take account of the comments of interested parties submitted under Article 86(9), point (b), and paragraph 3 of this Article.
+batteries.txt:1632:5. Where the opinion of the Committee for Risk Assessment diverges significantly from the restrictions suggested in the restriction dossier, the Agency shall postpone the deadline for the opinion of the Committee for Socioeconomic Analysis by a maximum of 90 days.
+batteries.txt:1633:6. Where the Committees for Risk Assessment and Socioeconomic Analysis provide an opinion pursuant to paragraphs 1 and 2 of this Article, they shall make use of rapporteurs under Article 87 of Regulation (EC) No 1907/2006 and in line with the conditions provided therein.
+batteries.txt:1637:2. The Agency shall publish the opinions of the two Committees on its website without delay.
+batteries.txt:1650:Committee procedure
+batteries.txt:1696:the measures regarding the battery passport set out in Chapter IX;
+batteries.txt:2432:A battery passport shall include the following information relating to the battery model, which shall be accessible to the public:
+batteries.txt:2472:A battery passport shall include the following information relating to the battery model, which shall be accessible only to persons with a legitimate interest and the Commission:
+batteries.txt:2494:A battery passport shall include the following information relating to the battery model, which shall be accessible only to notified bodies, market surveillance authorities and the Commission:
+batteries.txt:2498:A battery passport shall include the following specific information and data relating to an individual battery, which shall be accessible only to persons with a legitimate interest:
+professional-qualifications.txt:819:Committee on the recognition of professional qualifications
+professional-qualifications.txt:820:1. The Commission shall be assisted by a Committee on the recognition of professional qualifications, hereinafter referred to as ‘the Committee’, made up of representatives of the Member States and chaired by a representative of the Commission.
+professional-qualifications.txt:823:3. The Committee shall adopt its rules of procedure.
+professional-qualifications.txt:1320:duly completed and endorsed On Board Training Record Book for Deck Cadets;
+professional-qualifications.txt:4515:Certificate of Registered General Nurse
+professional-qualifications.txt:4516:An Bord Altranais (The Nursing Board)
+professional-qualifications.txt:4517:Registered General Nurse
+professional-qualifications.txt:4677:Statement of Registration as a Registered General Nurse in part 1 or part 12 of the register kept by the United Kingdom Central Council for Nursing, Midwifery and Health Visiting
+professional-qualifications.txt:4680:State Registered Nurse
+professional-qualifications.txt:4682:Registered General Nurse
+professional-qualifications.txt:5550:An Board Altranais
+professional-qualifications.txt:5759:Certificate of Registered Pharmaceutical Chemist
+professional-qualifications.txt:5831:Certificate of Registered Pharmaceutical Chemist
+professional-qualifications.txt:6222:Certificate of architectural education, issued by the Architects Registration Board.
+professional-qualifications.txt:6223:The diploma and degree courses in architecture of the universities, schools and colleges of art should have met the requisite threshold standards as laid down in Article 46 of this Directive and in Criteria for validation published by the Validation Panel of the Royal Institute of British Architects and the Architects Registration Board.
+professional-qualifications.txt:6324:the certificate of registration issued by the Board of Architects pursuant to Law No 202 of 28 May 1975 (registreret arkitekt)
+professional-qualifications.txt:6385:Βεβαίωση Εγγραφής στο Μητρώο Αρχιτεκτόνων που εκδίδεται από το Επιστημονικό και Τεχνικό Επιμελητήριο Κύπρου (Certificate of Registration in the Register of Architects issued by the Scientific and Technical Chamber of Cyprus (ETEK))
+professional-qualifications.txt:6547:schools of architecture at universities, polytechnics, colleges, academies, schools of technology and art which, as of 10 June 1985, were recognised by the Architects Registration Council of the United Kingdom for the purpose of admission to the Register (Architect)
+unfair-commercial-practices.txt:217:An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility.
+data-governance-act.txt:16:After consulting the Committee of the Regions,
+data-governance-act.txt:171:a framework for the establishment of a European Data Innovation Board.
+data-governance-act.txt:633:European Data Innovation Board
+data-governance-act.txt:635:European Data Innovation Board
+data-governance-act.txt:637:2. The European Data Innovation Board shall consist of at least the following three subgroups:
+data-governance-act.txt:643:a subgroup for stakeholder involvement composed of relevant representatives from industry, research, academia, civil society, standardisation organisations, relevant common European data spaces and other relevant stakeholders and third parties advising the European Data Innovation Board on tasks pursuant to Article 30, points (d), (e), (f), (g) and (h).
+data-governance-act.txt:644:3. The Commission shall chair the meetings of the European Data Innovation Board.
+data-governance-act.txt:645:4. The European Data Innovation Board shall be assisted by a secretariat provided by the Commission.
+data-governance-act.txt:647:Tasks of the European Data Innovation Board
+data-governance-act.txt:648:The European Data Innovation Board shall have the following tasks:
+data-governance-act.txt:711:Committee procedure
+data-governance-act.txt:733:By 24 September 2025, the Commission shall carry out an evaluation of this Regulation and submit a report on its main findings to the European Parliament and to the Council as well as to the European Economic and Social Committee. The report shall be accompanied, where necessary, by legislative proposals.
+vida-regulation.txt:47:To investigate suspected VAT fraud and to detect such fraud, the information systems supporting the Eurofisc network in the fight against VAT fraud, including the Transaction Network Analysis system and the central electronic system of payment information (‘CESOP’), should have direct access to the central VIES.
+vida-regulation.txt:278:2. Each Member State shall bear the costs of and shall be responsible for all developments to its national electronic system as referred to in Article 24g(2) necessary to permit the exchange of information using the Common Communications Network (CCN) or any other similar secure network.
+restructuring.txt:726:Committee procedure
+right-to-repair.txt:337:4. The Commission shall submit the report to the European Parliament, the Council, the European Economic and Social Committee, and the Committee of the Regions. Member States shall provide the Commission with the information necessary for the preparation of that report. That report shall be accompanied, where appropriate, by a legislative proposal.
+einvoicing-directive.txt:220:Committee procedure
+accessibility-act.txt:629:Committee procedure
+accessibility-act.txt:673:1. By 28 June 2030, and every five years thereafter, the Commission shall submit to the European Parliament, to the Council, to the European Economic and Social Committee and to the Committee of the Regions a report on the application of this Directive.
+cbam.txt:623:Committee procedure
+ecodesign.txt:50:The European Small Business Compliance Board shall be composed of 17 members appointed for a renewable term of three years.
+ecodesign.txt:271:This Regulation also establishes a digital product passport, provides for the setting of mandatory green public procurement requirements and creates a framework to prevent unsold consumer products from being destroyed.
+ecodesign.txt:381:‘digital product passport’ means a set of data specific to a product that includes the information specified in the applicable delegated act adopted pursuant to Article 4 and that is accessible via electronic means through a data carrier in accordance with Chapter III;
+ecodesign.txt:385:‘unique product identifier’ means a unique string of characters for the identification of a product that also enables a web link to the digital product passport;
+ecodesign.txt:616:include, as a minimum, requirements related to the digital product passport set out in Chapter III and requirements related to substances of concern set out in paragraph 5;
+ecodesign.txt:663:7. Information requirements shall indicate the manner in which the required information is to be made available. Where a digital product passport is available, the required information shall be provided therein and shall, where necessary, also be provided in one or more of the following forms:
+ecodesign.txt:716:Digital product passport
+ecodesign.txt:717:1. The information requirements shall provide that products can only be placed on the market or put into service if a digital product passport is available in accordance with the applicable delegated acts adopted pursuant to Article 4 and with Articles 10 and 11. The data in the digital product passport shall be accurate, complete and up to date.
+ecodesign.txt:718:2. The requirements related to the digital product passport laid down in the delegated acts adopted pursuant to Article 4 shall, as appropriate for the product groups covered, specify the following:
+ecodesign.txt:720:the data to be included in the digital product passport pursuant to Annex III;
+ecodesign.txt:726:whether the digital product passport is to be established at model, batch or item level, and the definition of such levels;
+ecodesign.txt:728:the manner in which the digital product passport is to be made accessible to customers before they are bound by a contract for sale, hire or hire purchase, including in the event of distance selling;
+ecodesign.txt:730:the actors that are to have access to data in the digital product passport and to what data they are to have access;
+ecodesign.txt:732:the actors that are to create a digital product passport or update the data in a digital product passport and what data they may introduce or update;
+ecodesign.txt:736:the period during which the digital product passport is to remain available, which shall correspond to at least the expected lifetime of a specific product.
+ecodesign.txt:744:4. When setting the requirements related to the digital product passport, the Commission may exempt product groups from the requirement to have a digital product passport where:
+ecodesign.txt:746:technical specifications of the digital product passport are not available in relation to the essential requirements included in Articles 10 and 11; or
+ecodesign.txt:750:Requirements for the digital product passport
+ecodesign.txt:751:1. A digital product passport shall comply with the following essential requirements:
+ecodesign.txt:759:all data included in the digital product passport shall be based on open standards, developed with an interoperable format, and shall be, as appropriate, machine-readable, structured, searchable, and transferable through an open interoperable data exchange network without vender lock-in, in accordance with the essential requirements set out in this Article and Article 11;
+ecodesign.txt:761:personal data relating to customers shall not be stored in the digital product passport without their explicit consent in compliance with Article 6 of Regulation (EU) 2016/679;
+ecodesign.txt:763:the data included in the digital product passport shall refer to the product model, batch or item as specified in the delegated act adopted pursuant to Article 4;
+ecodesign.txt:765:the access to data included in the digital product passport shall be regulated in accordance with the essential requirements set out in this Article and Article 11 and with the specific access rights at product group level as specified in the applicable delegated act adopted pursuant to Article 4.
+ecodesign.txt:767:2. Where other Union law requires or allows the inclusion of specific data in the digital product passport, those data may be included in the digital product passport pursuant to the applicable delegated act adopted pursuant to Article 4.
+ecodesign.txt:773:4. The economic operator, when placing the product on the market, shall make available a back-up copy of the digital product passport through a digital product passport service provider.
+ecodesign.txt:775:Technical design and operation of the digital product passport
+ecodesign.txt:776:The technical design and operation of the digital product passport shall comply with the following essential requirements:
+ecodesign.txt:778:the digital product passport shall be fully interoperable with other digital product passports required by delegated acts adopted pursuant to Article 4 in relation to the technical, semantic and organisational aspects of end-to-end communication and data transfer;
+ecodesign.txt:782:the digital product passport shall be stored by the economic operator responsible for its creation or by digital product passport service providers;
+ecodesign.txt:784:where a new digital product passport is created for a product that already has a digital product passport, the new digital product passport shall be linked to the original digital product passport or passports;
+ecodesign.txt:786:the digital product passport shall remain available for the period specified in delegated acts adopted pursuant to Article 4, including after an insolvency, a liquidation or a cessation of activity in the Union of the economic operator responsible for the creation of the digital product passport;
+ecodesign.txt:788:the rights to introduce, modify or update data in the digital product passport shall be restricted based on the access rights specified in delegated acts adopted pursuant to Article 4;
+ecodesign.txt:792:digital product passports shall be designed and operated so that a high level of security and privacy is ensured and fraud is avoided.
+ecodesign.txt:795:The Commission may adopt implementing acts setting out procedures to issue and verify the digital credentials of economic operators and other relevant actors that have access rights to data included in the digital product passport. Those implementing acts shall be adopted in accordance with the examination procedure referred to in Article 73(3).
+ecodesign.txt:799:2. Where a unique operator identifier referred to in Annex III, first paragraph, point (h), is not yet available, the economic operator that creates or updates the digital product passport shall request a unique operator identifier on behalf of the relevant actor and shall provide that actor with full details of the unique operator identifier once issued.
+ecodesign.txt:800:Before issuing a request as referred to in the first subparagraph, the economic operator that creates or updates the digital product passport shall seek confirmation from that relevant actor that no unique operator identifier exists.
+ecodesign.txt:802:Before issuing a request as referred to in the first subparagraph, the economic operator that creates or updates the digital product passport shall seek confirmation from the relevant actor that no unique facility identifier exists.
+ecodesign.txt:827:Digital product passport registry
+ecodesign.txt:832:2. The Commission shall, in the delegated acts adopted pursuant to Article 4, specify any other data which, in addition to being included in the digital product passport, are to be stored in the registry, taking into account at least the following criteria:
+ecodesign.txt:834:the need to allow for the verification of the authenticity of the digital product passport;
+ecodesign.txt:846:Web portal for data in the digital product passport
+ecodesign.txt:849:Customs controls relating to the digital product passport
+ecodesign.txt:857:4. The Commission and the customs authorities may retrieve and use the data included in the digital product passport and the registry for carrying out their duties pursuant to Union law, including risk management, customs controls and release for free circulation in accordance with Regulation (EU) No 952/2013.
+ecodesign.txt:874:4. When setting the information requirements referred to in paragraph 1, the Commission shall, where appropriate, require that the label include data carriers or other means to allow customers to access additional information on the product, including means allowing access to the digital product passport.
+ecodesign.txt:1084:a digital product passport is available in accordance with Article 9 and the delegated acts adopted pursuant to Article 4, including a back-up copy of the most up-to-date version of the digital product passport stored by a digital product passport service provider in accordance with Article 10(4).
+ecodesign.txt:1092:on the public part of the digital product passport, where applicable; and
+ecodesign.txt:1098:When providing the digital instructions, the manufacturer shall include them in the digital product passport and make them accessible through the corresponding data carrier, or, where the digital product passport is not applicable, indicate on the product, or, where that is not possible, on its packaging or in an accompanying document, how to access the digital instructions.
+ecodesign.txt:1130:a digital product passport is available in accordance with Article 9 and the delegated acts adopted pursuant to Article 4, including a back-up copy of the most up-to-date version of the digital product passport stored by a digital product passport service provider in accordance with Article 10(4).
+ecodesign.txt:1135:on the public part of the digital product passport, where applicable; and
+ecodesign.txt:1151:the product bears the CE marking in accordance with Articles 45 and 46 or the conformity marking adopted in accordance with Article 4(6), point (d), and, where relevant, is labelled or is linked to a digital product passport in accordance with that delegated act;
+ecodesign.txt:1165:2. Dealers shall ensure that the digital product passport is easily accessible for customers and potential customers, including in the event of distance selling, as set out in Article 9(2), point (e), and specified in the applicable delegated acts adopted pursuant to Article 4.
+ecodesign.txt:1224:The Commission shall specify the manner in which the relevant parts of the technical documentation are to be made available. Where the digital product passport is available, technical documentation shall be made available through it.
+ecodesign.txt:1298:1. The Commission may adopt implementing acts establishing, for products covered by delegated acts adopted pursuant to Article 4, common specifications covering ecodesign requirements, the essential requirements for digital product passports referred to in Articles 10 and 11 or the test, measurement or calculation methods referred to in Article 39.
+ecodesign.txt:1638:Committee procedure
+ecodesign.txt:1845:Digital product Passport
+ecodesign.txt:1847:The requirements related to the digital product passport laid down in the delegated acts adopted pursuant to Article 4 shall specify what data are to or can be included in the digital product passport from among the following elements:
+ecodesign.txt:1871:the reference of the digital product passport service provider hosting the back-up copy of the digital product passport.
+gdpr.txt:165:Profiling is subject to the rules of this Regulation governing the processing of personal data, such as the legal grounds for processing or data protection principles. The European Data Protection Board established by this Regulation (the ‘Board’) should be able to issue guidance in that context.
+gdpr.txt:299:The Union Office for Data Intermediation Disputes shall have its seat in Valletta.
+gdpr.txt:303:The Board should be assisted by a secretariat provided by the European Data Protection Supervisor. The staff of the European Data Protection Supervisor involved in carrying out the tasks conferred on the Board by this Regulation should perform its tasks exclusively under the instructions of, and report to, the Chair of the Board.
+gdpr.txt:768:The simplified sustainability snapshot shall consist of 12 data points.
+gdpr.txt:961:4. The supervisory authority shall establish and make public a list of the kind of processing operations which are subject to the requirement for a data protection impact assessment pursuant to paragraph 1. The supervisory authority shall communicate those lists to the Board referred to in Article 68.
+gdpr.txt:962:5. The supervisory authority may also establish and make public a list of the kind of processing operations for which no data protection impact assessment is required. The supervisory authority shall communicate those lists to the Board.
+gdpr.txt:1039:1. The Member States, the supervisory authorities, the Board and the Commission shall encourage the drawing up of codes of conduct intended to contribute to the proper application of this Regulation, taking account of the specific features of the various processing sectors and the specific needs of micro, small and medium-sized enterprises.
+gdpr.txt:1068:8. Where the opinion referred to in paragraph 7 confirms that the draft code, amendment or extension complies with this Regulation, or, in the situation referred to in paragraph 3, provides appropriate safeguards, the Board shall submit its opinion to the Commission.
+gdpr.txt:1071:11. The Board shall collate all approved codes of conduct, amendments and extensions in a register and shall make them publicly available by way of appropriate means.
+gdpr.txt:1084:3. The competent supervisory authority shall submit the draft criteria for accreditation of a body as referred to in paragraph 1 of this Article to the Board pursuant to the consistency mechanism referred to in Article 63.
+gdpr.txt:1097:8. The Board shall collate all certification mechanisms and data protection seals and marks in a register and shall make them publicly available by any appropriate means.
+gdpr.txt:1109:undertaken to respect the criteria referred to in Article 42(5) and approved by the supervisory authority which is competent pursuant to Article 55 or 56 or by the Board pursuant to Article 63;
+gdpr.txt:1253:3. Where more than one supervisory authority is established in a Member State, that Member State shall designate the supervisory authority which is to represent those authorities in the Board and shall set out the mechanism to ensure compliance by the other authorities with the rules relating to the consistency mechanism referred to in Article 63.
+gdpr.txt:1260:4. Each Member State shall ensure that each supervisory authority is provided with the human, technical and financial resources, premises and infrastructure necessary for the effective performance of its tasks and exercise of its powers, including those to be carried out in the context of mutual assistance, cooperation and participation in the Board.
+gdpr.txt:1350:contribute to the activities of the Board;
+gdpr.txt:1469:Opinion of the Board
+gdpr.txt:1470:1. The Board shall issue an opinion where a competent supervisory authority intends to adopt any of the measures below. To that end, the competent supervisory authority shall communicate the draft decision to the Board, when it:
+gdpr.txt:1485:4. Supervisory authorities and the Commission shall, without undue delay, communicate by electronic means to the Board, using a standardised format any relevant information, including as the case may be a summary of the facts, the draft decision, the grounds which make the enactment of such measure necessary, and the views of other supervisory authorities concerned.
+gdpr.txt:1486:5. The Chair of the Board shall, without undue, delay inform by electronic means:
+gdpr.txt:1488:the members of the Board and the Commission of any relevant information which has been communicated to it using a standardised format. The secretariat of the Board shall, where necessary, provide translations of relevant information; and
+gdpr.txt:1492:7. The supervisory authority referred to in paragraph 1 shall take utmost account of the opinion of the Board and shall, within two weeks after receiving the opinion, communicate to the Chair of the Board by electronic means whether it will maintain or amend its draft decision and, if any, the amended draft decision, using a standardised format.
+gdpr.txt:1493:8. Where the supervisory authority concerned informs the Chair of the Board within the period referred to in paragraph 7 of this Article that it does not intend to follow the opinion of the Board, in whole or in part, providing the relevant grounds, Article 65(1) shall apply.
+gdpr.txt:1495:Dispute resolution by the Board
+gdpr.txt:1496:1. In order to ensure the correct and consistent application of this Regulation in individual cases, the Board shall adopt a binding decision in the following cases:
+gdpr.txt:1502:where a competent supervisory authority does not request the opinion of the Board in the cases referred to in Article 64(1), or does not follow the opinion of the Board issued under Article 64. In that case, any supervisory authority concerned or the Commission may communicate the matter to the Board.
+gdpr.txt:1504:3. Where the Board has been unable to adopt a decision within the periods referred to in paragraph 2, it shall adopt its decision within two weeks following the expiration of the second month referred to in paragraph 2 by a simple majority of the members of the Board. Where the members of the Board are split, the decision shall by adopted by the vote of its Chair.
+gdpr.txt:1505:4. The supervisory authorities concerned shall not adopt a decision on the subject matter submitted to the Board under paragraph 1 during the periods referred to in paragraphs 2 and 3.
+gdpr.txt:1506:5. The Chair of the Board shall notify, without undue delay, the decision referred to in paragraph 1 to the supervisory authorities concerned. It shall inform the Commission thereof. The decision shall be published on the website of the Board without delay after the supervisory authority has notified the final decision referred to in paragraph 6.
+gdpr.txt:1511:2. Where a supervisory authority has taken a measure pursuant to paragraph 1 and considers that final measures need urgently be adopted, it may request an urgent opinion or an urgent binding decision from the Board, giving reasons for requesting such opinion or decision.
+gdpr.txt:1513:4. By derogation from Article 64(3) and Article 65(2), an urgent opinion or an urgent binding decision referred to in paragraphs 2 and 3 of this Article shall be adopted within two weeks by simple majority of the members of the Board.
+gdpr.txt:1516:The Commission may adopt implementing acts of general scope in order to specify the arrangements for the exchange of information by electronic means between supervisory authorities, and between supervisory authorities and the Board, in particular the standardised format referred to in Article 64.
+gdpr.txt:1521:European Data Protection Board
+gdpr.txt:1522:1. The European Data Protection Board (the ‘Board’) is hereby established as a body of the Union and shall have legal personality.
+gdpr.txt:1523:2. The Board shall be represented by its Chair.
+gdpr.txt:1524:3. The Board shall be composed of the head of one supervisory authority of each Member State and of the European Data Protection Supervisor, or their respective representatives.
+gdpr.txt:1526:5. The Commission shall have the right to participate in the activities and meetings of the Board without voting right. The Commission shall designate a representative. The Chair of the Board shall communicate to the Commission the activities of the Board.
+gdpr.txt:1530:1. The Board shall act independently when performing its tasks or exercising its powers pursuant to Articles 70 and 71.
+gdpr.txt:1531:2. Without prejudice to requests by the Commission referred to in point (b) of Article 70(1) and in Article 70(2), the Board shall, in the performance of its tasks or the exercise of its powers, neither seek nor take instructions from anybody.
+gdpr.txt:1533:Tasks of the Board
+gdpr.txt:1534:1. The Board shall ensure the consistent application of this Regulation. To that end, the Board shall, on its own initiative or, where relevant, at the request of the Commission, in particular:
+gdpr.txt:1585:2. Where the Commission requests advice from the Board, it may indicate a time limit, taking into account the urgency of the matter.
+gdpr.txt:1586:3. The Board shall forward its opinions, guidelines, recommendations, and best practices to the Commission and to the committee referred to in Article 93 and make them public.
+gdpr.txt:1587:4. The Board shall, where appropriate, consult interested parties and give them the opportunity to comment within a reasonable period. The Board shall, without prejudice to Article 76, make the results of the consultation procedure publicly available.
+gdpr.txt:1590:1. The Board shall draw up an annual report regarding the protection of natural persons with regard to processing in the Union and, where relevant, in third countries and international organisations. The report shall be made public and be transmitted to the European Parliament, to the Council and to the Commission.
+gdpr.txt:1594:1. The Board shall take decisions by a simple majority of its members, unless otherwise provided for in this Regulation.
+gdpr.txt:1595:2. The Board shall adopt its own rules of procedure by a two-thirds majority of its members and organise its own operational arrangements.
+gdpr.txt:1598:1. The Board shall elect a chair and two deputy chairs from amongst its members by simple majority.
+gdpr.txt:1604:to convene the meetings of the Board and prepare its agenda;
+gdpr.txt:1606:to notify decisions adopted by the Board pursuant to Article 65 to the lead supervisory authority and the supervisory authorities concerned;
+gdpr.txt:1608:to ensure the timely performance of the tasks of the Board, in particular in relation to the consistency mechanism referred to in Article 63.
+gdpr.txt:1609:2. The Board shall lay down the allocation of tasks between the Chair and the deputy chairs in its rules of procedure.
+gdpr.txt:1612:1. The Board shall have a secretariat, which shall be provided by the European Data Protection Supervisor.
+gdpr.txt:1613:2. The secretariat shall perform its tasks exclusively under the instructions of the Chair of the Board.
+gdpr.txt:1614:3. The staff of the European Data Protection Supervisor involved in carrying out the tasks conferred on the Board by this Regulation shall be subject to separate reporting lines from the staff involved in carrying out tasks conferred on the European Data Protection Supervisor.
+gdpr.txt:1615:4. Where appropriate, the Board and the European Data Protection Supervisor shall establish and publish a Memorandum of Understanding implementing this Article, determining the terms of their cooperation, and applicable to the staff of the European Data Protection Supervisor involved in carrying out the tasks conferred on the Board by this Regulation.
+gdpr.txt:1616:5. The secretariat shall provide analytical, administrative and logistical support to the Board.
+gdpr.txt:1619:the day-to-day business of the Board;
+gdpr.txt:1621:communication between the members of the Board, its Chair and the Commission;
+gdpr.txt:1629:the preparation and follow-up of the meetings of the Board;
+gdpr.txt:1631:the preparation, drafting and publication of opinions, decisions on the settlement of disputes between supervisory authorities and other texts adopted by the Board.
+gdpr.txt:1634:1. The discussions of the Board shall be confidential where the Board deems it necessary, as provided for in its rules of procedure.
+gdpr.txt:1635:2. Access to documents submitted to members of the Board, experts and representatives of third parties shall be governed by Regulation (EC) No 1049/2001 of the European Parliament and of the Council (21).
+gdpr.txt:1647:4. Where proceedings are brought against a decision of a supervisory authority which was preceded by an opinion or a decision of the Board in the consistency mechanism, the supervisory authority shall forward that opinion or decision to the court.
+gdpr.txt:1764:Committee procedure
+gdpr.txt:1773:2. References to the repealed Directive shall be construed as references to this Regulation. References to the Working Party on the Protection of Individuals with regard to the Processing of Personal Data established by Article 29 of Directive 95/46/EC shall be construed as references to the European Data Protection Board established by this Regulation.
+vat-directive.txt:525:VAT Committee
+vat-directive.txt:720:After consulting the advisory committee on value added tax (hereafter, the ‘VAT Committee’), each Member State may regard as a single taxable person any persons established in the territory of that Member State who, while legally independent, are closely bound to one another by financial, economic and organisational links.
+vat-directive.txt:827:In order to prevent distortion of competition and after consulting the VAT Committee, Member States may treat as a supply of services for consideration the supply by a taxable person of a service for the purposes of his business, where the VAT on such a service, were it supplied by another taxable person, would not be wholly deductible.
+vat-directive.txt:1106:3. Member States shall inform the VAT Committee of national legislative measures adopted pursuant to paragraph 1 in so far as these are not measures authorised by the Council prior to 13 August 2006 in accordance with Article 27 (1) to (4) of Directive 77/388/EEC, and which are continued under paragraph 1 of this Article.
+vat-directive.txt:1256:The Joint Committee on Cross-Border E-Invoicing Codes shall elect its chair for a term of four years.
+vat-directive.txt:1648:1. Member States may, after consulting the VAT Committee, exempt the following transactions carried out by, or intended for, a taxable person up to an amount equal to the value of the exports carried out by that person during the preceding 12 months:
+vat-directive.txt:1744:After consulting the VAT Committee, each Member State may, for cyclical economic reasons, totally or partly exclude all or some capital goods or other goods from the system of deductions.
+vat-directive.txt:1808:If, in any Member State, the practical effect of applying Articles 187 and 188 is negligible, that Member State may, after consulting the VAT Committee, refrain from applying those provisions, having regard to the overall impact of VAT in the Member State concerned and the need for administrative simplification, and provided that no distortion of competition thereby arises.
+vat-directive.txt:1862:4. Member States shall inform the VAT Committee of national legislative measures adopted pursuant to paragraph 1 in so far as these are not measures authorised by the Council prior to 13 August 2006 in accordance with Article 27(1) to (4) of Directive 77/388/EEC, and which are continued under paragraph 1 of this Article.
+vat-directive.txt:2789:VAT Committee
+vat-directive.txt:2791:1. An advisory committee on value added tax, called ‘the VAT Committee’, is set up.
+vat-directive.txt:2792:2. The VAT Committee shall consist of representatives of the Member States and of the Commission.
+vat-directive.txt:2793:The chairman of the Committee shall be a representative of the Commission.
+vat-directive.txt:2794:Secretarial services for the Committee shall be provided by the Commission.
+vat-directive.txt:2795:3. The VAT Committee shall adopt its own rules of procedure.
+vat-directive.txt:2796:4. In addition to the points forming the subject of consultation pursuant to this Directive, the VAT Committee shall examine questions raised by its chairman, on his own initiative or at the request of the representative of a Member State, which concern the application of Community provisions on VAT.

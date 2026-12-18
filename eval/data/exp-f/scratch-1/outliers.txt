@@ -1,0 +1,908 @@
+accessibility-act.txt:93 score=2.92 ['regularly', 'integrate', 'publish', 'encouraged', 'plan', 'sustainable']
+Urban authorities should be encouraged to integrate barrier-free accessibility to urban transport services in their Sustainable Urban Mobility Plans (SUMPs), as well as to regularly publish lists of best practices regarding barrier-free accessibility to urban public transport and mobility.
+
+accessibility-act.txt:214 score=2.62 ['infringement', 'character', 'circumstance', 'fulfilment', 'serve']
+Penalties should be adequate in relation to the character of the infringements and to the circumstances so as not to serve as an alternative to the fulfilment by economic operators of their obligations to make their products or services accessible.
+
+accessibility-act.txt:1018 score=2.60 ['press', 'option', 'selecting', 'green', 'red']
+In addition of giving a choice to press the green or the red button for selecting an option, providing in written on the buttons what the options are, in order to allow person who are colour blind to make the choice.
+
+accessibility-act.txt:130 score=2.55 ['guarantee', 'fair', 'respective']
+Economic operators should be responsible for the compliance of products and services, in relation to their respective roles in the supply chain, so as to ensure a high level of protection of accessibility and to guarantee fair competition on the Union market.
+
+accessibility-act.txt:41 score=2.49 ['become', 'became', 'integral']
+Since the Union became a Party to the UN CRPD, its provisions have become an integral part of the Union legal order and are binding upon the institutions of the Union and on its Member States.
+
+accounting-directive.txt:1153 score=3.55 ['feasibility', 'chain', 'conflict', 'introduction', 'issuer', 'sourcing', 'oecd', 'recommendation', 'diligence', 'analyse', 'connection']
+In addition, the report shall analyse the feasibility of the introduction of an obligation for all Union issuers to carry out due diligence when sourcing minerals to ensure that supply chains have no connection to conflict parties and respect the EITI and OECD recommendations on responsible supply chain management.
+
+accounting-directive.txt:1151 score=3.26 ['energy', 'completed', 'assess', 'impact', 'competitiveness', 'enhancing']
+The review shall take into account international developments, in particular with regard to enhancing transparency of payments to governments, assess the impacts of other international regimes and consider the effects on competitiveness and security of energy supply. It shall be completed by 21 July 2018.
+
+accounting-directive.txt:560 score=2.65 ['comprehensive', 'balanced', 'complexity']
+The review shall be a balanced and comprehensive analysis of the development and performance of the undertaking's business and of its position, consistent with the size and complexity of the business.
+
+accounting-directive.txt:34 score=2.36 ['competition', 'moreover', 'establish']
+It is necessary, moreover, to establish minimum equivalent legal requirements at Union level as regards the extent of the financial information that should be made available to the public by undertakings that are in competition with one another.
+
+accounting-directive.txt:686 score=2.30 ['language', 'translation', 'certified']
+That Member State may require that the documents referred to in points (i), (ii) and (iii) be published in its official language and that the translation be certified;
+
+ai-act.txt:221 score=1.84 ['typical', 'distinctive', 'flexible', 'generation']
+Large generative AI models are a typical example for a general-purpose AI model, given that they allow for flexible generation of content, such as in the form of text, audio, images or video, that can readily accommodate a wide range of distinctive tasks.
+
+ai-act.txt:2402 score=1.78 ['dispatch', 'aid', 'dispatching', 'patient']
+AI systems intended to evaluate and classify emergency calls by natural persons or to be used to dispatch, or to establish priority in the dispatching of, emergency first response services, including by police, firefighters and medical aid, as well as of emergency healthcare patient triage systems.
+
+ai-act.txt:2390 score=1.78 ['candidate', 'advertisement', 'analyse', 'job']
+AI systems intended to be used for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates;
+
+ai-act.txt:2376 score=1.71 ['ga', 'traffic', 'heating']
+Critical infrastructure: AI systems intended to be used as safety components in the management and operation of critical digital infrastructure, road traffic, or in the supply of water, gas, heating or electricity.
+
+aml-regulation.txt:1064 score=1.90 ['disposal', 'duty', 'protect']
+Where an obliged entity has a duty to protect its customer’s assets, the termination of the business relationship shall not be understood as requiring the disposal of the assets of the customer.
+
+aml-regulation.txt:351 score=1.55 ['lowering', 'lesson', 'cost', 'learned']
+The Commission should also assess the costs, benefits and impacts of lowering the 25 % threshold for the identification of beneficial owners where control is exercised through ownership interest. That assessment should consider in particular the lessons learned from Member States or third countries having introduced lower thresholds.
+
+aml-regulation.txt:2317 score=1.45 ['silversmith', 'jewellery', 'gold']
+Jewellery, gold- or silversmith articles of a value exceeding EUR 10 000 or the equivalent in national currency;
+
+batteries.txt:970 score=2.70 ['million', 'consisting', 'eur', 'turnover', 'consolidated', 'exceed']
+This Chapter does not apply to economic operators that had a net turnover of less than EUR 40 million in the financial year preceding the last financial year, and that are not part of a group, consisting of parent and subsidiary undertakings, which, on a consolidated basis, exceeds the limit of EUR 40 million.
+
+batteries.txt:1882 score=2.58 ['scenario', 'project', 'hypothetical', 'baseline', 'generate']
+Offsets are calculated relative to a baseline that represents a hypothetical scenario for what emissions would have been in the absence of the mitigation project that generates the offsets.
+
+batteries.txt:2002 score=2.43 ['reader', 'hand-held', 'commonly', 'background', 'integrated', 'contrast', 'colour']
+The QR code shall be in high contrast to the background colour and of a size that is easily readable by a commonly available QR reader, such as those integrated in hand-held communication devices.
+
+batteries.txt:2382 score=2.26 ['installed', 'never', 'sign', 'orientation', 'inverted', 'warning', 'normally', 'isolation', 'rubber']
+Waste lithium-based batteries shall be stored in their normally installed orientation, that is, never inverted, and in well-ventilated areas and they shall be covered with a high voltage rubber isolation. Storage facilities for waste lithium-based batteries shall be marked with a warning sign.
+
+batteries.txt:2112 score=2.23 ['interpretation', 'orderly', 'programme', 'documented', 'manual', 'systematic']
+All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. The quality system documentation shall make it possible to have a consistent interpretation of the quality programmes, plans, manuals and records.
+
+cbam.txt:24 score=3.41 ['well-being', 'health', 'grown', 'covid', 'environment-related', 'citizen', 'tackling', 'reaching', 'severe', 'very', 'core', 'challenge', 'pandemic']
+Tackling climate and other environment-related challenges and reaching the objectives of the Paris Agreement are at the core of the European Green Deal. The value of the European Green Deal has only grown in light of the very severe effects of the COVID-19 pandemic on the health and economic well-being of the Union’s citizens.
+
+cbam.txt:185 score=3.37 ['transparent', 'civil', 'conducted', 'stakeholder', 'sme']
+Such consultations should be conducted in a transparent manner and may include prior consultations of stakeholders, such as competent bodies, industry (including SMEs), social partners such as trade unions, civil society organisations and environmental organisations.
+
+cbam.txt:1162 score=2.87 ['judgement', 'size', 'individually', 'parameter']
+For parameters for which no such thresholds are determined, the verifier shall use expert judgement as to whether misstatements or non-conformities, individually or when aggregated with other misstatements or non-conformities, justified by their size and nature, are to be considered material.
+
+cbam.txt:90 score=2.75 ['highly', 'resemble', 'because', 'exposed', 'several']
+Aluminium products should be included in the CBAM as they are highly exposed to carbon leakage. Moreover, in several industrial applications they are in direct competition with steel products because of characteristics which closely resemble those of steel products.
+
+cbam.txt:158 score=2.58 ['space', 'dialogue', 'choice']
+A dialogue with third countries should continue and there should be space for cooperation and solutions that could inform the specific choices to be made on the details of the CBAM during its implementation, in particular during the transitional period.
+
+company-law.txt:737 score=2.66 ['capable', 'supply', 'assessment']
+Subscribed capital may be formed only of assets capable of economic assessment. However, an undertaking to perform work or supply services may not form part of those assets.
+
+company-law.txt:147 score=2.49 ['lack', 'creating', 'rise', 'disparity', 'some']
+In respect of branches, the lack of coordination, in particular concerning disclosure, gives rise to some disparities, in the protection of shareholders and third parties, between companies which operate in other Member States by opening branches and those which operate there by creating subsidiaries.
+
+company-law.txt:145 score=2.48 ['creation', 'like', 'currently', 'open']
+The opening of a branch, like the creation of a subsidiary, is one of the possibilities currently open to companies in the exercise of their right of establishment in another Member State.
+
+company-law.txt:461 score=2.35 ['true', 'supplied', 'explicitly', 'dispense']
+Paper copies supplied to an applicant shall be certified as ‘true copies’, unless the applicant dispenses with such certification. Electronic copies supplied shall not be certified as ‘true copies’, unless the applicant explicitly requests such a certification.
+
+company-law.txt:921 score=2.32 ['counterparty', 'investigated', 'duly', 'standing']
+The credit standing of the third party or, in the case of multiparty transactions, of each counterparty thereto shall have been duly investigated.
+
+construction-products.txt:1800 score=2.35 ['mobility', 'accessibility', 'disabled', 'orientation']
+In particular, construction works shall be designed and built taking into consideration accessibility and use for disabled persons and persons with limited mobility or orientation.
+
+construction-products.txt:2332 score=2.33 ['steel', 'reinforcing', 'post']
+REINFORCING AND PRESTRESSING STEEL FOR CONCRETE (AND ANCILLARIES). POST TENSIONING KITS.
+
+construction-products.txt:41 score=2.33 ['businesse', 'streamline', 'industry', 'convenience', 'expand']
+Ensuring the free movement of kits for construction products on the internal market would support industry competitiveness. This approach would expand market reach, streamline production processes for companies, and improve convenience for both consumers and businesses.
+
+construction-products.txt:1068 score=2.18 ['investor', 'partner', 'ty', 'shareholding']
+It shall not have any business ties with organisations that have an interest in the products it assesses, in particular with manufacturers, their trade partners and their shareholding investors.
+
+construction-products.txt:2320 score=2.17 ['alarm', 'fighting', 'firefighting', 'suppression', 'fixed', 'detection']
+FIXED FIRE FIGHTING EQUIPMENT (FIRE ALARM/DETECTION, FIXED FIREFIGHTING, FIRE AND SMOKE CONTROL AND EXPLOSION SUPPRESSION PRODUCT).
+
+consumer-credit.txt:1500 score=2.83 ['rewritten', 'ak', 'concept', 'negative', 'word']
+The equation can be rewritten using a single sum and the concept of flows (Ak), which can be positive or negative, in other words either paid or received during periods 1 to n, expressed in years, i.e.:
+
+consumer-credit.txt:193 score=2.34 ['securitisation', 'complex', 'liquidation', 'collective']
+Member States should remain free to maintain or introduce national rules providing for collective forms of communication where this is necessary for purposes relating to the effectiveness of complex transactions such as securitisations or liquidation of assets that take place in the compulsory administrative liquidation of banks.
+
+consumer-credit.txt:908 score=2.03 ['initially', 'consist', 'impact', 'lend']
+In that case, the loss shall consist of the difference between the initially agreed borrowing rate and the interest rate at which the creditor can lend out the amount subject to early repayment on the market at the time of that repayment, and shall take into account the impact of the early repayment on the administrative costs.
+
+consumer-credit.txt:99 score=1.92 ['revised', 'occurring', 'regarded']
+Credit agreements in which a borrowing rate is periodically revised in line with changes occurring in a reference rate referred to in the credit agreement should not be regarded as credit agreements with a fixed borrowing rate.
+
+consumer-credit.txt:1462 score=1.90 ['equivalence', 'expressing', 'basic']
+I. The basic equation expressing the equivalence of drawdowns on the one hand and repayments and charges on the other.
+
+consumer-rights.txt:29 score=3.43 ['undermine', 'affecting', 'wishing', 'increase', 'engage', 'confidence', 'create', 'disproportionate', 'disparity', 'fragmentation']
+Certain disparities create significant internal market barriers affecting traders and consumers. Those disparities increase compliance costs to traders wishing to engage in the cross-border sale of goods or provision of services. Disproportionate fragmentation also undermines consumer confidence in the internal market.
+
+consumer-rights.txt:63 score=3.19 ['stick', 'disk', 'dvd', 'long', 'cd-rom', 'stemming', 'protect', 'relationship', 'usb', 'card', 'store', 'memory', 'hard']
+Durable media should enable the consumer to store the information for as long as it is necessary for him to protect his interests stemming from his relationship with the trader. Such media should include in particular paper, USB sticks, CD-ROMs, DVDs, memory cards or the hard disks of computers as well as e-mails.
+
+consumer-rights.txt:129 score=3.08 ['afforded', 'initiate', 'regarded', 'proceeding', 'court']
+Persons or organisations regarded under national law as having a legitimate interest in protecting consumer contractual rights should be afforded the right to initiate proceedings, either before a court or before an administrative authority which is competent to decide upon complaints or to initiate appropriate legal proceedings.
+
+consumer-rights.txt:83 score=2.96 ['deposit', 'card', 'whereby', 'obliged', 'paying', 'debit', 'blocked']
+The trader should be obliged to inform the consumer in advance of any arrangement resulting in the consumer paying a deposit to the trader, including an arrangement whereby an amount is blocked on the consumer’s credit or debit card.
+
+consumer-rights.txt:93 score=2.81 ['indicate', 'legibly', 'ordering']
+Trading websites should indicate clearly and legibly at the latest at the beginning of the ordering process whether any delivery restrictions apply and which means of payment are accepted.
+
+copyright-dsm.txt:20 score=2.41 ['teu', 'achievement', 'distorted']
+The Treaty on European Union (TEU) provides for the establishment of an internal market and the institution of a system ensuring that competition in the internal market is not distorted. Further harmonisation of the laws of the Member States on copyright and related rights should contribute to the achievement of those objectives.
+
+copyright-dsm.txt:348 score=2.09 ['expired', 'original', 'sense', 'creation']
+Member States shall provide that, when the term of protection of a work of visual art has expired, any material resulting from an act of reproduction of that work is not subject to copyright or related rights, unless the material resulting from that act of reproduction is original in the sense that it is the author's own intellectual creation.
+
+copyright-dsm.txt:438 score=1.72 ['instead', 'exclusivity', 'revoking', 'terminate']
+Member States may provide that authors or performers can choose to terminate the exclusivity of the contract instead of revoking the licence or transfer of the rights.
+
+csddd.txt:763 score=2.45 ['expenditure', 'agree', 'indemnify', 'exceptional']
+However, supervisory authorities may agree on rules to indemnify each other for specific expenditure arising from the provision of assistance in exceptional cases.
+
+csddd.txt:35 score=2.42 ['growth', 'deliver', 'sustained', 'goal']
+The UN Sustainable Development Goals, adopted by all UN Member States in 2015, include the objectives to promote sustained, inclusive and sustainable economic growth. The Union has set itself the objective to deliver on the UN Sustainable Development Goals. The private sector contributes to those aims.
+
+csddd.txt:181 score=2.39 ['prove', 'left', 'initiated']
+The liability regime does not regulate who should prove the fulfilment of the conditions for liability under the circumstances of the case, or upon which conditions civil proceedings can be initiated, therefore those questions are left to national law.
+
+csddd.txt:173 score=1.95 ['belonging', 'artificial', 'fine']
+In order to prevent an artificial reduction of potential administrative fines, Member States should ensure that, when imposing a pecuniary penalty on a company belonging to a group, such penalties are calculated taking into account the consolidated turnover calculated at the level of the ultimate parent company.
+
+csddd.txt:33 score=1.82 ['interdependent', 'interrelated', 'indivisible', 'universal']
+All businesses have a responsibility to respect human rights, which are universal, indivisible, interdependent and interrelated.
+
+csrd.txt:122 score=2.79 ['standardised', 'itself', 'transaction', 'internationally', 'committed']
+In the Green Deal the Commission committed itself to support businesses and other stakeholders in developing standardised natural capital accounting practices within the Union and internationally, with the aim of ensuring appropriate management of environmental risks and mitigation opportunities, and reduce related transaction costs.
+
+csrd.txt:963 score=2.34 ['infringement', 'lay', 'criminal']
+Member States may decide not to lay down rules for administrative sanctions for infringements which are already subject to national criminal law. In that event, they shall communicate to the Commission the relevant criminal law provisions.’;
+
+customs-code.txt:1025 score=3.60 ['prescribing', 'regularly', 'strategy', 'source', 'collecting', 'analysing', 'reviewing', 'process', 'outcome', 'assessing']
+The risk management shall include activities such as collecting data and information, analysing and assessing risk, prescribing and taking action and regularly monitoring and reviewing that process and its outcomes, based on international, Union and national sources and strategies.
+
+customs-code.txt:14 score=2.82 ['legislative', 'transmission', 'draft']
+After transmission of the draft legislative act to the national parliaments,
+
+customs-code.txt:25 score=2.68 ['consulted', 'transparent', 'preparing']
+In particular, when preparing and drawing up delegated acts, the Commission should ensure that Member States' experts and the business community are consulted in a transparent manner, and well in advance.
+
+customs-code.txt:43 score=2.56 ['adapt', 'plan', 'august']
+In accordance with the Commission Communication of 9 August 2004 entitled "Protecting the Communities' financial interests - Fight against fraud - Action Plan for 2004-2005", it is appropriate to adapt the legal framework for the protection of the financial interests of the Union.
+
+customs-code.txt:474 score=2.50 ['monaco', 'aise', 'fran', 'publique', 'r', 'de', 'la', 'pari']
+The territory of Monaco as defined in the Customs Convention signed in Paris on 18 May 1963 (Journal officiel de la République française (Official Journal of the French Republic) of 27 September 1963, p. 8679);
+
+cyber-resilience-act.txt:1501 score=2.45 ['interpretation', 'permit', 'plan', 'orderly', 'manual']
+All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records.
+
+cyber-resilience-act.txt:1309 score=1.74 ['circuit', 'gate', 'array']
+Application specific integrated circuits (ASIC) and field-programmable gate arrays (FPGA) with security-related functionalities
+
+cyber-resilience-act.txt:1313 score=1.66 ['door', 'alarm', 'lock', 'camera']
+Smart home products with security functionalities, including smart door locks, security cameras, baby monitoring systems and alarm systems
+
+cyber-resilience-act.txt:1281 score=1.64 ['biometric', 'privileged', 'reader']
+Identity management systems and privileged access management software and hardware, including authentication and access control readers, including biometric readers
+
+cyber-resilience-act.txt:1450 score=1.52 ['evaluated', 'examined', 'in-service']
+The certificate and its annexes shall contain all relevant information to allow the conformity of manufactured or developed products with digital elements with the examined type and vulnerability handling processes to be evaluated and to allow for in-service control.
+
+dac7.txt:13 score=3.76 ['legislative', 'transmission', 'draft']
+After transmission of the draft legislative act to the national parliaments,
+
+dac7.txt:380 score=3.03 ['intervention', 'allow', 'software', 'exclusively']
+The term "Platform" does not include software that without any further intervention in carrying out a Relevant Activity exclusively allows any of the following:
+
+dac7.txt:618 score=2.80 ['performance', 'relied', 'obtain', 'undertaken', 'step', 'requiring', 'adequate', 'keep']
+Rules requiring Reporting Platform Operators to keep records of the steps undertaken and any information relied upon for the performance of the due diligence procedures and reporting requirements and adequate measures to obtain those records
+
+dac7.txt:330 score=2.74 ['suspend', 'immediate', 'notice', 'writing']
+Each Member State may suspend the exchange of information to the Member State(s) where the data breach occurred by giving notice in writing to the Commission and the Member State(s) concerned. Such suspension shall have immediate effect.
+
+dac7.txt:39 score=2.71 ['wide', 'performing', 'crucial', 'exception', 'regardless']
+Given the wide use of digital platforms in performing commercial activities, both by individuals and entities, it is crucial to ensure that the reporting obligation applies regardless of the legal nature of the seller. Nevertheless, an exception should be provided for governmental entities, which should not be subject to the reporting obligation.
+
+data-act.txt:79 score=1.85 ['identification', 'handled', 'entitlement']
+Data holders may require appropriate user identification to verify a user’s entitlement to access the data. In the case of personal data processed by a processor on behalf of the controller, data holders should ensure that the access request is received and handled by the processor.
+
+data-governance-act.txt:751 score=2.67 ['employer', 'compulsory', 'pension']
+Registration of an employer (a natural person) with compulsory pension and insurance schemes
+
+data-governance-act.txt:101 score=2.14 ['exclusion', 'abusive', 'infringe']
+Data intermediation services providers are expected to have in place procedures and measures to impose penalties for fraudulent or abusive practices in relation to parties seeking access through their data intermediation services, including measures such as the exclusion of data users that breach the terms of service or infringe existing law.
+
+deforestation.txt:118 score=2.88 ['price', 'paid', 'undertaken', 'sourcing', 'poverty', 'income']
+When sourcing products, reasonable efforts should be undertaken to ensure that a fair price is paid to producers, in particular smallholders, so as to enable a living income and effectively address poverty as a root cause of deforestation.
+
+deforestation.txt:164 score=2.63 ['consistent', 'track', 'less', 'frequent', 'showing']
+The competent authorities should regularly update their plans of checks on the basis of the results of implementing those checks. Those operators showing a consistent track record of compliance could be subject to less frequent checks.
+
+deforestation.txt:907 score=2.47 ['exception', 'recovered', 'pulp']
+Pulp and paper of Chapters 47 and 48 of the Combined Nomenclature, with the exception of bamboo-based and recovered (waste and scrap) products
+
+deforestation.txt:122 score=2.29 ['substitute', 'verified', 'third-party', 'certification']
+In order to recognise good practice, certification or other third-party verified schemes could be used in the risk assessment procedure. They should not, however, substitute the operator’s responsibility as regards due diligence.
+
+deforestation.txt:88 score=1.97 ['quantitative', 'broad', 'clarity']
+The definition of ‘deforestation-free’ should be sufficiently broad to cover deforestation and forest degradation, should provide legal clarity, and should be measurable based on quantitative, objective and internationally recognised data.
+
+digital-content.txt:23 score=3.18 ['achieve', 'genuine', 'reduce', 'small', 'base', 'enterprise', 'medium-sized']
+Certain aspects concerning contracts for the supply of digital content or digital services should be harmonised, taking as a base a high level of consumer protection, in order to achieve a genuine digital single market, increase legal certainty and reduce transaction costs, in particular for small and medium-sized enterprises (‘SMEs’).
+
+digital-content.txt:29 score=3.10 ['considerably', 'regulatory', 'area', 'core', 'full']
+In order to remedy such problems, both businesses and consumers should be able to rely on fully harmonised contractual rights in certain core areas concerning the supply of digital content or digital services across the Union. Full harmonisation of some key regulatory aspects would considerably increase legal certainty for consumers and businesses.
+
+digital-content.txt:147 score=2.30 ['select', 'issuing', 'allowed']
+Depending on the technical characteristics of the digital content or digital service, the trader should be allowed to select a specific way of bringing the digital content or digital service into conformity, for example by issuing updates or making a new copy of the digital content or digital service available to the consumer.
+
+digital-markets-act.txt:1005 score=2.74 ['obtained', 'majority', 'terminated', 'delivery', 'chair']
+Where the opinion of the committee is to be obtained by written procedure, that procedure shall be terminated without result when, within the time limit for delivery of the opinion, the chair of the committee so decides or a simple majority of committee members so request.
+
+digital-markets-act.txt:597 score=2.23 ['bid', 'announcement', 'controlling']
+A gatekeeper shall inform the Commission of such a concentration prior to its implementation and following the conclusion of the agreement, the announcement of the public bid, or the acquisition of a controlling interest.
+
+digital-markets-act.txt:1131 score=2.03 ['command', 'controlling', 'smart', 'asking', 'home', 'activating']
+Number of unique end users who engaged with the virtual assistant in any way at least once in the month, such as for example through activating it, asking a question, accessing a service through a command or controlling a smart home device.
+
+digital-markets-act.txt:1113 score=1.95 ['concluded', 'enabled', 'had']
+Number of unique business users who had at least one item listed in the online intermediation service during the whole year or concluded a transaction enabled by the online intermediation service during the year.
+
+digital-markets-act.txt:1122 score=1.72 ['piece', 'playing', 'user-generated', 'segment', 'uploading']
+Number of unique end users who engaged with the video-sharing platform service at least once in the month, for example through playing a segment of audiovisual content, making a query or uploading a piece of audiovisual content, notably including user-generated videos.
+
+dsa.txt:191 score=1.66 ['democratic', 'electoral', 'civic']
+A third category of risks concerns the actual or foreseeable negative effects on democratic processes, civic discourse and electoral processes, as well as public security.
+
+dsa.txt:1058 score=1.48 ['manager', 'distinct', 'senior']
+The management body of the provider of the very large online platform or of the very large online search engine shall ensure that the head of the compliance function is an independent senior manager with distinct responsibility for the compliance function.
+
+ecodesign.txt:1980 score=2.48 ['plugging', 'screwing', 'nailing', 'waterproof', 'fixed', 'riveting', 'assembled']
+Waterproof footwear with outer soles and uppers of rubber or of plastics, the uppers of which are neither fixed to the sole nor assembled by stitching, riveting, nailing, screwing, plugging or similar processes
+
+ecodesign.txt:997 score=2.39 ['shop', 'one-stop', 'awareness', 'networking']
+Those measures shall at least include ensuring the availability of one-stop shops or similar mechanisms to raise awareness of ecodesign requirements and create networking opportunities for SMEs, in particular microenterprises, to adapt to ecodesign requirements.
+
+ecodesign.txt:1513 score=2.17 ['tendering', 'favour', 'selection', 'awarding', 'outcome']
+Award criteria shall, where appropriate, have a minimum weighting of between 15 % and 30 % in the awarding process which enables them to have a significant impact on the outcome of the tendering procedure and which favours the selection of the most environmentally sustainable products.
+
+ecodesign.txt:1386 score=2.17 ['supervision', 'assignment', 'delegate', 'conduct']
+A conformity assessment body shall not delegate to a subcontractor or a subsidiary the establishment and the supervision of internal procedures, general policies, codes of conduct or other internal rules, the assignment of its personnel to specific tasks or the conformity assessment decisions.
+
+ecodesign.txt:208 score=2.09 ['consistently', 'crucial', 'accelerating']
+In the interests of facilitating and accelerating the conformity assessment procedure, and to ensure equal treatment of economic operators, it is crucial that the notified bodies apply the conformity assessment procedures consistently and without creating an unnecessary burden for economic operators.
+
+ecommerce-vat-package.txt:13 score=3.83 ['legislative', 'transmission', 'draft']
+After transmission of the draft legislative act to the national parliaments,
+
+ecommerce-vat-package.txt:378 score=2.85 ['designated', 'denominated', 'own']
+Payment shall be made to a bank account denominated in euro, designated by the Member State of identification. Member States which have not adopted the euro may require the payment to be made to a bank account denominated in their own currency.
+
+ecommerce-vat-package.txt:43 score=2.59 ['designate', 'obliged', 'however', 'protect']
+In order to protect Member States' tax revenue, a taxable person not established in the Community making use of this special scheme should be obliged to designate an intermediary. However, that obligation should not apply if he is established in a country with which the Union has concluded an agreement on mutual assistance.
+
+ecommerce-vat-package.txt:70 score=2.57 ['via', 'itself', 'mail']
+Where the supplier of a service and the customer communicate via electronic mail, that shall not of itself mean that the service supplied is an electronically supplied service.
+
+ecommerce-vat-package.txt:299 score=2.13 ['occur', 'regarded', 'accepted']
+For distances sales of goods imported from third territories or third countries on which VAT is declared under this special scheme, the chargeable event shall occur and VAT shall become chargeable at the time of supply. The goods shall be regarded as having been supplied at the time when the payment has been accepted.
+
+eidas.txt:98 score=2.53 ['durability', 'sustainability', 'existence', 'boost']
+To ensure sustainability and durability of qualified trust services and to boost users’ confidence in the continuity of qualified trust services, supervisory bodies should verify the existence and the correct application of provisions on termination plans in cases where qualified trust service providers cease their activities.
+
+eidas.txt:148 score=2.44 ['offer', 'opportunity', 'open', 'pan-european']
+It is essential to provide for a legal framework to facilitate cross-border recognition between existing national legal systems related to electronic registered delivery services. That framework could also open new market opportunities for Union trust service providers to offer new pan-European electronic registered delivery services.
+
+eidas.txt:516 score=2.43 ['determine', 'disclosure', 'interest']
+The notified supervisory body shall inform the public or require the trust service provider to do so, where it determines that disclosure of the breach of security or loss of integrity is in the public interest.
+
+eidas.txt:322 score=2.31 ['disproportionate', 'intending', 'impede', 'significantly']
+Member States shall not impose any specific disproportionate technical requirements on relying parties intending to carry out such authentication, where such requirements prevent or significantly impede the interoperability of the notified electronic identification schemes;
+
+eidas.txt:146 score=2.07 ['server', 'authenticating', 'asset']
+In addition to authenticating the document issued by the legal person, electronic seals can be used to authenticate any digital asset of the legal person, such as software code or servers.
+
+eidas2.txt:125 score=2.67 ['age', 'address', 'most', 'driving', 'payment', 'unable']
+In most cases, Union citizens and residents in the Union are unable to exchange digital information relating to their identity, such as their address, age, professional qualifications, driving licence and other permits and payment data, across borders, securely and with a high level of data protection.
+
+eidas2.txt:41 score=2.43 ['mobility', 'e-government', 'fostering']
+European Digital Identity Wallets should facilitate the application of the ‘once only’ principle, thus reducing the administrative burden on and supporting cross-border mobility of Union citizens and residents in the Union and businesses across the Union and fostering the development of interoperable e-government services across the Union.
+
+eidas2.txt:31 score=2.36 ['digitalisation', 'digitally', 'increasing']
+A harmonised digital identity framework should contribute to the creation of a more digitally integrated Union by reducing digital barriers between Member States and by empowering Union citizens and residents in the Union to enjoy the benefits of digitalisation, while increasing transparency and the protection of their rights.
+
+eidas2.txt:315 score=2.25 ['prohibited', 'chosen', 'requiring']
+Without prejudice to specific rules of Union or national law requiring users to identify themselves or to the legal effect given to pseudonyms under national law, the use of pseudonyms that are chosen by the user shall not be prohibited.’;
+
+einvoicing-directive.txt:40 score=4.68 ['june', 'stated', 'aimed', 'priority', 'transition', 'swift', 'modernisation', 'conclusion', 'online', 'administration', 'through', 'developing', 'facilitating']
+The European Council, in its conclusions of 28 and 29 June 2012 and 24 October 2013, stated that priority should be given to measures aimed at further developing cross-border online trade and the modernisation of public administrations, including by facilitating the transition to, and through the swift implementation of, electronic invoicing.
+
+einvoicing-directive.txt:20 score=3.88 ['interoperable', 'regional', 'another', 'most', 'global', 'exist', 'proprietary', 'none', 'prevail', 'them', 'currently']
+Several global, national, regional and proprietary standards on electronic invoices exist and are currently used in Member States. None of those standards prevails, and most of them are not interoperable with one another.
+
+einvoicing-directive.txt:26 score=3.14 ['become', 'proprietary', 'increase', 'likely', 'intra-union', 'widespread', 'future']
+Those obstacles to intra-Union trade are likely to increase in the future as more non-interoperable national and proprietary standards are developed and as the use of electronic invoices in public procurement becomes more widespread or is made mandatory in Member States.
+
+einvoicing-directive.txt:44 score=2.41 ['e-invoicing', 'unanimously', 'forum', 'multi-stakeholder']
+The European Multi-Stakeholder Forum on Electronic Invoicing (e-invoicing), set up by Commission Decision of 2 November 2010 (6), unanimously adopted a Recommendation on the use of a semantic data model to support interoperability for electronic invoicing in October 2013.
+
+energy-labelling.txt:20 score=3.32 ['committed', 'crucial', 'forward', 'looking', 'building', 'element']
+The Union is committed to building an Energy Union with a forward looking climate policy. Energy efficiency is a crucial element of the Union's 2030 Climate and Energy Policy Framework and is key to moderating energy demand.
+
+energy-labelling.txt:58 score=3.31 ['indicating', 'timeframe', 'avoided', 'replacing', 'affected', 'short', 'confusion', 'organising', 'adequate']
+When a label for a product group is rescaled, confusion on the part of customers should be avoided by replacing the labels on the affected products displayed in shops within a short timeframe, and by organising adequate consumer information campaigns clearly indicating that a new version of the label has been introduced.
+
+energy-labelling.txt:274 score=2.71 ['barrier', 'eight', 'prevented', 'fulfilling']
+If, for a specific product group, those conditions are not met within eight years after the date of entry into force of the relevant delegated act, the Commission shall identify which barriers, if any, have prevented the label from fulfilling its role.
+
+energy-labelling.txt:44 score=2.60 ['digital', 'affecting', 'advance', 'download']
+Without affecting the obligation of the supplier to provide a printed label together with each unit of a product, advances in digital technology could allow for the use of electronic labels in addition to the printed energy label. The dealer should also be able to download the product information sheet from the product database.
+
+energy-labelling.txt:499 score=2.42 ['check', 'link', 'outcome', 'icsm']
+The Commission shall provide a link to the Information and Communication System on Market Surveillance (ICSMS), which includes the outcome of compliance checks performed by Member States and provisional measures adopted.
+
+eprivacy.txt:126 score=2.44 ['transparent', 'override', 'governing', 'there']
+Member States shall ensure that there are transparent procedures governing the way in which a provider of a public communications network and/or a publicly available electronic communications service may override:
+
+f-gas.txt:779 score=2.62 ['suspended', 'withdrawn', 'validate', 'revoked', 'long']
+Registration in the F-gas Portal shall be valid only once the Commission validates it and for as long as it is not suspended or revoked by the Commission or withdrawn by the undertaking.
+
+f-gas.txt:1677 score=2.19 ['broadly', 'calculate', 'fulfil', 'default']
+The GWP of the following non-fluorinated substances are used to calculate the GWP of mixtures. For other substances not listed in this annex a default value of 0 applies. Only emissible components that fulfil broadly the same function are relevant for the calculation of the GWP.
+
+f-gas.txt:1673 score=1.99 ['y', 'contribution', 'tolerance']
+Σ (Substance × % × GWP) + (Substance Y % × GWP) + … (Substance N % × GWP), where % is the contribution by weight with a weight tolerance of +/– 1 %.
+
+f-gas.txt:94 score=1.99 ['accurate', 'substantial', 'third-party']
+To ensure that reports on substantial quantities of substances are accurate and that the quantities of HFCs contained in pre-charged equipment are accounted for under the Union quota system, independent third-party verification should be required.
+
+f-gas.txt:1672 score=1.89 ['weighted', 'derived', 'fraction']
+The GWP of a mixture is calculated as a weighted average, derived from the sum of the weight fractions of the individual substances multiplied by their GWP, unless otherwise specified, including substances that are not fluorinated greenhouse gases.
+
+gdpr.txt:219 score=2.33 ['extending', 'stakeholder', 'expressed', 'amending']
+When drawing up a code of conduct, or when amending or extending such a code, associations and other bodies representing categories of controllers or processors should consult relevant stakeholders, including data subjects where feasible, and have regard to submissions received and views expressed in response to such consultations.
+
+gdpr.txt:132 score=1.66 ['compile', 'people', 'electoral', 'permitted']
+Where in the course of electoral activities, the operation of the democratic system in a Member State requires that political parties compile personal data on people's political opinions, the processing of such data may be permitted for reasons of public interest, provided that appropriate safeguards are established.
+
+gdpr.txt:130 score=1.54 ['officially', 'moreover', 'achieving']
+Moreover, the processing of personal data by official authorities for the purpose of achieving the aims, laid down by constitutional law or by international public law, of officially recognised religious associations, is carried out on grounds of public interest.
+
+geo-blocking.txt:159 score=2.62 ['clear', 'instance', 'why', 'explanation']
+In such instances, the trader shall provide a clear and specific explanation to customers regarding the reasons why the blocking or limitation of access, or the redirection is necessary in order to ensure such compliance. That explanation shall be given in the language of the online interface that the customer initially sought to access.
+
+green-transition-consumers.txt:99 score=3.52 ['net', 'complementing', 'high', 'conflict', 'safety', 'prevail', 'maintained', 'sector']
+Directives 2005/29/EC and 2011/83/EU should continue to function as a ‘safety net’, ensuring that a high level of consumer protection can be maintained in all sectors by complementing sector and product-specific Union law that prevail in case of conflict.
+
+green-transition-consumers.txt:252 score=3.45 ['appropriate', 'proposal', 'accompanied']
+That report shall be accompanied, where appropriate, by relevant legislative proposals.
+
+green-transition-consumers.txt:97 score=2.74 ['concluded', 'distance', 'pay', 'account']
+If a distance contract that is to be concluded by electronic means places the consumer under an obligation to pay, the trader should make the consumer aware of the harmonised label, whenever provided, in a clear and prominent manner, and directly before the consumer places an order to ensure the consumer takes that information into account.
+
+green-transition-consumers.txt:95 score=2.55 ['bundled', 'electric', 'vehicle', 'cargo', 'shipping']
+Traders should, where applicable, inform consumers about the availability of environmentally friendly delivery options, such as the delivery of goods by cargo bike or electric delivery vehicle or the possibility of bundled shipping options.
+
+green-transition-consumers.txt:315 score=2.45 ['relation', 'despite', 'containing']
+Any commercial communication in relation to a good containing a feature introduced to limit its durability despite information on the feature and its effects on the durability of the good being available to the trader.
+
+instant-payments.txt:66 score=4.05 ['smooth', 'representing', 'interoperable', 'far', 'carried', 'composed', 'organisation', 'encourage', 'developed']
+The service ensuring verification should as far as possible be carried out in accordance with a Union-wide set of rules and standards in order to encourage a smooth and interoperable implementation. That set of rules and standards could be developed by organisations composed of, or representing, PSPs.
+
+instant-payments.txt:350 score=3.17 ['house', 'act', 'according', 'task', 'part']
+According to the rules of the system, the same participant may act as a CCP, a settlement agent or a clearing house or carry out part or all of those tasks.
+
+instant-payments.txt:183 score=3.08 ['concluded', 'compensated', 'caused', 'loss']
+Any further financial loss caused to the payer may be compensated in accordance with the law applicable to the contract concluded between the payer and the relevant PSP.
+
+instant-payments.txt:221 score=2.92 ['end', 'starting', 'until']
+PSPs shall submit such reports every 12 months. The first report shall be submitted on 9 April 2025 and shall include information on the level of charges and on rejections during the period starting on 26 October 2022 until the end of preceding calendar year.
+
+insurance-distribution.txt:87 score=3.25 ['mutual', 'recognition', 'trade', 'introduced']
+In order to enhance cross-border trade, principles regulating mutual recognition of intermediaries’ knowledge and abilities should be introduced.
+
+insurance-distribution.txt:296 score=2.84 ['easily', 'completed', 'online']
+Member States shall establish an online registration system. That system shall be easily accessible and allow the registration form to be completed directly online.
+
+insurance-distribution.txt:35 score=2.79 ['barrier', 'strengthen', 'true', 'still', 'create', 'substantial', 'promote']
+There are still substantial differences between national provisions which create barriers to the taking-up and pursuit of the activities of insurance and reinsurance distribution in the internal market. There is a need to strengthen further the internal market and promote a true internal market for life and non-life insurance products and services.
+
+insurance-distribution.txt:384 score=2.65 ['successful', 'obtaining', 'certificate', 'proven']
+Home Member States may require that the successful completion of the training and development requirements is proven by obtaining a certificate.
+
+insurance-distribution.txt:85 score=2.12 ['enhancement', 'pursuing', 'contribute', 'coordination']
+The coordination of national provisions on professional requirements and registration of persons taking up and pursuing the activity of insurance or reinsurance distribution can contribute both to the completion of the internal market for financial services and to the enhancement of consumer protection in this field.
+
+late-payment.txt:27 score=4.84 ['entail', 'substantially', 'competition', 'throughout', 'distortion', 'risk', 'trade', 'greater', 'do', 'would', 'applied', 'sale', 'domestic', 'different']
+Undertakings should be able to trade throughout the internal market under conditions which ensure that transborder operations do not entail greater risks than domestic sales. Distortions of competition would ensue if substantially different rules applied to domestic and transborder operations.
+
+late-payment.txt:79 score=3.64 ['designated', 'valid', 'throughout', 'position', 'exercise', 'non-discriminatory', 'desirable', 'international']
+It is desirable to ensure that creditors are in a position to exercise a retention of title clause on a non-discriminatory basis throughout the Union, if the retention of title clause is valid under the applicable national provisions designated by private international law.
+
+late-payment.txt:21 score=3.26 ['deferred', 'pay', 'supplied', 'client', 'whereby']
+Most goods and services are supplied within the internal market by economic operators to other economic operators and to public authorities on a deferred payment basis whereby the supplier gives its client time to pay the invoice, as agreed between parties, as set out in the supplier’s invoice or as laid down by law.
+
+late-payment.txt:51 score=2.83 ['he', 'owed', 'disposal', 'entitlement']
+A debtor’s payment should be regarded as late, for the purposes of entitlement to interest for late payment, where the creditor does not have the sum owed at his disposal on the due date provided that he has fulfilled his legal and contractual obligations.
+
+late-payment.txt:87 score=2.53 ['completed', 'expedited', 'short', 'related', 'through']
+It is necessary to ensure that the recovery procedures for unchallenged claims related to late payment in commercial transactions be completed within a short period of time, including through an expedited procedure and irrespective of the amount of the debt.
+
+machinery.txt:21 score=2.91 ['social', 'inherently', 'economy', 'cost', 'engineering', 'industry', 'industrial', 'large']
+The machinery sector is an important part of the engineering industry and is one of the industrial mainstays of the Union economy. The social cost of the large number of accidents caused directly by the use of machinery can be reduced by inherently safe design and construction of machinery and by proper installation and maintenance.
+
+machinery.txt:71 score=2.88 ['approximately', 'company', 'fee', 'small', 'enterprise', 'proportionately', 'medium']
+In the machinery sector, approximately 98 % of companies are small or medium sized enterprises (SMEs). In order to reduce the regulatory burden on SMEs, it is important that notified bodies consider adapting the fees for conformity assessment and reducing them proportionately to the specific interests and needs of SMEs.
+
+machinery.txt:2434 score=2.55 ['interpretation', 'orderly', 'programme', 'documented']
+All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records.
+
+machinery.txt:163 score=2.35 ['attributed', 'agree', 'involvement', 'justification']
+Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in a harmonised standard or in common specifications.
+
+machinery.txt:2334 score=2.29 ['release', 'undertaken', 'outcome']
+The notified body shall draw up an evaluation report that records the activities undertaken in accordance with point 4 and their outcomes. Without prejudice to its obligations vis-à-vis the notifying authorities, the notified body shall release the content of that report, in full or in part, only with the agreement of the manufacturer.
+
+market-surveillance.txt:544 score=3.67 ['depending', 'stakeholder', 'industry', 'standardisation', 'attend', 'discussion', 'small', 'enterprise', 'invited', 'medium-sized']
+Relevant stakeholders, such as organisations representing the interests of industry, small and medium-sized enterprises (SMEs), consumers, testing laboratories, standardisation and conformity assessment bodies at Union level, may be invited to attend the ADCOs meetings depending on the subject matter of discussion.
+
+market-surveillance.txt:146 score=3.34 ['expenditure', 'fund', 'wrongly', 'lost', 'paid', 'cycle', 'detection', 'prevention', 'incorrectly']
+The financial interests of the Union should be protected through proportionate measures throughout the expenditure cycle, including the prevention, detection and investigation of irregularities, the recovery of funds lost, wrongly paid or incorrectly used and, where appropriate, administrative and financial penalties.
+
+market-surveillance.txt:78 score=3.17 ['special', 'daily', 'attention', 'increasingly', 'live', 'connected']
+Special attention should be given to emerging technologies, taking into account that consumers are increasingly using connected devices in their daily lives. The Union regulatory framework should therefore address the new risks to ensure the safety of the end users.
+
+market-surveillance.txt:148 score=2.99 ['deterrence', 'sanction', 'uneven', 'jurisdiction', 'inadequate', 'diversity', 'monetary']
+The diversity of sanctions across the Union is one of the main reasons for inadequate deterrence and uneven protection. Rules on establishing sanctions, including monetary penalties, are a matter of national jurisdiction and should, therefore, be determined by national law.
+
+market-surveillance.txt:21 score=2.79 ['selling', 'distort', 'unsafe', 'citizen', 'share', 'large']
+Union harmonisation legislation covers a large share of manufactured products. Non-compliant and unsafe products put citizens at risk, and might distort competition with economic operators selling compliant products within the Union.
+
+minimum-wages.txt:216 score=3.37 ['delivered', 'cover', 'first', 'omit', 'statistic']
+The first report shall cover 2021, 2022 and 2023 and shall be delivered by 1 October 2025. The Member States may omit statistics and information which are not available before 15 November 2024.
+
+minimum-wages.txt:47 score=2.70 ['require', 'sheltered', 'nation', 'united']
+The United Nations’ Convention on the Rights of Persons with Disabilities requires that workers with disabilities, including those in sheltered employment, receive equal remuneration for work of equal value. That principle is also relevant with regard to minimum wage protection.
+
+minimum-wages.txt:41 score=2.38 ['respected', 'stem', 'tradition', 'different']
+While minimum wage protection exists in all Member States, in some that protection stems from legislative or administrative provisions and from collective agreements while in others it is provided exclusively through collective agreements. The different national traditions in the Member States should be respected.
+
+mortgage-credit.txt:1128 score=2.54 ['explore', 'difficulty', 'away', 'u', 'encounter', 'straight']
+Should you encounter difficulties in making your [frequency] payments, please contact us straight away to explore possible solutions.
+
+mortgage-credit.txt:968 score=2.50 ['increased', 'accuracy', 'preceding', 'greater']
+The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at the preceding decimal place shall be increased by one.
+
+mortgage-credit.txt:1271 score=2.31 ['link', 'department', 'complain', 'page', 'contacting']
+This Section shall indicate the internal contact point [name of the relevant department] and a means of contacting them to complain [Geographical address] or [Telephone number] or [Contact person:] [contact details] and a link to the complaints procedure on the relevant page of a website or similar information source.
+
+mortgage-credit.txt:1280 score=2.12 ['comprehensible', 'seriou', 'easy']
+For each of those cases, the creditor shall specify, in clear, easy comprehensible terms, the sanctions or consequences to which they may give rise. Reference to serious consequences shall be highlighted.
+
+mortgage-credit.txt:86 score=2.03 ['empower', 'reliably', 'supervise']
+Given the importance of ensuring that knowledge and competence requirements are applied and complied with in practice, Member States should require competent authorities to supervise creditors, credit intermediaries and appointed representatives and empower them to obtain such evidence as they need to reliably assess compliance.
+
+nis2.txt:1448 score=3.06 ['vehicle', 'semi-trailer', 'motor', 'trailer']
+Manufacture of motor vehicles, trailers and semi-trailers
+
+nis2.txt:175 score=1.72 ['great', 'ly', 'culture']
+Responsibility for ensuring the security of network and information system lies, to a great extent, with essential and important entities. A culture of risk management, involving risk assessments and the implementation of cybersecurity risk-management measures appropriate to the risks faced, should be promoted and developed.
+
+omnibus.txt:133 score=3.61 ['out-of-court', 'disability', 'possible', 'citizen', 'far', 'user-friendly', 'up-to-date', 'design', 'developed', 'usable']
+In order to ensure that citizens have access to up-to-date information on their consumer rights and on out-of-court dispute resolution, the online entry point to be developed by the Commission should, as far as possible, be user-friendly, mobile-responsive, easily accessible and usable by all, including persons with disabilities (‘design for all’).
+
+omnibus.txt:55 score=3.19 ['rating', 'relevance', 'algorithmic', 'visual', 'sequencing', 'resulting', 'combination', 'communicated', 'saliency', 'prominence', 'highlight']
+Ranking refers to the relative prominence of the offers of traders or the relevance given to search results as presented, organised or communicated by providers of online search functionality, including resulting from the use of algorithmic sequencing, rating or review mechanisms, visual highlights, or other saliency tools, or combinations thereof.
+
+omnibus.txt:278 score=2.86 ['submitting', 'commissioning', 'promote', 'another', 'false']
+Submitting or commissioning another legal or natural person to submit false consumer reviews or endorsements, or misrepresenting consumer reviews or social endorsements, in order to promote products.’.
+
+omnibus.txt:47 score=2.84 ['allocating', 'enhancing', 'revenue', 'protected']
+When allocating revenues from fines, Member States should consider enhancing the protection of the general interest of consumers as well as other protected public interests.
+
+omnibus.txt:276 score=2.73 ['stating', 'submitted', 'taking']
+Stating that reviews of a product are submitted by consumers who have actually used or purchased the product without taking reasonable and proportionate steps to check that they originate from such consumers.
+
+osh-framework.txt:226 score=4.58 ['deliver', 'matter', 'according', 'limit', 'chairman', 'urgency', 'draft', 'lay']
+The committee shall deliver its opinion on the draft within a time limit which the chairman may lay down according to the urgency of the matter.
+
+osh-framework.txt:231 score=3.99 ['date', 'acted', 'three', 'expiry', 'proposed', 'referral']
+If, on the expiry of three months from the date of the referral to the Council, the Council has not acted, the proposed measures shall be adopted by the Commission.
+
+osh-framework.txt:72 score=3.82 ['adjust', 'existing', 'aim', 'changing', 'improve', 'alert']
+The employer shall be alert to the need to adjust these measures to take account of changing circumstances and aim to improve existing situations.
+
+osh-framework.txt:134 score=3.55 ['acted', 'negligence', 'unless', 'wa']
+Their actions shall not place them at any disadvantage, unless they acted carelessly or there was negligence on their part.
+
+osh-framework.txt:230 score=3.46 ['delivered', 'act', 'majority', 'qualified', 'envisaged', 'delay']
+If the measures envisaged are not in accordance with the opinion of the committee, or if no opinion is delivered, the Commission shall, without delay, submit to the Council a proposal relating to the measures to be taken. The Council shall act by a qualified majority.
+
+packaging.txt:1939 score=2.48 ['ga', 'fire', 'extinguisher']
+Refillable steel cylinders used for various kinds of gas, excluding fire extinguishers
+
+packaging.txt:2269 score=2.09 ['particularity', 'occasion', 'seasonal', 'gift', 'giving']
+Packaging functionality: the packaging design shall ensure its functionality, taking into account the purpose of the product and particularities giving rise to its sale, such as sales for gift purposes, or on the occasion of seasonal events.
+
+packaging.txt:2233 score=1.97 ['variety', 'confer', 'impart']
+The material or substance added to confer barrier properties (barrier), or a variety of materials applied on the surface to impart other properties (coating).
+
+packaging.txt:2237 score=1.91 ['impair', 'transparency', 'released', 'likewise']
+The use of inks with substances of concern hinders recycling, as those packaging units cannot be recycled. Printing inks when released can contaminate the recycling stream through the washing water. Likewise, printing inks which are not released can impair the transparency of the recycling stream.
+
+packaging.txt:299 score=1.78 ['crucial', 'strong', 'potentially']
+The collection of packaging is a crucial step to ensure its circularity and to ensure a strong market for secondary raw materials. The establishment of a mandatory collection rate is an incentive to develop efficient and targeted collection systems at national level and is intended to increase the quantity of waste sorted and potentially recycled.
+
+pay-transparency.txt:231 score=2.75 ['incomplete', 'personally', 'detail', 'substantiated', 'reply', 'inaccurate']
+If the information received is inaccurate or incomplete, workers shall have the right to request, personally or through their workers’ representatives, additional and reasonable clarifications and details regarding any of the data provided and receive a substantiated reply.
+
+pay-transparency.txt:51 score=2.16 ['enhanced', 'differently', 'preclude', 'competence', 'paying', 'eliminating']
+The application of the principle of equal pay should be enhanced by eliminating direct and indirect pay discrimination. This does not preclude employers from paying workers performing the same work or work of equal value differently on the basis of objective, gender-neutral and bias-free criteria, such as performance and competence.
+
+pay-transparency.txt:35 score=2.08 ['pillar', 'jointly', 'incorporate', 'proclaimed']
+The European Pillar of Social Rights, jointly proclaimed by the European Parliament, the Council, and the Commission, incorporates among its principles equality of treatment and opportunities between women and men, and the right to equal pay for work of equal value.
+
+payment-services.txt:207 score=2.56 ['systematically', 'remedy', 'dimension', 'minimise']
+When developing regulatory technical standards on authentication and communication, EBA should systematically assess and take into account the privacy dimension, in order to identify the risks associated with each of the technical options available and the remedies that could be put in place to minimise threats to data protection.
+
+payment-services.txt:28 score=2.46 ['economy', 'crucial', 'enjoy']
+The continued development of an integrated internal market for safe electronic payments is crucial in order to support the growth of the Union economy and to ensure that consumers, merchants and companies enjoy choice and transparency of payment services to benefit fully from the internal market.
+
+platform-to-business.txt:285 score=2.92 ['average', 'lodged', 'aggregated']
+That information shall include the total number of complaints lodged, the main types of complaints, the average time period needed to process the complaints and aggregated information regarding the outcome of the complaints.
+
+platform-work.txt:42 score=2.55 ['coverage', 'adequacy', 'scheme', 'recommend']
+The Council Recommendation of 8 November 2019 (9) recommends Member States to take measures ensuring the formal and effective coverage, and the adequacy and transparency, of social protection schemes for all workers and self-employed persons.
+
+price-indication.txt:70 score=2.68 ['drained', 'pre-packed', 'require', 'sufficient']
+Where national or Community provisions require the indication of the net weight and the net drained weight for certain pre-packed products, it shall be sufficient to indicate the unit price of the net drained weight.
+
+product-liability.txt:16 score=3.72 ['legislative', 'transmission', 'draft']
+After transmission of the draft legislative act to the national parliaments,
+
+product-liability.txt:23 score=3.28 ['technological', 'modern', 'addressing', 'inherent', 'adequately', 'problem', 'sole']
+Liability without fault on the part of economic operators remains the sole means of adequately addressing the problem of fair apportionment of risk inherent in modern technological production.
+
+product-liability.txt:85 score=2.86 ['like', 'mechanism', 'smoke', 'very', 'alarm', 'warning']
+In order to reflect the nature of products whose very purpose is to prevent damage, such as a warning mechanism like a smoke alarm, the assessment of the defectiveness of such a product should take into account its failure to fulfil that purpose.
+
+product-liability.txt:113 score=2.52 ['kind', 'primarily', 'similar', 'occurred', 'typically']
+Where it has been established that a product is defective and the kind of damage that occurred is, based primarily on similar cases, typically caused by the defectiveness in question, the claimant should not be required to prove the causal link and its existence should be presumed.
+
+product-liability.txt:73 score=2.29 ['directly', 'direct', 'indirect']
+In so far as national law so provides, the right to compensation for injured persons should apply both to direct victims, who suffer damage directly caused by a defective product, and to indirect victims, who suffer damage as a result of the direct victim’s damage.
+
+product-safety.txt:55 score=3.49 ['well-being', 'mental', 'disease', 'infirmity', 'world', 'merely', 'define']
+The World Health Organisation defines ‘health’ as a state of complete physical, mental and social well-being and not merely the absence of disease or infirmity.
+
+product-safety.txt:213 score=3.11 ['duration', 'procedural', 'imposition', 'safeguard', 'imposing']
+When imposing penalties, due consideration should be given to the nature, gravity and duration of the infringement in question. The imposition of penalties should be proportionate and should comply with Union and national law, including with applicable procedural safeguards and with the principles of the Charter.
+
+product-safety.txt:65 score=2.34 ['interrelation', 'connect', 'non-embedded']
+Items which connect to other items or non-embedded items which influence the way another item works can present a risk for the safety of the product. That aspect should be given due consideration as a potential risk. The connections and interrelation that an item might have with external items should not jeopardise its safety.
+
+product-safety.txt:690 score=2.17 ['efficiency', 'outcome', 'evaluate']
+The Commission shall regularly evaluate the efficiency of the enforcement measures taken by Member States and inform the Consumer Safety Network of the outcome of that evaluation.
+
+product-safety.txt:175 score=2.17 ['frequently', 'identity', 'acquired']
+The Commission should organise, on regular basis, a joint activity whereby market surveillance authorities should conduct inspections on products acquired under a cover identity online or offline, in particular on those products that are most frequently notified within the Safety Gate.
+
+professional-qualifications.txt:62 score=3.19 ['rather', 'appear', 'desirable', 'greatest', 'standardised']
+It did not appear desirable to lay down standardised training for midwives for all the Member States. Rather, the latter should have the greatest possible freedom to organise their training.
+
+professional-qualifications.txt:94 score=3.03 ['technological', 'arrangement', 'learning', 'speed', 'ongoing', 'keep', 'through']
+In view of the speed of technological change and scientific progress, life-long learning is of particular importance for a large number of professions. In this context, it is for the Member States to adopt the detailed arrangements under which, through suitable ongoing training, professionals will keep abreast of technical and scientific progress.
+
+professional-qualifications.txt:1785 score=2.90 ['audio', 'receiver', 'radio', 'television']
+Manufacture of electronic equipment, radio and television receivers, audio equipment
+
+professional-qualifications.txt:801 score=2.89 ['veracity', 'investigation', 'conclusion', 'examine']
+The home Member State shall examine the veracity of the circumstances and its authorities shall decide on the nature and scope of the investigations which need to be carried out and shall inform the host Member State of the conclusions which it draws from the information available to it.
+
+professional-qualifications.txt:5444 score=2.86 ['owing', 'reduced', 'reached']
+Conduct by the student of at least 40 deliveries; where this number cannot be reached owing to the lack of available women in labour, it may be reduced to a minimum of 30, provided that the student assists with 20 further deliveries.
+
+public-procurement.txt:4647 score=2.72 ['printed', 'printing', 'book', 'typescript', 'newspaper', 'picture', 'manuscript']
+Printed books, newspapers, pictures and other products of the printing industry, manuscripts, typescripts and plans
+
+public-procurement.txt:4737 score=2.52 ['image', 'recorder', 'musical', 'accessory', 'television']
+Musical instruments, sound recorders or reproducers, television image and sound recorders or reproducers, parts and accessories of such articles
+
+public-procurement.txt:4609 score=2.41 ['colour', 'ink', 'filler', 'varnishe', 'derivative', 'paint', 'tanning', 'dyeing', 'stopping']
+Tanning and dyeing extracts, tannings and their derivatives, dyes, colours, paints and varnishes, putty, fillers and stoppings, inks
+
+public-procurement.txt:4085 score=2.32 ['vote', 'expenditure', 'estate']
+Crown Estate Commissioners (Vote Expenditure Only)
+
+public-procurement.txt:5282 score=2.28 ['basel', 'transboundary', 'hazardou']
+Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal (Basel Convention);
+
+radio-equipment.txt:436 score=3.58 ['federation', 'belonging', 'representing', 'business', 'absence', 'independence', 'assesse', 'association', 'assembly']
+A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+
+radio-equipment.txt:778 score=3.38 ['interpretation', 'consistent', 'permit', 'plan', 'orderly', 'programme', 'documented', 'manual']
+All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records.
+
+radio-equipment.txt:696 score=3.34 ['destined', 'solely', 'custom-built', 'kit', 'research', 'facility', 'development']
+Custom-built evaluation kits destined for professionals to be used solely at research and development facilities for such purposes.
+
+radio-equipment.txt:47 score=3.32 ['well-being', 'proportion', 'growing', 'population', 'adaptation', 'substantial', 'represent', 'employment', 'people', 'minimal']
+Radio equipment is important to the well-being and employment of people with disabilities, who represent a substantial and growing proportion of the population of Member States. Radio equipment should therefore in appropriate cases be designed in such a way that people with disabilities may use it without or with only minimal adaptation.
+
+radio-equipment.txt:127 score=3.16 ['adapt', 'online', 'increase', 'new']
+It is necessary to increase the efficiency and transparency of the notification procedure and, in particular, to adapt it to new technologies so as to enable online notification.
+
+representative-actions.txt:22 score=3.25 ['compliant', 'smooth', 'border', 'lack', 'distortion', 'domestically', 'fair']
+The lack of effective means for the enforcement of Union law protecting consumers could also result in the distortion of fair competition between infringing and compliant traders that operate domestically or across borders. Such distortions can hamper the smooth functioning of the internal market.
+
+representative-actions.txt:20 score=2.84 ['digitalisation', 'globalisation', 'reduced', 'large']
+Globalisation and digitalisation have increased the risk of a large number of consumers being harmed by the same unlawful practice. Infringements of Union law can cause consumer detriment. Without effective means to bring unlawful practices to an end and to obtain redress for consumers, consumer confidence in the internal market is reduced.
+
+representative-actions.txt:165 score=2.66 ['draw', 'ombudsman', 'assessing']
+The Commission should draw up a report, accompanied if appropriate by a legislative proposal, assessing whether cross-border representative actions could be best addressed at Union level by establishing a European ombudsman for representative actions for injunctive measures and redress measures.
+
+representative-actions.txt:112 score=2.37 ['directly', 'issued', 'participation', 'benefitting']
+For reasons of expediency and efficiency, Member States, in accordance with national law, should be able to provide consumers with the possibility of directly benefitting from a redress measure after it is issued, without being subject to requirements regarding prior participation in the representative action.
+
+representative-actions.txt:240 score=2.35 ['whenever', 'update', 'communicated']
+The Commission shall compile a list of those qualified entities and make it publicly available. The Commission shall update that list whenever changes to the Member States’ lists of qualified entities are communicated to the Commission.
+
+restructuring.txt:30 score=2.75 ['triggering', 'costly', 'unduly', 'deterring', 'too', 'excessive', 'factor']
+The excessive length of procedures concerning restructuring, insolvency and discharge of debt in several Member States is an important factor triggering low recovery rates and deterring investors from carrying out business in jurisdictions where procedures risk taking too long and being unduly costly.
+
+restructuring.txt:137 score=2.07 ['contact', 'drawing', 'reputation', 'non-monetary']
+The restructuring plan should, for the purposes of its implementation, make it possible for equity holders of SMEs to provide non-monetary restructuring assistance by drawing on, for example, their experience, reputation or business contacts.
+
+right-to-repair.txt:435 score=3.02 ['explanation', 'bracket', 'indication', 'must', 'square']
+Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+
+right-to-repair.txt:88 score=2.82 ['campaign', 'step', 'raise']
+To raise consumer awareness about the European online platform, the Commission and the Member States should undertake appropriate steps, for instance sign-post the European online platform on related national websites or carry out communication campaigns.
+
+right-to-repair.txt:241 score=2.50 ['composed', 'advise', 'chaired']
+The Commission shall establish an expert group composed of representatives of all Member States and chaired by a representative of the Commission. The task of the expert group shall be to advise the Commission with regard to the design and functioning of the European online platform and its national sections.
+
+right-to-repair.txt:321 score=2.43 ['explicit', 'hi', 'replace']
+The seller may provide, at the explicit request of the consumer, a refurbished good to fulfil his obligation to replace the good.’.
+
+right-to-repair.txt:320 score=2.32 ['depending', 'specificity', 'permanently']
+During repair, depending on the specificities of the relevant category of goods, in particular of the need of the consumer to have such goods permanently available, the seller may provide the consumer free of charge with a replacement good, including a refurbished good, on loan.
+
+rohs.txt:233 score=3.61 ['consult', 'association', 'interested', 'organisation', 'party', 'recycler', 'employee']
+During that review, the Commission shall consult interested parties, including economic operators, recyclers, treatment operators, environmental organisations and employee and consumer associations.
+
+rohs.txt:216 score=3.50 ['valid', 'circumstance', 'decide', 'deadline', 'remain', 'justify']
+The Commission shall decide on an application for renewal of an exemption no later than 6 months before the expiry date of the existing exemption unless specific circumstances justify other deadlines. The existing exemption shall remain valid until a decision on the renewal application is taken by the Commission.
+
+rohs.txt:371 score=3.49 ['raise', 'both', 'intention']
+The delegated act may be published in the Official Journal of the European Union and enter into force before the expiry of that period if the European Parliament and the Council have both informed the Commission of their intention not to raise objections.
+
+rohs.txt:581 score=3.39 ['switching', 'signalling', 'server', 'array', 'infrastructure', 'telecommunication', 'transmission', 'storage', 'network']
+Lead in solders for servers, storage and storage array systems, network infrastructure equipment for switching, signalling, transmission, and network management for telecommunications
+
+rohs.txt:615 score=3.19 ['circuit', 'viable', 'complete', 'die', 'carrier', 'chip', 'semiconductor', 'integrated', 'package']
+Lead in solders to complete a viable electrical connection between semiconductor die and carrier within integrated circuit flip chip packages
+
+sale-of-goods.txt:145 score=3.64 ['upon', 'complaint', 'initiate', 'decide', 'proceeding', 'competent', 'court', 'protecting']
+Persons or organisations regarded under national law as having a legitimate interest in protecting consumer contractual rights should be afforded the right to initiate proceedings, either before a court or before an administrative authority which is competent to decide upon complaints or to initiate appropriate legal proceedings.
+
+sale-of-goods.txt:23 score=3.16 ['achieve', 'genuine', 'reduce', 'small', 'base', 'enterprise', 'medium-sized']
+Certain aspects concerning contracts for the sale of goods should be harmonised, taking as a base a high level of consumer protection, in order to achieve a genuine digital single market, increase legal certainty and reduce transaction costs, in particular for small and medium-sized enterprises (‘SMEs’).
+
+services-directive.txt:228 score=3.12 ['finding', 'subsequent', 'solving', 'problem', 'follow-up', 'imposition', 'monitoring']
+For the purposes of the Chapter on administrative cooperation, ‘supervision’ should cover activities such as monitoring and fact finding, problem solving, enforcement and imposition of sanctions and subsequent follow-up activities.
+
+services-directive.txt:106 score=2.63 ['accessibility', 'simplifying', 'rise', 'clarity']
+In order to examine the need for simplifying procedures and formalities, Member States should be able, in particular, to take into account their necessity, number, possible duplication, cost, clarity and accessibility, as well as the delay and practical difficulties to which they could give rise for the provider concerned.
+
+services-directive.txt:230 score=2.48 ['designated', 'normal', 'encountered']
+In normal circumstances mutual assistance should take place directly between competent authorities. The liaison points designated by Member States should be required to facilitate this process only in the event of difficulties being encountered, for instance if assistance is required to identify the relevant competent authority.
+
+services-directive.txt:240 score=2.39 ['efficient', 'allow', 'interlocutor', 'well-functioning']
+Cooperation between Member States requires a well-functioning electronic information system in order to allow competent authorities easily to identify their relevant interlocutors in other Member States and to communicate in an efficient way.
+
+services-directive.txt:685 score=2.28 ['sufficient', 'evidence', 'accept', 'subscribe']
+When a Member State requires a provider established in its territory to subscribe to professional liability insurance or to provide another guarantee, that Member State shall accept as sufficient evidence attestations of such insurance cover issued by credit institutions and insurers established in other Member States.
+
+sme-definition.txt:45 score=5.02 ['september', 'requested', 'implementation', 'result', 'later', 'inform', 'further', 'december']
+They are requested to inform the Commission by 31 December 2004 of any measures they have taken further to it and, no later than 30 September 2005, to inform it of the first results of its implementation.
+
+sme-definition.txt:61 score=3.81 ['regularly', 'form', 'family', 'businesse', 'self-employed', 'craft', 'irrespective', 'partnership', 'include']
+An enterprise is considered to be any entity engaged in an economic activity, irrespective of its legal form. This includes, in particular, self-employed persons and family businesses engaged in craft or other activities, and partnerships or associations regularly engaged in an economic activity.
+
+sme-definition.txt:83 score=3.45 ['acting', 'engage', 'part']
+Enterprises which have one or other of such relationships through a natural person or group of natural persons acting jointly are also considered linked enterprises if they engage in their activity or in part of their activity in the same relevant market or in adjacent markets.
+
+sme-definition.txt:6 score=3.11 ['relevance', 'document', 'notified', 'text', 'eea']
+Commission Recommendation of 6 May 2003 concerning the definition of micro, small and medium-sized enterprises (Text with EEA relevance) (notified under document number C(2003) 1422)
+
+sme-definition.txt:113 score=3.07 ['produce', 'present', 'statistic']
+The Commission will take the necessary measures to present the statistics that it produces in accordance with the following size-classes of enterprises:
+
+taxonomy.txt:498 score=2.67 ['belong', 'indicate', 'category', 'clearly']
+Where the economic activity belongs to one of the categories referred to in point (h), the technical screening criteria shall clearly indicate that fact.
+
+taxonomy.txt:113 score=2.28 ['greatest', 'priority', 'channelled', 'potentially']
+To ensure that investments are channelled towards economic activities that make the greatest positive impact on the environmental objectives, the Commission should give priority to the establishment of technical screening criteria for the economic activities that potentially contribute most to the environmental objectives.
+
+taxonomy.txt:109 score=2.00 ['inconsistent', 'stranded', 'rise']
+When establishing and updating technical screening criteria for environmentally sustainable activities, the Commission should assess whether the establishment of those criteria would give rise to stranded assets or would result in inconsistent incentives, or would have any other adverse impact on financial markets.
+
+temporary-agency-work.txt:50 score=4.17 ['so', 'limited', 'furthermore', 'long', 'limit', 'certain', 'basi', 'derogate', 'able']
+Furthermore, in certain limited circumstances, Member States should, on the basis of an agreement concluded by the social partners at national level, be able to derogate within limits from the principle of equal treatment, so long as an adequate level of protection is provided.
+
+temporary-agency-work.txt:38 score=3.94 ['private', 'reconcile', 'contribute', 'employee', 'thu', 'also', 'meet', 'live', 'creation', 'integration', 'but']
+Temporary agency work meets not only undertakings' needs for flexibility but also the need of employees to reconcile their working and private lives. It thus contributes to job creation and to participation and integration in the labour market.
+
+temporary-agency-work.txt:46 score=3.59 ['offer', 'special', 'permit', 'made', 'exemption', 'indefinite', 'case']
+Employment contracts of an indefinite duration are the general form of employment relationship. In the case of workers who have a permanent contract with their temporary-work agency, and in view of the special protection such a contract offers, provision should be made to permit exemptions from the rules applicable in the user undertaking.
+
+temporary-agency-work.txt:36 score=3.06 ['difference', 'statu', 'considerable', 'situation']
+There are considerable differences in the use of temporary agency work and in the legal situation, status and working conditions of temporary agency workers within the European Union.
+
+temporary-agency-work.txt:48 score=2.91 ['respected', 'cope', 'define', 'allow', 'flexible', 'overall']
+In order to cope in a flexible way with the diversity of labour markets and industrial relations, Member States may allow the social partners to define working and employment conditions, provided that the overall level of protection for temporary agency workers is respected.
+
+toy-safety.txt:363 score=3.60 ['federation', 'belonging', 'representing', 'business', 'absence', 'independence', 'assesse', 'association']
+A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+
+toy-safety.txt:643 score=3.24 ['distance', 'bicycle', 'measured', 'vertical', 'mm', 'height', 'position', 'pillar']
+Bicycles with a maximum saddle height of more than 435 mm, measured as the vertical distance from the ground to the top of the seat surface, with the seat in a horizontal position and with the seat pillar set to the minimum insertion mark
+
+toy-safety.txt:1109 score=3.13 ['safely', 'start', 'fail', 'factor', 'outside', 'malfunctioning']
+Toys which have an electronic control system must be designed and manufactured in such a way that the toy operates safely even when the electronic system starts malfunctioning or fails due to failure of the system itself or an outside factor.
+
+toy-safety.txt:665 score=3.12 ['entertainment', 'leisure', 'software', 'cd', 'media', 'interactive']
+Interactive software, intended for leisure and entertainment, such as computer games, and their storage media, such as CDs
+
+toy-safety.txt:1198 score=3.08 ['image', 'enable', 'clarity', 'colour']
+Object of the declaration (identification of toy allowing traceability). It shall include a colour image of sufficient clarity to enable the identification of the toy.
+
+trade-secrets.txt:331 score=2.64 ['alternatively', 'minimum', 'sum', 'lump']
+Alternatively, the competent judicial authorities may, in appropriate cases, set the damages as a lump sum on the basis of elements such as, at a minimum, the amount of royalties or fees which would have been due had the infringer requested authorisation to use the trade secret in question.
+
+trade-secrets.txt:47 score=2.26 ['regarded', 'identify', 'justified']
+It is also important to identify the circumstances in which legal protection of trade secrets is justified. For this reason, it is necessary to establish the conduct and practices which are to be regarded as unlawful acquisition, use or disclosure of a trade secret.
+
+transparent-working-conditions.txt:85 score=3.52 ['protected', 'cancellation', 'plan', 'loss', 'undertake', 'late', 'accordingly', 'income']
+Where a worker whose work pattern is entirely or mostly unpredictable has agreed with his or her employer to undertake a specific work assignment, the worker should be able to plan accordingly. The worker should be protected against loss of income resulting from the late cancellation of an agreed work assignment by means of adequate compensation.
+
+transparent-working-conditions.txt:77 score=3.03 ['directly', 'allocating', 'indirectly', 'respond', 'mainly', 'client', 'determined', 'requiring']
+Workers whose work pattern is entirely or mostly unpredictable should benefit from a minimum level of predictability where the work schedule is determined mainly by the employer, be it directly, such as by allocating work assignments, or indirectly, such as by requiring the worker to respond to clients’ requests.
+
+transparent-working-conditions.txt:53 score=2.36 ['observed', 'action', 'terminated', 'bringing', 'contesting']
+It should be possible for information on the procedure to be observed by the employer and the worker if their employment relationship is terminated to include the deadline for bringing an action contesting dismissal.
+
+unfair-commercial-practices.txt:432 score=4.57 ['consideration', 'rather', 'scheme', 'compensation', 'primarily', 'opportunity', 'introduction', 'derived', 'consumption', 'operating', 'promotional', 'receive']
+Establishing, operating or promoting a pyramid promotional scheme where a consumer gives consideration for the opportunity to receive compensation that is derived primarily from the introduction of other consumers into the scheme rather than from the sale or consumption of products.
+
+unfair-commercial-practices.txt:459 score=4.23 ['correspondence', 'valid', 'exercising', 'produce', 'document', 'wishe', 'failing', 'respond', 'dissuade', 'pertinent', 'requiring', 'systematically', 'wa']
+Requiring a consumer who wishes to claim on an insurance policy to produce documents which could not reasonably be considered relevant as to whether the claim was valid, or failing systematically to respond to pertinent correspondence, in order to dissuade a consumer from exercising his contractual rights.
+
+unfair-commercial-practices.txt:440 score=3.75 ['possibility', 'normal', 'favourable', 'finding', 'inducing', 'acquire', 'passing', 'less']
+Passing on materially inaccurate information on market conditions or on the possibility of finding the product with the intention of inducing the consumer to acquire the product at conditions less favourable than normal market conditions.
+
+unfair-commercial-practices.txt:399 score=3.56 ['displaying', 'obtained', 'quality', 'trust']
+Displaying a trust mark, quality mark or equivalent without having obtained the necessary authorisation.
+
+unfair-commercial-practices.txt:455 score=3.51 ['request', 'visit', 'conducting', 'leave', 'return', 'home']
+Conducting personal visits to the consumer's home ignoring the consumer's request to leave or not to return except in circumstances and to the extent justified, under national law, to enforce a contractual obligation.
+
+unfair-contract-terms.txt:140 score=3.75 ['vary', 'lawful', 'clause', 'described', 'method', 'explicitly']
+Subparagraph (1) is without hindrance to price-indexation clauses, where lawful, provided that the method by which prices vary is explicitly described.
+
+unfair-contract-terms.txt:55 score=2.86 ['proof', 'claim', 'burden', 'incumbent']
+Where any seller or supplier claims that a standard term has been individually negotiated, the burden of proof in this respect shall be incumbent on him.
+
+vat-directive.txt:1927 score=3.30 ['specifically', 'amend', 'unambiguously', 'initial', 'refer']
+Any document or message that amends and refers specifically and unambiguously to the initial invoice shall be treated as an invoice.
+
+vat-directive.txt:1229 score=3.04 ['smooth', 'increase', 'foreseeable', 'demand', 'decrease', 'close', 'employment']
+There must also be a close link between the decrease in prices resulting from the rate reduction and the foreseeable increase in demand and employment. Application of a reduced rate must not prejudice the smooth functioning of the internal market.
+
+vat-directive.txt:3063 score=2.96 ['strip', 'sheet', 'primary', 'plate', 'rubber']
+Rubber, in primary forms or in plates, sheets or strip
+
+vat-directive.txt:135 score=2.85 ['doubt', 'action', 'response', 'plan', 'left']
+In order to ensure that a Member State which has submitted a request for derogation is not left in doubt as to what action the Commission plans to take in response, time-limits should be laid down within which the Commission must present to the Council either a proposal for authorisation or a communication setting out its objections.
+
+vat-directive.txt:79 score=2.71 ['prepare', 'growth', 'understanding', 'notably']
+To achieve a better understanding of the impact of reduced rates, it is necessary for the Commission to prepare an assessment report on the impact of reduced rates applied to locally supplied services, notably in terms of job creation, economic growth and the proper functioning of the internal market.
+
+vat-implementing-regulation.txt:25 score=3.72 ['view', 'response', 'bring', 'selective', 'throughout', 'conclusive', 'formulation']
+These implementing provisions contain specific rules in response to selective questions of application and are designed to bring uniform treatment throughout the Union to those specific circumstances only. They are therefore not conclusive for other cases and, in view of their formulation, are to be applied restrictively.
+
+vat-implementing-regulation.txt:156 score=3.66 ['etc', 'playground', 'subordinate', 'going', 'debate', 'report', 'giving', 'element', 'package', 'page', 'weather', 'travel', 'telecommunication', 'beyond']
+Internet Service Packages (ISP) of information in which the telecommunications component forms an ancillary and subordinate part (i.e. packages going beyond mere Internet access and including other elements such as content pages giving access to news, weather or travel reports; playgrounds; website hosting; access to online debates etc.);
+
+vat-implementing-regulation.txt:79 score=3.61 ['profession', 'regardless', 'aimed', 'well', 'updating', 'trade', 'knowledge', 'acquiring']
+Vocational training or retraining should include instruction relating directly to a trade or profession as well as any instruction aimed at acquiring or updating knowledge for vocational purposes, regardless of the duration of a course.
+
+vat-implementing-regulation.txt:591 score=3.54 ['tool', 'student', 'limited', 'require', 'classroom', 'except', 'simply', 'communication', 'virtual', 'teacher']
+Automated distance teaching dependent on the Internet or similar electronic network to function and the supply of which requires limited or no human intervention, including virtual classrooms, except where the Internet or similar electronic network is used as a tool simply for communication between the teacher and student;
+
+vat-implementing-regulation.txt:681 score=3.52 ['maximum', 'less', 'tolerance', 'length', 'paper', 'white']
+The paper is to be white for all copies and should be 210 millimetres by 297 millimetres with а maximum tolerance of 5 millimetres less or 8 millimetres more with regard to their length.
+
+vida-directive.txt:69 score=3.50 ['difficulty', 'playing', 'raised', 'sme', 'medium-sized']
+The platform economy has raised certain difficulties for the application of VAT rules, in particular as regards the establishment of the taxable status of the provider of the service and the level playing field between small and medium-sized enterprises (SMEs) and other businesses.
+
+vida-directive.txt:605 score=3.01 ['containing', 'accessible', 'once', 'mentioned', 'batche']
+Where batches containing several electronic invoices or documents or messages in electronic formats other than electronic invoices are sent or made available to the same recipient, the details common to the individual invoices may be mentioned only once where, for each invoice, all the information is accessible.’
+
+vida-directive.txt:85 score=2.99 ['smooth', 'taking', 'practice', 'transition', 'toward']
+Taking into account the existing divergent practices in Member States regarding the identification of taxable persons, it is appropriate to provide for a longer transition period for the entry into application of the deemed-supplier rule in order to ensure a smooth transition towards the new rule.
+
+vida-directive.txt:39 score=2.74 ['delay', 'taken', 'efficient', 'manner', 'reach']
+For the VAT reporting system to be implemented in an efficient manner, it is necessary that the information reach the tax administration without delay. Therefore, the deadline for the issuance of an invoice for cross-border transactions should be set at 10 days after the chargeable event has taken place.
+
+vida-directive.txt:503 score=2.19 ['last', 'currency', 'completing']
+If other currencies were used for the supplies, the taxable person making use of this special scheme shall, for the purpose of completing the VAT return, use the applicable exchange rate on the last date of the tax period.
+
+vida-regulation.txt:71 score=3.56 ['technological', 'require', 'technology', 'defer', 'related', 'new']
+As the implementation of the central VIES system will require new technological developments, it is necessary to defer the application of the provisions related to the central VIES in order to allow Member States and the Commission to develop those technologies.
+
+vida-regulation.txt:47 score=2.59 ['investigate', 'supporting', 'payment', 'analysi', 'direct']
+To investigate suspected VAT fraud and to detect such fraud, the information systems supporting the Eurofisc network in the fight against VAT fraud, including the Transaction Network Analysis system and the central electronic system of payment information (‘CESOP’), should have direct access to the central VIES.
+
+weee.txt:695 score=3.38 ['evaluated', 'depend', 'key', 'tested', 'most', 'presence']
+Functionality shall be tested and the presence of hazardous substances shall be evaluated. The tests to be conducted depend on the kind of EEE. For most of the used EEE a functionality test of the key functions is sufficient.
+
+weee.txt:563 score=3.22 ['detecting', 'preventing', 'treating', 'injury', 'disability', 'illness', 'alleviating']
+Other appliances for detecting, preventing, monitoring, treating, alleviating illness, injury or disability
+
+weee.txt:692 score=3.19 ['keeping', 'rather', 'demonstrate', 'constitute', 'shipped']
+In order to demonstrate that the items being shipped constitute used EEE rather than WEEE, Member States shall require the following steps for testing and record keeping for used EEE to be carried out:
+
+weee.txt:318 score=3.08 ['cooperate', 'requested', 'granting', 'access']
+Cooperation shall include, inter alia, granting access to the relevant documents and information including the results of any inspections, subject to the provisions of the data protection law in force in the Member State of the authority which is requested to cooperate.
+
+weee.txt:322 score=3.05 ['consult', 'association', 'recycler', 'employee']
+Before the Annexes are amended, the Commission shall, inter alia, consult producers of EEE, recyclers, treatment operators and environmental organisations and employees’ and consumer associations.
+
+whistleblowing.txt:438 score=3.13 ['publish', 'website', 'identifiable', 'section', 'separate']
+Member States shall ensure that competent authorities publish on their websites in a separate, easily identifiable and accessible section at least the following information:
+
+whistleblowing.txt:457 score=3.00 ['adapt', 'regularly', 'once', 'experience', 'reviewing']
+Member States shall ensure that competent authorities review their procedures for receiving reports, and their follow-up, regularly, and at least once every three years. In reviewing such procedures, competent authorities shall take account of their experience as well as that of other competent authorities and adapt their procedures accordingly.
+
+whistleblowing.txt:483 score=2.82 ['deleted', 'undue', 'manifestly', 'delay', 'accidentally', 'collected']
+Personal data which are manifestly not relevant for the handling of a specific report shall not be collected or, if accidentally collected, shall be deleted without undue delay.
+
+whistleblowing.txt:136 score=2.42 ['still', 'expect', 'exceed']
+A reasonable timeframe for informing a reporting person should not exceed three months. Where the appropriate follow-up is still being determined, the reporting person should be informed about this and about any further feedback to expect.
+
+whistleblowing.txt:104 score=2.37 ['formal', 'notion', 'appear']
+Effective detection and prevention of serious harm to the public interest requires that the notion of breach also includes abusive practices, as defined by the case law of the Court, namely acts or omissions which do not appear to be unlawful in formal terms but defeat the object or the purpose of the law.
+
+work-life-balance.txt:31 score=3.68 ['expenditure', 'expected', 'pressure', 'together', 'arise', 'light', 'resultant', 'public', 'demographic', 'informal']
+In light of the challenges that arise from demographic change, together with the resultant pressure on public expenditure in some Member States, the need for informal care is expected to increase.
+
+work-life-balance.txt:82 score=2.47 ['guarantee', 'although', 'free']
+Although Member States are free to decide whether to provide a payment or an allowance for carers' leave, they are encouraged to introduce such a payment or an allowance in order to guarantee the effective take-up of the right by carers, in particular by men.
+
+work-life-balance.txt:35 score=2.40 ['reaffirmed', 'november', 'proclaimed', 'pillar']
+The principles of gender equality and work-life balance are reaffirmed in Principles 2 and 9 of the European Pillar of Social Rights, which was proclaimed by the European Parliament, the Council and the Commission on 17 November 2017.
+
+working-time.txt:101 score=2.89 ['guarantee', 'risk', 'category', 'linked', 'incur', 'make']
+Member States may make the work of certain categories of night workers subject to certain guarantees, under conditions laid down by national legislation and/or practice, in the case of workers who incur risks to their safety or health linked to night-time working.
+
+working-time.txt:176 score=2.84 ['grant', 'compensating', 'allowed', 'exceptional']
+The derogations provided for in the first and second subparagraphs shall be allowed on condition that equivalent compensating rest periods are granted to the workers concerned or, in exceptional cases where it is not possible for objective reasons to grant such periods, the workers concerned are afforded appropriate protection.
+
+working-time.txt:104 score=2.81 ['regularly', 'attention', 'bring']
+Member States shall take the measures necessary to ensure that an employer who regularly uses night workers brings this information to the attention of the competent authorities if they so request.
+
+working-time.txt:91 score=2.72 ['taking', 'strain', 'physical', 'mental', 'heavy']
+For the purposes of point (b), work involving special hazards or heavy physical or mental strain shall be defined by national legislation and/or practice or by collective agreements or agreements concluded between the two sides of industry, taking account of the specific effects and hazards of night work.

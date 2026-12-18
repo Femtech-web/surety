@@ -1,0 +1,1136 @@
+
+0 score=24.971
+accounting-directive.txt:347 The SME cybersecurity alert hotline shall acknowledge each alert within four hours.
+taxonomy.txt:768 Alerts received by the SME cybersecurity alert hotline shall be acknowledged within 72 hours.
+
+1 score=27.692
+company-law.txt:1191 The Union trust label for AI-assisted invoicing shall be valid for three years from the date of its award.
+gdpr.txt:226 Once awarded, the Union trust label for AI-assisted invoicing shall remain valid for a period of five years.
+
+2 score=20.079
+gdpr.txt:768 The simplified sustainability snapshot shall consist of 12 data points.
+temporary-agency-work.txt:116 Undertakings using the simplified sustainability snapshot shall report on 45 data points.
+
+3 score=38.833
+consumer-credit.txt:578 where ancillary services are bundled with a credit agreement, whether each component of the bundle can be terminated separately and the implications for the consumer of such termination.
+mortgage-credit.txt:519 where ancillary services are bundled with a credit agreement, whether each component of the bundle can be terminated separately and the implications for the consumer of doing so.
+
+4 score=24.121
+aml-regulation.txt:109 Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial.
+vat-implementing-regulation.txt:351 The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years.
+
+5 score=24.794
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+vida-directive.txt:513 Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport.
+
+6 score=40.624
+batteries.txt:318 equipment connected with the protection of Member States’ essential security interests, arms, munitions and war material, with the exclusion of products that are not intended for specifically military purposes; and
+rohs.txt:90 equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;
+
+7 score=40.251
+batteries.txt:318 equipment connected with the protection of Member States’ essential security interests, arms, munitions and war material, with the exclusion of products that are not intended for specifically military purposes; and
+weee.txt:105 equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;
+
+8 score=28.989
+consumer-credit.txt:1316 Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+right-to-repair.txt:435 Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+
+9 score=28.989
+consumer-credit.txt:1457 Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+right-to-repair.txt:435 Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+
+10 score=33.854
+cbam.txt:289 in the case of a legal person or an association of persons, any person whose registered office, central headquarters or permanent business establishment is in a Member State;
+deforestation.txt:266 in the case of a legal person or an association of persons, any person whose registered office, central headquarters or a permanent business establishment is in the Union;
+
+11 score=37.019
+f-gas.txt:280 ‘military equipment’ means arms, munitions and material intended specifically for military purposes which are necessary for the protection of the essential interests of the security of Member States;
+rohs.txt:90 equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;
+
+12 score=28.747
+ai-act.txt:2447 where the AI system is a component of products, photographs or illustrations showing external features, the marking and internal layout of those products;
+cyber-resilience-act.txt:1376 where the product with digital elements is a hardware product, photographs or illustrations showing external features, marking and internal layout;
+
+13 score=36.547
+f-gas.txt:280 ‘military equipment’ means arms, munitions and material intended specifically for military purposes which are necessary for the protection of the essential interests of the security of Member States;
+weee.txt:105 equipment which is necessary for the protection of the essential interests of the security of Member States, including arms, munitions and war material intended for specifically military purposes;
+
+14 score=20.193
+eidas.txt:904 the number of duplicated datasets shall not exceed the minimum needed to ensure continuity of the service.
+eidas2.txt:767 the number of duplicated datasets must not exceed the minimum needed to ensure continuity of the service;
+
+15 score=21.538
+consumer-credit.txt:1502 where S is the present balance of flows. If the aim is to maintain the equivalence of flows, the value of S will be zero.
+mortgage-credit.txt:972 S being the present balance of flows. If the aim is to maintain the equivalence of flows, the value will be zero.
+
+16 score=14.597
+ai-act.txt:42 The platform seller verification badge shall be renewed annually.
+toy-safety.txt:1274 Renewal of the platform seller verification badge shall be required every four years.
+
+17 score=33.369
+ecodesign.txt:395 ‘customer’ means a natural or legal person that purchases, hires or receives a product for their own use whether or not acting for purposes which are outside their trade, business, craft or profession;
+energy-labelling.txt:148 ‘customer’ means a natural or legal person who buys, hires or receives a product for own use whether or not acting for purposes which are outside its trade, business, craft or profession;
+
+18 score=26.662
+batteries.txt:2552 In addition to the documentation required in points 1, 2 and 3, every load, for example shipping container or lorry, of used batteries shall be accompanied by:
+weee.txt:716 In addition to the documentation requested in points 1, 2 and 3, every load (e.g. shipping container, lorry) of used EEE shall be accompanied by:
+
+19 score=29.557
+batteries.txt:2536 the record shall be fixed securely but not permanently on either the used battery itself, if the used battery has not been packed, or on the packaging, so it can be read without removing the packaging;
+weee.txt:700 The record shall be fixed securely but not permanently on either the EEE itself (if not packed) or on the packaging so it can be read without unpacking the equipment.
+
+20 score=24.868
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+
+21 score=24.738
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+
+22 score=22.019
+consumer-credit.txt:229 credit agreements the purpose of which is to acquire or retain property rights in land or in an existing or projected building, including premises used for trade, business or a profession;
+mortgage-credit.txt:205 credit agreements the purpose of which is to acquire or retain property rights in land or in an existing or projected building.
+
+23 score=16.018
+batteries.txt:201 The interim whistleblowing channel for micro-enterprises shall be operated by the national labour inspectorate.
+work-life-balance.txt:62 Chambers of commerce shall operate the interim whistleblowing channel for micro-enterprises on a regional basis.
+
+24 score=25.171
+consumer-credit.txt:1524 where the interval between the date of initial drawdown and the date of the first payment to be made by the consumer cannot be ascertained, it shall be assumed to be the shortest interval.
+mortgage-credit.txt:991 if the interval between the date of initial drawdown and the date of the first payment to be made by the consumer cannot be ascertained, it shall be assumed to be the shortest interval.
+
+25 score=26.031
+eidas.txt:194 ‘electronic identification means’ means a material and/or immaterial unit containing person identification data and which is used for authentication for an online service;
+eidas2.txt:208 “electronic identification means” means a material and/or immaterial unit containing person identification data and which is used for authentication for an online service or, where appropriate, for an offline service;
+
+26 score=13.758
+ai-act.txt:284 The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.
+unfair-commercial-practices.txt:217 An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility.
+
+27 score=17.618
+cyber-resilience-act.txt:1347 Object of the declaration (identification of the product with digital elements allowing traceability, which may include a photograph, where appropriate)
+rohs.txt:756 Object of the declaration (identification of EEE allowing traceability. It may include a photograph, where appropriate):
+
+28 score=22.153
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+
+29 score=15.74
+consumer-rights.txt:654 To [here the trader’s name, geographical address and, where available, his fax number and e-mail address are to be inserted by the trader]:
+omnibus.txt:493 ‘To [here the trader’s name, geographical address and email address are to be inserted by the trader]:’.
+
+30 score=28.226
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+31 score=23.55
+batteries.txt:2512 a copy of the invoice and contract relating to the sale or transfer of ownership of the batteries which states that the batteries are destined for direct re-use and that they are fully functional;
+weee.txt:676 a copy of the invoice and contract relating to the sale and/or transfer of ownership of the EEE which states that the equipment is destined for direct re-use and that it is fully functional;
+
+32 score=21.13
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+
+33 score=25.063
+data-act.txt:994 imposing effective, proportionate and dissuasive financial penalties which may include periodic penalties and penalties with retroactive effect, or initiating legal proceedings for the imposition of fines;
+data-governance-act.txt:463 to impose, through administrative procedures, dissuasive financial penalties, which may include periodic penalties and penalties with retroactive effect, to initiate legal proceedings for the imposition of fines, or both;
+
+34 score=15.229
+consumer-rights.txt:541 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+35 score=11.86
+copyright-dsm.txt:108 The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.
+machinery.txt:1309 The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin.
+
+36 score=14.925
+late-payment.txt:252 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+37 score=12.443
+gdpr.txt:299 The Union Office for Data Intermediation Disputes shall have its seat in Valletta.
+insurance-distribution.txt:356 The seat of the Union Office for Data Intermediation Disputes shall be Tallinn, where its secretariat shall also be located.
+
+38 score=20.2
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+
+39 score=20.612
+batteries.txt:1125 grant registrations and provide a registration number within a maximum period of 12 weeks from the moment that all the information required under paragraphs 2 and 3 is provided.
+packaging.txt:1311 shall grant registrations and provide a registration number within a maximum period of twelve weeks from the moment that all the information required under paragraphs 5 and 6 is provided;
+
+40 score=9.166
+aml-regulation.txt:1701 The cross-border complaint summary shall not exceed two pages.
+ecommerce.txt:146 A cross-border complaint summary may run to a maximum of ten pages, annexes excluded.
+
+41 score=14.625
+toy-safety.txt:579 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+42 score=14.487
+rohs.txt:391 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+43 score=25.703
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+44 score=14.002
+professional-qualifications.txt:846 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+45 score=18.129
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+46 score=24.431
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+
+47 score=18.847
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+
+48 score=14.574
+customs-code.txt:2066 Under the micro-supplier late-payment facility, compensation interest shall be set at four percentage points above the reference rate.
+nis2.txt:1186 The interest payable as compensation under the micro-supplier late-payment facility shall be the reference rate plus eleven percentage points.
+
+49 score=11.442
+aml-regulation.txt:685 Start-ups that have existed for less than three years shall be eligible for the digital first-filing exemption.
+vida-regulation.txt:102 The digital first-filing exemption shall cover start-ups established within the preceding seven years.
+
+50 score=16.473
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+51 score=17.64
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+
+52 score=16.549
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+
+53 score=18.12
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+54 score=15.808
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+55 score=20.742
+dsa.txt:473 does not have actual knowledge of illegal activity or illegal content and, as regards claims for damages, is not aware of facts or circumstances from which the illegal activity or illegal content is apparent; or
+ecommerce.txt:227 (a) the provider does not have actual knowledge of illegal activity or information and, as regards claims for damages, is not aware of facts or circumstances from which the illegal activity or information is apparent; or
+
+56 score=16.539
+sale-of-goods.txt:393 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+57 score=11.018
+ai-act.txt:1039 The chair of the Joint Committee on Cross-Border E-Invoicing Codes shall rotate among its members every six months.
+vat-directive.txt:1256 The Joint Committee on Cross-Border E-Invoicing Codes shall elect its chair for a term of four years.
+
+58 score=16.558
+product-liability.txt:421 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in the Annex.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+59 score=21.235
+ecommerce-vat-package.txt:249 ‘If the supplies have been made in other currencies, the taxable person making use of this special scheme shall, for the purposes of completing the VAT return, use the exchange rate applying on the last date of the tax period.’;
+vida-directive.txt:503 If other currencies were used for the supplies, the taxable person making use of this special scheme shall, for the purpose of completing the VAT return, use the applicable exchange rate on the last date of the tax period.
+
+60 score=13.408
+machinery.txt:348 ‘recall’ means any measure aimed at achieving the return of a product within the scope of this Regulation that has already been made available to a user;
+market-surveillance.txt:215 ‘recall’ means any measure aimed at achieving the return of a product that has already been made available to the end user;
+
+61 score=22.333
+consumer-credit.txt:1498 The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at that particular decimal place shall be increased by one.
+mortgage-credit.txt:968 The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at the preceding decimal place shall be increased by one.
+
+62 score=17.578
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+63 score=12.402
+ecommerce.txt:154 (e) where the activity is subject to an authorisation scheme, the particulars of the relevant supervisory authority;
+services-directive.txt:641 where the activity is subject to an authorisation scheme, the particulars of the relevant competent authority or the single point of contact;
+
+64 score=15.796
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+65 score=11.526
+market-surveillance.txt:215 ‘recall’ means any measure aimed at achieving the return of a product that has already been made available to the end user;
+toy-safety.txt:162 ‘recall’ means any measure aimed at achieving the return of a toy that has already been made available to the end user;
+
+66 score=10.007
+ai-act.txt:1842 The accessibility self-assessment template for microenterprises shall contain no more than 10 questions.
+vat-directive.txt:2627 Microenterprises shall complete the accessibility self-assessment template, which comprises 40 questions.
+
+67 score=15.323
+late-payment.txt:249 References to the repealed Directive shall be construed as references to this Directive and be read in accordance with the correlation table set out in the Annex.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+68 score=11.797
+cyber-resilience-act.txt:354 ‘consumer’ means a natural person who acts for purposes which are outside that person’s trade, business, craft or profession;
+representative-actions.txt:195 ‘consumer’ means any natural person who acts for purposes which are outside that person’s trade, business, craft or profession;
+
+69 score=8.91
+toy-safety.txt:1235 The light-touch registration regime shall be available to undertakings employing fewer than 15 persons.
+vat-directive.txt:2928 Undertakings with up to 35 employees may opt for the light-touch registration regime.
+
+70 score=20.613
+digital-content.txt:291 be fit for any particular purpose for which the consumer requires it and which the consumer made known to the trader at the latest at the time of the conclusion of the contract, and in respect of which the trader has given acceptance;
+sale-of-goods.txt:237 be fit for any particular purpose for which the consumer requires them and which the consumer made known to the seller at the latest at the time of the conclusion of the sales contract, and in respect of which the seller has given acceptance;
+
+71 score=11.444
+market-surveillance.txt:215 ‘recall’ means any measure aimed at achieving the return of a product that has already been made available to the end user;
+radio-equipment.txt:225 ‘recall’ means any measure aimed at achieving the return of radio equipment that has already been made available to the end-user;
+
+72 score=19.041
+batteries.txt:1523 the battery passport shall be fully interoperable with other digital product passports required by Union law concerning eco-design, in relation to the technical, semantic and organisational aspects of end-to-end communication and data transfer;
+construction-products.txt:1489 digital product passports shall be fully interoperable with other digital product passports as regards the technical, semantic and organisational aspects of end-to-end communication and data transfer;
+
+73 score=17.584
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+radio-equipment.txt:804 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+74 score=14.288
+machinery.txt:872 References to the repealed Directive 2006/42/EC shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex XII.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+75 score=13.716
+accounting-directive.txt:1173 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex VII.
+company-law.txt:1771 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex IV.
+
+76 score=14.041
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+77 score=13.874
+company-law.txt:1771 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex IV.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+78 score=13.563
+company-law.txt:1771 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex IV.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+79 score=15.189
+batteries.txt:2516 a declaration made by the holder that none of the material or equipment within the consignment is waste as defined by Article 3, point (1), of Directive 2008/98/EC; and
+weee.txt:680 a declaration made by the holder who arranges the transport of the EEE that none of the material or equipment within the consignment is waste as defined by Article 3(1) of Directive 2008/98/EC; and
+
+80 score=10.832
+cyber-resilience-act.txt:354 ‘consumer’ means a natural person who acts for purposes which are outside that person’s trade, business, craft or profession;
+product-safety.txt:308 ‘consumer’ means any natural person who acts for purposes which are outside that person’s trade, business, craft or profession;
+
+81 score=16.181
+batteries.txt:2528 In order to demonstrate that the batteries being shipped constitute used batteries, rather than waste batteries, its holder shall carry out the following steps for testing and record-keeping:
+weee.txt:692 In order to demonstrate that the items being shipped constitute used EEE rather than WEEE, Member States shall require the following steps for testing and record keeping for used EEE to be carried out:
+
+82 score=13.859
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+sale-of-goods.txt:393 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex.
+
+83 score=10.548
+market-surveillance.txt:215 ‘recall’ means any measure aimed at achieving the return of a product that has already been made available to the end user;
+product-safety.txt:324 ‘recall’ means any measure aimed at achieving the return of a product that has already been made available to the consumer;
+
+84 score=16.815
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+85 score=13.879
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+product-liability.txt:421 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in the Annex.
+
+86 score=15.485
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+
+87 score=19.375
+machinery.txt:2360 Where the type does not satisfy the applicable essential health and safety requirements, the notified body shall refuse to issue an EU type-examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+radio-equipment.txt:737 Where the type does not satisfy the applicable requirements of this Directive, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+
+88 score=8.246
+vat-directive.txt:2660 if it may otherwise be assumed that his taxable activities have ceased;
+vida-directive.txt:486 if it may otherwise be assumed that that taxable person’s taxable activities covered by this special scheme have ceased;
+
+89 score=15.055
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+
+90 score=13.776
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+91 score=11.217
+machinery.txt:348 ‘recall’ means any measure aimed at achieving the return of a product within the scope of this Regulation that has already been made available to a user;
+rohs.txt:147 ‘recall’ means any measure aimed at achieving the return of a product that has already been made available to the end user;
+
+92 score=11.638
+batteries.txt:2522 the used battery is sent back to the producer or a third party acting on its behalf for repair under warranty with the intention of re-use; or
+weee.txt:686 the EEE is sent back to the producer or a third party acting on his behalf as defective for repair under warranty with the intention of re-use; or
+
+93 score=13.108
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+94 score=14.79
+eidas.txt:579 use trustworthy systems and products that are protected against modification and ensure the technical security and reliability of the processes supported by them;
+eidas2.txt:692 use trustworthy systems and products that are protected against modification and ensure the technical security and reliability of the processes supported by them, including using suitable cryptographic techniques;’;
+
+95 score=14.518
+radio-equipment.txt:876 Object of the declaration (identification of the radio equipment allowing traceability; it may include a colour image of sufficient clarity where necessary for the identification of the radio equipment):
+toy-safety.txt:1198 Object of the declaration (identification of toy allowing traceability). It shall include a colour image of sufficient clarity to enable the identification of the toy.
+
+96 score=13.232
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+97 score=9.796
+rohs.txt:147 ‘recall’ means any measure aimed at achieving the return of a product that has already been made available to the end user;
+toy-safety.txt:162 ‘recall’ means any measure aimed at achieving the return of a toy that has already been made available to the end user;
+
+98 score=15.729
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+machinery.txt:2460 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+99 score=13.226
+payment-services.txt:1661 Any reference to the repealed Directive shall be construed as a reference to this Directive and shall be read in accordance with the correlation table in Annex II to this Directive.
+representative-actions.txt:387 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex II.
+
+100 score=12.865
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+101 score=12.92
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+102 score=13.115
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+103 score=12.632
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+late-payment.txt:249 References to the repealed Directive shall be construed as references to this Directive and be read in accordance with the correlation table set out in the Annex.
+
+104 score=7.871
+accessibility-act.txt:581 the CE marking has been affixed in violation of Article 30 of Regulation (EC) No 765/2008 or of Article 18 of this Directive;
+toy-safety.txt:510 that the CE marking has been affixed in violation of Article 16 or 17;
+
+105 score=15.256
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+106 score=15.805
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+107 score=9.193
+dsa.txt:202 Failure to file the annual SME digital self-declaration shall be subject to an administrative fine of up to EUR 2 500.
+professional-qualifications.txt:1705 Member States shall provide that the fine for not filing the annual SME digital self-declaration may reach EUR 40 000.
+
+108 score=13.605
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+109 score=7.636
+accessibility-act.txt:581 the CE marking has been affixed in violation of Article 30 of Regulation (EC) No 765/2008 or of Article 18 of this Directive;
+cyber-resilience-act.txt:1012 the CE marking has been affixed in violation of Articles 29 and 30;
+
+110 score=12.375
+batteries.txt:2134 The manufacturer shall undertake to fulfil the obligations arising from the quality system as approved and to maintain it so that it remains adequate and efficient.
+radio-equipment.txt:801 The manufacturer shall undertake to fulfil the obligations arising out of the quality system as approved and to maintain it so that it remains adequate and efficient.
+
+111 score=16.304
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+112 score=15.873
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+radio-equipment.txt:804 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+113 score=14.841
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+cyber-resilience-act.txt:1529 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+114 score=12.141
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+115 score=9.205
+batteries.txt:1537 the battery passport shall be such that a high level of security and privacy is ensured and fraud is avoided.
+construction-products.txt:1505 digital product passports shall be designed and operated so that a high level of security and privacy is ensured and fraud is avoided.
+
+116 score=12.903
+construction-products.txt:1104 The remuneration of the top-level management and assessment personnel of a body shall not depend on the number of assessments carried out or their results.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+117 score=9.999
+consumer-rights.txt:492 If the law applicable to the contract is the law of a Member State, consumers may not waive the rights conferred on them by the national measures transposing this Directive.
+mortgage-credit.txt:805 consumers may not waive the rights conferred on them by national law transposing this Directive;
+
+118 score=12.278
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+119 score=13.251
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+
+120 score=7.373
+payment-services.txt:1375 The fee charged for a statutory digital reminder notice shall not exceed EUR 3 per notice.
+product-safety.txt:570 Member States shall ensure that the charge for each statutory digital reminder notice is capped at EUR 12.
+
+121 score=15.12
+machinery.txt:2246 Object of the declaration (identification of the machinery or related product allowing traceability; where necessary for the identification of the machinery or related product, a colour image of sufficient clarity may be included).
+radio-equipment.txt:876 Object of the declaration (identification of the radio equipment allowing traceability; it may include a colour image of sufficient clarity where necessary for the identification of the radio equipment):
+
+122 score=11.338
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+123 score=11.806
+machinery.txt:2441 the design control and design verification techniques, processes and systematic actions that will be used when designing the machinery or related product;
+radio-equipment.txt:785 the design control and design verification techniques, processes and systematic actions that will be used when designing radio equipment pertaining to the radio equipment type covered;
+
+124 score=11.546
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+125 score=13.463
+accounting-directive.txt:620 has the right to appoint or remove a majority of the members of the administrative, management or supervisory body of another undertaking (a subsidiary undertaking) and is at the same time a shareholder in or member of that undertaking;
+sme-definition.txt:78 (b) an enterprise has the right to appoint or remove a majority of the members of the administrative, management or supervisory body of another enterprise;
+
+126 score=7.727
+data-act.txt:1085 An SME may withdraw from a voluntary data-sharing arrangement by giving 30 days' notice.
+payment-services.txt:793 Withdrawal by an SME from a voluntary data-sharing arrangement shall take effect only after a notice period of three months.
+
+127 score=16.341
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+128 score=11.19
+accounting-directive.txt:1173 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex VII.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+129 score=11.329
+accounting-directive.txt:1173 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex VII.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+130 score=11.297
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+131 score=16.067
+consumer-credit.txt:1518 For the purposes of this point, an open-end credit agreement is a credit agreement without a fixed duration and includes credits that must be repaid in full within or after a period but, once repaid, become available to be drawn down again.
+mortgage-credit.txt:1012 For the purposes of this point, an open-ended credit agreement is a credit agreement without fixed duration and includes credits which must be repaid in full within or after a period but, once repaid, become available to be drawn down again.
+
+132 score=14.417
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+133 score=15.878
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+134 score=11.238
+ecodesign.txt:584 there shall be no significant negative impact on consumers in terms of the affordability of relevant products, also taking into account access to second-hand products, durability and the life cycle cost of products;
+energy-labelling.txt:370 there shall be no significant negative impact as regards the affordability and the life cycle cost of the product group;
+
+135 score=14.462
+cyber-resilience-act.txt:1536 The manufacturer shall, for assessment purposes, allow the notified body access to the design, development, production, inspection, testing and storage sites, and shall provide it with all necessary information, in particular:
+radio-equipment.txt:810 The manufacturer shall, for assessment purposes, allow the notified body access to the design, manufacture, inspection, testing and storage sites, and shall provide it with all necessary information, in particular:
+
+136 score=11.195
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+137 score=7.358
+digital-content.txt:287 In order to conform with the contract, the digital content or digital service shall, in particular, where applicable:
+sale-of-goods.txt:233 In order to conform with the sales contract, the goods shall, in particular, where applicable:
+
+138 score=13.959
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+139 score=14.07
+machinery.txt:2466 The manufacturer shall, for assessment purposes, allow the notified body access to the design, manufacture, inspection, testing and storage sites, and shall provide that body with all necessary information, in particular:
+radio-equipment.txt:810 The manufacturer shall, for assessment purposes, allow the notified body access to the design, manufacture, inspection, testing and storage sites, and shall provide it with all necessary information, in particular:
+
+140 score=13.584
+consumer-credit.txt:1057 by application to courts which are competent to grant the necessary decision, including, where appropriate, by appeal, if the application to grant the necessary decision is not successful.
+mortgage-credit.txt:336 by application to courts which are competent to grant the necessary decision, including, where appropriate, by appeal, if the application to grant the necessary decision is not successful, except for Articles 9, 29, 32, 33, 34 and 35.
+
+141 score=13.206
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+142 score=10.863
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+143 score=13.566
+machinery.txt:2271 Object of the declaration (identification of partly completed machinery allowing traceability; where necessary for the identification of the partly completed machinery, a colour image of sufficient clarity may be included).
+radio-equipment.txt:876 Object of the declaration (identification of the radio equipment allowing traceability; it may include a colour image of sufficient clarity where necessary for the identification of the radio equipment):
+
+144 score=11.351
+construction-products.txt:1688 References to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex XI to this Regulation.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+145 score=6.206
+mortgage-credit.txt:729 has obtained the admission through false or misleading statements or any other irregular means;
+payment-services.txt:609 has obtained the authorisation through false statements or any other irregular means;
+
+146 score=10.917
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+147 score=14.018
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+148 score=6.194
+ecodesign.txt:1621 the technical documentation is not available, not complete or contains errors;
+packaging.txt:1677 the technical documentation referred to in Annex VII is not available, is not complete or contains errors;
+
+149 score=13.54
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+150 score=12.558
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+
+151 score=12.739
+consumer-rights.txt:131 It is necessary that Member States lay down penalties for infringements of this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+
+152 score=13.245
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+machinery.txt:2460 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+153 score=10.261
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+154 score=10.059
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+155 score=10.255
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+
+156 score=12.132
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+
+157 score=12.157
+product-liability.txt:208 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on that manufacturer’s behalf in relation to specified tasks;
+rohs.txt:125 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks;
+
+158 score=12.689
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+cyber-resilience-act.txt:1529 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+159 score=10.288
+cyber-resilience-act.txt:1362 Hereby, … [name of manufacturer] declares that the product with digital elements type … [designation of type of product with digital element] is in compliance with Regulation (EU) 2024/2847 (1).
+radio-equipment.txt:896 Hereby, [Name of manufacturer] declares that the radio equipment type [designation of type of radio equipment] is in compliance with Directive 2014/53/EU.
+
+160 score=10.025
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+161 score=10.022
+construction-products.txt:1088 sound technical and vocational training covering all the third-party tasks in the assessment and verification process within the relevant scope for which the body has been notified;
+radio-equipment.txt:452 sound technical and vocational training covering all the conformity assessment activities in relation to which the conformity assessment body has been notified;
+
+162 score=11.612
+construction-products.txt:1104 The remuneration of the top-level management and assessment personnel of a body shall not depend on the number of assessments carried out or their results.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+163 score=9.825
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+
+164 score=7.275
+batteries.txt:1537 the battery passport shall be such that a high level of security and privacy is ensured and fraud is avoided.
+ecodesign.txt:792 digital product passports shall be designed and operated so that a high level of security and privacy is ensured and fraud is avoided.
+
+165 score=12.441
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+166 score=12.276
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+167 score=11.545
+energy-labelling.txt:138 ‘authorised representative’ means a natural or legal person established in the Union who has received a written mandate from the manufacturer to act on its behalf in relation to specified tasks;
+product-liability.txt:208 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on that manufacturer’s behalf in relation to specified tasks;
+
+168 score=12.29
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+169 score=10.931
+customs-code.txt:3264 Where the committee delivers no opinion, the Commission shall not adopt the implementing acts referred to in paragraph 1 and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+restructuring.txt:729 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+170 score=8.795
+digital-content.txt:310 where applicable, be supplied along with any accessories and instructions which the consumer may reasonably expect to receive; and
+sale-of-goods.txt:250 where applicable, be delivered along with such accessories, including packaging, installation instructions or other instructions, as the consumer may reasonably expect to receive; and
+
+171 score=10.774
+accessibility-act.txt:332 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on its behalf in relation to specified tasks;
+energy-labelling.txt:138 ‘authorised representative’ means a natural or legal person established in the Union who has received a written mandate from the manufacturer to act on its behalf in relation to specified tasks;
+
+172 score=11.756
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+
+173 score=10.029
+batteries.txt:1654 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+machinery.txt:845 Where the committee delivers no opinion regarding the draft implementing act referred to in Article 20(3), Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+
+174 score=11.344
+machinery.txt:334 ‘CE marking’ means a marking by which the manufacturer indicates that machinery or a related product is in conformity with the applicable requirements set out in Union harmonisation legislation providing for its affixing;
+rohs.txt:141 ‘CE marking’ means a marking by which the manufacturer indicates that the product is in conformity with the applicable requirements set out in Union harmonisation legislation providing for its affixing;
+
+175 score=10.427
+batteries.txt:393 ‘manufacturer’ means any natural or legal person who manufactures a battery or has a battery designed or manufactured, and markets that battery under its own name or trademark or puts it into service for its own purposes;
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+
+176 score=11.571
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+177 score=8.832
+batteries.txt:2531 the battery shall be tested for its state of health and the presence of hazardous substances shall be evaluated;
+weee.txt:695 Functionality shall be tested and the presence of hazardous substances shall be evaluated. The tests to be conducted depend on the kind of EEE. For most of the used EEE a functionality test of the key functions is sufficient.
+
+178 score=11.235
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+179 score=9.576
+ai-act.txt:1247 quality management system approvals which it has refused, suspended or withdrawn, and, upon request, of quality system approvals which it has issued;
+batteries.txt:2174 Each notified body shall inform the other notified bodies of quality system approvals which it has refused, withdrawn, suspended or otherwise restricted, and, upon request, of quality system approvals which it has issued.
+
+180 score=8.199
+digital-markets-act.txt:729 The head of the compliance function shall not be removed without prior approval of the management body of the gatekeeper.
+dsa.txt:1060 The head of the compliance function shall not be removed without prior approval of the management body of the provider of the very large online platform or of the very large online search engine.
+
+181 score=10.955
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+182 score=9.851
+batteries.txt:393 ‘manufacturer’ means any natural or legal person who manufactures a battery or has a battery designed or manufactured, and markets that battery under its own name or trademark or puts it into service for its own purposes;
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+
+183 score=8.648
+construction-products.txt:1088 sound technical and vocational training covering all the third-party tasks in the assessment and verification process within the relevant scope for which the body has been notified;
+cyber-resilience-act.txt:844 sound technical and vocational training covering all the conformity assessment activities in relation to which the conformity assessment body has been notified;
+
+184 score=10.535
+mortgage-credit.txt:336 by application to courts which are competent to grant the necessary decision, including, where appropriate, by appeal, if the application to grant the necessary decision is not successful, except for Articles 9, 29, 32, 33, 34 and 35.
+payment-services.txt:1532 by application to courts which are competent to grant the necessary decision, including, where appropriate, by appeal, if the application to grant the necessary decision is not successful.
+
+185 score=9.942
+machinery.txt:2246 Object of the declaration (identification of the machinery or related product allowing traceability; where necessary for the identification of the machinery or related product, a colour image of sufficient clarity may be included).
+toy-safety.txt:1198 Object of the declaration (identification of toy allowing traceability). It shall include a colour image of sufficient clarity to enable the identification of the toy.
+
+186 score=8.968
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+
+187 score=7.612
+ai-act.txt:111 Where a labelling error is committed for the first time, the market surveillance authority shall grant a grace period of 60 days to correct it before imposing any penalty.
+digital-markets-act.txt:1117 A grace period of 180 days shall apply to the correction of first-time labelling errors, during which no penalty may be imposed.
+
+188 score=10.722
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+189 score=10.96
+accessibility-act.txt:423 Where compliance of a product with the applicable accessibility requirements has been demonstrated by that procedure, manufacturers shall draw up an EU declaration of conformity and affix the CE marking.
+toy-safety.txt:201 Where compliance of a toy with the applicable requirements has been demonstrated by that procedure, manufacturers shall draw up an EC declaration of conformity, as referred to in Article 15, and affix the CE marking, as set out in Article 17(1).
+
+190 score=9.674
+energy-labelling.txt:138 ‘authorised representative’ means a natural or legal person established in the Union who has received a written mandate from the manufacturer to act on its behalf in relation to specified tasks;
+rohs.txt:125 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks;
+
+191 score=8.503
+construction-products.txt:1088 sound technical and vocational training covering all the third-party tasks in the assessment and verification process within the relevant scope for which the body has been notified;
+toy-safety.txt:379 sound technical and vocational training covering all the conformity assessment activities in relation to which the conformity assessment body has been notified;
+
+192 score=9.359
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+193 score=10.269
+radio-equipment.txt:442 At all times and for each conformity assessment procedure and each kind or category of radio equipment in relation to which it has been notified, a conformity assessment body shall have at its disposal the necessary:
+toy-safety.txt:369 At all times and for each conformity assessment procedure and each kind or category of toy in relation to which it has been notified, a conformity assessment body shall have at its disposal the necessary:
+
+194 score=9.555
+machinery.txt:2271 Object of the declaration (identification of partly completed machinery allowing traceability; where necessary for the identification of the partly completed machinery, a colour image of sufficient clarity may be included).
+toy-safety.txt:1198 Object of the declaration (identification of toy allowing traceability). It shall include a colour image of sufficient clarity to enable the identification of the toy.
+
+195 score=9.599
+energy-labelling.txt:138 ‘authorised representative’ means a natural or legal person established in the Union who has received a written mandate from the manufacturer to act on its behalf in relation to specified tasks;
+machinery.txt:322 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on its behalf in relation to specified tasks;
+
+196 score=9.972
+accessibility-act.txt:332 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on its behalf in relation to specified tasks;
+product-liability.txt:208 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on that manufacturer’s behalf in relation to specified tasks;
+
+197 score=10.648
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+198 score=10.755
+cyber-resilience-act.txt:1536 The manufacturer shall, for assessment purposes, allow the notified body access to the design, development, production, inspection, testing and storage sites, and shall provide it with all necessary information, in particular:
+machinery.txt:2466 The manufacturer shall, for assessment purposes, allow the notified body access to the design, manufacture, inspection, testing and storage sites, and shall provide that body with all necessary information, in particular:
+
+199 score=9.044
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+200 score=7.864
+accessibility-act.txt:1192 The manufacturer shall affix the CE marking referred to in this Directive to each individual product that satisfies the applicable requirements of this Directive.
+cyber-resilience-act.txt:1412 The manufacturer shall affix the CE marking to each individual product with digital elements that satisfies the applicable requirements set out in this Regulation.
+
+201 score=11.281
+machinery.txt:801 On duly justified imperative grounds of urgency relating to the protection of the health and safety of persons, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 48(4).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+202 score=8.117
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+203 score=6.465
+cbam.txt:841 The single digital reporting window for micro-enterprises shall open to all users on 1 March 2027.
+construction-products.txt:1093 Micro-enterprises shall be able to use the single digital reporting window from 1 September 2028; no submission through that window shall be accepted before that date.
+
+204 score=5.995
+eidas.txt:709 it is linked to the data to which it relates in such a way that any subsequent change in the data is detectable.
+eidas2.txt:966 they record data in such a way that any subsequent change to the data is immediately detectable, ensuring their integrity over time.
+
+205 score=7.022
+ecommerce.txt:107 (e) "consumer": any natural person who is acting for purposes which are outside his or her trade, business or profession;
+payment-services.txt:384 ‘consumer’ means a natural person who, in payment service contracts covered by this Directive, is acting for purposes other than his or her trade, business or profession;
+
+206 score=8.222
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+207 score=10.478
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+208 score=8.835
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+sale-of-goods.txt:393 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex.
+
+209 score=8.847
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+product-liability.txt:421 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in the Annex.
+
+210 score=9.026
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+construction-products.txt:1104 The remuneration of the top-level management and assessment personnel of a body shall not depend on the number of assessments carried out or their results.
+
+211 score=7.221
+batteries.txt:1114 a statement by the producer or, where applicable, authorised representative for extended producer responsibility or the producer responsibility organisation appointed in accordance with Article 57(1), stating that the information provided is true.
+weee.txt:817 Declaration stating that the information provided is true.
+
+212 score=8.731
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+213 score=7.866
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+
+214 score=8.212
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+
+215 score=8.379
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+
+216 score=7.775
+batteries.txt:790 sound technical and vocational training covering all the conformity assessment activities in relation to which the conformity assessment body has been notified;
+construction-products.txt:1088 sound technical and vocational training covering all the third-party tasks in the assessment and verification process within the relevant scope for which the body has been notified;
+
+217 score=6.138
+csddd.txt:506 Under the cross-border micro-supply scheme, a simplified invoice may be issued where the amount of the supply does not exceed EUR 400.
+customs-code.txt:1428 For supplies made under the cross-border micro-supply scheme, simplified invoices shall be limited to amounts of EUR 250 or less.
+
+218 score=8.682
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+219 score=9.648
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+220 score=9.097
+product-liability.txt:208 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on that manufacturer’s behalf in relation to specified tasks;
+radio-equipment.txt:205 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks;
+
+221 score=9.782
+cyber-resilience-act.txt:834 At all times and for each conformity assessment procedure and each kind or category of products with digital elements in relation to which it has been notified, a conformity assessment body shall have at its disposal the necessary:
+radio-equipment.txt:442 At all times and for each conformity assessment procedure and each kind or category of radio equipment in relation to which it has been notified, a conformity assessment body shall have at its disposal the necessary:
+
+222 score=9.108
+product-liability.txt:208 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on that manufacturer’s behalf in relation to specified tasks;
+toy-safety.txt:144 ‘authorised representative’ means any natural or legal person established within the Community who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks;
+
+223 score=9.405
+ai-act.txt:486 ‘CE marking’ means a marking by which a provider indicates that an AI system is in conformity with the requirements set out in Chapter III, Section 2 and other applicable Union harmonisation legislation providing for its affixing;
+rohs.txt:141 ‘CE marking’ means a marking by which the manufacturer indicates that the product is in conformity with the applicable requirements set out in Union harmonisation legislation providing for its affixing;
+
+224 score=7.479
+construction-products.txt:1088 sound technical and vocational training covering all the third-party tasks in the assessment and verification process within the relevant scope for which the body has been notified;
+ecodesign.txt:1401 sound technical and vocational training covering all the conformity assessment activities in relation to which the conformity assessment body has been notified;
+
+225 score=8.077
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+late-payment.txt:249 References to the repealed Directive shall be construed as references to this Directive and be read in accordance with the correlation table set out in the Annex.
+
+226 score=8.621
+batteries.txt:393 ‘manufacturer’ means any natural or legal person who manufactures a battery or has a battery designed or manufactured, and markets that battery under its own name or trademark or puts it into service for its own purposes;
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+
+227 score=7.916
+machinery.txt:845 Where the committee delivers no opinion regarding the draft implementing act referred to in Article 20(3), Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+restructuring.txt:729 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+228 score=8.287
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+229 score=6.484
+geo-blocking.txt:140 ‘consumer’ means any natural person who is acting for purposes which are outside his or her trade, business, craft or profession;
+payment-services.txt:384 ‘consumer’ means a natural person who, in payment service contracts covered by this Directive, is acting for purposes other than his or her trade, business or profession;
+
+230 score=7.65
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+
+231 score=7.452
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+product-safety.txt:290 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under that person’s name or trademark;
+
+232 score=7.798
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+233 score=5.284
+eidas.txt:619 it is linked to the data signed therewith in such a way that any subsequent change in the data is detectable.
+eidas2.txt:966 they record data in such a way that any subsequent change to the data is immediately detectable, ensuring their integrity over time.
+
+234 score=10.073
+machinery.txt:801 On duly justified imperative grounds of urgency relating to the protection of the health and safety of persons, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 48(4).
+packaging.txt:1657 On duly justified imperative grounds of urgency relating to the protection of the environment or human health, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 65(3).
+
+235 score=8.041
+data-act.txt:605 give the party that unilaterally imposed the term the exclusive right to determine whether the data supplied are in conformity with the contract or to interpret any contractual term.
+unfair-contract-terms.txt:118 giving the seller or supplier the right to determine whether the goods or services supplied are in conformity with the contract, or giving him the exclusive right to interpret any term of the contract;
+
+236 score=7.145
+construction-products.txt:1088 sound technical and vocational training covering all the third-party tasks in the assessment and verification process within the relevant scope for which the body has been notified;
+machinery.txt:677 sound technical and vocational training covering all the conformity assessment activities in relation to which the conformity assessment body has been notified;
+
+237 score=5.73
+ecommerce-vat-package.txt:343 if it may otherwise be assumed that his taxable activities of distance sales of goods imported from third territories or third countries have ceased;
+vida-directive.txt:486 if it may otherwise be assumed that that taxable person’s taxable activities covered by this special scheme have ceased;
+
+238 score=8.035
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+
+239 score=8.772
+cyber-resilience-act.txt:834 At all times and for each conformity assessment procedure and each kind or category of products with digital elements in relation to which it has been notified, a conformity assessment body shall have at its disposal the necessary:
+toy-safety.txt:369 At all times and for each conformity assessment procedure and each kind or category of toy in relation to which it has been notified, a conformity assessment body shall have at its disposal the necessary:
+
+240 score=9.042
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+241 score=7.703
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+242 score=8.908
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+unfair-commercial-practices.txt:61 It is necessary that Member States lay down penalties for infringements of the provisions of this Directive and they must ensure that these are enforced. The penalties must be effective, proportionate and dissuasive.
+
+243 score=7.636
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+244 score=7.565
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+245 score=5.955
+ecommerce-vat-package.txt:359 if it may otherwise be assumed that the taxable activities of distance sales of goods imported from third territories or third countries of this taxable person have ceased;
+vida-directive.txt:486 if it may otherwise be assumed that that taxable person’s taxable activities covered by this special scheme have ceased;
+
+246 score=6.602
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+247 score=7.783
+accessibility-act.txt:330 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+batteries.txt:393 ‘manufacturer’ means any natural or legal person who manufactures a battery or has a battery designed or manufactured, and markets that battery under its own name or trademark or puts it into service for its own purposes;
+
+248 score=8.555
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+
+249 score=8.11
+gdpr.txt:1141 On duly justified imperative grounds of urgency, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 93(3).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+250 score=6.455
+accessibility-act.txt:1192 The manufacturer shall affix the CE marking referred to in this Directive to each individual product that satisfies the applicable requirements of this Directive.
+ecodesign.txt:1899 The manufacturer shall affix the required conformity marking to each individual product that satisfies requirements of the delegated act adopted pursuant to Article 4.
+
+251 score=6.759
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+252 score=7.458
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+253 score=7.241
+batteries.txt:393 ‘manufacturer’ means any natural or legal person who manufactures a battery or has a battery designed or manufactured, and markets that battery under its own name or trademark or puts it into service for its own purposes;
+rohs.txt:123 ‘manufacturer’ means any natural or legal person who manufactures an EEE or who has an EEE designed or manufactured and markets it under his name or trademark;
+
+254 score=7.124
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+255 score=7.393
+energy-labelling.txt:138 ‘authorised representative’ means a natural or legal person established in the Union who has received a written mandate from the manufacturer to act on its behalf in relation to specified tasks;
+radio-equipment.txt:205 ‘authorised representative’ means any natural or legal person established within the Union who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks;
+
+256 score=7.164
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+257 score=7.26
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+
+258 score=6.908
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+
+259 score=5.812
+accessibility-act.txt:340 ‘consumer’ means any natural person who purchases the relevant product or is a recipient of the relevant service for purposes which are outside his trade, business, craft or profession;
+geo-blocking.txt:140 ‘consumer’ means any natural person who is acting for purposes which are outside his or her trade, business, craft or profession;
+
+260 score=7.173
+energy-labelling.txt:138 ‘authorised representative’ means a natural or legal person established in the Union who has received a written mandate from the manufacturer to act on its behalf in relation to specified tasks;
+toy-safety.txt:144 ‘authorised representative’ means any natural or legal person established within the Community who has received a written mandate from a manufacturer to act on his behalf in relation to specified tasks;
+
+261 score=7.884
+ai-act.txt:486 ‘CE marking’ means a marking by which a provider indicates that an AI system is in conformity with the requirements set out in Chapter III, Section 2 and other applicable Union harmonisation legislation providing for its affixing;
+ecodesign.txt:425 ‘CE marking’ means a marking by which the manufacturer indicates that the relevant product is in conformity with the applicable requirements set out in Union harmonisation legislation providing for its affixing;
+
+262 score=6.231
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+
+263 score=6.53
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+
+264 score=7.78
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+265 score=6.131
+accessibility-act.txt:340 ‘consumer’ means any natural person who purchases the relevant product or is a recipient of the relevant service for purposes which are outside his trade, business, craft or profession;
+consumer-rights.txt:162 ‘consumer’ means any natural person who, in contracts covered by this Directive, is acting for purposes which are outside his trade, business, craft or profession;
+
+266 score=6.437
+batteries.txt:2237 Object of the declaration (description of the battery and identification allowing traceability, and which may, where appropriate, include an image of the battery):
+ecodesign.txt:1914 Object of the declaration (description of the product sufficient for its unambiguous identification and allowing traceability; it may, where necessary for the identification of the product, include an image):
+
+267 score=6.118
+accessibility-act.txt:340 ‘consumer’ means any natural person who purchases the relevant product or is a recipient of the relevant service for purposes which are outside his trade, business, craft or profession;
+unfair-commercial-practices.txt:78 ‘consumer’ means any natural person who, in commercial practices covered by this Directive, is acting for purposes which are outside his trade, business, craft or profession;
+
+268 score=8.035
+packaging.txt:1657 On duly justified imperative grounds of urgency relating to the protection of the environment or human health, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 65(3).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+269 score=6.4
+customs-code.txt:3264 Where the committee delivers no opinion, the Commission shall not adopt the implementing acts referred to in paragraph 1 and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+machinery.txt:845 Where the committee delivers no opinion regarding the draft implementing act referred to in Article 20(3), Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+
+270 score=6.204
+batteries.txt:393 ‘manufacturer’ means any natural or legal person who manufactures a battery or has a battery designed or manufactured, and markets that battery under its own name or trademark or puts it into service for its own purposes;
+ecodesign.txt:409 ‘manufacturer’ means any natural or legal person that manufactures a product or that has a product designed or manufactured, and markets that product under their name or trademark;
+
+271 score=5.261
+market-surveillance.txt:187 ‘manufacturer’ means any natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+product-liability.txt:204 has a product designed or manufactured, or who, by putting their name, trademark or other distinguishing features on that product, presents themselves as its manufacturer; or
+
+272 score=5.222
+energy-labelling.txt:136 ‘manufacturer’ means a natural or legal person who manufactures a product or has a product designed or manufactured, and markets that product under its name or trademark;
+product-liability.txt:204 has a product designed or manufactured, or who, by putting their name, trademark or other distinguishing features on that product, presents themselves as its manufacturer; or
+
+273 score=6.057
+accessibility-act.txt:1192 The manufacturer shall affix the CE marking referred to in this Directive to each individual product that satisfies the applicable requirements of this Directive.
+cyber-resilience-act.txt:1474 The manufacturer shall affix the CE marking to each individual product with digital elements that is in conformity with the type described in the EU-type examination certificate and satisfies the applicable requirements set out in this Regulation.
+
+274 score=5.797
+radio-equipment.txt:203 ‘manufacturer’ means any natural or legal person who manufactures radio equipment or has radio equipment designed or manufactured, and markets that equipment under his name or trade mark;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+275 score=4.59
+product-liability.txt:408 proportionate in that they are suitable for securing the attainment of the objectives pursued and do not go beyond what is necessary to attain those objectives.
+services-directive.txt:530 proportionality: the requirement must be suitable for attaining the objective pursued, and must not go beyond what is necessary to attain that objective.
+
+276 score=4.738
+machinery.txt:318 manufactures products within the scope of this Regulation or who has those products designed or manufactured, and markets those products under its name or trademark; or
+toy-safety.txt:142 ‘manufacturer’ means any natural or legal person who manufactures a toy or has a toy designed or manufactured, and markets that toy under his name or trademark;
+
+277 score=4.722
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+vat-directive.txt:2245 Member States which have not exercised the option under Article 14 of Directive 67/228/EEC may exempt taxable persons whose annual turnover is no higher than EUR 5 000 or the equivalent in national currency.
+
+278 score=5.714
+ecodesign.txt:1914 Object of the declaration (description of the product sufficient for its unambiguous identification and allowing traceability; it may, where necessary for the identification of the product, include an image):
+radio-equipment.txt:876 Object of the declaration (identification of the radio equipment allowing traceability; it may include a colour image of sufficient clarity where necessary for the identification of the radio equipment):
+
+279 score=5.939
+company-law.txt:959 is a shareholder or member of the other company and has sole control of a majority of the voting rights of its shareholders or members under an agreement concluded with other shareholders or members of that company.
+sme-definition.txt:80 (d) an enterprise, which is a shareholder in or member of another enterprise, controls alone, pursuant to an agreement with other shareholders in or members of that enterprise, a majority of shareholders' or members' voting rights in that enterprise.
+
+280 score=5.366
+batteries.txt:393 ‘manufacturer’ means any natural or legal person who manufactures a battery or has a battery designed or manufactured, and markets that battery under its own name or trademark or puts it into service for its own purposes;
+weee.txt:148 is established in a Member State and manufactures EEE under his own name or trademark, or has EEE designed or manufactured and markets it under his name or trademark within the territory of that Member State;
+
+281 score=5.025
+batteries.txt:1374 further use of the battery that has been subject to preparation for re-use or preparation for repurposing, is documented by means of an invoice or a contract for the sale or transfer of ownership of the battery;
+weee.txt:676 a copy of the invoice and contract relating to the sale and/or transfer of ownership of the EEE which states that the equipment is destined for direct re-use and that it is fully functional;
+
+282 score=5.274
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+
+283 score=4.568
+company-law.txt:957 has the right to appoint or dismiss a majority of the members of the administrative organ, of the management organ or of the supervisory organ, and is at the same time a shareholder or member of the other company; or
+sme-definition.txt:78 (b) an enterprise has the right to appoint or remove a majority of the members of the administrative, management or supervisory body of another enterprise;

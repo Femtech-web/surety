@@ -1,0 +1,1324 @@
+
+0 score=24.971
+accounting-directive.txt:347 The SME cybersecurity alert hotline shall acknowledge each alert within four hours.
+taxonomy.txt:768 Alerts received by the SME cybersecurity alert hotline shall be acknowledged within 72 hours.
+
+1 score=27.692
+company-law.txt:1191 The Union trust label for AI-assisted invoicing shall be valid for three years from the date of its award.
+gdpr.txt:226 Once awarded, the Union trust label for AI-assisted invoicing shall remain valid for a period of five years.
+
+2 score=20.079
+gdpr.txt:768 The simplified sustainability snapshot shall consist of 12 data points.
+temporary-agency-work.txt:116 Undertakings using the simplified sustainability snapshot shall report on 45 data points.
+
+3 score=24.121
+aml-regulation.txt:109 Logs of trials carried out by SMEs in an AI regulatory sandbox shall be retained for six months after the end of the trial.
+vat-implementing-regulation.txt:351 The competent authority shall retain the logs of SME trials in an AI regulatory sandbox for ten years.
+
+4 score=24.794
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+vida-directive.txt:513 Taxable persons with an annual turnover of up to EUR 3 500 000 may apply for the VAT cash-accounting passport.
+
+5 score=53.479
+late-payment.txt:91 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+rohs.txt:70 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directive. The obligation to transpose the provisions which are unchanged arises under the earlier Directive.
+
+6 score=52.543
+late-payment.txt:91 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+weee.txt:84 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose the provisions which are unchanged arises under the earlier Directives.
+
+7 score=28.989
+consumer-credit.txt:1316 Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+right-to-repair.txt:435 Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+
+8 score=28.989
+consumer-credit.txt:1457 Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+right-to-repair.txt:435 Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+
+9 score=58.826
+batteries.txt:2112 All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. The quality system documentation shall make it possible to have a consistent interpretation of the quality programmes, plans, manuals and records.
+radio-equipment.txt:778 All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records.
+
+10 score=59.1
+radio-equipment.txt:436 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+toy-safety.txt:363 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+
+11 score=14.597
+ai-act.txt:42 The platform seller verification badge shall be renewed annually.
+toy-safety.txt:1274 Renewal of the platform seller verification badge shall be required every four years.
+
+12 score=55.642
+batteries.txt:2112 All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. The quality system documentation shall make it possible to have a consistent interpretation of the quality programmes, plans, manuals and records.
+machinery.txt:2434 All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records.
+
+13 score=46.974
+late-payment.txt:91 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+vat-directive.txt:147 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose into national law the provisions which are unchanged arises under the earlier Directives.
+
+14 score=51.305
+batteries.txt:2112 All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. The quality system documentation shall make it possible to have a consistent interpretation of the quality programmes, plans, manuals and records.
+cyber-resilience-act.txt:1501 All the elements, requirements and provisions adopted by the manufacturer shall be documented in a systematic and orderly manner in the form of written policies, procedures and instructions. That quality system documentation shall permit a consistent interpretation of the quality programmes, plans, manuals and records.
+
+15 score=47.351
+machinery.txt:175 When matters relating to this Regulation, other than its implementation or infringements, are being examined in a Commission expert group, the European Parliament should, in line with existing practice, receive full information and documentation and, where appropriate, an invitation to attend such meetings.
+radio-equipment.txt:153 When matters relating to this Directive, other than its implementation or infringements, are being examined, i.e. in a Commission expert group, the European Parliament should in line with existing practice receive full information and documentation and, where appropriate, an invitation to attend such meetings.
+
+16 score=51.053
+machinery.txt:659 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body.
+radio-equipment.txt:436 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+
+17 score=51.358
+cyber-resilience-act.txt:828 A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body.
+radio-equipment.txt:436 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of radio equipment which it assesses may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+
+18 score=39.224
+machinery.txt:173 In line with established practice, the committee set up by this Regulation can play a useful role in examining matters concerning the application of this Regulation raised either by its chair or by a representative of a Member State in accordance with its rules of procedure.
+radio-equipment.txt:151 In line with established practice, the committee set up by this Directive can play a useful role in examining matters concerning the application of this Directive raised either by its chair or by a representative of a Member State in accordance with its rules of procedure.
+
+19 score=48.36
+machinery.txt:659 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body.
+toy-safety.txt:363 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+
+20 score=48.586
+cyber-resilience-act.txt:828 A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body.
+toy-safety.txt:363 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacturing, provision, assembly, use or maintenance of toys which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a body.
+
+21 score=16.018
+batteries.txt:201 The interim whistleblowing channel for micro-enterprises shall be operated by the national labour inspectorate.
+work-life-balance.txt:62 Chambers of commerce shall operate the interim whistleblowing channel for micro-enterprises on a regional basis.
+
+22 score=13.758
+ai-act.txt:284 The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.
+unfair-commercial-practices.txt:217 An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility.
+
+23 score=46.329
+cyber-resilience-act.txt:828 A body belonging to a business association or professional federation representing undertakings involved in the design, development, production, provision, assembly, use or maintenance of products with digital elements which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered to be such a third-party body.
+machinery.txt:659 A body belonging to a business association or professional federation representing undertakings involved in the design, manufacture, provision, assembly, use or maintenance of machinery or related products which it assesses, may, on condition that its independence and the absence of any conflict of interest are demonstrated, be considered such a conformity assessment body.
+
+24 score=28.226
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+25 score=25.908
+digital-markets-act.txt:727 The management body of the gatekeeper shall also ensure that such head of the compliance function is an independent senior manager with distinct responsibility for the compliance function.
+dsa.txt:1058 The management body of the provider of the very large online platform or of the very large online search engine shall ensure that the head of the compliance function is an independent senior manager with distinct responsibility for the compliance function.
+
+26 score=15.229
+consumer-rights.txt:541 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+27 score=35.917
+digital-content.txt:23 Certain aspects concerning contracts for the supply of digital content or digital services should be harmonised, taking as a base a high level of consumer protection, in order to achieve a genuine digital single market, increase legal certainty and reduce transaction costs, in particular for small and medium-sized enterprises (‘SMEs’).
+sale-of-goods.txt:23 Certain aspects concerning contracts for the sale of goods should be harmonised, taking as a base a high level of consumer protection, in order to achieve a genuine digital single market, increase legal certainty and reduce transaction costs, in particular for small and medium-sized enterprises (‘SMEs’).
+
+28 score=36.43
+radio-equipment.txt:103 The CE marking, indicating the conformity of radio equipment, is the visible consequence of a whole process comprising conformity assessment in a broad sense. General principles governing the CE marking are set out in Regulation (EC) No 765/2008. Rules governing the affixing of the CE marking should be laid down in this Directive.
+toy-safety.txt:78 The CE marking, indicating the conformity of a toy, is the visible consequence of a whole process comprising conformity assessment in a broad sense. General principles governing the CE marking are set out in Regulation (EC) No 765/2008. Rules governing the affixing of the CE marking should be laid down in this Directive.
+
+29 score=11.86
+copyright-dsm.txt:108 The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.
+machinery.txt:1309 The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin.
+
+30 score=14.925
+late-payment.txt:252 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+31 score=12.443
+gdpr.txt:299 The Union Office for Data Intermediation Disputes shall have its seat in Valletta.
+insurance-distribution.txt:356 The seat of the Union Office for Data Intermediation Disputes shall be Tallinn, where its secretariat shall also be located.
+
+32 score=9.166
+aml-regulation.txt:1701 The cross-border complaint summary shall not exceed two pages.
+ecommerce.txt:146 A cross-border complaint summary may run to a maximum of ten pages, annexes excluded.
+
+33 score=14.625
+toy-safety.txt:579 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+34 score=14.487
+rohs.txt:391 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+35 score=25.703
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+36 score=27.859
+insurance-distribution.txt:167 The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+late-payment.txt:91 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with Directive 2000/35/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+
+37 score=14.002
+professional-qualifications.txt:846 This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500 This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+
+38 score=18.129
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+39 score=27.646
+insurance-distribution.txt:167 The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+rohs.txt:70 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directive. The obligation to transpose the provisions which are unchanged arises under the earlier Directive.
+
+40 score=27.158
+batteries.txt:943 Fulfilment service providers shall ensure that, for batteries that they handle, the conditions during warehousing, packaging, addressing or dispatching, do not jeopardise the batteries’ compliance with Articles 6 to 10 and Articles 12, 13 and 14.
+ecodesign.txt:1189 Fulfilment service providers shall ensure that, for products that they handle that are covered by a delegated act adopted pursuant to Article 4, the conditions during warehousing, packaging, addressing or dispatching do not jeopardise the products’ compliance with that delegated act.
+
+41 score=24.431
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+
+42 score=34.267
+machinery.txt:129 The CE marking, indicating the conformity of a product, is the visible consequence of a whole process comprising conformity assessment in a broad sense. The general principles governing the CE marking are set out in Regulation (EC) No 765/2008. Rules governing the affixing of the CE marking on machinery or related products should be laid down in this Regulation.
+toy-safety.txt:78 The CE marking, indicating the conformity of a toy, is the visible consequence of a whole process comprising conformity assessment in a broad sense. General principles governing the CE marking are set out in Regulation (EC) No 765/2008. Rules governing the affixing of the CE marking should be laid down in this Directive.
+
+43 score=26.944
+digital-markets-act.txt:954 In accordance with Article 261 TFEU, the Court of Justice has unlimited jurisdiction to review decisions by which the Commission has imposed fines or periodic penalty payments. It may cancel, reduce or increase the fine or periodic penalty payment imposed.
+dsa.txt:1573 In accordance with Article 261 TFEU, the Court of Justice of the European Union has unlimited jurisdiction to review decisions by which the Commission has imposed fines or periodic penalty payments. It may cancel, reduce or increase the fine or periodic penalty payment imposed.
+
+44 score=14.574
+customs-code.txt:2066 Under the micro-supplier late-payment facility, compensation interest shall be set at four percentage points above the reference rate.
+nis2.txt:1186 The interest payable as compensation under the micro-supplier late-payment facility shall be the reference rate plus eleven percentage points.
+
+45 score=11.442
+aml-regulation.txt:685 Start-ups that have existed for less than three years shall be eligible for the digital first-filing exemption.
+vida-regulation.txt:102 The digital first-filing exemption shall cover start-ups established within the preceding seven years.
+
+46 score=16.473
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+47 score=35.144
+machinery.txt:2476 In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out product tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report.
+radio-equipment.txt:820 In addition, the notified body may pay unexpected visits to the manufacturer. During such visits, the notified body may, if necessary, carry out radio equipment tests, or have them carried out, in order to check the proper functioning of the quality system. It shall provide the manufacturer with a visit report and, if tests have been carried out, with a test report.
+
+48 score=26.314
+insurance-distribution.txt:167 The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+weee.txt:84 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose the provisions which are unchanged arises under the earlier Directives.
+
+49 score=33.308
+machinery.txt:129 The CE marking, indicating the conformity of a product, is the visible consequence of a whole process comprising conformity assessment in a broad sense. The general principles governing the CE marking are set out in Regulation (EC) No 765/2008. Rules governing the affixing of the CE marking on machinery or related products should be laid down in this Regulation.
+radio-equipment.txt:103 The CE marking, indicating the conformity of radio equipment, is the visible consequence of a whole process comprising conformity assessment in a broad sense. General principles governing the CE marking are set out in Regulation (EC) No 765/2008. Rules governing the affixing of the CE marking should be laid down in this Directive.
+
+50 score=16.549
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+
+51 score=15.808
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+52 score=16.539
+sale-of-goods.txt:393 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+53 score=11.018
+ai-act.txt:1039 The chair of the Joint Committee on Cross-Border E-Invoicing Codes shall rotate among its members every six months.
+vat-directive.txt:1256 The Joint Committee on Cross-Border E-Invoicing Codes shall elect its chair for a term of four years.
+
+54 score=16.558
+product-liability.txt:421 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in the Annex.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+55 score=22.333
+consumer-credit.txt:1498 The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at that particular decimal place shall be increased by one.
+mortgage-credit.txt:968 The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at the preceding decimal place shall be increased by one.
+
+56 score=17.578
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+57 score=15.796
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+58 score=24.358
+machinery.txt:163 Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in a harmonised standard or in common specifications.
+radio-equipment.txt:141 Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings of a harmonised standard.
+
+59 score=10.007
+ai-act.txt:1842 The accessibility self-assessment template for microenterprises shall contain no more than 10 questions.
+vat-directive.txt:2627 Microenterprises shall complete the accessibility self-assessment template, which comprises 40 questions.
+
+60 score=15.323
+late-payment.txt:249 References to the repealed Directive shall be construed as references to this Directive and be read in accordance with the correlation table set out in the Annex.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+61 score=27.47
+consumer-rights.txt:53 This Directive does not affect the freedom of Member States to define, in conformity with Union law, what they consider to be services of general economic interest, how those services should be organised and financed, in compliance with State aid rules, and which specific obligations they should be subject to.
+services-directive.txt:261 This Directive does not affect the freedom of Member States to define, in conformity with Community law, what they consider to be services of general economic interest, how those services should be organised and financed, in compliance with the State aid rules, and what specific obligations they should be subject to.
+
+62 score=26.616
+late-payment.txt:19 A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast.
+vat-implementing-regulation.txt:17 A number of substantial changes are to be made to Council Regulation (EC) No 1777/2005 of 17 October 2005 laying down implementing measures for Directive 77/388/EEC on the common system of value added tax (2). It is desirable, for reasons of clarity and rationalisation, that the provisions in question should be recast.
+
+63 score=24.142
+insurance-distribution.txt:167 The obligation to transpose this Directive into national law should be confined to those provisions which represent an amendment of the substance of Directive 2002/92/EC. The obligation to transpose the provisions which are unchanged arises under that Directive.
+vat-directive.txt:147 The obligation to transpose this Directive into national law should be confined to those provisions which represent a substantive change as compared with the earlier Directives. The obligation to transpose into national law the provisions which are unchanged arises under the earlier Directives.
+
+64 score=8.91
+toy-safety.txt:1235 The light-touch registration regime shall be available to undertakings employing fewer than 15 persons.
+vat-directive.txt:2928 Undertakings with up to 35 employees may opt for the light-touch registration regime.
+
+65 score=17.584
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+radio-equipment.txt:804 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+66 score=14.288
+machinery.txt:872 References to the repealed Directive 2006/42/EC shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex XII.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+67 score=13.716
+accounting-directive.txt:1173 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex VII.
+company-law.txt:1771 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex IV.
+
+68 score=13.874
+company-law.txt:1771 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex IV.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+69 score=13.563
+company-law.txt:1771 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex IV.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+70 score=13.859
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+sale-of-goods.txt:393 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex.
+
+71 score=16.815
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+72 score=13.879
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+product-liability.txt:421 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in the Annex.
+
+73 score=28.342
+ecodesign.txt:166 Ensuring a product’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators that placed on the market or made available on the market non-compliant products. Economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+packaging.txt:185 Ensuring packaging’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators who placed on the market or made available on the market non-compliant packaging. The economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+
+74 score=15.485
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+
+75 score=19.375
+machinery.txt:2360 Where the type does not satisfy the applicable essential health and safety requirements, the notified body shall refuse to issue an EU type-examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+radio-equipment.txt:737 Where the type does not satisfy the applicable requirements of this Directive, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+
+76 score=16.3
+mortgage-credit.txt:1028 The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B.
+right-to-repair.txt:435 Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+
+77 score=27.193
+consumer-credit.txt:1507 Where a credit agreement gives the consumer freedom of drawdown in general but imposes, amongst the different ways of drawing down, a limitation with regard to the amount of credit and period of time, the amount of credit shall be deemed to be drawn down on the earliest date fixed in the credit agreement and in accordance with those drawdown limits.
+mortgage-credit.txt:979 If a credit agreement gives the consumer freedom of drawdown in general but imposes, amongst the different ways of drawdown, a limitation with regard to the amount of credit and period of time, the amount of credit shall be deemed to be drawn down on the earliest date provided for in the credit agreement and in accordance with those drawdown limits.
+
+78 score=15.055
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+
+79 score=13.776
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+80 score=21.518
+batteries.txt:943 Fulfilment service providers shall ensure that, for batteries that they handle, the conditions during warehousing, packaging, addressing or dispatching, do not jeopardise the batteries’ compliance with Articles 6 to 10 and Articles 12, 13 and 14.
+packaging.txt:964 Fulfilment service providers shall ensure that for packaging, whether empty or with a product, that they handle, the conditions during warehousing, handling and packing, addressing or dispatching do not jeopardise the packaging’s compliance with the requirements laid down in or pursuant to Articles 5 to 12.
+
+81 score=17.041
+consumer-credit.txt:1316 Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+mortgage-credit.txt:1028 The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B.
+
+82 score=17.041
+consumer-credit.txt:1457 Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+mortgage-credit.txt:1028 The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B.
+
+83 score=22.714
+minimum-wages.txt:232 Member States shall ensure that the national measures transposing this Directive, together with the relevant provisions already in force relating to the subject matter as set out in Article 1, are brought to the attention of workers and employers, including SMEs.
+work-life-balance.txt:217 Member States shall ensure that the national measures transposing this Directive, together with the relevant provisions already in force relating to the subject matter as set out in Article 1, are brought to the attention of workers and employers, including employers that are SMEs, by all appropriate means throughout their territory.
+
+84 score=13.232
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+85 score=15.729
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+machinery.txt:2460 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+86 score=13.226
+payment-services.txt:1661 Any reference to the repealed Directive shall be construed as a reference to this Directive and shall be read in accordance with the correlation table in Annex II to this Directive.
+representative-actions.txt:387 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex II.
+
+87 score=12.92
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+88 score=13.115
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+89 score=12.632
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+late-payment.txt:249 References to the repealed Directive shall be construed as references to this Directive and be read in accordance with the correlation table set out in the Annex.
+
+90 score=15.256
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+91 score=15.805
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+92 score=9.193
+dsa.txt:202 Failure to file the annual SME digital self-declaration shall be subject to an administrative fine of up to EUR 2 500.
+professional-qualifications.txt:1705 Member States shall provide that the fine for not filing the annual SME digital self-declaration may reach EUR 40 000.
+
+93 score=13.605
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+94 score=12.375
+batteries.txt:2134 The manufacturer shall undertake to fulfil the obligations arising from the quality system as approved and to maintain it so that it remains adequate and efficient.
+radio-equipment.txt:801 The manufacturer shall undertake to fulfil the obligations arising out of the quality system as approved and to maintain it so that it remains adequate and efficient.
+
+95 score=19.629
+ai-act.txt:2575 The notified body shall carry out periodic audits to make sure that the provider maintains and applies the quality management system and shall provide the provider with an audit report. In the context of those audits, the notified body may carry out additional tests of the AI systems for which a Union technical documentation assessment certificate was issued.
+radio-equipment.txt:818 The notified body shall carry out periodic audits to make sure that the manufacturer maintains and applies the quality system and shall provide the manufacturer with an audit report.
+
+96 score=18.491
+accessibility-act.txt:184 In accordance with Regulation (EC) No 765/2008, by affixing the CE marking to a product, the manufacturer declares that the product is in conformity with all applicable accessibility requirements and that the manufacturer takes full responsibility therefor.
+toy-safety.txt:80 It is crucial to make clear to both manufacturers and users that by affixing the CE marking to the toy, the manufacturer declares that the toy is in conformity with all applicable requirements and that the manufacturer takes full responsibility therefor.
+
+97 score=16.304
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+98 score=15.873
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+radio-equipment.txt:804 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+99 score=14.841
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+cyber-resilience-act.txt:1529 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+100 score=19.307
+ai-act.txt:2575 The notified body shall carry out periodic audits to make sure that the provider maintains and applies the quality management system and shall provide the provider with an audit report. In the context of those audits, the notified body may carry out additional tests of the AI systems for which a Union technical documentation assessment certificate was issued.
+machinery.txt:2474 The notified body shall carry out periodic audits to make sure that the manufacturer maintains and applies the quality system and shall provide the manufacturer with an audit report.
+
+101 score=12.903
+construction-products.txt:1104 The remuneration of the top-level management and assessment personnel of a body shall not depend on the number of assessments carried out or their results.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+102 score=13.394
+accessibility-act.txt:164 All economic operators should act responsibly and in full accordance with the legal requirements applicable when placing or making products available on the market or providing services on the market.
+toy-safety.txt:36 All economic operators are expected to act responsibly and in full accordance with the legal requirements applicable when placing or making toys available on the market.
+
+103 score=25.443
+transparent-working-conditions.txt:280 Member States shall introduce the measures necessary to protect workers, including those who are workers’ representatives, from any adverse treatment by the employer and from any adverse consequences resulting from a complaint lodged with the employer or resulting from any proceedings initiated with the aim of enforcing compliance with the rights provided for in this Directive.
+work-life-balance.txt:207 Member States shall introduce measures necessary to protect workers, including workers who are employees' representatives, from any adverse treatment by the employer or adverse consequences resulting from a complaint lodged within the undertaking or any legal proceedings for the purpose of enforcing compliance with the requirements laid down in this Directive.
+
+104 score=13.251
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+
+105 score=7.373
+payment-services.txt:1375 The fee charged for a statutory digital reminder notice shall not exceed EUR 3 per notice.
+product-safety.txt:570 Member States shall ensure that the charge for each statutory digital reminder notice is capped at EUR 12.
+
+106 score=20.214
+ecodesign.txt:1189 Fulfilment service providers shall ensure that, for products that they handle that are covered by a delegated act adopted pursuant to Article 4, the conditions during warehousing, packaging, addressing or dispatching do not jeopardise the products’ compliance with that delegated act.
+packaging.txt:964 Fulfilment service providers shall ensure that for packaging, whether empty or with a product, that they handle, the conditions during warehousing, handling and packing, addressing or dispatching do not jeopardise the packaging’s compliance with the requirements laid down in or pursuant to Articles 5 to 12.
+
+107 score=18.072
+consumer-rights.txt:496 Member States shall take appropriate measures to inform consumers and traders of the national provisions transposing this Directive and shall, where appropriate, encourage traders and code owners as defined in point (g) of Article 2 of Directive 2005/29/EC, to inform consumers of their codes of conduct.
+unfair-commercial-practices.txt:354 Member States shall take appropriate measures to inform consumers of the national law transposing this Directive and shall, where appropriate, encourage traders and code owners to inform consumers of their codes of conduct.
+
+108 score=18.724
+rohs.txt:20 A number of substantial changes are to be made to Directive 2002/95/EC of the European Parliament and of the Council of 27 January 2003 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (4). In the interest of clarity, that Directive should be recast.
+weee.txt:20 A number of substantial changes are to be made to Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003 on waste electrical and electronic equipment (WEEE) (4). In the interests of clarity, that Directive should be recast.
+
+109 score=7.727
+data-act.txt:1085 An SME may withdraw from a voluntary data-sharing arrangement by giving 30 days' notice.
+payment-services.txt:793 Withdrawal by an SME from a voluntary data-sharing arrangement shall take effect only after a notice period of three months.
+
+110 score=16.341
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+111 score=11.19
+accounting-directive.txt:1173 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex VII.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+112 score=11.329
+accounting-directive.txt:1173 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex VII.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+113 score=11.297
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+weee.txt:372 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table in Annex XII.
+
+114 score=16.067
+consumer-credit.txt:1518 For the purposes of this point, an open-end credit agreement is a credit agreement without a fixed duration and includes credits that must be repaid in full within or after a period but, once repaid, become available to be drawn down again.
+mortgage-credit.txt:1012 For the purposes of this point, an open-ended credit agreement is a credit agreement without fixed duration and includes credits which must be repaid in full within or after a period but, once repaid, become available to be drawn down again.
+
+115 score=14.417
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+116 score=15.878
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+117 score=19.343
+radio-equipment.txt:89 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+toy-safety.txt:52 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+
+118 score=11.195
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+119 score=13.959
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+toy-safety.txt:387 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+120 score=13.206
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+121 score=10.863
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+122 score=11.351
+construction-products.txt:1688 References to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table in Annex XI to this Regulation.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+123 score=16.833
+cyber-resilience-act.txt:1451 Where the type and the vulnerability handling processes do not satisfy the applicable essential cybersecurity requirements set out in Annex I, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+radio-equipment.txt:737 Where the type does not satisfy the applicable requirements of this Directive, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+
+124 score=17.344
+copyright-dsm.txt:200 This Directive respects the fundamental rights and observes the principles recognised in particular by the Charter. Accordingly, this Directive should be interpreted and applied in accordance with those rights and principles.
+representative-actions.txt:167 This Directive respects fundamental rights and observes the principles recognised in particular by the Charter. Accordingly, this Directive should be interpreted and applied in accordance with those rights and principles, including those related to the right to an effective remedy and to a fair trial, as well as the right of defence.
+
+125 score=14.018
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+126 score=19.313
+machinery.txt:99 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the product within the scope of this Regulation concerned.
+toy-safety.txt:52 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+
+127 score=13.54
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+128 score=12.558
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+
+129 score=12.739
+consumer-rights.txt:131 It is necessary that Member States lay down penalties for infringements of this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+
+130 score=13.245
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+machinery.txt:2460 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+131 score=16.278
+ai-act.txt:2575 The notified body shall carry out periodic audits to make sure that the provider maintains and applies the quality management system and shall provide the provider with an audit report. In the context of those audits, the notified body may carry out additional tests of the AI systems for which a Union technical documentation assessment certificate was issued.
+cyber-resilience-act.txt:1544 The notified body shall carry out periodic audits to make sure that the manufacturer maintains and applies the quality system and shall provide the manufacturer with an audit report.
+
+132 score=21.725
+ecodesign.txt:152 As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+packaging.txt:181 As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+
+133 score=10.261
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+134 score=17.198
+ecommerce-vat-package.txt:374 Member States whose currency is not the euro may require the VAT return to be made out in their national currency. If the supplies have been made in other currencies, the taxable person making use of this special scheme or his intermediary shall, for the purposes of completing the VAT return, use the exchange rate applying on the last date of the tax period.
+vida-directive.txt:503 If other currencies were used for the supplies, the taxable person making use of this special scheme shall, for the purpose of completing the VAT return, use the applicable exchange rate on the last date of the tax period.
+
+135 score=13.264
+digital-content.txt:181 Nothing in this Directive should prejudice the application of the rules of private international law, in particular Regulations (EC) No 593/2008 (14) and (EU) No 1215/2012 (15) of the European Parliament and of the Council.
+sale-of-goods.txt:147 Nothing in this Directive should prejudice the application of rules of private international law, in particular Regulation (EC) No 593/2008 and Regulation (EU) No 1215/2012 of the European Parliament and of the Council (7).
+
+136 score=12.132
+ecodesign.txt:1416 The remuneration of the top-level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or their results.
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+
+137 score=18.489
+machinery.txt:99 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the product within the scope of this Regulation concerned.
+radio-equipment.txt:89 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+
+138 score=12.689
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+cyber-resilience-act.txt:1529 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+
+139 score=10.288
+cyber-resilience-act.txt:1362 Hereby, … [name of manufacturer] declares that the product with digital elements type … [designation of type of product with digital element] is in compliance with Regulation (EU) 2024/2847 (1).
+radio-equipment.txt:896 Hereby, [Name of manufacturer] declares that the radio equipment type [designation of type of radio equipment] is in compliance with Directive 2014/53/EU.
+
+140 score=15.467
+batteries.txt:2173 Each notified body shall inform its notifying authority of quality system approvals issued or withdrawn, and shall, periodically or upon request, make available to its notifying authority the list of quality system approvals refused, suspended or otherwise restricted.
+cyber-resilience-act.txt:1563 Each notified body shall inform its notifying authorities of quality system approvals issued or withdrawn, and shall, periodically or upon request, make available to its notifying authorities the list of quality system approvals refused, suspended or otherwise restricted.
+
+141 score=11.612
+construction-products.txt:1104 The remuneration of the top-level management and assessment personnel of a body shall not depend on the number of assessments carried out or their results.
+radio-equipment.txt:460 The remuneration of the top level management and personnel responsible for carrying out the conformity assessment tasks of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+142 score=18.395
+ecodesign.txt:152 As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+toy-safety.txt:52 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+
+143 score=12.441
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+144 score=12.276
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+
+145 score=12.132
+radio-equipment.txt:141 Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings of a harmonised standard.
+toy-safety.txt:100 Where Member States and the Commission agree as to the justification for a measure taken by a Member State, no further involvement of the Commission should be required.
+
+146 score=12.29
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+147 score=16.222
+digital-content.txt:273 Member States shall not maintain or introduce, in their national law, provisions diverging from those laid down in this Directive, including more, or less, stringent provisions to ensure a different level of consumer protection, unless otherwise provided for in this Directive.
+product-liability.txt:169 Member States shall not maintain or introduce, in their national law, provisions diverging from those laid down in this Directive, including more stringent or less stringent provisions, to achieve a different level of protection for consumers and other natural persons, unless otherwise provided for in this Directive.
+
+148 score=10.931
+customs-code.txt:3264 Where the committee delivers no opinion, the Commission shall not adopt the implementing acts referred to in paragraph 1 and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+restructuring.txt:729 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+149 score=11.756
+cyber-resilience-act.txt:852 The remuneration of the top level management and assessment personnel of a conformity assessment body shall not depend on the number of assessments carried out or on the results of those assessments.
+machinery.txt:685 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessment tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+
+150 score=10.029
+batteries.txt:1654 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+machinery.txt:845 Where the committee delivers no opinion regarding the draft implementing act referred to in Article 20(3), Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+
+151 score=14.663
+accessibility-act.txt:196 Where the Member States and the Commission agree that a measure taken by a Member State is justified, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in the harmonised standards or in the technical specifications.
+radio-equipment.txt:141 Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings of a harmonised standard.
+
+152 score=17.066
+ecodesign.txt:166 Ensuring a product’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators that placed on the market or made available on the market non-compliant products. Economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+toy-safety.txt:54 Ensuring traceability of a toy throughout the whole supply chain helps to make market surveillance simpler and more efficient. An efficient traceability system facilitates market surveillance authorities' task of tracing economic operators who made non-compliant toys available on the market.
+
+153 score=18.376
+ecodesign.txt:152 As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+machinery.txt:99 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the product within the scope of this Regulation concerned.
+
+154 score=14.417
+cyber-resilience-act.txt:1451 Where the type and the vulnerability handling processes do not satisfy the applicable essential cybersecurity requirements set out in Annex I, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+machinery.txt:2360 Where the type does not satisfy the applicable essential health and safety requirements, the notified body shall refuse to issue an EU type-examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+
+155 score=17.508
+ecodesign.txt:152 As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+radio-equipment.txt:89 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+
+156 score=16.668
+packaging.txt:185 Ensuring packaging’s traceability throughout the whole supply chain facilitates the market surveillance authorities’ task of tracing economic operators who placed on the market or made available on the market non-compliant packaging. The economic operators should therefore be required to keep the information on their transactions for a certain period of time.
+toy-safety.txt:54 Ensuring traceability of a toy throughout the whole supply chain helps to make market surveillance simpler and more efficient. An efficient traceability system facilitates market surveillance authorities' task of tracing economic operators who made non-compliant toys available on the market.
+
+157 score=14.623
+accessibility-act.txt:196 Where the Member States and the Commission agree that a measure taken by a Member State is justified, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in the harmonised standards or in the technical specifications.
+machinery.txt:163 Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in a harmonised standard or in common specifications.
+
+158 score=11.571
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+toy-safety.txt:366 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+159 score=11.235
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+160 score=14.992
+product-liability.txt:169 Member States shall not maintain or introduce, in their national law, provisions diverging from those laid down in this Directive, including more stringent or less stringent provisions, to achieve a different level of protection for consumers and other natural persons, unless otherwise provided for in this Directive.
+sale-of-goods.txt:227 Member States shall not maintain or introduce, in their national law, provisions diverging from those laid down in this Directive, including more, or less, stringent provisions to ensure a different level of consumer protection, unless otherwise provided for in this Directive.
+
+161 score=8.199
+digital-markets-act.txt:729 The head of the compliance function shall not be removed without prior approval of the management body of the gatekeeper.
+dsa.txt:1060 The head of the compliance function shall not be removed without prior approval of the management body of the provider of the very large online platform or of the very large online search engine.
+
+162 score=11.906
+price-indication.txt:79 Member States shall lay down penalties for infringements of national provisions adopted in application of this Directive, and shall take all necessary measures to ensure that these are enforced. These penalties must be effective, proportionate and dissuasive.
+unfair-commercial-practices.txt:61 It is necessary that Member States lay down penalties for infringements of the provisions of this Directive and they must ensure that these are enforced. The penalties must be effective, proportionate and dissuasive.
+
+163 score=11.37
+machinery.txt:163 Where the Member States and the Commission agree as to the justification of a measure taken by a Member State, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in a harmonised standard or in common specifications.
+toy-safety.txt:100 Where Member States and the Commission agree as to the justification for a measure taken by a Member State, no further involvement of the Commission should be required.
+
+164 score=10.955
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+165 score=9.942
+machinery.txt:2246 Object of the declaration (identification of the machinery or related product allowing traceability; where necessary for the identification of the machinery or related product, a colour image of sufficient clarity may be included).
+toy-safety.txt:1198 Object of the declaration (identification of toy allowing traceability). It shall include a colour image of sufficient clarity to enable the identification of the toy.
+
+166 score=13.289
+vat-directive.txt:2671 Member States which have not adopted the euro may require the VAT return to be made out in their national currency. If the supplies have been made in other currencies, the non-established taxable person shall, for the purposes of completing the VAT return, use the exchange rate applying on the last day of the tax period.
+vida-directive.txt:503 If other currencies were used for the supplies, the taxable person making use of this special scheme shall, for the purpose of completing the VAT return, use the applicable exchange rate on the last date of the tax period.
+
+167 score=7.612
+ai-act.txt:111 Where a labelling error is committed for the first time, the market surveillance authority shall grant a grace period of 60 days to correct it before imposing any penalty.
+digital-markets-act.txt:1117 A grace period of 180 days shall apply to the correction of first-time labelling errors, during which no penalty may be imposed.
+
+168 score=10.722
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+169 score=10.96
+accessibility-act.txt:423 Where compliance of a product with the applicable accessibility requirements has been demonstrated by that procedure, manufacturers shall draw up an EU declaration of conformity and affix the CE marking.
+toy-safety.txt:201 Where compliance of a toy with the applicable requirements has been demonstrated by that procedure, manufacturers shall draw up an EC declaration of conformity, as referred to in Article 15, and affix the CE marking, as set out in Article 17(1).
+
+170 score=16.275
+ecommerce-vat-package.txt:374 Member States whose currency is not the euro may require the VAT return to be made out in their national currency. If the supplies have been made in other currencies, the taxable person making use of this special scheme or his intermediary shall, for the purposes of completing the VAT return, use the exchange rate applying on the last date of the tax period.
+vat-directive.txt:2671 Member States which have not adopted the euro may require the VAT return to be made out in their national currency. If the supplies have been made in other currencies, the non-established taxable person shall, for the purposes of completing the VAT return, use the exchange rate applying on the last day of the tax period.
+
+171 score=9.555
+machinery.txt:2271 Object of the declaration (identification of partly completed machinery allowing traceability; where necessary for the identification of the partly completed machinery, a colour image of sufficient clarity may be included).
+toy-safety.txt:1198 Object of the declaration (identification of toy allowing traceability). It shall include a colour image of sufficient clarity to enable the identification of the toy.
+
+172 score=10.648
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+ecodesign.txt:1385 Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+173 score=14.048
+consumer-rights.txt:239 Member States shall not maintain or introduce, in their national law, provisions diverging from those laid down in this Directive, including more or less stringent provisions to ensure a different level of consumer protection, unless otherwise provided for in this Directive.
+product-liability.txt:169 Member States shall not maintain or introduce, in their national law, provisions diverging from those laid down in this Directive, including more stringent or less stringent provisions, to achieve a different level of protection for consumers and other natural persons, unless otherwise provided for in this Directive.
+
+174 score=15.734
+platform-work.txt:158 The autonomy of the social partners is to be respected. Member States should be able to allow the social partners, under specific conditions, to maintain, negotiate, conclude and enforce collective agreements which differ from certain provisions of this Directive, while respecting the overall protection of platform workers.
+transparent-working-conditions.txt:264 Member States may allow the social partners to maintain, negotiate, conclude and enforce collective agreements, in conformity with the national law or practice, which, while respecting the overall protection of workers, establish arrangements concerning the working conditions of workers which differ from those referred to in Articles 8 to 13.
+
+175 score=7.864
+accessibility-act.txt:1192 The manufacturer shall affix the CE marking referred to in this Directive to each individual product that satisfies the applicable requirements of this Directive.
+cyber-resilience-act.txt:1412 The manufacturer shall affix the CE marking to each individual product with digital elements that satisfies the applicable requirements set out in this Regulation.
+
+176 score=10.388
+cyber-resilience-act.txt:1521 It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the national standard that implements the relevant harmonised standard or technical specification.
+radio-equipment.txt:796 It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+
+177 score=11.281
+machinery.txt:801 On duly justified imperative grounds of urgency relating to the protection of the health and safety of persons, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 48(4).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+178 score=6.465
+cbam.txt:841 The single digital reporting window for micro-enterprises shall open to all users on 1 March 2027.
+construction-products.txt:1093 Micro-enterprises shall be able to use the single digital reporting window from 1 September 2028; no submission through that window shall be accepted before that date.
+
+179 score=13.957
+accessibility-act.txt:1180 Internal production control is the conformity assessment procedure whereby the manufacturer fulfils the obligations laid down in points 2, 3 and 4 of this Annex, and ensures and declares on its sole responsibility that the product concerned satisfy the appropriate requirements of this Directive.
+packaging.txt:2440 Internal production control is the conformity assessment procedure whereby the manufacturer fulfils the obligations laid down in points 2, 3 and 4 and ensures and declares on his sole responsibility that the packaging concerned satisfies the requirements of Articles 5 to 12 of this Regulation that apply to it.
+
+180 score=10.478
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+radio-equipment.txt:439 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+181 score=8.835
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+sale-of-goods.txt:393 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex.
+
+182 score=8.847
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+product-liability.txt:421 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in the Annex.
+
+183 score=9.026
+batteries.txt:798 The remuneration of the top-level management and the personnel responsible for carrying out the conformity assessments tasks shall not depend on the number of conformity assessments carried out or on the results of those assessments.
+construction-products.txt:1104 The remuneration of the top-level management and assessment personnel of a body shall not depend on the number of assessments carried out or their results.
+
+184 score=7.562
+f-gas.txt:186 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered formal comments on 23 May 2022.
+vida-regulation.txt:69 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered an opinion on 3 March 2023 (9).
+
+185 score=14.519
+accessibility-act.txt:144 Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+product-safety.txt:85 Any natural or legal person that either places a product on the market under their own name or trademark or substantially modifies a product in such a way that conformity with the requirements of this Regulation might be affected, should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+186 score=11.088
+cyber-resilience-act.txt:1450 The certificate and its annexes shall contain all relevant information to allow the conformity of manufactured or developed products with digital elements with the examined type and vulnerability handling processes to be evaluated and to allow for in-service control.
+radio-equipment.txt:736 The EU-type examination certificate and its annexes shall contain all relevant information to allow the conformity of manufactured radio equipment with the examined type to be evaluated and to allow for in-service control.
+
+187 score=8.731
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+nis2.txt:1196 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+188 score=9.912
+batteries.txt:2128 It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+cyber-resilience-act.txt:1521 It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the national standard that implements the relevant harmonised standard or technical specification.
+
+189 score=9.849
+cyber-resilience-act.txt:1521 It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the national standard that implements the relevant harmonised standard or technical specification.
+machinery.txt:2452 It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+
+190 score=16.704
+accessibility-act.txt:463 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and shall be subject to the obligations of the manufacturer under Article 7, where it places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with the requirements of this Directive may be affected.
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+191 score=6.138
+csddd.txt:506 Under the cross-border micro-supply scheme, a simplified invoice may be issued where the amount of the supply does not exceed EUR 400.
+customs-code.txt:1428 For supplies made under the cross-border micro-supply scheme, simplified invoices shall be limited to amounts of EUR 250 or less.
+
+192 score=8.682
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+vat-implementing-regulation.txt:498 References made to the repealed Regulation shall be construed as references to this Regulation and shall be read in accordance with the correlation table set out in Annex IV.
+
+193 score=16.208
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.
+toy-safety.txt:244 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and be subject to the obligations of the manufacturer under Article 4 where it places a toy on the market under its name or trademark or modifies a toy already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+194 score=7.51
+insurance-distribution.txt:171 The European Data Protection Supervisor was consulted in accordance with Article 28(2) of Regulation (EC) No 45/2001 and delivered an opinion on 23 November 2012 (11).
+payment-services.txt:241 The European Data Protection Supervisor was consulted in accordance with Article 28(2) of Regulation (EC) No 45/2001 and delivered an opinion on 5 December 2013 (27).
+
+195 score=11.399
+market-surveillance.txt:780 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act in respect of the implementing powers referred to in Article 11(4), Article 21(9), Article 25(8), Article 35(10) and Article 35(11) of this Regulation, and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+restructuring.txt:729 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+196 score=9.648
+batteries.txt:775 A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+197 score=8.037
+data-governance-act.txt:153 The European Data Protection Supervisor and the European Data Protection Board were consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered their opinion on 10 March 2021.
+vida-regulation.txt:69 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered an opinion on 3 March 2023 (9).
+
+198 score=12.84
+batteries.txt:164 Where a distributor makes a battery available on the market after it has been placed on the market or put into service by the manufacturer or the importer, the distributor should act with due care to ensure that its handling of the battery does not adversely affect its compliance with the requirements of this Regulation.
+radio-equipment.txt:85 The distributor makes radio equipment available on the market after it has been placed on the market by the manufacturer or the importer and should act with due care to ensure that its handling of the radio equipment does not adversely affect the compliance of the radio equipment.
+
+199 score=11.939
+accessibility-act.txt:136 Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+radio-equipment.txt:89 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+
+200 score=11.543
+accessibility-act.txt:136 Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+toy-safety.txt:52 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+
+201 score=12.421
+accessibility-act.txt:136 Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+machinery.txt:99 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the product within the scope of this Regulation concerned.
+
+202 score=8.077
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+late-payment.txt:249 References to the repealed Directive shall be construed as references to this Directive and be read in accordance with the correlation table set out in the Annex.
+
+203 score=9.363
+customs-code.txt:19 A number of amendments are to be made to Regulation (EC) No 450/2008 of the European Parliament and of the Council of 23 April 2008 laying down the Community Customs Code (Modernised Customs Code) (3). In the interests of clarity, that Regulation should be recast.
+insurance-distribution.txt:19 A number of amendments are to be made to Directive 2002/92/EC of the European Parliament and of the Council (3). In the interests of clarity, that Directive should be recast.
+
+204 score=12.638
+accessibility-act.txt:144 Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+toy-safety.txt:50 Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+205 score=7.916
+machinery.txt:845 Where the committee delivers no opinion regarding the draft implementing act referred to in Article 20(3), Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+restructuring.txt:729 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+206 score=14.364
+accessibility-act.txt:144 Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+machinery.txt:101 Any economic operator who either places a product within the scope of this Regulation on the market under its own name or trademark or modifies a product within the scope of this Regulation in such a way that compliance with the requirements of this Regulation might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+207 score=9.015
+product-safety.txt:219 The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to the health and safety of consumers, imperative grounds of urgency so require.
+radio-equipment.txt:149 The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to compliant radio equipment which presents a risk to the health or safety of persons, imperative grounds of urgency so require.
+
+208 score=9.002
+insurance-distribution.txt:19 A number of amendments are to be made to Directive 2002/92/EC of the European Parliament and of the Council (3). In the interests of clarity, that Directive should be recast.
+weee.txt:20 A number of substantial changes are to be made to Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003 on waste electrical and electronic equipment (WEEE) (4). In the interests of clarity, that Directive should be recast.
+
+209 score=12.561
+accessibility-act.txt:1180 Internal production control is the conformity assessment procedure whereby the manufacturer fulfils the obligations laid down in points 2, 3 and 4 of this Annex, and ensures and declares on its sole responsibility that the product concerned satisfy the appropriate requirements of this Directive.
+batteries.txt:2037 Internal production control is the conformity assessment procedure whereby the manufacturer fulfils the obligations set out in points 2, 3 and 4, and ensures and declares on its sole responsibility that the batteries concerned meet the requirements laid down in Articles 6, 9, 10, 12, 13 and 14 that apply to them.
+
+210 score=10.073
+machinery.txt:801 On duly justified imperative grounds of urgency relating to the protection of the health and safety of persons, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 48(4).
+packaging.txt:1657 On duly justified imperative grounds of urgency relating to the protection of the environment or human health, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 65(3).
+
+211 score=13.409
+packaging.txt:181 As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+toy-safety.txt:52 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+
+212 score=12.222
+product-safety.txt:85 Any natural or legal person that either places a product on the market under their own name or trademark or substantially modifies a product in such a way that conformity with the requirements of this Regulation might be affected, should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+toy-safety.txt:50 Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+213 score=11.088
+aml-regulation.txt:363 This Regulation respects the fundamental rights and observes the principles recognised by the Charter, in particular the right to respect for private and family life, the right to the protection of personal data and the freedom to conduct a business.
+dac7.txt:91 This Directive respects the fundamental rights and observes the principles recognised in particular by the Charter of Fundamental Rights of the European Union. In particular, this Directive seeks to ensure full respect for the right to the protection of personal data and the freedom to conduct business.
+
+214 score=10.351
+batteries.txt:1654 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+market-surveillance.txt:780 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act in respect of the implementing powers referred to in Article 11(4), Article 21(9), Article 25(8), Article 35(10) and Article 35(11) of this Regulation, and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+215 score=8.035
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+ecodesign.txt:1467 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the product with the relevant requirements.
+
+216 score=9.042
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+cyber-resilience-act.txt:831 Conformity assessment bodies shall ensure that the activities of their subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+
+217 score=13.054
+machinery.txt:93 As the distributor makes products within the scope of this Regulation available on the market after they have been placed on the market by the manufacturer or the importer, the distributor should act with due care to ensure that its handling of the product within the scope of this Regulation does not adversely affect its compliance with the requirements set out in this Regulation.
+radio-equipment.txt:85 The distributor makes radio equipment available on the market after it has been placed on the market by the manufacturer or the importer and should act with due care to ensure that its handling of the radio equipment does not adversely affect the compliance of the radio equipment.
+
+218 score=8.908
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+unfair-commercial-practices.txt:61 It is necessary that Member States lay down penalties for infringements of the provisions of this Directive and they must ensure that these are enforced. The penalties must be effective, proportionate and dissuasive.
+
+219 score=13.717
+machinery.txt:101 Any economic operator who either places a product within the scope of this Regulation on the market under its own name or trademark or modifies a product within the scope of this Regulation in such a way that compliance with the requirements of this Regulation might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+product-safety.txt:85 Any natural or legal person that either places a product on the market under their own name or trademark or substantially modifies a product in such a way that conformity with the requirements of this Regulation might be affected, should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+220 score=8.084
+digital-content.txt:273 Member States shall not maintain or introduce, in their national law, provisions diverging from those laid down in this Directive, including more, or less, stringent provisions to ensure a different level of consumer protection, unless otherwise provided for in this Directive.
+right-to-repair.txt:151 Member States shall not maintain or introduce in their national law provisions diverging from those laid down in this Directive.
+
+221 score=7.636
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+toy-safety.txt:437 In so doing, they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the toy with this Directive.
+
+222 score=7.565
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+insurance-distribution.txt:859 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex III.
+
+223 score=9.447
+price-indication.txt:79 Member States shall lay down penalties for infringements of national provisions adopted in application of this Directive, and shall take all necessary measures to ensure that these are enforced. These penalties must be effective, proportionate and dissuasive.
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+
+224 score=8.555
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+machinery.txt:739 In so doing, the notified body shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the machinery or related product with the requirements of this Regulation.
+
+225 score=8.11
+gdpr.txt:1141 On duly justified imperative grounds of urgency, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 93(3).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+226 score=9.879
+ai-act.txt:2565 Where the AI system is not in conformity with the requirements set out in Chapter III, Section 2, the notified body shall refuse to issue a Union technical documentation assessment certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+radio-equipment.txt:737 Where the type does not satisfy the applicable requirements of this Directive, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+
+227 score=6.455
+accessibility-act.txt:1192 The manufacturer shall affix the CE marking referred to in this Directive to each individual product that satisfies the applicable requirements of this Directive.
+ecodesign.txt:1899 The manufacturer shall affix the required conformity marking to each individual product that satisfies requirements of the delegated act adopted pursuant to Article 4.
+
+228 score=9.822
+market-surveillance.txt:780 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act in respect of the implementing powers referred to in Article 11(4), Article 21(9), Article 25(8), Article 35(10) and Article 35(11) of this Regulation, and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+weee.txt:334 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+229 score=11.418
+accessibility-act.txt:136 Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+ecodesign.txt:152 As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+
+230 score=9.297
+pay-transparency.txt:35 The European Pillar of Social Rights, jointly proclaimed by the European Parliament, the Council, and the Commission, incorporates among its principles equality of treatment and opportunities between women and men, and the right to equal pay for work of equal value.
+work-life-balance.txt:35 The principles of gender equality and work-life balance are reaffirmed in Principles 2 and 9 of the European Pillar of Social Rights, which was proclaimed by the European Parliament, the Council and the Commission on 17 November 2017.
+
+231 score=7.164
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+consumer-rights.txt:519 References to the repealed Directives shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex II.
+
+232 score=12.312
+packaging.txt:181 As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+radio-equipment.txt:89 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+
+233 score=8.315
+company-law.txt:277 This Directive respects fundamental rights and observes the principles enshrined in the Charter of Fundamental Rights of the European Union, in particular Article 8 thereof, which states that everyone has the right to the protection of personal data concerning him or her.
+insurance-distribution.txt:159 This Directive respects the fundamental rights and observes the principles recognised in the Charter of Fundamental Rights of the European Union, as enshrined in the Treaties.
+
+234 score=11.963
+machinery.txt:101 Any economic operator who either places a product within the scope of this Regulation on the market under its own name or trademark or modifies a product within the scope of this Regulation in such a way that compliance with the requirements of this Regulation might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+toy-safety.txt:50 Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+235 score=7.26
+construction-products.txt:1175 In so doing, the notified bodies shall nevertheless respect the degree of rigour required for the product by this Regulation and the part played by the product for the fulfilment of all basic requirements for construction works.
+radio-equipment.txt:508 In so doing they shall nevertheless respect the degree of rigour and the level of protection required for the compliance of the radio equipment with this Directive.
+
+236 score=13.146
+accessibility-act.txt:463 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and shall be subject to the obligations of the manufacturer under Article 7, where it places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with the requirements of this Directive may be affected.
+toy-safety.txt:244 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and be subject to the obligations of the manufacturer under Article 4 where it places a toy on the market under its name or trademark or modifies a toy already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+237 score=6.908
+aml-regulation.txt:2118 References to Directive (EU) 2015/849 shall be construed as references to this Regulation and to Directive (EU) 2024/1640 and read in accordance with the correlation table set out in Annex VI to this Regulation.
+consumer-credit.txt:1103 References to the repealed Directive shall be construed as references to this Directive and shall be read in accordance with the correlation table set out in Annex IV.
+
+238 score=10.524
+machinery.txt:171 The Commission should adopt immediately applicable implementing acts determining whether a national measure taken in respect of compliant products within the scope of this Regulation that present a risk is justified or not where, in duly justified cases relating to the protection of the health or safety of persons, imperative grounds of urgency so require.
+radio-equipment.txt:149 The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to compliant radio equipment which presents a risk to the health or safety of persons, imperative grounds of urgency so require.
+
+239 score=5.884
+digital-markets-act.txt:248 The European Data Protection Supervisor was consulted in accordance with Article 42 of Regulation (EU) 2018/1725 and delivered an opinion on 10 February 2021 (22).
+vida-regulation.txt:69 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered an opinion on 3 March 2023 (9).
+
+240 score=12.137
+machinery.txt:99 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the product within the scope of this Regulation concerned.
+packaging.txt:181 As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+
+241 score=13.074
+radio-equipment.txt:347 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and he shall be subject to the obligations of the manufacturer under Article 10, where he places radio equipment on the market under his name or trade mark or modifies radio equipment already placed on the market in such a way that compliance with this Directive may be affected.
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+242 score=7.78
+construction-products.txt:1072 Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+machinery.txt:662 A conformity assessment body shall ensure that the activities of its subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+
+243 score=7.945
+vida-directive.txt:644 Member States shall allow for the transmission of those data which comply with the European standard on electronic invoicing and the list of its syntaxes pursuant to Directive 2014/55/EU.
+vida-regulation.txt:200 The information referred to in point (a) of the first subparagraph of this paragraph shall be in conformity with the European standard on electronic invoicing and the list of its syntaxes as set out in Directive 2014/55/EU of the European Parliament and of the Council (*2).
+
+244 score=11.843
+vat-directive.txt:2639 The non-established taxable person shall state to the Member State of identification when he commences or ceases his activity as a taxable person, or changes that activity in such a way that he no longer meets the conditions necessary for use of this special scheme. He shall communicate that information electronically.
+vida-directive.txt:478 A taxable person shall inform the Member State of identification when that taxable person commences and ceases their taxable activities covered by this special scheme, or changes those activities in such a way that that taxable person no longer meets the conditions necessary for the use of this special scheme. That taxable person shall communicate that information electronically.
+
+245 score=7.683
+consumer-rights.txt:131 It is necessary that Member States lay down penalties for infringements of this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+price-indication.txt:79 Member States shall lay down penalties for infringements of national provisions adopted in application of this Directive, and shall take all necessary measures to ensure that these are enforced. These penalties must be effective, proportionate and dissuasive.
+
+246 score=11.559
+market-surveillance.txt:256 Products offered for sale online or through other means of distance sales shall be deemed to be made available on the market if the offer is targeted at end users in the Union. An offer for sale shall be considered to be targeted at end users in the Union if the relevant economic operator directs, by any means, its activities to a Member State.
+product-safety.txt:333 Products offered for sale online or through other means of distance sales shall be deemed to be made available on the market if the offer is targeted at consumers in the Union. An offer for sale shall be considered to be targeted at consumers in the Union if the relevant economic operator directs, by any means, its activities to one or more Member States.
+
+247 score=8.035
+packaging.txt:1657 On duly justified imperative grounds of urgency relating to the protection of the environment or human health, the Commission shall adopt an immediately applicable implementing act in accordance with the procedure referred to in Article 65(3).
+radio-equipment.txt:571 On duly justified imperative grounds of urgency relating to the protection of health and safety of persons, the Commission shall adopt immediately applicable implementing acts in accordance with the procedure referred to in Article 45(4).
+
+248 score=9.006
+customs-code.txt:3264 Where the committee delivers no opinion, the Commission shall not adopt the implementing acts referred to in paragraph 1 and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+market-surveillance.txt:780 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act in respect of the implementing powers referred to in Article 11(4), Article 21(9), Article 25(8), Article 35(10) and Article 35(11) of this Regulation, and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+249 score=6.036
+data-governance-act.txt:153 The European Data Protection Supervisor and the European Data Protection Board were consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered their opinion on 10 March 2021.
+f-gas.txt:186 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered formal comments on 23 May 2022.
+
+250 score=10.248
+company-law.txt:277 This Directive respects fundamental rights and observes the principles enshrined in the Charter of Fundamental Rights of the European Union, in particular Article 8 thereof, which states that everyone has the right to the protection of personal data concerning him or her.
+gdpr.txt:20 The protection of natural persons in relation to the processing of personal data is a fundamental right. Article 8(1) of the Charter of Fundamental Rights of the European Union (the ‘Charter’) and Article 16(1) of the Treaty on the Functioning of the European Union (TFEU) provide that everyone has the right to the protection of personal data concerning him or her.
+
+251 score=9.313
+radio-equipment.txt:87 Any economic operator that either places radio equipment on the market under his own name or trade mark or modifies radio equipment in such a way that compliance with this Directive may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+toy-safety.txt:50 Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+252 score=7.951
+accounting-directive.txt:132 This Directive respects fundamental rights and observes the principles recognised, in particular, by the Charter of Fundamental Rights of the European Union.
+representative-actions.txt:167 This Directive respects fundamental rights and observes the principles recognised in particular by the Charter. Accordingly, this Directive should be interpreted and applied in accordance with those rights and principles, including those related to the right to an effective remedy and to a fair trial, as well as the right of defence.
+
+253 score=6.4
+customs-code.txt:3264 Where the committee delivers no opinion, the Commission shall not adopt the implementing acts referred to in paragraph 1 and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+machinery.txt:845 Where the committee delivers no opinion regarding the draft implementing act referred to in Article 20(3), Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+
+254 score=9.529
+batteries.txt:168 Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+toy-safety.txt:52 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the toy concerned.
+
+255 score=11.805
+ecommerce-vat-package.txt:301 The taxable person making use of this special scheme or an intermediary acting on his behalf, shall state to the Member State of identification when he commences or ceases his activity under this special scheme, or changes that activity in such a way that he no longer meets the conditions necessary for use of this special scheme. That information shall be communicated electronically.
+vida-directive.txt:478 A taxable person shall inform the Member State of identification when that taxable person commences and ceases their taxable activities covered by this special scheme, or changes those activities in such a way that that taxable person no longer meets the conditions necessary for the use of this special scheme. That taxable person shall communicate that information electronically.
+
+256 score=8.821
+construction-products.txt:1311 Where a product has been found to be non-compliant, market surveillance authorities shall have the right to recover from the economic operators who placed or made the product available on the market the costs of document inspection and physical product testing, provided that those costs are accompanied by a justification.
+ecodesign.txt:1538 Market surveillance authorities shall have the right to recover from the economic operator responsible the costs of document inspection and physical product testing in the event of non-compliance with delegated acts adopted pursuant to Article 4.
+
+257 score=7.451
+insurance-distribution.txt:19 A number of amendments are to be made to Directive 2002/92/EC of the European Parliament and of the Council (3). In the interests of clarity, that Directive should be recast.
+rohs.txt:20 A number of substantial changes are to be made to Directive 2002/95/EC of the European Parliament and of the Council of 27 January 2003 on the restriction of the use of certain hazardous substances in electrical and electronic equipment (4). In the interest of clarity, that Directive should be recast.
+
+258 score=9.673
+batteries.txt:168 Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+radio-equipment.txt:89 Distributors and importers, being close to the market place, should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the radio equipment concerned.
+
+259 score=9.477
+accessibility-act.txt:136 Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+packaging.txt:181 As distributors and importers are close to the marketplace and have an important role in ensuring packaging compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and should be prepared to participate actively, providing those authorities with all necessary information relating to the packaging concerned.
+
+260 score=8.717
+accessibility-act.txt:136 Importers and distributors and should be involved in market surveillance tasks carried out by national authorities, and should participate actively, providing the competent authorities with all necessary information relating to the product concerned.
+batteries.txt:168 Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+
+261 score=6.647
+accounting-directive.txt:132 This Directive respects fundamental rights and observes the principles recognised, in particular, by the Charter of Fundamental Rights of the European Union.
+company-law.txt:277 This Directive respects fundamental rights and observes the principles enshrined in the Charter of Fundamental Rights of the European Union, in particular Article 8 thereof, which states that everyone has the right to the protection of personal data concerning him or her.
+
+262 score=9.469
+batteries.txt:2037 Internal production control is the conformity assessment procedure whereby the manufacturer fulfils the obligations set out in points 2, 3 and 4, and ensures and declares on its sole responsibility that the batteries concerned meet the requirements laid down in Articles 6, 9, 10, 12, 13 and 14 that apply to them.
+packaging.txt:2440 Internal production control is the conformity assessment procedure whereby the manufacturer fulfils the obligations laid down in points 2, 3 and 4 and ensures and declares on his sole responsibility that the packaging concerned satisfies the requirements of Articles 5 to 12 of this Regulation that apply to it.
+
+263 score=11.062
+batteries.txt:293 The Commission should adopt immediately applicable implementing acts determining whether a national measure taken in respect of a compliant battery that presents a risk is justified or not where, in duly justified cases relating to the protection of human health or the safety of persons, or the protection of property or the environment, imperative grounds of urgency so require.
+machinery.txt:171 The Commission should adopt immediately applicable implementing acts determining whether a national measure taken in respect of compliant products within the scope of this Regulation that present a risk is justified or not where, in duly justified cases relating to the protection of the health or safety of persons, imperative grounds of urgency so require.
+
+264 score=7.987
+ai-act.txt:2565 Where the AI system is not in conformity with the requirements set out in Chapter III, Section 2, the notified body shall refuse to issue a Union technical documentation assessment certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+machinery.txt:2360 Where the type does not satisfy the applicable essential health and safety requirements, the notified body shall refuse to issue an EU type-examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+
+265 score=10.486
+ecommerce-vat-package.txt:301 The taxable person making use of this special scheme or an intermediary acting on his behalf, shall state to the Member State of identification when he commences or ceases his activity under this special scheme, or changes that activity in such a way that he no longer meets the conditions necessary for use of this special scheme. That information shall be communicated electronically.
+vat-directive.txt:2639 The non-established taxable person shall state to the Member State of identification when he commences or ceases his activity as a taxable person, or changes that activity in such a way that he no longer meets the conditions necessary for use of this special scheme. He shall communicate that information electronically.
+
+266 score=9.201
+batteries.txt:293 The Commission should adopt immediately applicable implementing acts determining whether a national measure taken in respect of a compliant battery that presents a risk is justified or not where, in duly justified cases relating to the protection of human health or the safety of persons, or the protection of property or the environment, imperative grounds of urgency so require.
+radio-equipment.txt:149 The Commission should adopt immediately applicable implementing acts where, in duly justified cases relating to compliant radio equipment which presents a risk to the health or safety of persons, imperative grounds of urgency so require.
+
+267 score=8.369
+accounting-directive.txt:1169 Member States shall provide for penalties applicable to infringements of the national provisions adopted in accordance with this Directive and shall take all the measures necessary to ensure that those penalties are enforced. The penalties provided for shall be effective, proportionate and dissuasive.
+price-indication.txt:79 Member States shall lay down penalties for infringements of national provisions adopted in application of this Directive, and shall take all necessary measures to ensure that these are enforced. These penalties must be effective, proportionate and dissuasive.
+
+268 score=8.489
+ai-act.txt:2565 Where the AI system is not in conformity with the requirements set out in Chapter III, Section 2, the notified body shall refuse to issue a Union technical documentation assessment certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+cyber-resilience-act.txt:1451 Where the type and the vulnerability handling processes do not satisfy the applicable essential cybersecurity requirements set out in Annex I, the notified body shall refuse to issue an EU-type examination certificate and shall inform the applicant accordingly, giving detailed reasons for its refusal.
+
+269 score=5.5
+data-act.txt:257 The European Data Protection Supervisor and the European Data Protection Board were consulted in accordance with Article 42(1) and (2) of Regulation (EU) 2018/1725 and delivered their opinion on 4 May 2022.
+vida-regulation.txt:69 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered an opinion on 3 March 2023 (9).
+
+270 score=6.057
+accessibility-act.txt:1192 The manufacturer shall affix the CE marking referred to in this Directive to each individual product that satisfies the applicable requirements of this Directive.
+cyber-resilience-act.txt:1474 The manufacturer shall affix the CE marking to each individual product with digital elements that is in conformity with the type described in the EU-type examination certificate and satisfies the applicable requirements set out in this Regulation.
+
+271 score=7.232
+accounting-directive.txt:132 This Directive respects fundamental rights and observes the principles recognised, in particular, by the Charter of Fundamental Rights of the European Union.
+consumer-credit.txt:76 This Directive respects fundamental rights and observes the principles recognised in particular by the Charter. In particular, this Directive fully respects the rights to the protection of personal data, to property, to non-discrimination, to protection of family and professional life, and to consumer protection pursuant to the Charter.
+
+272 score=8.941
+product-safety.txt:85 Any natural or legal person that either places a product on the market under their own name or trademark or substantially modifies a product in such a way that conformity with the requirements of this Regulation might be affected, should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+radio-equipment.txt:87 Any economic operator that either places radio equipment on the market under his own name or trade mark or modifies radio equipment in such a way that compliance with this Directive may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+273 score=8.803
+accessibility-act.txt:144 Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+radio-equipment.txt:87 Any economic operator that either places radio equipment on the market under his own name or trade mark or modifies radio equipment in such a way that compliance with this Directive may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+274 score=9.917
+batteries.txt:164 Where a distributor makes a battery available on the market after it has been placed on the market or put into service by the manufacturer or the importer, the distributor should act with due care to ensure that its handling of the battery does not adversely affect its compliance with the requirements of this Regulation.
+machinery.txt:93 As the distributor makes products within the scope of this Regulation available on the market after they have been placed on the market by the manufacturer or the importer, the distributor should act with due care to ensure that its handling of the product within the scope of this Regulation does not adversely affect its compliance with the requirements set out in this Regulation.
+
+275 score=4.722
+machinery.txt:2296 The VAT cash-accounting passport shall be available to taxable persons whose annual turnover does not exceed EUR 1 200 000.
+vat-directive.txt:2245 Member States which have not exercised the option under Article 14 of Directive 67/228/EEC may exempt taxable persons whose annual turnover is no higher than EUR 5 000 or the equivalent in national currency.
+
+276 score=8.709
+packaging.txt:179 As the distributor makes packaging available on the market after it has been placed there by the manufacturer or importer, they should act with due care in relation to the applicable requirements of this Regulation. The distributor should also ensure that their handling of the packaging does not adversely affect its compliance with those requirements.
+radio-equipment.txt:85 The distributor makes radio equipment available on the market after it has been placed on the market by the manufacturer or the importer and should act with due care to ensure that its handling of the radio equipment does not adversely affect the compliance of the radio equipment.
+
+277 score=8.006
+aml-regulation.txt:363 This Regulation respects the fundamental rights and observes the principles recognised by the Charter, in particular the right to respect for private and family life, the right to the protection of personal data and the freedom to conduct a business.
+consumer-credit.txt:76 This Directive respects fundamental rights and observes the principles recognised in particular by the Charter. In particular, this Directive fully respects the rights to the protection of personal data, to property, to non-discrimination, to protection of family and professional life, and to consumer protection pursuant to the Charter.
+
+278 score=8.233
+batteries.txt:2173 Each notified body shall inform its notifying authority of quality system approvals issued or withdrawn, and shall, periodically or upon request, make available to its notifying authority the list of quality system approvals refused, suspended or otherwise restricted.
+cyber-resilience-act.txt:1458 Each notified body shall inform its notifying authorities concerning the EU-type examination certificates and any additions thereto which it has issued or withdrawn, and shall, periodically or upon request, make available to its notifying authorities the list of certificates and any additions thereto refused, suspended or otherwise restricted.
+
+279 score=5.047
+data-act.txt:257 The European Data Protection Supervisor and the European Data Protection Board were consulted in accordance with Article 42(1) and (2) of Regulation (EU) 2018/1725 and delivered their opinion on 4 May 2022.
+f-gas.txt:186 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered formal comments on 23 May 2022.
+
+280 score=4.461
+digital-markets-act.txt:248 The European Data Protection Supervisor was consulted in accordance with Article 42 of Regulation (EU) 2018/1725 and delivered an opinion on 10 February 2021 (22).
+f-gas.txt:186 The European Data Protection Supervisor was consulted in accordance with Article 42(1) of Regulation (EU) 2018/1725 and delivered formal comments on 23 May 2022.
+
+281 score=6.553
+batteries.txt:2174 Each notified body shall inform the other notified bodies of quality system approvals which it has refused, withdrawn, suspended or otherwise restricted, and, upon request, of quality system approvals which it has issued.
+cyber-resilience-act.txt:1563 Each notified body shall inform its notifying authorities of quality system approvals issued or withdrawn, and shall, periodically or upon request, make available to its notifying authorities the list of quality system approvals refused, suspended or otherwise restricted.
+
+282 score=5.086
+csddd.txt:213 The European Data Protection Supervisor was consulted in accordance with Article 28(2) of Regulation (EU) 2018/1725 of the European Parliament and of the Council (30) and delivered an opinion on 17 March 2022.
+insurance-distribution.txt:171 The European Data Protection Supervisor was consulted in accordance with Article 28(2) of Regulation (EC) No 45/2001 and delivered an opinion on 23 November 2012 (11).
+
+283 score=8.571
+packaging.txt:183 Any importer or distributor that either places on the market packaging under their own name or trademark or modifies packaging already placed on the market in a way that could affect compliance with this Regulation should be considered to be the manufacturer and should assume responsibility for the manufacturer’s obligations.
+product-safety.txt:85 Any natural or legal person that either places a product on the market under their own name or trademark or substantially modifies a product in such a way that conformity with the requirements of this Regulation might be affected, should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+284 score=8.446
+minimum-wages.txt:235 By 15 November 2029, the Commission shall, after consulting the Member States and the social partners at Union level, conduct an evaluation of this Directive. The Commission shall submit thereafter a report to the European Parliament and the Council reviewing the implementation of this Directive and propose, where appropriate, legislative amendments.
+transparent-working-conditions.txt:311 By 1 August 2027, the Commission shall, after consulting the Member States and the social partners at Union level and taking into account the impact on micro, small and medium-sized enterprises, review the implementation of this Directive and propose, where appropriate, legislative amendments.
+
+285 score=6.401
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+unfair-commercial-practices.txt:261 Member States shall lay down penalties for infringements of national provisions adopted in application of this Directive and shall take all necessary measures to ensure that these are enforced. These penalties must be effective, proportionate and dissuasive.
+
+286 score=8.506
+machinery.txt:101 Any economic operator who either places a product within the scope of this Regulation on the market under its own name or trademark or modifies a product within the scope of this Regulation in such a way that compliance with the requirements of this Regulation might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+radio-equipment.txt:87 Any economic operator that either places radio equipment on the market under his own name or trade mark or modifies radio equipment in such a way that compliance with this Directive may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+287 score=7.655
+platform-work.txt:158 The autonomy of the social partners is to be respected. Member States should be able to allow the social partners, under specific conditions, to maintain, negotiate, conclude and enforce collective agreements which differ from certain provisions of this Directive, while respecting the overall protection of platform workers.
+temporary-agency-work.txt:54 This Directive does not affect the autonomy of the social partners nor should it affect relations between the social partners, including the right to negotiate and conclude collective agreements in accordance with national law and practices while respecting prevailing Community law.
+
+288 score=6.55
+machinery.txt:845 Where the committee delivers no opinion regarding the draft implementing act referred to in Article 20(3), Article 5(4), third subparagraph, of Regulation (EU) No 182/2011 shall apply.
+market-surveillance.txt:780 Where the committee delivers no opinion, the Commission shall not adopt the draft implementing act in respect of the implementing powers referred to in Article 11(4), Article 21(9), Article 25(8), Article 35(10) and Article 35(11) of this Regulation, and the third subparagraph of Article 5(4) of Regulation (EU) No 182/2011 shall apply.
+
+289 score=6.611
+accounting-directive.txt:1169 Member States shall provide for penalties applicable to infringements of the national provisions adopted in accordance with this Directive and shall take all the measures necessary to ensure that those penalties are enforced. The penalties provided for shall be effective, proportionate and dissuasive.
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+
+290 score=7.951
+accessibility-act.txt:144 Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+packaging.txt:183 Any importer or distributor that either places on the market packaging under their own name or trademark or modifies packaging already placed on the market in a way that could affect compliance with this Regulation should be considered to be the manufacturer and should assume responsibility for the manufacturer’s obligations.
+
+291 score=8.417
+batteries.txt:168 Distributors, importers and fulfilment service providers, being close to the market place, should be involved in market surveillance tasks carried out by the national authorities, and should be ready to participate actively, providing those authorities with all necessary information relating to the battery concerned.
+ecodesign.txt:152 As distributors and importers are close to the marketplace and have an important role in ensuring product compliance, they should be involved in market surveillance tasks carried out by the competent national authorities, and they should be prepared to participate actively, providing those authorities with all necessary information relating to the product concerned.
+
+292 score=7.548
+pay-transparency.txt:405 Member States shall take active measures to ensure that the provisions which they adopt pursuant to this Directive, together with the relevant provisions already in force, are brought by all appropriate means to the attention of the persons concerned throughout their territory.
+work-life-balance.txt:217 Member States shall ensure that the national measures transposing this Directive, together with the relevant provisions already in force relating to the subject matter as set out in Article 1, are brought to the attention of workers and employers, including employers that are SMEs, by all appropriate means throughout their territory.
+
+293 score=4.717
+csddd.txt:213 The European Data Protection Supervisor was consulted in accordance with Article 28(2) of Regulation (EU) 2018/1725 of the European Parliament and of the Council (30) and delivered an opinion on 17 March 2022.
+payment-services.txt:241 The European Data Protection Supervisor was consulted in accordance with Article 28(2) of Regulation (EC) No 45/2001 and delivered an opinion on 5 December 2013 (27).
+
+294 score=5.64
+accessibility-act.txt:196 Where the Member States and the Commission agree that a measure taken by a Member State is justified, no further involvement of the Commission should be required, except where non-compliance can be attributed to shortcomings in the harmonised standards or in the technical specifications.
+toy-safety.txt:100 Where Member States and the Commission agree as to the justification for a measure taken by a Member State, no further involvement of the Commission should be required.
+
+295 score=5.274
+ai-act.txt:2542 The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+batteries.txt:2137 The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+
+296 score=5.918
+accounting-directive.txt:1169 Member States shall provide for penalties applicable to infringements of the national provisions adopted in accordance with this Directive and shall take all the measures necessary to ensure that those penalties are enforced. The penalties provided for shall be effective, proportionate and dissuasive.
+consumer-rights.txt:131 It is necessary that Member States lay down penalties for infringements of this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+
+297 score=8.813
+consumer-credit.txt:36 In accordance with Article 26 of the Treaty on the Functioning of the European Union (TFEU), the internal market comprises an area in which the free movement of goods, persons and services is ensured. The development of a more transparent and efficient legal framework for consumer credit should increase consumer trust and protection, and facilitate the development of cross-border activities.
+unfair-commercial-practices.txt:21 In accordance with Article 14(2) of the Treaty, the internal market comprises an area without internal frontiers in which the free movement of goods and services and freedom of establishment are ensured. The development of fair commercial practices within the area without internal frontiers is vital for the promotion of the development of cross-border activities.
+
+298 score=8.727
+accessibility-act.txt:463 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and shall be subject to the obligations of the manufacturer under Article 7, where it places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with the requirements of this Directive may be affected.
+radio-equipment.txt:347 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and he shall be subject to the obligations of the manufacturer under Article 10, where he places radio equipment on the market under his name or trade mark or modifies radio equipment already placed on the market in such a way that compliance with this Directive may be affected.
+
+299 score=5.039
+accessibility-act.txt:1192 The manufacturer shall affix the CE marking referred to in this Directive to each individual product that satisfies the applicable requirements of this Directive.
+cyber-resilience-act.txt:1548 The manufacturer shall affix the CE marking, and, under the responsibility of the notified body referred to in point 3.1, the latter’s identification number to each individual product with digital elements that satisfies the requirements set out in Part I of Annex I.
+
+300 score=7.678
+accessibility-act.txt:144 Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+toy-safety.txt:244 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and be subject to the obligations of the manufacturer under Article 4 where it places a toy on the market under its name or trademark or modifies a toy already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+301 score=5.864
+ecommerce.txt:267 Member States shall determine the sanctions applicable to infringements of national provisions adopted pursuant to this Directive and shall take all measures necessary to ensure that they are enforced. The sanctions they provide for shall be effective, proportionate and dissuasive.
+right-to-repair.txt:94 It is necessary that Member States lay down penalties for infringements of national provisions adopted pursuant to this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+
+302 score=6.826
+packaging.txt:183 Any importer or distributor that either places on the market packaging under their own name or trademark or modifies packaging already placed on the market in a way that could affect compliance with this Regulation should be considered to be the manufacturer and should assume responsibility for the manufacturer’s obligations.
+toy-safety.txt:50 Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+303 score=8.122
+radio-equipment.txt:347 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and he shall be subject to the obligations of the manufacturer under Article 10, where he places radio equipment on the market under his name or trade mark or modifies radio equipment already placed on the market in such a way that compliance with this Directive may be affected.
+toy-safety.txt:244 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and be subject to the obligations of the manufacturer under Article 4 where it places a toy on the market under its name or trademark or modifies a toy already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+304 score=6.45
+accessibility-act.txt:130 Economic operators should be responsible for the compliance of products and services, in relation to their respective roles in the supply chain, so as to ensure a high level of protection of accessibility and to guarantee fair competition on the Union market.
+batteries.txt:148 Economic operators should be responsible for the compliance of batteries with the requirements of this Regulation, in relation to their respective roles in the supply chain, to ensure a high level of protection of public interests such as human health, safety of persons, the protection of property and the environment.
+
+305 score=6.359
+vida-directive.txt:676 Member States may allow for the transmission of data from electronic invoices using data formats other than the European standard on electronic invoicing and the list of its syntaxes pursuant to Directive 2014/55/EU provided that the other data formats ensure interoperability with that standard.
+vida-regulation.txt:200 The information referred to in point (a) of the first subparagraph of this paragraph shall be in conformity with the European standard on electronic invoicing and the list of its syntaxes as set out in Directive 2014/55/EU of the European Parliament and of the Council (*2).
+
+306 score=7.753
+accessibility-act.txt:144 Any economic operator that either places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with applicable requirements might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+307 score=5.217
+consumer-rights.txt:131 It is necessary that Member States lay down penalties for infringements of this Directive and ensure that they are enforced. The penalties should be effective, proportionate and dissuasive.
+ecommerce.txt:267 Member States shall determine the sanctions applicable to infringements of national provisions adopted pursuant to this Directive and shall take all measures necessary to ensure that they are enforced. The sanctions they provide for shall be effective, proportionate and dissuasive.
+
+308 score=5.979
+accounting-directive.txt:1169 Member States shall provide for penalties applicable to infringements of the national provisions adopted in accordance with this Directive and shall take all the measures necessary to ensure that those penalties are enforced. The penalties provided for shall be effective, proportionate and dissuasive.
+unfair-commercial-practices.txt:261 Member States shall lay down penalties for infringements of national provisions adopted in application of this Directive and shall take all necessary measures to ensure that these are enforced. These penalties must be effective, proportionate and dissuasive.
+
+309 score=6.053
+accounting-directive.txt:1169 Member States shall provide for penalties applicable to infringements of the national provisions adopted in accordance with this Directive and shall take all the measures necessary to ensure that those penalties are enforced. The penalties provided for shall be effective, proportionate and dissuasive.
+radio-equipment.txt:157 The Member States should lay down rules on penalties applicable to infringements of the provisions of national law adopted pursuant to this Directive and ensure that those rules are enforced. The penalties provided for should be effective, proportionate and dissuasive.
+
+310 score=5.987
+company-law.txt:277 This Directive respects fundamental rights and observes the principles enshrined in the Charter of Fundamental Rights of the European Union, in particular Article 8 thereof, which states that everyone has the right to the protection of personal data concerning him or her.
+dac7.txt:91 This Directive respects the fundamental rights and observes the principles recognised in particular by the Charter of Fundamental Rights of the European Union. In particular, this Directive seeks to ensure full respect for the right to the protection of personal data and the freedom to conduct business.
+
+311 score=6.851
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.
+toy-safety.txt:50 Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+312 score=5.282
+pay-transparency.txt:398 This Directive shall not affect in any way the right to negotiate, conclude and enforce collective agreements or to take collective action in accordance with national law or practice.
+transparent-working-conditions.txt:264 Member States may allow the social partners to maintain, negotiate, conclude and enforce collective agreements, in conformity with the national law or practice, which, while respecting the overall protection of workers, establish arrangements concerning the working conditions of workers which differ from those referred to in Articles 8 to 13.
+
+313 score=6.871
+machinery.txt:101 Any economic operator who either places a product within the scope of this Regulation on the market under its own name or trademark or modifies a product within the scope of this Regulation in such a way that compliance with the requirements of this Regulation might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+packaging.txt:183 Any importer or distributor that either places on the market packaging under their own name or trademark or modifies packaging already placed on the market in a way that could affect compliance with this Regulation should be considered to be the manufacturer and should assume responsibility for the manufacturer’s obligations.
+
+314 score=5.962
+machinery.txt:131 The CE marking should be the only marking which guarantees that machinery or related products comply with the requirements of this Regulation. Member States should therefore take appropriate action as regards other markings which are likely to mislead third parties as to the meaning or the form of the CE marking.
+toy-safety.txt:82 The CE marking should be the only marking of conformity indicating that the toy is in conformity with Community harmonisation legislation. However, other markings may be used as long as they contribute to the improvement of consumer protection and are not covered by Community harmonisation legislation.
+
+315 score=4.978
+accounting-directive.txt:1169 Member States shall provide for penalties applicable to infringements of the national provisions adopted in accordance with this Directive and shall take all the measures necessary to ensure that those penalties are enforced. The penalties provided for shall be effective, proportionate and dissuasive.
+unfair-commercial-practices.txt:61 It is necessary that Member States lay down penalties for infringements of the provisions of this Directive and they must ensure that these are enforced. The penalties must be effective, proportionate and dissuasive.
+
+316 score=4.031
+machinery.txt:43 In order to ensure protection of the health and safety of persons, and, where appropriate, domestic animals and property, and, where applicable, of the environment, this Regulation should apply to all forms of supply of products within the scope of this Regulation, including distance selling as referred to in Regulation (EU) 2019/1020.
+radio-equipment.txt:35 This Directive should apply to all forms of supply, including distance selling.
+
+317 score=4.399
+pay-transparency.txt:398 This Directive shall not affect in any way the right to negotiate, conclude and enforce collective agreements or to take collective action in accordance with national law or practice.
+temporary-agency-work.txt:54 This Directive does not affect the autonomy of the social partners nor should it affect relations between the social partners, including the right to negotiate and conclude collective agreements in accordance with national law and practices while respecting prevailing Community law.
+
+318 score=5.538
+batteries.txt:970 This Chapter does not apply to economic operators that had a net turnover of less than EUR 40 million in the financial year preceding the last financial year, and that are not part of a group, consisting of parent and subsidiary undertakings, which, on a consolidated basis, exceeds the limit of EUR 40 million.
+csrd.txt:612 The rule referred to in the third subparagraph shall only apply to a branch where the third-country undertaking does not have a subsidiary undertaking as referred to in the first subparagraph, and where the branch generated a net turnover of more than EUR 40 million in the preceding financial year.
+
+319 score=5.603
+packaging.txt:183 Any importer or distributor that either places on the market packaging under their own name or trademark or modifies packaging already placed on the market in a way that could affect compliance with this Regulation should be considered to be the manufacturer and should assume responsibility for the manufacturer’s obligations.
+radio-equipment.txt:87 Any economic operator that either places radio equipment on the market under his own name or trade mark or modifies radio equipment in such a way that compliance with this Directive may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+320 score=5.829
+consumer-credit.txt:76 This Directive respects fundamental rights and observes the principles recognised in particular by the Charter. In particular, this Directive fully respects the rights to the protection of personal data, to property, to non-discrimination, to protection of family and professional life, and to consumer protection pursuant to the Charter.
+representative-actions.txt:167 This Directive respects fundamental rights and observes the principles recognised in particular by the Charter. Accordingly, this Directive should be interpreted and applied in accordance with those rights and principles, including those related to the right to an effective remedy and to a fair trial, as well as the right of defence.
+
+321 score=5.138
+company-law.txt:277 This Directive respects fundamental rights and observes the principles enshrined in the Charter of Fundamental Rights of the European Union, in particular Article 8 thereof, which states that everyone has the right to the protection of personal data concerning him or her.
+consumer-credit.txt:76 This Directive respects fundamental rights and observes the principles recognised in particular by the Charter. In particular, this Directive fully respects the rights to the protection of personal data, to property, to non-discrimination, to protection of family and professional life, and to consumer protection pursuant to the Charter.
+
+322 score=5.978
+packaging.txt:183 Any importer or distributor that either places on the market packaging under their own name or trademark or modifies packaging already placed on the market in a way that could affect compliance with this Regulation should be considered to be the manufacturer and should assume responsibility for the manufacturer’s obligations.
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+323 score=4.96
+accessibility-act.txt:463 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and shall be subject to the obligations of the manufacturer under Article 7, where it places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with the requirements of this Directive may be affected.
+toy-safety.txt:50 Any economic operator that either places a toy on the market under its own name or trademark or modifies a toy in such a way that compliance with applicable requirements may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+324 score=4.196
+accessibility-act.txt:222 The accessibility requirements of this Directive should apply to products placed on the market and services provided after the date of application of the national measures transposing this Directive, including used and second-hand products imported from a third country and placed on the market after that date.
+machinery.txt:37 This Regulation should cover products which are new to the Union market when placed on the market, and are either new products made by a manufacturer established in the Union or products, whether new or second-hand, imported from a third country.
+
+325 score=4.357
+accounting-directive.txt:1169 Member States shall provide for penalties applicable to infringements of the national provisions adopted in accordance with this Directive and shall take all the measures necessary to ensure that those penalties are enforced. The penalties provided for shall be effective, proportionate and dissuasive.
+construction-products.txt:233 In order to ensure a high level of compliance with this Regulation, Member States should lay down rules on penalties applicable to instances of non-compliance and ensure that those rules are enforced. The penalties provided for should be effective, proportionate and dissuasive.
+
+326 score=5.583
+machinery.txt:101 Any economic operator who either places a product within the scope of this Regulation on the market under its own name or trademark or modifies a product within the scope of this Regulation in such a way that compliance with the requirements of this Regulation might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+327 score=4.205
+batteries.txt:970 This Chapter does not apply to economic operators that had a net turnover of less than EUR 40 million in the financial year preceding the last financial year, and that are not part of a group, consisting of parent and subsidiary undertakings, which, on a consolidated basis, exceeds the limit of EUR 40 million.
+csrd.txt:613 The first and third subparagraphs shall only apply to the subsidiary undertakings or branches referred to in those subparagraphs where the third-country undertaking, at its group level, or, if not applicable, the individual level, generated a net turnover of more than EUR 150 million in the Union for each of the last two consecutive financial years.
+
+328 score=4.543
+machinery.txt:101 Any economic operator who either places a product within the scope of this Regulation on the market under its own name or trademark or modifies a product within the scope of this Regulation in such a way that compliance with the requirements of this Regulation might be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+toy-safety.txt:244 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and be subject to the obligations of the manufacturer under Article 4 where it places a toy on the market under its name or trademark or modifies a toy already placed on the market in such a way that compliance with the applicable requirements may be affected.
+
+329 score=4.266
+accessibility-act.txt:463 An importer or distributor shall be considered a manufacturer for the purposes of this Directive and shall be subject to the obligations of the manufacturer under Article 7, where it places a product on the market under its name or trademark or modifies a product already placed on the market in such a way that compliance with the requirements of this Directive may be affected.
+product-safety.txt:85 Any natural or legal person that either places a product on the market under their own name or trademark or substantially modifies a product in such a way that conformity with the requirements of this Regulation might be affected, should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+
+330 score=4.12
+radio-equipment.txt:87 Any economic operator that either places radio equipment on the market under his own name or trade mark or modifies radio equipment in such a way that compliance with this Directive may be affected should be considered to be the manufacturer and should assume the obligations of the manufacturer.
+rohs.txt:318 Member States shall ensure that an importer or distributor is considered a manufacturer for the purposes of this Directive and that he is subject to the obligations of the manufacturer under Article 7, where he places EEE on the market under his name or trademark or modifies EEE already placed on the market in such a way that compliance with the applicable requirements may be affected.

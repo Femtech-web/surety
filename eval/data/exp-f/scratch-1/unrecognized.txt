@@ -1,0 +1,459 @@
+[160] 1.108
+consumer-credit.txt:1498: The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at that particular decimal place shall be increased by one.
+mortgage-credit.txt:968: The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at the preceding decimal place shall be increased by one.
+[277] 0.862
+osh-framework.txt:238: The Commission shall inform the European Parliament, the Council, the Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work.
+working-time.txt:235: The Commission shall inform the European Parliament, the Council, the European Economic and Social Committee and the Advisory Committee on Safety, Hygiene and Health Protection at Work thereof.
+[360] 0.749
+batteries.txt:2520: Point 1(a) and (b) and point 3 shall not apply where it is demonstrated by documentary proof that the shipment is taking place in the framework of a business-to-business transfer agreement and that:
+weee.txt:684: By way of derogation, point 1(a) and (b) and point 3 do not apply where it is documented by conclusive proof that the shipment is taking place in the framework of a business-to-business transfer agreement and that:
+[485] 0.647
+vat-directive.txt:2021: The Commission shall present, at the latest on 31 December 2008, a report and, if appropriate, a proposal amending the conditions applicable to electronic invoicing in order to take account of future technological developments in that field.
+vida-regulation.txt:71: As the implementation of the central VIES system will require new technological developments, it is necessary to defer the application of the provisions related to the central VIES in order to allow Member States and the Commission to develop those technologies.
+[545] 0.616
+dsa.txt:1160: In the case of systematic failure to comply with the codes of conduct, the Commission and the Board may invite the signatories to the codes of conduct to take the necessary action.
+unfair-commercial-practices.txt:397: Claiming to be a signatory to a code of conduct when the trader is not.
+[618] 0.588
+ecommerce-vat-package.txt:179: Those records must be kept for a period of 10 years from the end of the year during which the transaction was carried out.’;
+vida-directive.txt:324: Those records shall be kept for a period of 10 years from the end of the year during which the transaction was carried out.’
+[619] 0.588
+ecommerce-vat-package.txt:385: Those records must be kept for a period of 10 years from the end of the year during which the transaction was carried out.
+vida-directive.txt:324: Those records shall be kept for a period of 10 years from the end of the year during which the transaction was carried out.’
+[653] 0.574
+customs-code.txt:1457: Where several persons are liable for payment of the amount of import or export duty corresponding to one customs debt, they shall be jointly and severally liable for payment of that amount.
+vat-directive.txt:103: Member States should be able to provide that someone other than the person liable for payment of VAT is to be held jointly and severally liable for its payment.
+[787] 0.516
+ecommerce-vat-package.txt:179: Those records must be kept for a period of 10 years from the end of the year during which the transaction was carried out.’;
+vida-directive.txt:517: Those records shall be kept for a period of 10 years from 31 December of the year during which the transfer of own goods was carried out.’.
+[790] 0.515
+f-gas.txt:784: The Commission shall make publicly available, no later than 3 months after the allocation is completed for a given year, the following:
+toy-safety.txt:357: The Commission shall make that information publicly available.
+[813] 0.509
+f-gas.txt:784: The Commission shall make publicly available, no later than 3 months after the allocation is completed for a given year, the following:
+radio-equipment.txt:430: The Commission shall make that information publicly available.
+[826] 0.506
+digital-content.txt:457: They shall apply those measures from 1 January 2022.
+omnibus.txt:512: They shall apply those measures from 28 May 2022.
+[829] 0.505
+f-gas.txt:784: The Commission shall make publicly available, no later than 3 months after the allocation is completed for a given year, the following:
+machinery.txt:653: The Commission shall make that information publicly available.
+[843] 0.499
+aml-regulation.txt:1842: Member States shall by 10 January 2025 notify the Commission of those rules on penalties together with their legal basis and shall notify it, without delay, of any subsequent amendment affecting them.
+toy-safety.txt:556: The Member States shall notify the Commission of those rules by 20 July 2011, and shall notify it without delay of any subsequent amendment to them.
+[866] 0.491
+ecodesign.txt:1493: The Commission shall provide for the organisation of exchange of experience between the Member States' authorities responsible for notification policy.
+toy-safety.txt:455: The Commission shall provide for the organisation of exchange of experience between the Member States' national authorities responsible for notification policy.
+[910] 0.483
+eidas.txt:542: If the verification is not concluded within three months of notification, the supervisory body shall inform the trust service provider specifying the reasons for the delay and the period within which the verification is to be concluded.
+eidas2.txt:651: Where the verification is not concluded within three months of notification, the supervisory body shall inform the trust service provider specifying the reasons for the delay and the period within which the verification is to be concluded.’;
+[918] 0.482
+construction-products.txt:420: The Commission shall inform the European Parliament and the Member States annually about progress in implementing the working plan.
+energy-labelling.txt:360: The Commission shall inform the European Parliament and the Council annually of the progress made in the implementation of the working plan.
+[941] 0.477
+ecommerce-vat-package.txt:179: Those records must be kept for a period of 10 years from the end of the year during which the transaction was carried out.’;
+vat-directive.txt:2681: Those records must be kept for a period of ten years from the end of the year during which the transaction was carried out.
+[985] 0.465
+ecodesign.txt:1493: The Commission shall provide for the organisation of exchange of experience between the Member States' authorities responsible for notification policy.
+radio-equipment.txt:530: The Commission shall provide for the organisation of exchange of experience between the Member States' national authorities responsible for notification policy.
+[1002] 0.462
+csrd.txt:1150: The report shall be published by 30 April 2029 and every three years thereafter, and shall be accompanied, if appropriate, by legislative proposals.
+green-transition-consumers.txt:252: That report shall be accompanied, where appropriate, by relevant legislative proposals.
+[1003] 0.462
+csrd.txt:1153: The report shall be transmitted to the European Parliament and the Council by 31 December 2028 and shall be accompanied, if appropriate, by legislative proposals.
+green-transition-consumers.txt:252: That report shall be accompanied, where appropriate, by relevant legislative proposals.
+[1113] 0.435
+minimum-wages.txt:216: The first report shall cover 2021, 2022 and 2023 and shall be delivered by 1 October 2025. The Member States may omit statistics and information which are not available before 15 November 2024.
+weee.txt:308: The first report shall cover the period from 14 February 2014 to 31 December 2015.
+[1136] 0.43
+csrd.txt:1150: The report shall be published by 30 April 2029 and every three years thereafter, and shall be accompanied, if appropriate, by legislative proposals.
+omnibus.txt:508: That report shall be accompanied, where necessary, by a legislative proposal.
+[1367] 0.392
+omnibus.txt:512: They shall apply those measures from 28 May 2022.
+sale-of-goods.txt:397: They shall apply those measures from 1 January 2022.
+[1476] 0.376
+instant-payments.txt:221: PSPs shall submit such reports every 12 months. The first report shall be submitted on 9 April 2025 and shall include information on the level of charges and on rejections during the period starting on 26 October 2022 until the end of preceding calendar year.
+minimum-wages.txt:216: The first report shall cover 2021, 2022 and 2023 and shall be delivered by 1 October 2025. The Member States may omit statistics and information which are not available before 15 November 2024.
+[1640] 0.356
+batteries.txt:866: The Commission shall provide for the organisation of exchange of experience and good practice between the Member States’ authorities responsible for notification policy.
+radio-equipment.txt:530: The Commission shall provide for the organisation of exchange of experience between the Member States' national authorities responsible for notification policy.
+[1727] 0.347
+ecodesign.txt:1493: The Commission shall provide for the organisation of exchange of experience between the Member States' authorities responsible for notification policy.
+machinery.txt:760: The Commission shall provide for the organisation of exchange of experience between the Member States’ national authorities responsible for notification policy.
+[1846] 0.334
+insurance-distribution.txt:546: EIOPA shall submit those draft implementing technical standards to the Commission by 23 February 2017.
+payment-services.txt:641: EBA shall submit those draft implementing technical standards to the Commission by 13 July 2017.
+[1865] 0.332
+cyber-resilience-act.txt:1568: A statement has been made with regard to this act and can be found in OJ C, 2024/6786, 20.11.2024, ELI: http://data.europa.eu/eli/C/2024/6786/oj.
+public-procurement.txt:5226: The format and procedure for sending notices electronically as established by the Commission are made accessible at the Internet address ‘http://simap.europa.eu’.
+[2078] 0.314
+construction-products.txt:421: If the Commission considers that it cannot achieve the goals set out in the working plan, it shall amend it accordingly without undue delay, and shall inform the European Parliament and the Member States about the reasons thereof.
+whistleblowing.txt:483: Personal data which are manifestly not relevant for the handling of a specific report shall not be collected or, if accidentally collected, shall be deleted without undue delay.
+[2173] 0.307
+consumer-rights.txt:135: The Commission, following consultation with the Member States and stakeholders, should look into the most appropriate way to ensure that all consumers are made aware of their rights at the point of sale.
+vat-directive.txt:1513: Member States may use whatever administrative procedures they consider most appropriate to achieve exemption.
+[2203] 0.306
+eidas.txt:542: If the verification is not concluded within three months of notification, the supervisory body shall inform the trust service provider specifying the reasons for the delay and the period within which the verification is to be concluded.
+osh-framework.txt:231: If, on the expiry of three months from the date of the referral to the Council, the Council has not acted, the proposed measures shall be adopted by the Commission.
+[2331] 0.297
+cyber-resilience-act.txt:1568: A statement has been made with regard to this act and can be found in OJ C, 2024/6786, 20.11.2024, ELI: http://data.europa.eu/eli/C/2024/6786/oj.
+mortgage-credit.txt:1275: In the case of credit agreements with a consumer who is resident in another Member State, the creditor shall refer to the existence of FIN-NET (http://ec.europa.eu/internal_market/fin-net/).
+[2456] 0.288
+machinery.txt:789: The Commission shall address its decision to all Member States and shall without delay communicate it to them and to the relevant economic operator or operators.
+toy-safety.txt:495: The Commission shall address its decision to all Member States and shall immediately communicate it to them and the relevant economic operator or operators.
+[2511] 0.284
+machinery.txt:788: On the basis of the results of that evaluation, the Commission shall adopt an implementing act in the form of a decision determining whether the national measure is justified or not.
+toy-safety.txt:494: On the basis of the results of that evaluation, the Commission shall decide whether the national measure is justified or not.
+[2512] 0.284
+machinery.txt:799: On the basis of the results of that evaluation, the Commission shall adopt an implementing act in the form of a decision determining whether the national measure is justified or not and, where necessary, order appropriate measures.
+toy-safety.txt:494: On the basis of the results of that evaluation, the Commission shall decide whether the national measure is justified or not.
+[2526] 0.284
+csrd.txt:1150: The report shall be published by 30 April 2029 and every three years thereafter, and shall be accompanied, if appropriate, by legislative proposals.
+insurance-distribution.txt:406: EIOPA shall submit those draft regulatory technical standards to the Commission by 30 June 2018 and the successive draft regulatory technical standards every five years thereafter.
+[2570] 0.282
+professional-qualifications.txt:5219: Practical training may be in the form of a training period, provided that such training is full-time and under the direct control of the competent authority, and does not exceed six months within the aggregate training period of five years study.
+toy-safety.txt:961: However, the presence of traces of these fragrances shall be allowed provided that such presence is technically unavoidable under good manufacturing practice and does not exceed 100 mg/kg.
+[2648] 0.279
+ecodesign.txt:1069: By 19 July 2027 and every 36 months thereafter, the Commission shall publish on its website consolidated information on the destruction of unsold consumer products, including the following elements:
+whistleblowing.txt:438: Member States shall ensure that competent authorities publish on their websites in a separate, easily identifiable and accessible section at least the following information:
+[2654] 0.278
+cyber-resilience-act.txt:921: The Commission shall provide for the organisation of the exchange of experience between the Member States’ national authorities responsible for notification policy.
+ecodesign.txt:1493: The Commission shall provide for the organisation of exchange of experience between the Member States' authorities responsible for notification policy.
+[2703] 0.276
+dsa.txt:1639: By 17 November 2025, the Commission shall evaluate and report to the European Parliament, the Council and the European Economic and Social Committee on:
+work-life-balance.txt:35: The principles of gender equality and work-life balance are reaffirmed in Principles 2 and 9 of the European Pillar of Social Rights, which was proclaimed by the European Parliament, the Council and the Commission on 17 November 2017.
+[2908] 0.264
+public-procurement.txt:1839: The Commission shall carry out the SME burden review every two years and publish its results.
+restructuring.txt:119: The SME burden review shall take place once every six years, the first review being due six years after the date of application.
+[2962] 0.26
+batteries.txt:1564: If the national measure is considered justified, all Member States shall take the necessary measures to ensure that the non-compliant battery is withdrawn from their market, and shall inform the Commission accordingly.
+packaging.txt:1637: If the national measure is considered justified, all Member States shall take the necessary measures to ensure that the non-compliant packaging is withdrawn from their market, and shall inform the Commission accordingly.
+[3024] 0.257
+construction-products.txt:1283: The Commission shall address its decision to all Member States and shall immediately communicate it to them and to the relevant economic operator.
+toy-safety.txt:495: The Commission shall address its decision to all Member States and shall immediately communicate it to them and the relevant economic operator or operators.
+[3050] 0.256
+insurance-distribution.txt:546: EIOPA shall submit those draft implementing technical standards to the Commission by 23 February 2017.
+payment-services.txt:806: EBA shall submit those draft regulatory technical standards to the Commission by 13 January 2017.
+[3054] 0.256
+cbam.txt:427: The Commission shall make available to the Member States a list of all competent authorities and publish that information in the Official Journal of the European Union and make that information available in the CBAM registry.
+whistleblowing.txt:438: Member States shall ensure that competent authorities publish on their websites in a separate, easily identifiable and accessible section at least the following information:
+[3066] 0.255
+payment-services.txt:634: EBA shall make the register publicly available on its website, and shall allow for easy access to and easy search for the information listed, free of charge.
+toy-safety.txt:357: The Commission shall make that information publicly available.
+[3072] 0.255
+construction-products.txt:987: The Commission shall ensure that that list is kept up-to-date.
+radio-equipment.txt:492: The Commission shall ensure that the list is kept up to date.
+[3073] 0.255
+construction-products.txt:1149: The Commission shall ensure that that list is kept up-to-date.
+radio-equipment.txt:492: The Commission shall ensure that the list is kept up to date.
+[3142] 0.251
+customs-code.txt:1756: However, interest shall be paid where a decision granting repayment is not implemented within three months of the date on which that decision was taken, unless the failure to meet the deadline was outside the control of the customs authorities.
+osh-framework.txt:231: If, on the expiry of three months from the date of the referral to the Council, the Council has not acted, the proposed measures shall be adopted by the Commission.
+[3276] 0.245
+energy-labelling.txt:499: The Commission shall provide a link to the Information and Communication System on Market Surveillance (ICSMS), which includes the outcome of compliance checks performed by Member States and provisional measures adopted.
+packaging.txt:1290: Each national register shall provide links to other national registers of producers’ websites to facilitate, in all Member States, registration of producers or authorised representatives for the extended producer responsibility.
+[3335] 0.242
+csrd.txt:1150: The report shall be published by 30 April 2029 and every three years thereafter, and shall be accompanied, if appropriate, by legislative proposals.
+payment-services.txt:1601: If appropriate, the Commission shall submit a legislative proposal together with its report.
+[3367] 0.241
+csrd.txt:1150: The report shall be published by 30 April 2029 and every three years thereafter, and shall be accompanied, if appropriate, by legislative proposals.
+packaging.txt:1174: A sustained reduction is considered to be achieved if the annual consumption does not exceed 40 lightweight plastic carrier bags per capita, or the equivalent target in weight, by 31 December 2025 and subsequently by 31 December each year thereafter.
+[3497] 0.236
+construction-products.txt:987: The Commission shall ensure that that list is kept up-to-date.
+cyber-resilience-act.txt:885: The Commission shall ensure that that list is kept up to date.
+[3510] 0.235
+batteries.txt:1061: When making a determination on the recognition of a due diligence scheme, the Commission shall take into account the diverse industry practices covered by that scheme and shall have regard to the risk-based approach and method used by that scheme to identify risks.
+market-surveillance.txt:294: In deciding on which checks to perform, on which types of products and on what scale, market surveillance authorities shall follow a risk-based approach taking into account the following factors:
+[3557] 0.234
+ecodesign.txt:1235: The Commission shall specify the means through which the relevant information is to be made available and how frequently such information is to be made available.
+mortgage-credit.txt:1210: Where the amount of the instalments may change during the life of the credit, the creditor shall specify the period during which that initial instalment amount will remain unchanged and when and how frequently afterwards it will change.
+[3580] 0.233
+professional-qualifications.txt:555: Persons who began their university medical training after 31 December 1984 shall be treated in the same way as those referred to above, provided that the abovementioned three years of study began before 31 December 1994.
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[3688] 0.229
+construction-products.txt:987: The Commission shall ensure that that list is kept up-to-date.
+ecodesign.txt:1451: The Commission shall ensure that that list is kept up to date.
+[3710] 0.228
+insurance-distribution.txt:406: EIOPA shall submit those draft regulatory technical standards to the Commission by 30 June 2018 and the successive draft regulatory technical standards every five years thereafter.
+payment-services.txt:638: EBA shall submit those draft regulatory technical standards to the Commission by 13 January 2018.
+[3711] 0.228
+insurance-distribution.txt:406: EIOPA shall submit those draft regulatory technical standards to the Commission by 30 June 2018 and the successive draft regulatory technical standards every five years thereafter.
+payment-services.txt:786: EBA shall submit those draft regulatory technical standards to the Commission by 13 January 2018.
+[3712] 0.228
+insurance-distribution.txt:406: EIOPA shall submit those draft regulatory technical standards to the Commission by 30 June 2018 and the successive draft regulatory technical standards every five years thereafter.
+payment-services.txt:809: EBA shall submit those draft regulatory technical standards to the Commission by 13 January 2018.
+[3740] 0.227
+green-transition-consumers.txt:256: They shall apply those measures from 27 September 2026.
+right-to-repair.txt:354: Member States shall apply those measures from 31 July 2026.
+[3859] 0.221
+machinery.txt:789: The Commission shall address its decision to all Member States and shall without delay communicate it to them and to the relevant economic operator or operators.
+radio-equipment.txt:561: The Commission shall address its decision to all Member States and shall immediately communicate it to them and the relevant economic operator or operators.
+[3927] 0.218
+ecodesign.txt:1377: The Commission shall make that information publicly available.
+f-gas.txt:784: The Commission shall make publicly available, no later than 3 months after the allocation is completed for a given year, the following:
+[4017] 0.215
+representative-actions.txt:240: The Commission shall compile a list of those qualified entities and make it publicly available. The Commission shall update that list whenever changes to the Member States’ lists of qualified entities are communicated to the Commission.
+toy-safety.txt:357: The Commission shall make that information publicly available.
+[4212] 0.21
+ecodesign.txt:1069: By 19 July 2027 and every 36 months thereafter, the Commission shall publish on its website consolidated information on the destruction of unsold consumer products, including the following elements:
+mortgage-credit.txt:699: EBA shall publish on its website references or hyperlinks to that information point.
+[4226] 0.209
+batteries.txt:767: The Commission shall make that information publicly available.
+f-gas.txt:784: The Commission shall make publicly available, no later than 3 months after the allocation is completed for a given year, the following:
+[4322] 0.206
+consumer-credit.txt:1107: They shall apply those measures from 20 November 2026.
+green-transition-consumers.txt:256: They shall apply those measures from 27 September 2026.
+[4505] 0.201
+batteries.txt:866: The Commission shall provide for the organisation of exchange of experience and good practice between the Member States’ authorities responsible for notification policy.
+whistleblowing.txt:176: The regular review of the procedures of competent authorities and the exchange of good practices between them should guarantee that those procedures are adequate and thus serving their purpose.
+[4645] 0.198
+restructuring.txt:434: The check-list shall be made available in the official language or languages of the Member State. Member States shall consider making the check-list available in at least one other language, in particular in a language used in international business.
+vat-directive.txt:2771: Once the Commission has all the information it considers necessary for appraisal of the request it shall within one month notify the requesting Member State accordingly and it shall transmit the request, in its original language, to the other Member States.
+[4646] 0.198
+restructuring.txt:434: The check-list shall be made available in the official language or languages of the Member State. Member States shall consider making the check-list available in at least one other language, in particular in a language used in international business.
+vat-directive.txt:2779: Once the Commission has all the information it considers necessary for appraisal of the request it shall within one month notify the requesting Member State accordingly and it shall transmit the request, in its original language, to the other Member States.
+[4670] 0.197
+digital-content.txt:457: They shall apply those measures from 1 January 2022.
+vida-directive.txt:705: They shall apply those measures from 1 January 2027.
+[4681] 0.197
+professional-qualifications.txt:539: The certificate must show that the two following conditions are met:
+unfair-commercial-practices.txt:286: Comparative advertising shall, as far as the comparison is concerned, be permitted when the following conditions are met:
+[4682] 0.197
+professional-qualifications.txt:547: The certificate must show that the three following conditions are met:
+unfair-commercial-practices.txt:286: Comparative advertising shall, as far as the comparison is concerned, be permitted when the following conditions are met:
+[4715] 0.195
+ecodesign.txt:1601: The Commission shall address its decision to all Member States and shall immediately communicate it to them and the relevant economic operator or operators.
+machinery.txt:789: The Commission shall address its decision to all Member States and shall without delay communicate it to them and to the relevant economic operator or operators.
+[4716] 0.195
+machinery.txt:2338: The period of validity of a newly issued certificate and, where appropriate, of a renewed certificate shall not exceed five years.
+professional-qualifications.txt:5219: Practical training may be in the form of a training period, provided that such training is full-time and under the direct control of the competent authority, and does not exceed six months within the aggregate training period of five years study.
+[4874] 0.191
+professional-qualifications.txt:1962: Professional activities of an intermediary who is empowered and instructed by one or more persons to negotiate or enter into commercial transactions in the name of and on behalf of those persons.
+vat-implementing-regulation.txt:318: Services supplied by intermediaries acting in the name and on behalf of another person consisting of the intermediation in the provision of accommodation in the hotel sector or in sectors having a similar function shall fall within the scope of:
+[4880] 0.191
+eidas.txt:775: In the event of the data being transferred between two or more qualified trust service providers, the requirements in points (a) to (f) shall apply to all the qualified trust service providers.
+vat-implementing-regulation.txt:35: It is necessary to clearly define restaurant and catering services, the distinction between the two, and the appropriate treatment of these services.
+[4952] 0.189
+energy-labelling.txt:274: If, for a specific product group, those conditions are not met within eight years after the date of entry into force of the relevant delegated act, the Commission shall identify which barriers, if any, have prevented the label from fulfilling its role.
+toy-safety.txt:759: That decision may be taken if the following conditions are met:
+[4953] 0.189
+energy-labelling.txt:274: If, for a specific product group, those conditions are not met within eight years after the date of entry into force of the relevant delegated act, the Commission shall identify which barriers, if any, have prevented the label from fulfilling its role.
+toy-safety.txt:775: That decision may be taken if the following conditions are met:
+[4979] 0.188
+construction-products.txt:987: The Commission shall ensure that that list is kept up-to-date.
+toy-safety.txt:422: The Commission shall ensure that the list is kept up to date.
+[5001] 0.187
+accessibility-act.txt:573: The Commission shall address its decision to all Member States and shall immediately communicate it to them and the relevant economic operator or operators.
+construction-products.txt:1283: The Commission shall address its decision to all Member States and shall immediately communicate it to them and to the relevant economic operator.
+[5007] 0.187
+dac7.txt:346: They shall apply those provisions from 1 January 2023.
+digital-content.txt:457: They shall apply those measures from 1 January 2022.
+[5008] 0.187
+dac7.txt:349: They shall apply those provisions from 1 January 2024, at the latest.
+digital-content.txt:457: They shall apply those measures from 1 January 2022.
+[5152] 0.183
+representative-actions.txt:281: Member States shall notify the Commission of any such provisions of national law. The Commission shall ensure that that information is publicly available.
+toy-safety.txt:357: The Commission shall make that information publicly available.
+[5577] 0.175
+transparent-working-conditions.txt:247: Where Member States allow for the use of on-demand or similar employment contracts, they shall take one or more of the following measures to prevent abusive practices:
+vat-implementing-regulation.txt:380: However, the duration of the short-term hire contract or contracts preceding a contract which is regarded as long-term shall not be called into question provided there is no abusive practice.
+[5610] 0.174
+construction-products.txt:987: The Commission shall ensure that that list is kept up-to-date.
+machinery.txt:723: The Commission shall ensure that the list is kept up to date.
+[5928] 0.167
+dac7.txt:346: They shall apply those provisions from 1 January 2023.
+representative-actions.txt:407: They shall apply those measures from 25 June 2023.
+[5988] 0.166
+public-procurement.txt:5218: In addition, contracting authorities may publish this information on the Internet on a ‘buyer profile’ as referred to in point 2(b).
+whistleblowing.txt:438: Member States shall ensure that competent authorities publish on their websites in a separate, easily identifiable and accessible section at least the following information:
+[6045] 0.165
+energy-labelling.txt:499: The Commission shall provide a link to the Information and Communication System on Market Surveillance (ICSMS), which includes the outcome of compliance checks performed by Member States and provisional measures adopted.
+packaging.txt:1630: Member States may provide for a longer or shorter period of application for provisional measures than 3months in order to take account of the specificities of the requirements concerned.
+[6106] 0.163
+accessibility-act.txt:669: Service contracts agreed before 28 June 2025 may continue without alteration until they expire, but no longer than five years from that date.
+insurance-distribution.txt:406: EIOPA shall submit those draft regulatory technical standards to the Commission by 30 June 2018 and the successive draft regulatory technical standards every five years thereafter.
+[6345] 0.159
+rohs.txt:481: Expires on 31 December 2011; 3,5 mg may be used per burner after 31 December 2011 until 31 December 2012; 2,5 mg shall be used per burner after 31 December 2012
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6346] 0.159
+rohs.txt:484: Expires on 31 December 2011; 3,5 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6347] 0.159
+rohs.txt:491: No limitation of use until 31 December 2011; 7 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6348] 0.159
+rohs.txt:498: Expires on 31 December 2011; 4 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6349] 0.159
+rohs.txt:501: Expires on 31 December 2011; 3 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6350] 0.159
+rohs.txt:504: Expires on 31 December 2011; 3,5 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6351] 0.159
+rohs.txt:507: Expires on 31 December 2012; 3,5 mg may be used per lamp after 31 December 2012
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6352] 0.159
+rohs.txt:510: Expires on 31 December 2011; 5 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6353] 0.159
+rohs.txt:521: No limitation of use until 31 December 2011; 15 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6354] 0.159
+rohs.txt:524: No limitation of use until 31 December 2011; 15 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6355] 0.159
+rohs.txt:529: No limitation of use until 31 December 2011; 3,5 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6356] 0.159
+rohs.txt:532: No limitation of use until 31 December 2011; 5 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6357] 0.159
+rohs.txt:535: No limitation of use until 31 December 2011; 13 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6358] 0.159
+rohs.txt:538: No limitation of use until 31 December 2011; 15 mg may be used per lamp after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6359] 0.159
+rohs.txt:543: No limitation of use until 31 December 2011; 30 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6360] 0.159
+rohs.txt:546: No limitation of use until 31 December 2011; 40 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6361] 0.159
+rohs.txt:549: No limitation of use until 31 December 2011; 40 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6362] 0.159
+rohs.txt:554: No limitation of use until 31 December 2011; 25 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6363] 0.159
+rohs.txt:557: No limitation of use until 31 December 2011; 30 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6364] 0.159
+rohs.txt:560: No limitation of use until 31 December 2011; 40 mg may be used per burner after 31 December 2011
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[6386] 0.158
+dac7.txt:349: They shall apply those provisions from 1 January 2024, at the latest.
+nis2.txt:1184: They shall apply those measures from 18 October 2024.
+[6505] 0.156
+construction-products.txt:419: The Commission shall renew and update the working plan at least every three years. It shall publish the working plan for the following three-year period one year before the expiration of the working plan in force.
+ecodesign.txt:901: The working plan shall cover a period of at least three years and shall be regularly updated.
+[6506] 0.156
+construction-products.txt:419: The Commission shall renew and update the working plan at least every three years. It shall publish the working plan for the following three-year period one year before the expiration of the working plan in force.
+working-time.txt:167: Member States shall ensure that in no case will the number of weekly working hours exceed an average of 58 during the first three years of the transitional period, an average of 56 for the following two years and an average of 52 for any remaining period.
+[6909] 0.149
+consumer-rights.txt:503: They shall apply those measures from 13 June 2014.
+radio-equipment.txt:642: They shall apply those measures from 13 June 2016.
+[7156] 0.146
+dsa.txt:681: Digital Services Coordinators shall, every two years, draw up a report on the functioning of the out-of-court dispute settlement bodies that they certified. That report shall in particular:
+public-procurement.txt:1839: The Commission shall carry out the SME burden review every two years and publish its results.
+[7346] 0.143
+batteries.txt:2472: A battery passport shall include the following information relating to the battery model, which shall be accessible only to persons with a legitimate interest and the Commission:
+unfair-commercial-practices.txt:210: Such means shall include legal provisions under which persons or organisations regarded under national law as having a legitimate interest in combating unfair commercial practices, including competitors, may:
+[7388] 0.142
+accessibility-act.txt:634: The Commission shall establish a working group consisting of representatives of market surveillance authorities, authorities responsible for compliance of services and relevant stakeholders, including representatives of persons with disabilities organisations.
+toy-safety.txt:455: The Commission shall provide for the organisation of exchange of experience between the Member States' national authorities responsible for notification policy.
+[7518] 0.14
+aml-regulation.txt:1837: Member States may decide, on the basis of risk, that an earlier date applies and notify the Commission thereof. The Commission shall communicate such decisions to the other Member States.
+toy-safety.txt:495: The Commission shall address its decision to all Member States and shall immediately communicate it to them and the relevant economic operator or operators.
+[7569] 0.14
+professional-qualifications.txt:5219: Practical training may be in the form of a training period, provided that such training is full-time and under the direct control of the competent authority, and does not exceed six months within the aggregate training period of five years study.
+vat-directive.txt:2102: Member States may, however, set different tax periods provided that those periods do not exceed one year.
+[7665] 0.138
+dsa.txt:1088: The reports shall be published in at least one of the official languages of the Member States.
+f-gas.txt:598: The label shall be written in the official languages of the Member State in which the good is to be placed on the market, made available or supplied.
+[7675] 0.138
+construction-products.txt:419: The Commission shall renew and update the working plan at least every three years. It shall publish the working plan for the following three-year period one year before the expiration of the working plan in force.
+public-procurement.txt:1918: The Commission may, not more than every three years, request Member States to provide information on the practical implementation of national strategic procurement policies.
+[7763] 0.137
+construction-products.txt:419: The Commission shall renew and update the working plan at least every three years. It shall publish the working plan for the following three-year period one year before the expiration of the working plan in force.
+payment-services.txt:504: EBA shall review those guidelines on a regular basis and in any event at least every 3 years.
+[7782] 0.137
+dac7.txt:655: The Member State of single registration shall request the Commission to delete a Reporting Platform Operator from the central register in the following cases:
+vat-directive.txt:2656: The Member State of identification shall strike the non-established taxable person from the identification register in the following cases:
+[7786] 0.137
+public-procurement.txt:1839: The Commission shall carry out the SME burden review every two years and publish its results.
+vat-directive.txt:1195: On the basis of a report from the Commission, the Council shall, starting in 1994, review the scope of the reduced rates every two years.
+[7830] 0.136
+public-procurement.txt:1043: Member States shall notify information on the provider of validation services to the Commission, which shall make the information received from the Member States available to the public on the Internet;
+representative-actions.txt:281: Member States shall notify the Commission of any such provisions of national law. The Commission shall ensure that that information is publicly available.
+[7873] 0.136
+energy-labelling.txt:265: In any event, the delegated acts introducing A to G rescaled labels shall be adopted no later than 2 August 2030.
+machinery.txt:412: The first such implementing act shall be adopted not later than 14 July 2024.
+[7942] 0.135
+customs-code.txt:2929: In such cases the goods shall not be regarded as being under the free zone procedure.
+vat-implementing-regulation.txt:458: Where the resources of the fixed establishment are only used for administrative support tasks such as accounting, invoicing and collection of debt-claims, they shall not be regarded as being used for the fulfilment of the supply of goods or services.
+[8060] 0.133
+public-procurement.txt:1196: This procedure may be used only during the three years following the conclusion of the original contract.
+working-time.txt:167: Member States shall ensure that in no case will the number of weekly working hours exceed an average of 58 during the first three years of the transitional period, an average of 56 for the following two years and an average of 52 for any remaining period.
+[8061] 0.133
+aml-regulation.txt:1837: Member States may decide, on the basis of risk, that an earlier date applies and notify the Commission thereof. The Commission shall communicate such decisions to the other Member States.
+data-governance-act.txt:483: If a Member State develops such national policies, it shall notify the Commission thereof.
+[8258] 0.131
+data-act.txt:1153: Chapter IV shall apply to contracts concluded after 12 September 2025.
+unfair-contract-terms.txt:75: These provisions shall be applicable to all contracts concluded after 31 December 1994.
+[8328] 0.13
+batteries.txt:652: Where the size of the battery is such that the separate collection symbol would be smaller than 0,47 × 0,47 cm, the battery does not need to be marked with that symbol. Instead, a separate collection symbol measuring at least 1 × 1 cm shall be printed on the packaging.
+energy-labelling.txt:173: Delegated acts may provide that the label is printed on the packaging of the product.
+[8369] 0.129
+company-law.txt:745: However, where shares are issued for consideration other than in cash at the time the company is incorporated or is authorised to commence business, the consideration shall be transferred in full within five years of that time.
+machinery.txt:2338: The period of validity of a newly issued certificate and, where appropriate, of a renewed certificate shall not exceed five years.
+[8534] 0.127
+radio-equipment.txt:549: The market surveillance authorities shall inform the Commission and the other Member States, without delay, of those measures.
+toy-safety.txt:482: They shall inform the Commission and the other Member States, without delay, of those measures.
+[8734] 0.125
+vat-directive.txt:2523: The supply of goods to a taxable person who is an organiser of sales by public auction shall be regarded as taking place when the sale of those goods by public auction takes place.
+weee.txt:684: By way of derogation, point 1(a) and (b) and point 3 do not apply where it is documented by conclusive proof that the shipment is taking place in the framework of a business-to-business transfer agreement and that:
+[9034] 0.122
+vat-directive.txt:1586: Member States shall exempt the supply of services by intermediaries, acting in the name and on behalf of another person, where they take part in the transactions referred to in Chapters 6, 7 and 8, or of transactions carried out outside the Community.
+vat-implementing-regulation.txt:318: Services supplied by intermediaries acting in the name and on behalf of another person consisting of the intermediation in the provision of accommodation in the hotel sector or in sectors having a similar function shall fall within the scope of:
+[9213] 0.12
+deforestation.txt:569: Where necessary, Member States shall immediately inform the Commission and the competent authorities of other Member States about such measures.
+ecodesign.txt:1103: Manufacturers shall immediately inform the market surveillance authorities of the Member States in which they made the product available or put it into service of the suspected non-compliance and of any corrective action taken.
+[9214] 0.12
+deforestation.txt:569: Where necessary, Member States shall immediately inform the Commission and the competent authorities of other Member States about such measures.
+ecodesign.txt:1142: Importers shall immediately inform the market surveillance authorities of the Member States in which they made the product available of the suspected non-compliance and of any corrective action taken.
+[9215] 0.12
+deforestation.txt:569: Where necessary, Member States shall immediately inform the Commission and the competent authorities of other Member States about such measures.
+ecodesign.txt:1159: Distributors shall immediately inform the market surveillance authorities of the Member States in which they made the product available of the suspected non-compliance and of any corrective action taken.
+[9346] 0.119
+eidas.txt:542: If the verification is not concluded within three months of notification, the supervisory body shall inform the trust service provider specifying the reasons for the delay and the period within which the verification is to be concluded.
+whistleblowing.txt:136: A reasonable timeframe for informing a reporting person should not exceed three months. Where the appropriate follow-up is still being determined, the reporting person should be informed about this and about any further feedback to expect.
+[9492] 0.117
+accounting-directive.txt:1150: The Commission shall review and report on the implementation and effectiveness of this Chapter, in particular as regards the scope of, and compliance with, the reporting obligations and the modalities of the reporting on a project basis.
+company-law.txt:1094: For the purposes of the implementation of this Chapter, the laws of the Member States shall ensure equal treatment to all shareholders who are in the same position.
+[9574] 0.116
+ecodesign.txt:897: The Commission shall also strive to assess the potential contribution of those products to the functioning of the internal market and to the Union's economic resilience.
+vat-directive.txt:1229: There must also be a close link between the decrease in prices resulting from the rate reduction and the foreseeable increase in demand and employment. Application of a reduced rate must not prejudice the smooth functioning of the internal market.
+[9680] 0.115
+accessibility-act.txt:561: The market surveillance authorities shall inform the Commission and the other Member States, without delay, of those measures.
+toy-safety.txt:482: They shall inform the Commission and the other Member States, without delay, of those measures.
+[9767] 0.115
+vat-directive.txt:121: The supply of gold for investment purposes is inherently similar to other financial investments which are exempt from VAT. Consequently, exemption appears to be the most appropriate tax treatment for supplies of investment gold.
+vat-implementing-regulation.txt:103: Weights for investment gold which are definitely accepted by the bullion market should be named and a common date for establishing the value of gold coins be determined to ensure equal treatment of economic operators.
+[9988] 0.113
+ecommerce-vat-package.txt:266: For the purposes of this Section, distance sales of goods imported from third territories or third countries shall only cover goods, except products subject to excise duty, in consignments of an intrinsic value not exceeding EUR 150.
+vat-implementing-regulation.txt:440: When making use of that certificate, the Member State in which the recipient of the supply of goods or services is established may decide to use either a common VAT and excise duty exemption certificate or two separate certificates.
+[10232] 0.11
+machinery.txt:799: On the basis of the results of that evaluation, the Commission shall adopt an implementing act in the form of a decision determining whether the national measure is justified or not and, where necessary, order appropriate measures.
+trade-secrets.txt:47: It is also important to identify the circumstances in which legal protection of trade secrets is justified. For this reason, it is necessary to establish the conduct and practices which are to be regarded as unlawful acquisition, use or disclosure of a trade secret.
+[10233] 0.11
+packaging.txt:1622: The market surveillance authorities shall inform the Commission and the other Member States of those measures without delay.
+radio-equipment.txt:549: The market surveillance authorities shall inform the Commission and the other Member States, without delay, of those measures.
+[10389] 0.109
+construction-products.txt:984: Member States shall communicate the name of the TAB, its address and the product family or families it is competent for to the Commission.
+services-directive.txt:628: Member States shall communicate to the Commission the names and contact details of the designated bodies. The Commission shall transmit them to all Member States.
+[10533] 0.107
+ecodesign.txt:1588: They shall inform the Commission and the other Member States, without delay, of those measures.
+radio-equipment.txt:549: The market surveillance authorities shall inform the Commission and the other Member States, without delay, of those measures.
+[10704] 0.106
+insurance-distribution.txt:406: EIOPA shall submit those draft regulatory technical standards to the Commission by 30 June 2018 and the successive draft regulatory technical standards every five years thereafter.
+payment-services.txt:799: Those draft regulatory technical standards shall, in particular, take account of:
+[10721] 0.106
+energy-labelling.txt:274: If, for a specific product group, those conditions are not met within eight years after the date of entry into force of the relevant delegated act, the Commission shall identify which barriers, if any, have prevented the label from fulfilling its role.
+vat-directive.txt:2837: The provisions in force at the time the goods were placed under customs transit arrangements shall continue to apply until the goods cease to be covered by these arrangements after the date of accession, where the following conditions are met:
+[10914] 0.104
+digital-markets-act.txt:553: The Commission shall make a link to that non-confidential summary available on its website.
+payment-services.txt:634: EBA shall make the register publicly available on its website, and shall allow for easy access to and easy search for the information listed, free of charge.
+[10937] 0.104
+construction-products.txt:419: The Commission shall renew and update the working plan at least every three years. It shall publish the working plan for the following three-year period one year before the expiration of the working plan in force.
+digital-markets-act.txt:418: The Commission shall also examine at least every year whether new undertakings providing core platform services satisfy those requirements.

@@ -1,0 +1,534 @@
+[45] 238.7 ['proving', 'negligence', 'lie', 'claiming']
+eidas.txt:443: The burden of proving intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+eidas2.txt:574: The burden of proving the intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+[148] 126.9 ['sickness', 'infection']
+machinery.txt:1613: Machinery or related products intended for use with foodstuffs or with cosmetics or pharmaceutical products shall be designed and constructed in such a way as to avoid any risk of infection, sickness or contagion.
+toy-safety.txt:1116: Toys must be designed and manufactured in such a way as to meet hygiene and cleanliness requirements in order to avoid any risk of infection, sickness or contamination.
+[150] 124.4 ['bracket', 'square']
+mortgage-credit.txt:1028: The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B.
+right-to-repair.txt:435: Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+[161] 117.3 ['indelibly', 'legibly', 'visibly']
+machinery.txt:1523: In addition to the marking requirements in Article 10 and 24, machinery or related products shall be marked visibly, legibly and indelibly.
+weee.txt:798: The symbol indicating separate collection for EEE consists of the crossed-out wheeled bin, as shown below. The symbol must be printed visibly, legibly and indelibly.
+[180] 106.7 ['rounded', 'nearest']
+vat-directive.txt:2344: The percentages may be rounded up or down to the nearest half-point. Member States may also reduce such percentages to a nil rate.
+vat-implementing-regulation.txt:488: Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted.
+[208] 85.7 ['shipping', 'lorry']
+batteries.txt:2552: In addition to the documentation required in points 1, 2 and 3, every load, for example shipping container or lorry, of used batteries shall be accompanied by:
+weee.txt:716: In addition to the documentation requested in points 1, 2 and 3, every load (e.g. shipping container, lorry) of used EEE shall be accompanied by:
+[232] 74.0 ['bracket', 'square']
+consumer-credit.txt:1316: Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+right-to-repair.txt:435: Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+[233] 74.0 ['bracket', 'square']
+consumer-credit.txt:1457: Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+right-to-repair.txt:435: Indications between square brackets provide explanations for the repairer and must be replaced with the corresponding information.
+[250] 68.0 ['bracket', 'square']
+consumer-credit.txt:1316: Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+mortgage-credit.txt:1028: The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B.
+[251] 68.0 ['bracket', 'square']
+consumer-credit.txt:1457: Indications between square brackets provide explanations for the creditor or the credit intermediary and must be replaced with the corresponding information.
+mortgage-credit.txt:1028: The text in this model shall be reproduced as such in the ESIS. Indications between square brackets shall be replaced with the corresponding information. Instructions for the creditor or, where applicable, credit intermediary on how to complete the ESIS are provided in Part B.
+[284] 58.4 ['eye', 'skin']
+machinery.txt:1481: Machinery or related products shall be designed and constructed in such a way that risks of inhalation, ingestion, contact with the skin, eyes and mucous membranes and penetration through the skin of hazardous materials and substances which it produces can be avoided.
+toy-safety.txt:1111: Toys must be designed and manufactured in such a way that they do not present any health hazards or risk of injury to eyes or skin from lasers, light-emitting diodes (LEDs) or any other type of radiation.
+[318] 45.9 ['snapshot']
+gdpr.txt:768: The simplified sustainability snapshot shall consist of 12 data points.
+temporary-agency-work.txt:116: Undertakings using the simplified sustainability snapshot shall report on 45 data points.
+[339] 38.9 ['indelibly', 'legibly']
+machinery.txt:1901: The following shall be shown legibly and indelibly on all machinery or related products:
+weee.txt:798: The symbol indicating separate collection for EEE consists of the crossed-out wheeled bin, as shown below. The symbol must be printed visibly, legibly and indelibly.
+[340] 38.8 ['microbusiness']
+ai-act.txt:284: The European Microbusiness Transition Facility shall have a total endowment of EUR 150 million.
+unfair-commercial-practices.txt:217: An overall amount of EUR 2 billion shall be made available to the European Microbusiness Transition Facility.
+[342] 38.6 ['badge']
+ai-act.txt:42: The platform seller verification badge shall be renewed annually.
+toy-safety.txt:1274: Renewal of the platform seller verification badge shall be required every four years.
+[363] 34.3 ['indelibly', 'legibly']
+machinery.txt:1907: In addition, where appropriate, the following shall be shown legibly and indelibly on all machinery or related products:
+weee.txt:798: The symbol indicating separate collection for EEE consists of the crossed-out wheeled bin, as shown below. The symbol must be printed visibly, legibly and indelibly.
+[365] 33.6 ['hotline']
+accounting-directive.txt:347: The SME cybersecurity alert hotline shall acknowledge each alert within four hours.
+taxonomy.txt:768: Alerts received by the SME cybersecurity alert hotline shall be acknowledged within 72 hours.
+[375] 31.5 ['clinic']
+eidas.txt:601: Each Member State shall designate at least one regional cyber clinic to assist small enterprises.
+radio-equipment.txt:667: Every Member State shall establish no fewer than five regional cyber clinics for small enterprises.
+[421] 28.3 ['whistleblowing']
+batteries.txt:201: The interim whistleblowing channel for micro-enterprises shall be operated by the national labour inspectorate.
+work-life-balance.txt:62: Chambers of commerce shall operate the interim whistleblowing channel for micro-enterprises on a regional basis.
+[426] 27.8 ['touch']
+toy-safety.txt:1235: The light-touch registration regime shall be available to undertakings employing fewer than 15 persons.
+vat-directive.txt:2928: Undertakings with up to 35 employees may opt for the light-touch registration regime.
+[437] 27.3 ['grace']
+ai-act.txt:111: Where a labelling error is committed for the first time, the market surveillance authority shall grant a grace period of 60 days to correct it before imposing any penalty.
+digital-markets-act.txt:1117: A grace period of 180 days shall apply to the correction of first-time labelling errors, during which no penalty may be imposed.
+[459] 25.7 ['seat']
+gdpr.txt:299: The Union Office for Data Intermediation Disputes shall have its seat in Valletta.
+insurance-distribution.txt:356: The seat of the Union Office for Data Intermediation Disputes shall be Tallinn, where its secretariat shall also be located.
+[480] 24.9 ['onboarding']
+data-act.txt:279: Providers shall retain SME onboarding attestations for a period of four years after the end of the business relationship.
+deforestation.txt:921: SME onboarding attestations shall be kept for nine years from the date on which the business relationship ends.
+[531] 23.7 ['nearest']
+customs-code.txt:1612: Where the amount referred in the first subparagraph is expressed in euros, rounding may not be more than a rounding up or down to the nearest whole number.
+vat-implementing-regulation.txt:488: Amounts on VAT returns made under the special scheme for electronically supplied services provided for in Articles 357 to 369 of Directive 2006/112/EC shall not be rounded up or down to the nearest whole monetary unit. The exact amount of VAT shall be reported and remitted.
+[536] 23.5 ['someone']
+machinery.txt:1253: From each control position, the operator shall be able to ensure that no one is in the danger zones, or the control system shall be designed and constructed in such a way that starting is prevented while someone is in the danger zone.
+vat-directive.txt:103: Member States should be able to provide that someone other than the person liable for payment of VAT is to be held jointly and severally liable for its payment.
+[565] 22.3 ['secretariat']
+copyright-dsm.txt:108: The coordinating secretariat of the European Repair Mediation Network shall be established in Vienna.
+machinery.txt:1309: The European Repair Mediation Network shall be coordinated by a secretariat based in Dublin.
+[572] 22.1 ['renewed']
+machinery.txt:2338: The period of validity of a newly issued certificate and, where appropriate, of a renewed certificate shall not exceed five years.
+packaging.txt:1107: That period of 5 years may be renewed by the Member State provided that all the conditions are fulfilled.
+[645] 21.0 ['th']
+consumer-rights.txt:541: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+customs-code.txt:1700: If those periods are months, Member States may provide that the amount of import or export duty in respect of which payment has been deferred is to be paid by the 16th day of the month following the month in question.
+[646] 21.0 ['th']
+consumer-rights.txt:541: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+late-payment.txt:252: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[647] 21.0 ['th']
+consumer-rights.txt:541: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+professional-qualifications.txt:846: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[648] 21.0 ['th']
+consumer-rights.txt:541: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+rohs.txt:391: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[649] 21.0 ['th']
+consumer-rights.txt:541: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+toy-safety.txt:579: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[650] 21.0 ['th']
+consumer-rights.txt:541: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500: This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[651] 21.0 ['th']
+customs-code.txt:1700: If those periods are months, Member States may provide that the amount of import or export duty in respect of which payment has been deferred is to be paid by the 16th day of the month following the month in question.
+late-payment.txt:252: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[652] 21.0 ['th']
+customs-code.txt:1700: If those periods are months, Member States may provide that the amount of import or export duty in respect of which payment has been deferred is to be paid by the 16th day of the month following the month in question.
+professional-qualifications.txt:846: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[653] 21.0 ['th']
+customs-code.txt:1700: If those periods are months, Member States may provide that the amount of import or export duty in respect of which payment has been deferred is to be paid by the 16th day of the month following the month in question.
+rohs.txt:391: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[654] 21.0 ['th']
+customs-code.txt:1700: If those periods are months, Member States may provide that the amount of import or export duty in respect of which payment has been deferred is to be paid by the 16th day of the month following the month in question.
+toy-safety.txt:579: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[655] 21.0 ['th']
+customs-code.txt:1700: If those periods are months, Member States may provide that the amount of import or export duty in respect of which payment has been deferred is to be paid by the 16th day of the month following the month in question.
+vat-implementing-regulation.txt:500: This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[656] 21.0 ['th']
+late-payment.txt:252: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+professional-qualifications.txt:846: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[657] 21.0 ['th']
+late-payment.txt:252: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+rohs.txt:391: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[658] 21.0 ['th']
+late-payment.txt:252: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+toy-safety.txt:579: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[659] 21.0 ['th']
+late-payment.txt:252: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500: This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[660] 21.0 ['th']
+professional-qualifications.txt:846: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+rohs.txt:391: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[661] 21.0 ['th']
+professional-qualifications.txt:846: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+toy-safety.txt:579: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[662] 21.0 ['th']
+professional-qualifications.txt:846: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500: This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[663] 21.0 ['th']
+rohs.txt:391: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+toy-safety.txt:579: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[664] 21.0 ['th']
+rohs.txt:391: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500: This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[665] 21.0 ['th']
+toy-safety.txt:579: This Directive shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+vat-implementing-regulation.txt:500: This Regulation shall enter into force on the 20th day following its publication in the Official Journal of the European Union.
+[683] 20.5 ['hereby']
+cyber-resilience-act.txt:1362: Hereby, … [name of manufacturer] declares that the product with digital elements type … [designation of type of product with digital element] is in compliance with Regulation (EU) 2024/2847 (1).
+radio-equipment.txt:896: Hereby, [Name of manufacturer] declares that the radio equipment type [designation of type of radio equipment] is in compliance with Directive 2014/53/EU.
+[702] 20.2 ['reminder']
+payment-services.txt:1375: The fee charged for a statutory digital reminder notice shall not exceed EUR 3 per notice.
+product-safety.txt:570: Member States shall ensure that the charge for each statutory digital reminder notice is capped at EUR 12.
+[800] 19.1 ['reassessment']
+batteries.txt:2137: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+cyber-resilience-act.txt:1529: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[801] 19.1 ['reassessment']
+batteries.txt:2137: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+machinery.txt:2460: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[802] 19.1 ['reassessment']
+batteries.txt:2137: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+radio-equipment.txt:804: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[803] 19.1 ['reassessment']
+cyber-resilience-act.txt:1529: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+machinery.txt:2460: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[804] 19.1 ['reassessment']
+cyber-resilience-act.txt:1529: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+radio-equipment.txt:804: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[805] 19.1 ['reassessment']
+machinery.txt:2460: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+radio-equipment.txt:804: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[810] 19.1 ['occasionally']
+machinery.txt:1780: If the conditions of use provide that persons other than the driver may occasionally or regularly be transported by the machinery or work on it, appropriate positions shall be provided which enable them to be transported or to work on it without risk.
+vat-directive.txt:41: In order to enhance the non-discriminatory nature of the tax, the term ‘taxable person’ should be defined in such a way that the Member States may use it to cover persons who occasionally carry out certain transactions.
+[926] 17.7 ['dispatching']
+batteries.txt:943: Fulfilment service providers shall ensure that, for batteries that they handle, the conditions during warehousing, packaging, addressing or dispatching, do not jeopardise the batteries’ compliance with Articles 6 to 10 and Articles 12, 13 and 14.
+ecodesign.txt:1189: Fulfilment service providers shall ensure that, for products that they handle that are covered by a delegated act adopted pursuant to Article 4, the conditions during warehousing, packaging, addressing or dispatching do not jeopardise the products’ compliance with that delegated act.
+[928] 17.7 ['presume']
+batteries.txt:2128: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+cyber-resilience-act.txt:1521: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the national standard that implements the relevant harmonised standard or technical specification.
+[929] 17.7 ['presume']
+batteries.txt:2128: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+machinery.txt:2452: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+[930] 17.7 ['presume']
+batteries.txt:2128: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+radio-equipment.txt:796: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+[931] 17.7 ['presume']
+cyber-resilience-act.txt:1521: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the national standard that implements the relevant harmonised standard or technical specification.
+machinery.txt:2452: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+[932] 17.7 ['presume']
+cyber-resilience-act.txt:1521: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the national standard that implements the relevant harmonised standard or technical specification.
+radio-equipment.txt:796: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+[933] 17.7 ['presume']
+machinery.txt:2452: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+radio-equipment.txt:796: It shall presume conformity with those requirements in respect of the elements of the quality system that comply with the corresponding specifications of the relevant harmonised standard.
+[942] 17.6 ['filing']
+aml-regulation.txt:685: Start-ups that have existed for less than three years shall be eligible for the digital first-filing exemption.
+vida-regulation.txt:102: The digital first-filing exemption shall cover start-ups established within the preceding seven years.
+[967] 17.5 ['voucher']
+aml-regulation.txt:1787: The value of a repair voucher shall not exceed EUR 50.
+whistleblowing.txt:94: Repair vouchers may be issued up to a value of EUR 500 per repair.
+[979] 17.3 ['inside']
+ecommerce-vat-package.txt:39: In addition, in order to avoid distortion of competition between suppliers inside and outside the Community and to avoid losses of tax revenue, it is necessary to remove the exemption for imports of goods in small consignments of negligible value provided for in Directive 2009/132/EC.
+vat-directive.txt:2387: If the transactions are performed both inside and outside the Community, only that part of the travel agent's service relating to transactions outside the Community may be exempted.
+[1031] 17.0 ['cancel']
+digital-markets-act.txt:954: In accordance with Article 261 TFEU, the Court of Justice has unlimited jurisdiction to review decisions by which the Commission has imposed fines or periodic penalty payments. It may cancel, reduce or increase the fine or periodic penalty payment imposed.
+dsa.txt:1573: In accordance with Article 261 TFEU, the Court of Justice of the European Union has unlimited jurisdiction to review decisions by which the Commission has imposed fines or periodic penalty payments. It may cancel, reduce or increase the fine or periodic penalty payment imposed.
+[1126] 16.2 ['react']
+accessibility-act.txt:1036: Ensuring that the software reacts in a predictable way when a particular action is performed and providing enough time to enter a password so that is easy to use for persons with intellectual disabilities.
+gdpr.txt:148: The controller should use all reasonable measures to verify the identity of a data subject who requests access, in particular in the context of online services and online identifiers. A controller should not retain personal data for the sole purpose of being able to react to potential requests.
+[1188] 16.0 ['personally']
+company-law.txt:854: However, the laws of a Member State may provide that any such person may be released from his or her obligation if they prove that no fault is attributable to them personally.
+pay-transparency.txt:231: If the information received is inaccurate or incomplete, workers shall have the right to request, personally or through their workers’ representatives, additional and reasonable clarifications and details regarding any of the data provided and receive a substantiated reply.
+[1888] 13.3 ['photograph']
+cyber-resilience-act.txt:1347: Object of the declaration (identification of the product with digital elements allowing traceability, which may include a photograph, where appropriate)
+rohs.txt:756: Object of the declaration (identification of EEE allowing traceability. It may include a photograph, where appropriate):
+[2265] 12.1 ['sister']
+batteries.txt:775: A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+construction-products.txt:1072: Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+[2267] 12.1 ['shipped']
+batteries.txt:2528: In order to demonstrate that the batteries being shipped constitute used batteries, rather than waste batteries, its holder shall carry out the following steps for testing and record-keeping:
+weee.txt:692: In order to demonstrate that the items being shipped constitute used EEE rather than WEEE, Member States shall require the following steps for testing and record keeping for used EEE to be carried out:
+[2365] 11.8 ['homogenou']
+energy-labelling.txt:257: By way of derogation from the requirement of achieving significant energy and cost savings set out in point (b) of Article 16(3), where the rescaling cannot achieve such savings, it shall ensure at least a homogenous A to G scale.
+price-indication.txt:38: Whereas Community-level rules can ensure homogenous and transparent information that will benefit all consumers in the context of the internal market; whereas the new, simplified approach is both necessary and sufficient to achieve this objective;
+[2418] 11.6 ['excess']
+vat-directive.txt:1773: However, Member States may refuse to refund or carry forward if the amount of the excess is insignificant.
+vat-implementing-regulation.txt:490: A Member State of identification which receives a payment in excess of that resulting from the VAT return submitted for electronically supplied services under Article 364 of Directive 2006/112/EC shall reimburse the overpaid amount directly to the taxable person concerned.
+[2660] 11.2 ['derogating']
+restructuring.txt:498: Member States may maintain or introduce provisions derogating from the first subparagraph where they are necessary in order to achieve the aims of the restructuring plan and where the restructuring plan does not unfairly prejudice the rights or interests of any affected parties.
+vat-directive.txt:2695: Member States which, at 1 January 1978, applied provisions derogating from Article 28 or from point (c) of the first paragraph of Article 79 may continue to apply those provisions.
+[2758] 10.9 ['subgroup']
+ai-act.txt:1598: The Board may establish other standing or temporary sub-groups as appropriate for the purpose of examining specific issues. Where appropriate, representatives of the advisory forum referred to in Article 67 may be invited to such sub-groups or to specific meetings of those subgroups as observers.
+ecodesign.txt:946: The Commission shall establish a Member States Expert Group as a subgroup of the Ecodesign Forum, composed of experts designated by the Member States.
+[2834] 10.6 ['proving']
+eidas.txt:443: The burden of proving intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+payment-services.txt:1312: At the payment service provider’s request, the payer shall bear the burden of proving such conditions are met.
+[2922] 10.4 ['hyperlink']
+insurance-distribution.txt:300: EIOPA shall establish a website with hyperlinks to each single information point or, where applicable, register, established by Member States in accordance with paragraph 3.
+mortgage-credit.txt:699: EBA shall publish on its website references or hyperlinks to that information point.
+[2932] 10.3 ['publishe']
+company-law.txt:1601: For the purposes of point (c) of the first subparagraph, an accounting statement shall not be required if the company publishes a half-yearly financial report in accordance with Article 5 of Directive 2004/109/EC and makes it available to shareholders in accordance with this paragraph.
+eidas.txt:298: Such recognition shall take place no later than 12 months after the Commission publishes the list referred to in point (a) of the first subparagraph.
+[3008] 10.1 ['derogating']
+restructuring.txt:498: Member States may maintain or introduce provisions derogating from the first subparagraph where they are necessary in order to achieve the aims of the restructuring plan and where the restructuring plan does not unfairly prejudice the rights or interests of any affected parties.
+vat-directive.txt:2693: Member States which, at 1 January 1978, applied provisions derogating from the principle of immediate deduction laid down in the first paragraph of Article 179 may continue to apply those provisions.
+[3083] 9.7 ['renewed']
+packaging.txt:1107: That period of 5 years may be renewed by the Member State provided that all the conditions are fulfilled.
+rohs.txt:204: For the exemptions listed in Annex IV as at 21 July 2011, the maximum validity period, which may be renewed, shall be 7 years from the relevant dates laid down in Article 4(3), unless a shorter period is specified.
+[3166] 9.6 ['revoking']
+customs-code.txt:833: However, in exceptional cases where the legitimate interests of the holder of the decision so require, the customs authorities may defer the date on which revocation or amendment takes effect up to one year. That date shall be indicated in the revoking or amending decision.
+data-governance-act.txt:599: Any decision revoking the right to use the label ‘data altruism organisation recognised in the Union’ under the first subparagraph, point (a), shall be made public by the competent authority for the registration of data altruism organisations.
+[3447] 8.9 ['therefor']
+accessibility-act.txt:184: In accordance with Regulation (EC) No 765/2008, by affixing the CE marking to a product, the manufacturer declares that the product is in conformity with all applicable accessibility requirements and that the manufacturer takes full responsibility therefor.
+toy-safety.txt:80: It is crucial to make clear to both manufacturers and users that by affixing the CE marking to the toy, the manufacturer declares that the toy is in conformity with all applicable requirements and that the manufacturer takes full responsibility therefor.
+[3484] 8.8 ['excess']
+vat-directive.txt:1772: Where, for a given tax period, the amount of deductions exceeds the amount of VAT due, the Member States may, in accordance with conditions which they shall determine, either make a refund or carry the excess forward to the following period.
+vat-implementing-regulation.txt:490: A Member State of identification which receives a payment in excess of that resulting from the VAT return submitted for electronically supplied services under Article 364 of Directive 2006/112/EC shall reimburse the overpaid amount directly to the taxable person concerned.
+[3551] 8.7 ['nuclear']
+f-gas.txt:634: The prohibition referred to in the first subparagraph shall not apply to military equipment or equipment intended for applications designed to cool products to temperatures below – 50 °C or equipment intended for applications designed to cool nuclear power stations.
+product-liability.txt:33: Liability for defective products should not apply to damage arising from nuclear accidents, in so far as liability for such damage is covered by international conventions ratified by Member States.
+[3740] 8.4 ['severally']
+customs-code.txt:1457: Where several persons are liable for payment of the amount of import or export duty corresponding to one customs debt, they shall be jointly and severally liable for payment of that amount.
+vat-directive.txt:1877: In the situations referred to in Articles 193 to 200 and Articles 202, 203 and 204, Member States may provide that a person other than the person liable for payment of VAT is to be held jointly and severally liable for payment of VAT.
+[3892] 8.1 ['renewed']
+machinery.txt:2338: The period of validity of a newly issued certificate and, where appropriate, of a renewed certificate shall not exceed five years.
+rohs.txt:204: For the exemptions listed in Annex IV as at 21 July 2011, the maximum validity period, which may be renewed, shall be 7 years from the relevant dates laid down in Article 4(3), unless a shorter period is specified.
+[3923] 8.1 ['severally']
+customs-code.txt:1457: Where several persons are liable for payment of the amount of import or export duty corresponding to one customs debt, they shall be jointly and severally liable for payment of that amount.
+vat-directive.txt:103: Member States should be able to provide that someone other than the person liable for payment of VAT is to be held jointly and severally liable for its payment.
+[3929] 8.1 ['employing']
+customs-code.txt:710: The Commission shall specify, by means of implementing acts, the technical arrangements for developing, maintaining and employing the electronic systems referred to in Article 16(1).
+vat-directive.txt:1921: For the purposes of this Chapter, ‘transmission or provision by electronic means’ shall mean transmission or provision to the addressee of data using electronic equipment for processing (including digital compression) and storage, and employing wire, radio, optical or other electromagnetic means.
+[3930] 8.1 ['employing']
+customs-code.txt:710: The Commission shall specify, by means of implementing acts, the technical arrangements for developing, maintaining and employing the electronic systems referred to in Article 16(1).
+vat-directive.txt:2053: For the purposes of this Chapter, ‘storage of an invoice by electronic means’ shall mean storage of data using electronic equipment for processing (including digital compression) and storage, and employing wire, radio, optical or other electromagnetic means.
+[4007] 8.0 ['edge']
+machinery.txt:1344: Insofar as their purpose allows, accessible parts of the machinery or a related product shall have no sharp edges, no sharp angles and no rough surfaces likely to cause injury.
+toy-safety.txt:680: Accessible edges, protrusions, cords, cables and fastenings on toys must be designed and manufactured in such a way that the risks of physical injury from contact with them are reduced as far as possible.
+[4273] 7.6 ['officially']
+construction-products.txt:666: Officially recognised EN ISO 14024 type I ecolabels may be affixed to a product if they fulfil the requirement in the first subparagraph.
+gdpr.txt:130: Moreover, the processing of personal data by official authorities for the purpose of achieving the aims, laid down by constitutional law or by international public law, of officially recognised religious associations, is carried out on grounds of public interest.
+[4334] 7.5 ['severally']
+csddd.txt:804: When the damage was caused jointly by the company and its subsidiary, direct or indirect business partner, they shall be liable jointly and severally, without prejudice to the provisions of national law concerning the conditions of joint and several liability and the rights of recourse.
+customs-code.txt:1457: Where several persons are liable for payment of the amount of import or export duty corresponding to one customs debt, they shall be jointly and severally liable for payment of that amount.
+[4335] 7.5 ['severally']
+customs-code.txt:1457: Where several persons are liable for payment of the amount of import or export duty corresponding to one customs debt, they shall be jointly and severally liable for payment of that amount.
+vat-directive.txt:1884: Member States shall also take the measures necessary to ensure that those persons who, in accordance with Article 205, are held to be jointly and severally liable for payment of the VAT comply with these payment obligations.
+[4343] 7.5 ['clarification']
+mortgage-credit.txt:413: A trader who receives a pre-contractual clarification request from a consumer shall reply within five working days of its receipt.
+osh-framework.txt:66: Traders shall answer pre-contractual clarification requests no later than 20 working days after the consumer submitted them.
+[4561] 7.2 ['sister']
+batteries.txt:775: A conformity assessment body shall ensure that the activities of its parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of its conformity assessment activities.
+ecodesign.txt:1385: Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+[4698] 7.0 ['avail']
+copyright-dsm.txt:262: Member States that decide to avail of the first subparagraph of this paragraph shall take the necessary measures to ensure that the licences authorising the acts referred to in paragraph 1 of this Article are available and visible in an appropriate manner for educational establishments.
+mortgage-credit.txt:691: Member States that decide to avail themselves of the option referred to in Article 30 shall ensure that the register indicates the creditor on whose behalf the tied credit intermediary acts.
+[4809] 6.9 ['count']
+batteries.txt:1459: Waste batteries sent to another Member State for treatment in that other Member State shall be included in the recycling efficiency and recovery of materials data and shall count towards the attainment of the targets set out in Annex XII by the Member State in which that waste was collected.
+weee.txt:250: Preliminary activities including sorting and storage prior to recovery shall not count towards the achievement of these targets.
+[4887] 6.8 ['reassessment']
+ai-act.txt:2542: The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+batteries.txt:2137: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to meet the requirements referred to in point 5.2 or whether reassessment is necessary.
+[4888] 6.8 ['reassessment']
+ai-act.txt:2542: The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+cyber-resilience-act.txt:1529: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[4889] 6.8 ['reassessment']
+ai-act.txt:2542: The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+machinery.txt:2460: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[4890] 6.8 ['reassessment']
+ai-act.txt:2542: The proposed changes shall be examined by the notified body, which shall decide whether the modified quality management system continues to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+radio-equipment.txt:804: The notified body shall evaluate any proposed changes and decide whether the modified quality system will continue to satisfy the requirements referred to in point 3.2 or whether a reassessment is necessary.
+[5235] 6.4 ['avail']
+copyright-dsm.txt:262: Member States that decide to avail of the first subparagraph of this paragraph shall take the necessary measures to ensure that the licences authorising the acts referred to in paragraph 1 of this Article are available and visible in an appropriate manner for educational establishments.
+mortgage-credit.txt:692: Member States that decide to avail themselves of the option referred to in Article 31 shall ensure that the register indicates the credit intermediary or in the case of an appointed representative of a tied credit intermediary, the creditor on whose behalf the appointed representatives acts.
+[5294] 6.3 ['claimed']
+accounting-directive.txt:373: Member States may permit or require that the proportion of the profit or loss attributable to the participating interest be recognised in the profit and loss account only to the extent of the amount corresponding to dividends already received or the payment of which can be claimed; and
+consumer-credit.txt:907: Where the compensation claimed by the creditor exceeds the loss actually suffered due to the early repayment, the consumer shall be entitled to a corresponding reduction.
+[5327] 6.3 ['proving']
+eidas2.txt:574: The burden of proving the intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+payment-services.txt:1312: At the payment service provider’s request, the payer shall bear the burden of proving such conditions are met.
+[5358] 6.3 ['recast']
+customs-code.txt:19: A number of amendments are to be made to Regulation (EC) No 450/2008 of the European Parliament and of the Council of 23 April 2008 laying down the Community Customs Code (Modernised Customs Code) (3). In the interests of clarity, that Regulation should be recast.
+insurance-distribution.txt:19: A number of amendments are to be made to Directive 2002/92/EC of the European Parliament and of the Council (3). In the interests of clarity, that Directive should be recast.
+[5359] 6.3 ['recast']
+customs-code.txt:19: A number of amendments are to be made to Regulation (EC) No 450/2008 of the European Parliament and of the Council of 23 April 2008 laying down the Community Customs Code (Modernised Customs Code) (3). In the interests of clarity, that Regulation should be recast.
+late-payment.txt:19: A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast.
+[5362] 6.3 ['recast']
+customs-code.txt:19: A number of amendments are to be made to Regulation (EC) No 450/2008 of the European Parliament and of the Council of 23 April 2008 laying down the Community Customs Code (Modernised Customs Code) (3). In the interests of clarity, that Regulation should be recast.
+weee.txt:20: A number of substantial changes are to be made to Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003 on waste electrical and electronic equipment (WEEE) (4). In the interests of clarity, that Directive should be recast.
+[5363] 6.3 ['recast']
+insurance-distribution.txt:19: A number of amendments are to be made to Directive 2002/92/EC of the European Parliament and of the Council (3). In the interests of clarity, that Directive should be recast.
+late-payment.txt:19: A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast.
+[5366] 6.3 ['recast']
+insurance-distribution.txt:19: A number of amendments are to be made to Directive 2002/92/EC of the European Parliament and of the Council (3). In the interests of clarity, that Directive should be recast.
+weee.txt:20: A number of substantial changes are to be made to Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003 on waste electrical and electronic equipment (WEEE) (4). In the interests of clarity, that Directive should be recast.
+[5430] 6.2 ['recycler']
+rohs.txt:233: During that review, the Commission shall consult interested parties, including economic operators, recyclers, treatment operators, environmental organisations and employee and consumer associations.
+weee.txt:322: Before the Annexes are amended, the Commission shall, inter alia, consult producers of EEE, recyclers, treatment operators and environmental organisations and employees’ and consumer associations.
+[5461] 6.2 ['denominated']
+ecommerce-vat-package.txt:378: Payment shall be made to a bank account denominated in euro, designated by the Member State of identification. Member States which have not adopted the euro may require the payment to be made to a bank account denominated in their own currency.
+vat-directive.txt:2675: Payment shall be made to a bank account denominated in euro, designated by the Member State of identification. Member States which have not adopted the euro may require payment to be made to a bank account denominated in their own currency.
+[5509] 6.1 ['multiplied']
+batteries.txt:1840: The functional unit is defined as one kWh (kilowatt-hour) of the total energy provided by the battery system over the battery’s service life, measured in kWh. The total energy is obtained from the number of cycles multiplied by the amount of delivered energy over each cycle.
+payment-services.txt:551: The payment institution’s own funds shall amount to at least the relevant indicator defined in point (a), multiplied by the multiplication factor defined in point (b) and by the scaling factor k defined in paragraph 2.
+[5615] 6.0 ['cut']
+machinery.txt:1273: Once the machinery or related product or its hazardous functions have stopped, the energy supply to the actuators concerned shall be cut off.
+vat-directive.txt:1279: Member States may apply a reduced rate to the supply of live plants and other floricultural products, including bulbs, roots and the like, cut flowers and ornamental foliage, and of wood for use as firewood.
+[5617] 6.0 ['recast']
+late-payment.txt:19: A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast.
+weee.txt:20: A number of substantial changes are to be made to Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003 on waste electrical and electronic equipment (WEEE) (4). In the interests of clarity, that Directive should be recast.
+[6342] 5.3 ['stipulate']
+digital-content.txt:381: Where the contract stipulates that the digital content or digital service shall be supplied over a period of time in exchange for the payment of a price, the reduction in price shall apply to the period of time during which the digital content or digital service was not in conformity.
+payment-services.txt:895: Member States shall stipulate that the burden of proof lies with the payment service provider to prove that it has complied with the information requirements set out in this Title.
+[6693] 4.9 ['again']
+consumer-credit.txt:1518: For the purposes of this point, an open-end credit agreement is a credit agreement without a fixed duration and includes credits that must be repaid in full within or after a period but, once repaid, become available to be drawn down again.
+mortgage-credit.txt:1012: For the purposes of this point, an open-ended credit agreement is a credit agreement without fixed duration and includes credits which must be repaid in full within or after a period but, once repaid, become available to be drawn down again.
+[6871] 4.7 ['desirable']
+late-payment.txt:19: A number of substantive changes are to be made to Directive 2000/35/EC of the European Parliament and of the Council of 29 June 2000 on combating late payment in commercial transactions (3). It is desirable, for reasons of clarity and rationalisation, that the provisions in question be recast.
+vat-directive.txt:129: It is desirable for the provisions concerning radio and television broadcasting and certain electronically supplied services to be put into place on a temporary basis only and to be reviewed in the light of experience within a short period of time.
+[7100] 4.5 ['desirable']
+late-payment.txt:79: It is desirable to ensure that creditors are in a position to exercise a retention of title clause on a non-discriminatory basis throughout the Union, if the retention of title clause is valid under the applicable national provisions designated by private international law.
+vat-directive.txt:129: It is desirable for the provisions concerning radio and television broadcasting and certain electronically supplied services to be put into place on a temporary basis only and to be reviewed in the light of experience within a short period of time.
+[7222] 4.4 ['decimal']
+consumer-credit.txt:1498: The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at that particular decimal place shall be increased by one.
+mortgage-credit.txt:968: The result of the calculation shall be expressed with an accuracy of at least one decimal place. If the figure at the following decimal place is greater than or equal to 5, the figure at the preceding decimal place shall be increased by one.
+[7332] 4.3 ['sister']
+construction-products.txt:1072: Conformity assessment bodies shall ensure that activities of their parent or sister companies, their subsidiaries or subcontractors do not affect the confidentiality, objectivity and impartiality of their assessment or verification activities.
+ecodesign.txt:1385: Conformity assessment bodies shall ensure that the activities of their parent or sister companies, subsidiaries or subcontractors do not affect the confidentiality, objectivity or impartiality of their conformity assessment activities.
+[7494] 4.2 ['abnormally']
+construction-products.txt:1616: This paragraph shall be without prejudice to the possibility of excluding abnormally low tenders under Article 69 of Directive 2014/24/EU and Article 84 of Directive 2014/25/EU.
+public-procurement.txt:1745: Contracting authorities shall reject the tender, where they have established that the tender is abnormally low because it does not comply with applicable obligations referred to in Article 18(2).
+[7622] 4.1 ['stipulate']
+company-law.txt:645: The Member State in which the branch has been opened may stipulate that the documents referred to in Article 30(2)(b) and Article 31 are to be published in another official language of the Union and that the translations of such documents are to be certified.
+payment-services.txt:895: Member States shall stipulate that the burden of proof lies with the payment service provider to prove that it has complied with the information requirements set out in this Title.
+[7915] 3.9 ['negligence']
+customs-code.txt:97: It is appropriate to take account of the good faith of the person concerned in cases where a customs debt is incurred through non-compliance with the customs legislation and to minimise the impact of negligence on the part of the debtor.
+eidas2.txt:574: The burden of proving the intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+[7985] 3.8 ['observer']
+ai-act.txt:1598: The Board may establish other standing or temporary sub-groups as appropriate for the purpose of examining specific issues. Where appropriate, representatives of the advisory forum referred to in Article 67 may be invited to such sub-groups or to specific meetings of those subgroups as observers.
+nis2.txt:784: Where appropriate, EU-CyCLONe may invite representatives of relevant stakeholders to participate in its work as observers.
+[8000] 3.8 ['reaction']
+batteries.txt:1971: During this test, the battery shall be exposed to elevated temperatures (in IEC 62619 the temperature is 85 °C) which can trigger exothermal decomposition reactions and lead to a thermal runaway in the cell.
+toy-safety.txt:1255: In particular, the following are regarded as chemical toys: chemistry sets, plastic embedding sets, miniature workshops for ceramics, enamelling or photography and similar toys which lead to a chemical reaction or similar substance alteration during use.
+[8007] 3.8 ['delegate']
+construction-products.txt:1073: A conformity assessment body shall not delegate to a subcontractor or a subsidiary the establishment and the supervision of internal procedures, general policies, codes of conduct or other internal rules, the assignment of its personnel to specific tasks and the conformity assessment decisions.
+ecodesign.txt:1386: A conformity assessment body shall not delegate to a subcontractor or a subsidiary the establishment and the supervision of internal procedures, general policies, codes of conduct or other internal rules, the assignment of its personnel to specific tasks or the conformity assessment decisions.
+[8040] 3.8 ['occupant']
+construction-products.txt:2105: The information shall, as appropriate, take into account as far as possible the needs of designers, building authorities, construction professionals, building control authorities, consumers and other users, occupant and, use managers, as well as of maintenance professionals.
+toy-safety.txt:703: Toys which it is possible to get inside and which thereby constitute an enclosed space for occupants must have a means of exit which the intended user can open easily from the inside.
+[8135] 3.7 ['severally']
+csddd.txt:804: When the damage was caused jointly by the company and its subsidiary, direct or indirect business partner, they shall be liable jointly and severally, without prejudice to the provisions of national law concerning the conditions of joint and several liability and the rights of recourse.
+vat-directive.txt:1877: In the situations referred to in Articles 193 to 200 and Articles 202, 203 and 204, Member States may provide that a person other than the person liable for payment of VAT is to be held jointly and severally liable for payment of VAT.
+[8199] 3.6 ['fault']
+company-law.txt:854: However, the laws of a Member State may provide that any such person may be released from his or her obligation if they prove that no fault is attributable to them personally.
+product-liability.txt:31: In order to ensure that the Union’s product liability regime is comprehensive, no-fault liability for defective products should apply to all movables, including software, including when they are integrated into other movables or installed in immovables.
+[8341] 3.5 ['left']
+csddd.txt:181: The liability regime does not regulate who should prove the fulfilment of the conditions for liability under the circumstances of the case, or upon which conditions civil proceedings can be initiated, therefore those questions are left to national law.
+sale-of-goods.txt:129: This Directive should not lay down provisions on where the obligations of a debtor have to be performed. This Directive should, therefore, neither specify the place of delivery, nor prescribe where the repair or replacement should take place; such questions should be left to national law.
+[8352] 3.5 ['severally']
+csddd.txt:804: When the damage was caused jointly by the company and its subsidiary, direct or indirect business partner, they shall be liable jointly and severally, without prejudice to the provisions of national law concerning the conditions of joint and several liability and the rights of recourse.
+vat-directive.txt:103: Member States should be able to provide that someone other than the person liable for payment of VAT is to be held jointly and severally liable for its payment.
+[8603] 3.3 ['clarification']
+mortgage-credit.txt:413: A trader who receives a pre-contractual clarification request from a consumer shall reply within five working days of its receipt.
+pay-transparency.txt:231: If the information received is inaccurate or incomplete, workers shall have the right to request, personally or through their workers’ representatives, additional and reasonable clarifications and details regarding any of the data provided and receive a substantiated reply.
+[8873] 3.1 ['negligence']
+customs-code.txt:97: It is appropriate to take account of the good faith of the person concerned in cases where a customs debt is incurred through non-compliance with the customs legislation and to minimise the impact of negligence on the part of the debtor.
+eidas.txt:443: The burden of proving intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+[8884] 3.1 ['mouth']
+toy-safety.txt:693: The packaging in which toys are contained for retail sale must not present a risk of strangulation or asphyxiation caused by airway obstruction external to the mouth and nose.
+unfair-contract-terms.txt:25: Whereas the consumer must receive equal protection under contracts concluded by word of mouth and written contracts regardless, in the latter case, of whether the terms of the contract are contained in one or more documents;
+[8934] 3.0 ['majeure']
+customs-code.txt:1806: The period specified in points (a) and (b) of the first subparagraph shall be extended where the applicant provides evidence that he or she was prevented from submitting an application within the prescribed period as a result of unforeseeable circumstances or force majeure.
+vat-implementing-regulation.txt:377: The fact that the contractual period of short-term hiring within the meaning of Article 56 of Directive 2006/112/EC is exceeded on grounds of force majeure shall have no bearing on the determination of the duration of the continuous possession or use of the means of transport.
+[8983] 3.0 ['severally']
+csddd.txt:804: When the damage was caused jointly by the company and its subsidiary, direct or indirect business partner, they shall be liable jointly and severally, without prejudice to the provisions of national law concerning the conditions of joint and several liability and the rights of recourse.
+vat-directive.txt:1884: Member States shall also take the measures necessary to ensure that those persons who, in accordance with Article 205, are held to be jointly and severally liable for payment of the VAT comply with these payment obligations.
+[9396] 2.7 ['roll']
+machinery.txt:1772: Where there is a risk that operators or other persons transported by the machinery may be crushed between parts of the machinery and the surroundings should the machinery roll or tip over, in particular for machinery equipped with a protective structure referred to in section 3.4.3 or 3.4.4:
+packaging.txt:1932: Rolls, tubes and cylinders around which flexible material (e.g. plastic film, aluminium or paper) is wound, except rolls, tubes and cylinders intended as parts of production machinery and not used to present a product as a sales unit
+[9403] 2.7 ['stipulate']
+insurance-distribution.txt:525: Member States may stipulate that the insurance product information document is to be provided together with information required pursuant to other relevant Union legislative acts or national law on the condition that all the requirements set out in the first subparagraph are met.
+payment-services.txt:895: Member States shall stipulate that the burden of proof lies with the payment service provider to prove that it has complied with the information requirements set out in this Title.
+[9588] 2.6 ['negligence']
+eidas.txt:443: The burden of proving intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+eidas2.txt:575: The intention or negligence of a qualified trust service provider shall be presumed unless that qualified trust service provider proves that the damage referred to in the first subparagraph occurred without the intention or negligence of that qualified trust service provider.’;
+[9589] 2.6 ['negligence']
+eidas.txt:444: The intention or negligence of a qualified trust service provider shall be presumed unless that qualified trust service provider proves that the damage referred to in the first subparagraph occurred without the intention or negligence of that qualified trust service provider.
+eidas2.txt:574: The burden of proving the intention or negligence of a non-qualified trust service provider shall lie with the natural or legal person claiming the damage referred to in the first subparagraph.
+[9590] 2.6 ['negligence']
+eidas.txt:444: The intention or negligence of a qualified trust service provider shall be presumed unless that qualified trust service provider proves that the damage referred to in the first subparagraph occurred without the intention or negligence of that qualified trust service provider.
+eidas2.txt:575: The intention or negligence of a qualified trust service provider shall be presumed unless that qualified trust service provider proves that the damage referred to in the first subparagraph occurred without the intention or negligence of that qualified trust service provider.’;
+[9770] 2.5 ['enclosed']
+machinery.txt:1485: Machinery or related products shall be designed, constructed or fitted with a means of preventing a person from being enclosed within it or, if that is impossible, with a means of summoning help.
+toy-safety.txt:703: Toys which it is possible to get inside and which thereby constitute an enclosed space for occupants must have a means of exit which the intended user can open easily from the inside.
+[9991] 2.3 ['around']
+machinery.txt:1588: In the case of very large machinery or a related product, instead of the A-weighted sound power level, the A-weighted emission sound pressure levels at specified positions around the machinery or related product may be indicated.
+packaging.txt:1932: Rolls, tubes and cylinders around which flexible material (e.g. plastic film, aluminium or paper) is wound, except rolls, tubes and cylinders intended as parts of production machinery and not used to present a product as a sales unit
+[10041] 2.3 ['predetermined']
+construction-products.txt:1844: Harmonised technical specifications and European assessment documents shall cover the following list of predetermined environmental essential characteristics related to the life cycle assessment of a product:
+machinery.txt:1255: If necessary, means shall be provided to ensure that the machinery or related product can be controlled only from control positions located in one or more predetermined zones or locations.
+[10274] 2.1 ['waive']
+customs-code.txt:1953: Where information on arrival of a sea-going vessel or of an aircraft is available to the customs authorities they may waive the notification referred to in the first subparagraph.
+platform-to-business.txt:185: The business user concerned may, either by means of a written statement or a clear affirmative action, waive the notice period referred to in the second subparagraph at any moment from the receipt of the notice pursuant to the first subparagraph.
+[10517] 2.0 ['stipulate']
+company-law.txt:645: The Member State in which the branch has been opened may stipulate that the documents referred to in Article 30(2)(b) and Article 31 are to be published in another official language of the Union and that the translations of such documents are to be certified.
+insurance-distribution.txt:525: Member States may stipulate that the insurance product information document is to be provided together with information required pursuant to other relevant Union legislative acts or national law on the condition that all the requirements set out in the first subparagraph are met.
+[10580] 1.9 ['waive']
+customs-code.txt:3059: The customs authorities shall, however, waive the requirement set out in the first subparagraph if the replacement product has been supplied free of charge, either because of a contractual or statutory obligation arising from a guarantee or because of a material or manufacturing defect.
+platform-to-business.txt:185: The business user concerned may, either by means of a written statement or a clear affirmative action, waive the notice period referred to in the second subparagraph at any moment from the receipt of the notice pursuant to the first subparagraph.
+[10698] 1.9 ['expired']
+consumer-rights.txt:604: To meet the withdrawal deadline, it is sufficient for you to send your communication concerning your exercise of the right of withdrawal before the withdrawal period has expired.
+rohs.txt:185: EEE which benefited from an exemption and which was placed on the market before that exemption expired as far as that specific exemption is concerned.
+[10853] 1.8 ['ty']
+vat-directive.txt:1104: For the purposes of the first subparagraph, legal ties may include the relationship between an employer and employee or the employee's family, or any other closely connected persons.
+vat-implementing-regulation.txt:227: Where the occupational ties are in a country different from that of the personal ties, or where no occupational ties exist, the place of usual residence shall be determined by personal ties which show close links between the natural person and a place where he is living.
+[11337] 1.5 ['began']
+vat-directive.txt:655: The threshold which serves as the reference shall consist of the total value, exclusive of VAT due or paid in the Member State in which dispatch or transport of the goods began, of the intra-Community acquisitions of goods as referred to under point (b) of paragraph 1.
+vat-implementing-regulation.txt:251: Any request by a supplier of goods for a correction in the VAT invoiced by him and reported by him to the Member State where the dispatch or transport of the goods began shall be treated by that Member State in accordance with its own domestic rules.
+[11611] 1.3 ['advisor']
+consumer-credit.txt:637: Member States may impose more stringent requirements for the use of the terms ‘independent advice’ or ‘independent advisor’ by creditors and, where applicable, credit intermediaries.
+mortgage-credit.txt:597: Where Member States do not prohibit the use of the term ‘advice’ and ‘advisor’, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by creditors, credit intermediaries or appointed representatives providing advisory services:
+[11612] 1.3 ['advisor']
+consumer-credit.txt:637: Member States may impose more stringent requirements for the use of the terms ‘independent advice’ or ‘independent advisor’ by creditors and, where applicable, credit intermediaries.
+mortgage-credit.txt:603: Member States may impose more stringent requirements in relation to the use of the terms ‘independent advice’ or ‘independent advisor’ by creditors, credit intermediaries or appointed representatives, including a ban on receiving remuneration from a creditor.
+[11937] 1.1 ['impaired']
+accessibility-act.txt:1016: Allowing users to enlarge a text, to zoom in on a particular pictogram or to increase the contrast, so that persons who are visually impaired can perceive the information.
+restructuring.txt:496: Member States may increase the minimum number of classes of affected parties or, where so provided under national law, impaired parties, required to approve the plan as laid down in point (b)(ii) of the first subparagraph.
+[11968] 1.1 ['advisor']
+consumer-credit.txt:631: Where Member States do not prohibit the use of the terms ‘advice’ and ‘advisor’ or similar terms, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by creditors and credit intermediaries providing advisory services:
+mortgage-credit.txt:597: Where Member States do not prohibit the use of the term ‘advice’ and ‘advisor’, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by creditors, credit intermediaries or appointed representatives providing advisory services:
+[11969] 1.1 ['advisor']
+consumer-credit.txt:631: Where Member States do not prohibit the use of the terms ‘advice’ and ‘advisor’ or similar terms, they shall impose the following conditions on the use of the term ‘independent advice’ or ‘independent advisor’ by creditors and credit intermediaries providing advisory services:
+mortgage-credit.txt:603: Member States may impose more stringent requirements in relation to the use of the terms ‘independent advice’ or ‘independent advisor’ by creditors, credit intermediaries or appointed representatives, including a ban on receiving remuneration from a creditor.
+[11999] 1.1 ['assembled']
+machinery.txt:2242: For lifting machinery which is intended to be permanently installed in a building or a structure and which cannot be assembled in the manufacturer’s premises but can only be assembled at the place of use, the address of that place.
+vat-directive.txt:873: Where goods dispatched or transported by the supplier, by the customer or by a third person are installed or assembled, with or without a trial run, by or on behalf of the supplier, the place of supply shall be deemed to be the place where the goods are installed or assembled.
+[12110] 1.0 ['revaluation']
+accounting-directive.txt:313: Save as provided under the second and third subparagraphs of this paragraph, the revaluation reserve may not be reduced.
+company-law.txt:779: For the purposes of the revaluation referred to in the second subparagraph, Article 49(1), (2) and (3) shall apply.
+[12155] 1.0 ['stricter']
+aml-regulation.txt:1186: The requirements of this paragraph shall not replace the obligation to apply targeted financial sanctions or stricter requirements under other Union legal acts or under national law on the verification of the client base against lists of targeted financial sanctions.
+insurance-distribution.txt:657: Stricter requirements may include requiring any such fees, commissions or non-monetary benefits to be returned to the clients or offset against fees paid by the client.
+[12176] 1.0 ['consignment']
+customs-code.txt:2102: Except where otherwise provided, the declarant shall be free to choose the customs procedure under which to place the goods, under the conditions for that procedure, irrespective of their nature or quantity, or their country of origin, consignment or destination.
+ecommerce-vat-package.txt:39: In addition, in order to avoid distortion of competition between suppliers inside and outside the Community and to avoid losses of tax revenue, it is necessary to remove the exemption for imports of goods in small consignments of negligible value provided for in Directive 2009/132/EC.
+[12179] 1.0 ['consignment']
+customs-code.txt:2102: Except where otherwise provided, the declarant shall be free to choose the customs procedure under which to place the goods, under the conditions for that procedure, irrespective of their nature or quantity, or their country of origin, consignment or destination.
+ecommerce-vat-package.txt:266: For the purposes of this Section, distance sales of goods imported from third territories or third countries shall only cover goods, except products subject to excise duty, in consignments of an intrinsic value not exceeding EUR 150.
+[12248] 1.0 ['noise']
+machinery.txt:1461: Machinery or related products shall be designed and constructed in such a way that risks resulting from the emission of airborne noise are reduced to the lowest level, taking account of technical progress and the availability of means of reducing noise, in particular at source.
+toy-safety.txt:716: Toys which are designed to emit a sound shall be designed and manufactured in such a way in terms of the maximum values for impulse noise and continuous noise that the sound from them is not able to impair children’s hearing.
+[12347] 0.9 ['stricter']
+aml-regulation.txt:1186: The requirements of this paragraph shall not replace the obligation to apply targeted financial sanctions or stricter requirements under other Union legal acts or under national law on the verification of the client base against lists of targeted financial sanctions.
+insurance-distribution.txt:556: Member States shall also take the necessary steps to ensure appropriate publication by their competent authorities of the information about whether and how the Member State has chosen to apply stricter provisions under this paragraph.
+[12503] 0.8 ['military']
+ai-act.txt:425: This Regulation does not apply to AI systems where and in so far they are placed on the market, put into service, or used with or without modification exclusively for military, defence or national security purposes, regardless of the type of entity carrying out those activities.
+f-gas.txt:647: This paragraph shall not apply to military equipment.
+[12504] 0.8 ['military']
+ai-act.txt:426: This Regulation does not apply to AI systems which are not placed on the market or put into service in the Union, where the output is used in the Union exclusively for military, defence or national security purposes, regardless of the type of entity carrying out those activities.
+f-gas.txt:647: This paragraph shall not apply to military equipment.
+[12856] 0.6 ['amortisation']
+consumer-credit.txt:759: The amortisation table referred to in the first subparagraph shall indicate the payments owing and the periods and conditions relating to the payment of such amounts.
+mortgage-credit.txt:1227: Where the consumer has the right to receive a revised amortisation table, this shall be indicated along with the conditions under which the consumer has that right.
+[12912] 0.6 ['restaurant']
+vat-directive.txt:1259: The Member States referred to in the first subparagraph may also apply such a rate to restaurant services, children's clothing, children's footwear and housing.
+vat-implementing-regulation.txt:348: Where restaurant services and catering services are supplied outside such a section but on the territory of a Member State or a third country or third territory, that supply shall be covered by Article 55 of that Directive.
+[12914] 0.6 ['restaurant']
+vat-directive.txt:1262: Member States which, at 1 January 1991, were applying a reduced rate to restaurant services, children's clothing, children's footwear or housing may continue to apply such a rate to the supply of those goods or services.
+vat-implementing-regulation.txt:348: Where restaurant services and catering services are supplied outside such a section but on the territory of a Member State or a third country or third territory, that supply shall be covered by Article 55 of that Directive.
+[12915] 0.6 ['restaurant']
+vat-directive.txt:1264: Portugal may apply one of the two reduced rates provided for in Article 98 to restaurant services, provided that the rate is not lower than 12 %.
+vat-implementing-regulation.txt:35: It is necessary to clearly define restaurant and catering services, the distinction between the two, and the appropriate treatment of these services.
+[12916] 0.6 ['restaurant']
+vat-directive.txt:1264: Portugal may apply one of the two reduced rates provided for in Article 98 to restaurant services, provided that the rate is not lower than 12 %.
+vat-implementing-regulation.txt:71: It is necessary to clarify the treatment of restaurant services and catering services supplied on board a means of transport when passenger transport is being carried out on the territory of several countries.
+[12950] 0.5 ['military']
+ai-act.txt:425: This Regulation does not apply to AI systems where and in so far they are placed on the market, put into service, or used with or without modification exclusively for military, defence or national security purposes, regardless of the type of entity carrying out those activities.
+f-gas.txt:807: The prohibition set out in the first subparagraph shall not apply to military equipment or to products and equipment that can be placed on the market in the Union in accordance with Annex IV.
+[12951] 0.5 ['military']
+ai-act.txt:426: This Regulation does not apply to AI systems which are not placed on the market or put into service in the Union, where the output is used in the Union exclusively for military, defence or national security purposes, regardless of the type of entity carrying out those activities.
+f-gas.txt:807: The prohibition set out in the first subparagraph shall not apply to military equipment or to products and equipment that can be placed on the market in the Union in accordance with Annex IV.
+[12998] 0.5 ['amortisation']
+consumer-credit.txt:760: The amortisation table shall also contain a breakdown of each repayment specifying the capital amortisation, the interest calculated on the basis of the borrowing rate and, where applicable, any additional costs.
+mortgage-credit.txt:1164: This section shall clearly explain the main characteristics of the credit, including the value and currency and the potential risks associated with the borrowing rate, including the ones referred to in point (8), and amortisation structure.
+[13079] 0.5 ['restaurant']
+vat-directive.txt:1262: Member States which, at 1 January 1991, were applying a reduced rate to restaurant services, children's clothing, children's footwear or housing may continue to apply such a rate to the supply of those goods or services.
+vat-implementing-regulation.txt:347: Where restaurant services and catering services are supplied during the section of a passenger transport operation effected within the Community, that supply shall be covered by Article 57 of Directive 2006/112/EC.
+[13137] 0.4 ['overdraft']
+consumer-credit.txt:1513: In the case of an open-end credit agreement, other than an overdraft facility, it shall be assumed that:
+mortgage-credit.txt:1007: In the case of an open ended credit agreement, other than an overdraft facility and bridging loan, it shall be assumed that:
+[13170] 0.4 ['pseudonym']
+eidas.txt:82: Provisions on the use of pseudonyms in certificates should not prevent Member States from requiring identification of persons pursuant to Union or national law.
+eidas2.txt:139: Unless specific rules of Union or national law require users to identify themselves, accessing services by using a pseudonym should not be prohibited.
+[13171] 0.4 ['pseudonym']
+eidas.txt:82: Provisions on the use of pseudonyms in certificates should not prevent Member States from requiring identification of persons pursuant to Union or national law.
+eidas2.txt:315: Without prejudice to specific rules of Union or national law requiring users to identify themselves or to the legal effect given to pseudonyms under national law, the use of pseudonyms that are chosen by the user shall not be prohibited.’;
