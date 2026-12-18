@@ -75,12 +75,15 @@ Savant does the long-context work, and code does everything that can be checked 
 | Sweeps it section by section, for questions that can be answered locally. | Applies the stopping policy, a pure function anyone can recompute. |
 | Judges, with the whole record in view, whether each finding's passages establish it. | Writes the hash-chained receipt and its Ed25519 signature. |
 
-**Why it needs Savant.** On a benchmark of 30 contradictions planted across 2.89M tokens of EU law:
+**What whole-record reading adds.** On a benchmark of 30 contradictions planted across 2.89M tokens of EU law:
 - one whole-record read found 21–29;
 - the same model over 128K-token windows found 2;
-- retrieval found 0.
+- retrieval found 0;
+- an isolated search agent (Codex), searching the files with tools, found 29 and 23 in two runs.
 
 The two halves of each pair are too far apart for any window or retrieved excerpt to hold both. In the published replay, 19 of the supported pairs lie farther apart than a 128K window, and the farthest is 2.57M tokens.
+
+A search agent has no window to fit: each planted pair names the same subject in both halves, and search finds it. What Savant gives Surety is the whole record in one cached request, about $0.04 after the first, so it can afford the repeated readings its estimates are built on.
 
 **Snap** was measured twice, as a page screener and as a support judge. It showed no useful signal (AUC 0.37 as a judge), so it is not used.
 
@@ -89,11 +92,11 @@ The two halves of each pair are too far apart for any window or retrieved excerp
 Every figure comes from receipts and scorers in this repository. Full results, including failures: [evaluation](https://surety-seven.vercel.app/docs/evaluation/), [`docs/evaluation.md`](docs/evaluation.md).
 
 - **Whole-record reading finds distant conflicts that windows and retrieval cannot**: the 21–29 versus 2 versus 0 above.
-  - **Caution:** that benchmark was built with pairs far apart, and no search-agent baseline was run on it.
+  - **A strong search agent matched it.** Isolated from the answer key, with no network, Codex found 29 and 23 of 30, every finding a planted pair and every quote exact; Surety v2.2 found 29. Neither estimated what it had missed, and their misses differ: together they found all 30. See [Experiment F](docs/research/RESULTS-F.md).
 - **Checked evidence, honest stopping.** The final Nightshift investigation (policy v2.2) found 29 of 30, none wrong, for $0.48.
   - Its four readings agreed, so every estimate said nothing remained, yet P29 was missed by all of them. An earlier investigation had found P29.
   - Surety reports this rather than claiming completeness: a stop is never a guarantee.
-- **Precision and stopping, not more recall.** Merging repeated reads at the same cost found 30 of 30, but included 2 reports matching no planted contradiction.
+- **Precision and stopping, not more recall.** Merging repeated reads at the same cost found 30 of 30, but 16 of its 145 reports cited the wrong lines (a blinded reviewer checked all 16), which Surety's quote check rejects.
   - Merging with a "stop when nothing is new" rule stopped early in 61% (Nightshift) and 87% (Medicare) of orderings.
 - **It is not always the right tool.** Tracing a real Medicare correction through an 884-page rule, a search agent found 19 of 21 consequences, and whole-record reading found 4–13.
   - Surety reads that kind of record in sections too, and says when the evidence is not enough. The final Medicare investigation found 19 of the 33 pages CMS corrected, then refused to sign off: its estimates said up to 83 more findings might remain.

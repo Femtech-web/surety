@@ -20,6 +20,7 @@ export default async function Benchmarks() {
         <li><strong>Provenance:</strong> rebuilt from the benchmark&apos;s public repository at a pinned commit by a clean-room reimplementation of its preparation step (<C>eval/harness/holdout</C>); the planted key is moved to <C>eval/keys</C>, out of the engine&apos;s reach.</li>
         <li><strong>Credit:</strong> Nightshift, © 2026 Atropos, MIT licence. Its EU legal texts are reused from the Publications Office of the European Union under Commission Decision 2011/833/EU, and modified by the benchmark&apos;s planting.</li>
         <li><strong>Latest replay against the key:</strong> {truth("nightshift-eu")}. <Link className="link" href="/investigations/nightshift-eu/">Open the replay</Link>.</li>
+        <li><strong>Search-agent baseline:</strong> an isolated Codex agent (no network, no access to the key, outputs frozen before scoring) found 29 and 23 of 30 in two runs, with no finding outside the key; see <C>docs/research/RESULTS-F.md</C>.</li>
       </List>
       <H2>Medicare IPPS FY 2027 (ipps-fy2027)</H2>
       <List>

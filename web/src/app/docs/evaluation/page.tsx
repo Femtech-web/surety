@@ -22,8 +22,11 @@ export default async function Evaluation() {
         to hold both halves.
       </p>
       <Note tone="warn">
-        The benchmark was built to place pairs far apart, which disadvantages windows and retrieval by design. It shows what whole-record
-        reading adds there. It is not evidence that Savant beats every retrieval-based agent: no search-agent baseline was run on Nightshift.
+        The benchmark was built to place pairs far apart, which disadvantages windows and retrieval by design. It is not evidence that Savant
+        beats a search agent. An isolated Codex agent, with no network and no access to the key, found 29 and 23 of 30 in two runs, every finding
+        a planted pair and every quote exact, matching Surety&apos;s 29: search finds each pair by the subject both halves name. Neither estimated
+        what it had missed, and their misses differ; together they found all 30. Pre-registration, frozen outputs and the isolation audit are in{" "}
+        <C>docs/research/RESULTS-F.md</C>.
       </Note>
       <H2>Detection differs between investigations</H2>
       <p>

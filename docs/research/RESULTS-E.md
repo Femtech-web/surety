@@ -64,6 +64,7 @@ Date: 2026-12-17. Pre-registration: `exp-e/PREREG-E.md`. Scores: `exp-e/scores-f
 | C, retrieval (Nightshift's committed run) | 10 calls | 0 | 0/30 | n/a | n/a |
 | A, strong search agent | — | — | **not run** | — | Codex quota preserved for verifying the product |
 
+- Arm A was run later, isolated and pre-registered, as Experiment F (`RESULTS-F.md`): 29 and 23 of 30, with no finding outside the key.
 - B and C are capped by construction: only 2 of the 30 planted pairs ever share one of their contexts (Nightshift's `coverage.json`).
 - With 8 reads, both the naive and the Chao rules certify on the holdout without error, because per-read recall is high (70–97%).
 

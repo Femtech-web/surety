@@ -76,7 +76,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
   - Every Nightshift reading sent the whole record, 2.89M tokens, in one request; so did the support judge.
   - Repeat readings hit the prompt cache: $0.04 against $0.29.
 - **Snap** was measured and is **not used**. It showed no signal as a page screener, and an AUC of 0.37 as a support judge.
-- **What is lost without Savant:** on Nightshift, one pass over the whole record found 21–29 of 30, against 2 for 128K windows and 0 for retrieval.
+- **What is lost without Savant:** on Nightshift, one pass over the whole record found 21–29 of 30, against 2 for 128K windows and 0 for retrieval. A search agent is another matter: an isolated Codex agent found 29 and 23 of 30 (Experiment F).
 - **Where Savant is weaker:** on IPPS a search agent found more (19 of 21 keyword-free consequences, against Surety's 13).
 
 ## 4. Security and reliability review ✅ (internal; see [`SECURITY.md`](../../SECURITY.md))
@@ -102,7 +102,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
 
 ## 6. Continuous integration ✅
 
-- **Python job:** `uv sync --frozen`, 81 tests, `make corpora` (rebuilds the Nightshift record from its pinned public source), `make verify`.
+- **Python job:** `uv sync --frozen`, 84 tests, `make corpora` (rebuilds the Nightshift record from its pinned public source), `make verify`.
 - **Web job:** `pnpm install --frozen-lockfile`, lint, typecheck, build.
 - **Green on `ecbfa87`,** the commit deployed.
 
@@ -110,7 +110,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
 
 - **⚠️ A stop is not a coverage guarantee.** On Nightshift, all four readings missed P29: a blind spot shared by readings of one model, which no estimate can see.
 - **⚠️ The support judge is weak on change impact.** IPPS v2.2's 38 supported pages include 19 that CMS's notice does not list.
-- **⚠️ No search-agent baseline on Nightshift.** It was not run, to save Codex allowance.
+- **⚠️ A search agent matches Surety on Nightshift.** An isolated Codex agent found 29 and 23 of 30, nothing outside the key, every quote exact (`docs/research/RESULTS-F.md`). What Surety adds there is a checked, recomputable decision to stop, not recall. The host machine slept through most of those runs, so their times are estimated from the power log.
 - **⚠️ Semantic prompt injection is mitigated, not prevented.**
 - **⚠️ Live outcomes can vary.** A live run reads afresh each time. Before the demo record's correction, one sample run in about ten refused (see `docs/evaluation.md`).
 - **⚠️ One stalled call's cost is unrecorded.** IPPS v2.2's fourth reading stalled for about 100 minutes before the deadline fix, and left no usage record.

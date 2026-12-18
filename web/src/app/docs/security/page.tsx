@@ -27,7 +27,7 @@ export default function Security() {
         <li><strong>Links are capabilities.</strong> Anyone holding an investigation id can read its findings and quoted passages until it expires.</li>
         <li><strong>Signatures attest the deployment, not the model.</strong></li>
         <li><strong>Not for confidential documents.</strong> The hosted service is a demonstration with no access control beyond links; documents are processed by Subquadratic&apos;s API.</li>
-        <li><strong>No search-agent baseline on Nightshift.</strong> A search agent did beat whole-record reading on the Medicare case.</li>
+        <li><strong>A search agent can match it.</strong> On Nightshift an isolated Codex agent found 29 and 23 of 30, matching Surety&apos;s 29; on the Medicare case it found more.</li>
       </List>
     </DocPage>
   );

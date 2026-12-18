@@ -63,8 +63,12 @@ def main():
     rows.append({"measure": "Nightshift EU: one pass, whole record vs 128K windows vs retrieval (same model)",
                  "value": f"{min(len(r['found']) for r in reads)}-{max(len(r['found']) for r in reads)} vs 2 vs 0 of 30",
                  "source": "eval/data/exp-e/nightshift (8 reads); windows and retrieval: Nightshift's committed runs, reproduced by eval/harness/holdout"})
-    rows.append({"measure": "Nightshift EU: search-agent baseline", "value": "not run (Codex allowance kept for independent review)",
-                 "source": "docs/research/RESULTS-E.md"})
+    f = json.load(open(os.path.join(ROOT, "eval", "data", "exp-f", "scores.json")))["runs"]
+    found = sorted((r["found"] for r in f.values()), reverse=True)
+    outside = sum(r["reported"] - r["matching_a_planted_pair"] for r in f.values())
+    rows.append({"measure": "Nightshift EU: isolated search agent (Codex), planted contradictions found (of 30)",
+                 "value": f"{' and '.join(map(str, found))} in {len(found)} runs; {outside} findings outside the key",
+                 "source": "eval/data/exp-f/scores.json (docs/research/RESULTS-F.md)"})
     naive = naive_rule_over_orderings(reads, 30)
     rows.append({"measure": "Merging reads, stop when nothing new: stopped with contradictions still missing",
                  "value": f"{naive['share_premature']:.0%} of {naive['orderings']:,} orderings (mean recall {naive['mean_recall_at_stop']:.3f})",

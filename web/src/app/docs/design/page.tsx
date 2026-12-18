@@ -13,7 +13,7 @@ const DECISIONS: D[] = [
     why: "A conflict or a dependency is a relation between two places. Windows and retrieval decide in advance which passages can meet; a whole-record read does not.",
     problem: "Errors that live between documents, millions of tokens apart, which no chunked pipeline can hold together.",
     evidence: "On Nightshift, one whole-record read found 21–29 of 30 planted contradictions; 128K windows found 2; retrieval found 0. In the published replay, 19 supported pairs are farther apart than a 128K window, the farthest 2.57M tokens.",
-    limits: "That benchmark places pairs far apart by design, and no search-agent baseline was run on it. On the Medicare case a search agent found more. Single reads also vary (21–29), which is why Surety reads more than once.",
+    limits: "A search agent is not bound by a window: on Nightshift an isolated Codex agent found 29 and 23 of 30 with nothing outside the key, matching Surety, and on the Medicare case it found more. Single reads also vary (21–29), which is why Surety reads more than once.",
   },
   {
     title: "An investigation that decides how to read next",

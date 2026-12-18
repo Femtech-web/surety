@@ -24,6 +24,7 @@ What can an agent accomplish with SubQ Savant (a 4M-token context) that it other
 | — | A real finding along the way | CMS notice 2026-19946 | The official correction missed a restatement on p. 50393 (0.9916 → 0.9915 was corrected only on p. 50394). Confirmed by a blinded reviewer and a deterministic scan | `RESULTS-D.md` |
 | Gap analysis | What public Savant work (about 190 projects) leaves undone | Review of public projects | Nobody reports what an investigation **missed** or when it is safe to stop | `GAP-ANALYSIS.md` |
 | E | Can repeated investigations estimate what they missed, and does whole-record reading help? | IPPS (33 true pages); Nightshift holdout (30 planted, independently authored) | C1 calibration **fail**; C2 architecture **pass only where evidence is far apart** (holdout: whole reads 21–29/30 per read; windows 2/30; retrieval 0/30); C3 safety **pass** (no false certification). Policy v1 flaw recorded | `RESULTS-E.md` |
+| F | A strong, isolated search agent on the Nightshift holdout (pre-registered; outputs frozen before scoring) | Nightshift holdout (30 planted) | **Agent matched Surety**: Codex 29 and 23 of 30, no finding outside the key, every quote exact; Surety v2.2 29. Neither estimated what it missed; their misses differ | `RESULTS-F.md` |
 
 ## What we can and cannot claim
 
@@ -33,7 +34,7 @@ What can an agent accomplish with SubQ Savant (a 4M-token context) that it other
 - An investigation can refuse honestly, with reasons, when coverage cannot be shown.
 
 **Cannot:**
-- Savant is better than strong search agents in general. On locally decomposable tasks it is not.
+- Savant is better than strong search agents in general. On locally decomposable tasks it is not (Experiment D), and on the Nightshift holdout an isolated search agent matched Surety (Experiment F).
 - Statistical estimates guarantee completeness. Our oracle-cleaned estimates on IPPS sat below the truth.
 - The Nightshift results reflect naturally occurring contradictions. They were planted by that benchmark's authors.
 

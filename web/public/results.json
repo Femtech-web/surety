@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T21:51:02+00:00",
+ "generated": "2026-12-18T08:46:49+00:00",
  "rows": [
   {
    "measure": "Nightshift EU: planted contradictions found and supported (of 30)",
@@ -22,9 +22,9 @@
    "source": "eval/data/exp-e/nightshift (8 reads); windows and retrieval: Nightshift's committed runs, reproduced by eval/harness/holdout"
   },
   {
-   "measure": "Nightshift EU: search-agent baseline",
-   "value": "not run (Codex allowance kept for independent review)",
-   "source": "docs/research/RESULTS-E.md"
+   "measure": "Nightshift EU: isolated search agent (Codex), planted contradictions found (of 30)",
+   "value": "29 and 23 in 2 runs; 0 findings outside the key",
+   "source": "eval/data/exp-f/scores.json (docs/research/RESULTS-F.md)"
   },
   {
    "measure": "Merging reads, stop when nothing new: stopped with contradictions still missing",

@@ -97,7 +97,7 @@ export default async function Home() {
       <section className="wrap pt-16" aria-labelledby="evidence">
         <h2 id="evidence" className="title text-[28px]">What the evidence shows</h2>
         <div className="mt-6 grid gap-3 md:grid-cols-3">
-          <Claim title="Distant evidence needs the whole record" text="With conflicting passages placed far apart in 2.9M tokens, reading the whole record found 21–29 of 30; reading it in sections found 2; search found 0." qualifier="The benchmark was built that way, and no search-agent comparison was run on it." />
+          <Claim title="Distant evidence defeats windows" text="With conflicting passages placed far apart in 2.9M tokens, reading the whole record found 21–29 of 30; reading it in sections found 2; fixed retrieval found 0." qualifier="A search agent with tools did as well: an isolated Codex agent found 29 and 23 of 30, matching Surety's 29." />
           <Claim title="Knowing when to stop is the hard part" text="Repeating reads until one adds nothing usually stops too early: with items still missing in 61% to 87% of cases." qualifier="Simply merging reads found as much or more for the same cost; Surety adds checked evidence and an honest decision to stop or keep looking." />
           <Claim title="It is not always the right tool" text="Tracing a Medicare correction through an 884-page rule, a search agent found 19 of 21 consequences; reading the whole record found 4 to 13." qualifier="Surety reads that kind of record in sections, and said it did not have enough evidence rather than overclaim." />
         </div>
