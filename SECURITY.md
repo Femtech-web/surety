@@ -61,6 +61,7 @@ This round targeted the final code and deployment.
 | Rate-limit storage | Growth of the SQLite table | Rows from clients who never return were never deleted. They are now pruned on every check (`test_s6d`). |
 | Dependencies | `pip-audit` (locked Python requirements), `pnpm audit` (web) | No known vulnerabilities (17 December 2026, evening). |
 | Browser security | Production response headers | CSP, HSTS, `nosniff`, framing denied, permissions policy. Checked by the acceptance script. |
+| Record downloads (added 18 December) | `GET /api/corpora/{name}/files` and `surety download` | Serves only the three registered public records; an upload key returns 404 (`test_uploaded_records_are_never_served`). Rate-limited to 20 an hour per client. The CLI refuses any path outside its target folder (`test_a_download_cannot_write_outside_its_folder`) and checks the files against the record's fingerprint. |
 | Model-call liveness | A stream the provider keeps alive without sending tokens (seen live: one IPPS reading stalled for about 100 minutes, because the read timeout never fired) | Every attempt now has deadlines, 15 minutes to the first token and 40 in total; it is then aborted and retried or failed, and charged as an estimate (`test_a_stream_kept_alive_without_an_answer_is_abandoned`). |
 
 ## Review by area
@@ -84,7 +85,7 @@ This round targeted the final code and deployment.
 The model takes no actions. Strategy choice, retirement, certification, refusal and escalation are pure functions of verified counts (`surety/assurance/policy.py`). A model cannot choose its next step, its budget, or what is written to the journal beyond its own answer text, which the journal stores as data.
 
 ### Cross-user data leakage
-- Uploads are content-addressed, never listed, and readable only through their key.
+- Uploads are content-addressed, never listed, never served by the record download, and readable only through their key.
 - Investigation ids are unguessable.
 - The response cache is keyed by investigation id, run and call. A new investigation never receives another's responses (`test_separate_investigations_never_share_responses`).
 

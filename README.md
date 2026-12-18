@@ -139,8 +139,11 @@ uv run surety verify web/public/recordings/nightshift-eu/events.jsonl corpora/ni
 uv run python scripts/build_results.py                   # regenerate every published figure
 uv run python scripts/acceptance.py https://surety-api.fly.dev https://surety-seven.vercel.app out.json
 
-# without cloning: check any receipt and its signature, offline, against the published key built into the CLI
-uvx --from git+https://github.com/Femtech-web/surety surety verify events.jsonl <record folder> --signature signature.json
+# without cloning: fetch a published replay and its record, then check it offline against the published key
+R=https://surety-seven.vercel.app/recordings/nightshift-eu
+curl -sO $R/events.jsonl -sO $R/signature.json
+uvx --from git+https://github.com/Femtech-web/surety surety download nightshift-eu        # the record's 77 documents, checked against their fingerprint
+uvx --from git+https://github.com/Femtech-web/surety surety verify events.jsonl nightshift-eu --signature signature.json
 ```
 
 **Integrity and authenticity are separate.**

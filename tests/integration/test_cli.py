@@ -49,3 +49,39 @@ def test_a_different_trusted_key_fails_the_signature_check(tmp_path, monkeypatch
     monkeypatch.chdir(tmp_path)
     assert verify("--public-key", public_of(load_private(new_private_key()))) == 1
     assert "FAIL  signature: signed by key 006fcc587e362b59, not the trusted key" in capsys.readouterr().out
+
+
+def serve(monkeypatch, client):
+    """Route the CLI's download through the test API."""
+    import io
+    from surety import cli
+    monkeypatch.setattr(cli.urllib.request, "urlopen", lambda url, timeout: io.BytesIO(client.get(url.removeprefix("http://api")).content))
+
+
+def test_a_hosted_record_downloads_and_matches_its_fingerprint(make_client, corpus_dir, tmp_path, monkeypatch, capsys):
+    from surety.corpus.corpus import Corpus
+    expected = Corpus.load(corpus_dir).sha256
+    serve(monkeypatch, make_client())
+    (tmp_path / "work").mkdir()
+    monkeypatch.chdir(tmp_path / "work")
+    assert main(["download", "acts", "--api", "http://api"]) == 0
+    assert Corpus.load(str(tmp_path / "work" / "acts")).sha256 == expected
+    assert "8 documents in acts" in capsys.readouterr().out
+
+
+def test_uploaded_records_are_never_served(client):
+    files = [{"path": "a.txt", "text": "A private clause that must not leak. " * 5}]
+    key = client.post("/api/corpora", json={"name": "private", "files": files}).json()["corpus"]
+    assert client.get(f"/api/corpora/{key}/files").status_code == 404
+    assert client.get("/api/corpora/unknown/files").status_code == 404
+
+
+def test_a_download_cannot_write_outside_its_folder(tmp_path, monkeypatch):
+    import io
+    from surety import cli
+    hostile = {"sha256": "x", "files": [{"path": "../escaped.txt", "text": "x"}]}
+    monkeypatch.setattr(cli.urllib.request, "urlopen", lambda url, timeout: io.BytesIO(json.dumps(hostile).encode()))
+    monkeypatch.chdir(tmp_path)
+    with pytest.raises(SystemExit, match="outside"):
+        main(["download", "acts", "--api", "http://api"])
+    assert not (tmp_path / "escaped.txt").exists()

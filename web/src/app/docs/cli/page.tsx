@@ -7,8 +7,11 @@ export default function Cli() {
   return (
     <DocPage eyebrow="API" title="CLI and Python" lead="Surety is a Python package. The hosted API is one way to run it; the CLI and the library run the same engine on your own key.">
       <H2>Install</H2>
-      <p>Without cloning, with <a className="link" href="https://docs.astral.sh/uv/">uv</a>: enough to verify a receipt, or to investigate your own files on your own key.</p>
-      <Code label="shell">{`uvx --from git+https://github.com/Femtech-web/surety surety verify events.jsonl <record folder> --signature signature.json
+      <p>Without cloning, with <a className="link" href="https://docs.astral.sh/uv/">uv</a>: enough to re-check any published investigation, or to investigate your own files on your own key.</p>
+      <Code label="shell">{`R=https://surety-seven.vercel.app/recordings/nightshift-eu
+curl -sO $R/events.jsonl -sO $R/signature.json
+uvx --from git+https://github.com/Femtech-web/surety surety download nightshift-eu    # the record, checked against its fingerprint
+uvx --from git+https://github.com/Femtech-web/surety surety verify events.jsonl nightshift-eu --signature signature.json
 uvx --from git+https://github.com/Femtech-web/surety surety investigate <folder> --task contradictions --budget 0.5`}</Code>
       <p>From a clone, with the test suite and the published records:</p>
       <Code label="shell">{`git clone https://github.com/Femtech-web/surety && cd surety
@@ -21,7 +24,8 @@ uv run surety investigate <folder> --task contradictions --budget 0.5
 uv run surety investigate <folder> --task change_impact --change-file change.md --budget 1.5
 uv run surety resume var/investigations/<id> <folder>          # continue an interrupted investigation
 uv run surety report var/investigations/<id> <folder>          # the report as JSON
-uv run surety verify events.jsonl <folder> [--signature signature.json] [--public-key <base64 or key file>]`}</Code>
+uv run surety verify events.jsonl <folder> [--signature signature.json] [--public-key <base64 or key file>]
+uv run surety download <record> [folder]                       # a hosted record's documents: sample-port-rules, nightshift-eu, ipps-fy2027`}</Code>
       <p>Investigations are written to <code>var/investigations/&lt;id&gt;/events.jsonl</code>. The journal is the state: stopping and resuming lose nothing.</p>
       <p><code>verify --signature</code> trusts the hosted deployment&apos;s published key, which is built into the CLI, so it works offline from any folder. To check receipts from your own deployment, pass its key with <code>--public-key</code>.</p>
       <H2>From Python</H2>

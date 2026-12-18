@@ -57,7 +57,7 @@ MAX_BODY_BYTES = int(os.environ.get("SURETY_MAX_BODY_BYTES", str(40 * 1024 * 102
 MAX_STREAMS = int(os.environ.get("SURETY_MAX_STREAMS", "200"))
 MAX_STREAM_SECONDS = 600  # clients reconnect from their cursor
 MAX_UPLOAD_STORE = int(os.environ.get("SURETY_MAX_UPLOAD_STORE_BYTES", str(800 * 1024 * 1024)))
-RATES = {"start": (20, 3600), "upload": (20, 3600), "verify": (60, 3600)}  # per window (seconds), per client; several judges may share one address
+RATES = {"start": (20, 3600), "upload": (20, 3600), "verify": (60, 3600), "download": (20, 3600)}  # per window (seconds), per client; several judges may share one address
 ID_RX = re.compile(r"^\d{8}-\d{6}-[0-9a-f]{32}$")
 
 
@@ -435,6 +435,20 @@ def create_app(manager: Manager | None = None, limiter: RateLimiter | None = Non
     def corpora():
         return [{"name": k, **{x: v.get(x) for x in ("description", "task", "question", "change", "documents", "tokens", "kind", "minutes")}}
                 for k, v in registered().items()]
+
+    @api.get("/api/corpora/{name}/files")
+    def corpus_files(name: str, request: Request):
+        """A registered record's documents, byte for byte, so its receipts can be re-checked without the repository."""
+        rl.check(client_of(request), "download")
+        entry = registered().get(name)
+        if not entry:
+            raise HTTPException(404, f"unknown corpus {name}")
+        corpus = Corpus.load(entry["path"], name)
+        files = []
+        for d in corpus.documents:
+            with open(os.path.join(entry["path"], d.path), encoding="utf-8") as fh:
+                files.append({"path": d.path, "text": fh.read()})
+        return JSONResponse({"name": name, "sha256": corpus.sha256, "documents": len(files), "files": files})
 
     @api.post("/api/corpora", status_code=201)
     def upload(req: UploadRequest, request: Request):

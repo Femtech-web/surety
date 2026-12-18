@@ -100,6 +100,7 @@ cd web && NEXT_PUBLIC_SURETY_API=http://localhost:8080 pnpm dev
 |---|---|
 | `GET /api/health` | Status, model id, build fingerprint (a hash of the engine source), per-run budget cap, remaining shared budget |
 | `GET /api/corpora` | Registered corpora. Uploads are never listed |
+| `GET /api/corpora/{name}/files` | A registered record's documents and fingerprint, for re-checking its receipts without the repository (`surety download`). Uploads are never served |
 | `POST /api/corpora` | Upload a record: `{name, files: [{path, text}]}`, text files only, up to ~3.5M tokens. Returns its key, which only the uploader receives |
 | `POST /api/investigations` | Start: `{corpus, task, question?, change?, budget_usd}`, with an optional `X-SubQ-Key` header. Returns `{id, control_token}` |
 | `GET /api/investigations/{id}/events?after=N` | Server-Sent Events. Resumes from any sequence number; a stream closes after 10 minutes and the client reconnects from its cursor |

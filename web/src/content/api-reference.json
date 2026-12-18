@@ -18,6 +18,15 @@
       "errors": []
     },
     {
+      "id": "corpora-files", "method": "GET", "path": "/api/corpora/{name}/files", "group": "Records",
+      "summary": "A registered record's documents, byte for byte, with its fingerprint, so its receipts can be re-checked without the repository. `surety download <name>` saves them to a folder and checks the fingerprint.",
+      "access": "Public, rate-limited (20 downloads per hour per client). Registered records only: uploaded records are never served.",
+      "params": [{"name": "name", "in": "path", "required": true, "description": "A record name from GET /api/corpora, such as nightshift-eu."}],
+      "response": {"name": "sample-port-rules", "sha256": "c412d6edf7c52ff9…", "documents": 5, "files": [{"path": "harbour-regulations.txt", "text": "…"}]},
+      "responseNotes": "sha256 is the corpus fingerprint every receipt of this record records in its first event. The Nightshift record is about 13 MB.",
+      "errors": [["404", "not a registered record (uploads included)"], ["429", "download rate limit"]]
+    },
+    {
       "id": "corpora-upload", "method": "POST", "path": "/api/corpora", "group": "Records",
       "summary": "Upload your own record as text files. Returns a key that only the uploader receives; use it as the corpus of an investigation.",
       "access": "Public, rate-limited (20 uploads per hour per client). The key is a capability: anyone holding it can start investigations of the record.",

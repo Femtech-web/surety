@@ -1,9 +1,13 @@
-"""surety investigate | resume | report | verify"""
+"""surety investigate | resume | report | verify | download"""
 from __future__ import annotations
 
 import argparse
 import json
+import os
+import re
 import sys
+import urllib.error
+import urllib.request
 
 from .corpus.corpus import Corpus
 from .engine.investigation import Spec
@@ -26,6 +30,29 @@ def _print_event(ev) -> None:
         print(f"[{ev.seq:03d}] {line()}", flush=True)
 
 
+def _download(api: str, record: str, folder: str) -> int:
+    """Fetch a hosted record's documents and check them against the fingerprint the receipts record."""
+    try:
+        with urllib.request.urlopen(f"{api.rstrip('/')}/api/corpora/{record}/files", timeout=300) as r:
+            data = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"surety: could not download {record}: HTTP {e.code} {e.reason}")
+    root = os.path.abspath(folder)
+    for f in data["files"]:
+        path = os.path.abspath(os.path.join(root, f["path"]))
+        if not path.startswith(root + os.sep):
+            raise SystemExit(f"surety: refusing {f['path']!r}, which is outside {folder}")
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8", newline="") as fh:
+            fh.write(f["text"])
+    got = Corpus.load(root).sha256
+    print(f"{len(data['files'])} documents in {folder}, fingerprint {got[:16]}")
+    if got != data["sha256"]:
+        print(f"the folder's fingerprint differs from the record's ({data['sha256'][:16]}): it holds other text files", file=sys.stderr)
+        return 1
+    return 0
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="surety", description="Whole-record investigation with verified evidence and honest stopping.")
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -40,7 +67,15 @@ def main(argv=None) -> int:
     v.add_argument("--signature", help="signature.json from the API; checks authenticity as well as integrity")
     v.add_argument("--public-key", help="the key to trust, in base64 or as a file such as docs/release/receipt-signing-key.json; "
                                         "defaults to the hosted deployment's published key")
+    d = sub.add_parser("download", help="download a hosted record's documents, to re-check its receipts without the repository")
+    d.add_argument("record", help="a record name from GET /api/corpora, such as nightshift-eu"); d.add_argument("folder", nargs="?")
+    d.add_argument("--api", default=os.environ.get("SURETY_API", "https://surety-api.fly.dev"))
     a = ap.parse_args(argv)
+
+    if a.cmd == "download":
+        if not re.fullmatch(r"[\w.-]+", a.record):
+            ap.error(f"not a record name: {a.record}")
+        return _download(a.api, a.record, a.folder or a.record)
 
     from . import app
     from .engine.report import build_report
