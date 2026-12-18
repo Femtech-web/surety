@@ -1,4 +1,4 @@
-# Context for the decision: prior art, competitors, domains
+# Context for the decision: prior art, related work, domains
 
 Date: 2026-12-16. These findings do not depend on the model runs; those are in RESULTS.md.
 
@@ -26,24 +26,16 @@ That combination is the possible contribution. It holds only if the experiments 
 
 ---
 
-## 2. Strongest competitors (READMEs read 2026-12-16; numbers are theirs)
+## 2. Related public work
 
-| Entry | What it shows | Ground truth | What it does not show |
-|---|---|---|---|
-| **SiliconSmith** | Firmware from whole vendor manuals (1.36M tokens), checked by an ARM compiler, an SVD verifier and Renode emulation; an anti-memorisation perturbed track. Reports 12/12, against BM25 6/12 and agentic retrieval 9/12. | Executable (emulator) | Repair budgets differ across arms |
-| **TieOut** | A whole pension-fund close (about 1.2M tokens) in one request. 21/21 cross-document exceptions tied (retrieval 10/21), 0/24 benign controls flagged, human approval, replay-tested correction rules. | Synthetic, self-built | Real data |
-| **Atropos Nightshift** | A self-feeding research loop over 77 EU acts (about 2.7M tokens). 27/30 planted contradictions, against 128K windows 2/30, BM25 0/30, and search told the subjects 24/30. Plants pre-registered by hash. | Planted in real law | Real, independently found issues |
-| **Elide** | Live app reading five 10-Ks per ticker. 15/15 dropped risk warnings verified, 4/4 still-active exposures traced to footnotes. | Real filings, self-labelled | Independent outcome verification |
-| Also | canon (81 real GitLab doc contradictions), polish-law-lean (all Polish statutes, court-matched defects), ArtPair (USPTO examiner ground truth), blindspot (Post Office Horizon exhibits) | mixed | |
+**Atropos Nightshift** read 77 EU acts (about 2.7M tokens) in one request and found 27 of 30 planted cross-act contradictions, against 2 of 30 for 128K windows and 0 of 30 for BM25. Its plants were pre-registered by hash. We later used its released benchmark as our holdout (`RESULTS-E.md`).
 
-**What none of them does.**
+**What we did not find in public work.**
 - Take a real change.
 - Trace it through several independently published documents.
 - Separate what must change from what must not.
 - Recompute the consequences.
 - Match them against what an authority later published, including in documents that never mention the change.
-
-**Our direct exposure.** Atropos already shows whole-read beating search 27 to 0 on cross-act contradictions. A "contradiction finder" entry would look derivative. A change-impact entry would not, if it wins on real data.
 
 ---
 
@@ -53,7 +45,7 @@ That combination is the possible contribution. It holds only if the experiments 
 |---|---|---|---|---|
 | **CMS payment rules** | Yes. One IPPS data error reached 5 separately published rules (IPPS, SNF, IPF, hospice, IRF). | **Yes**: five correction notices, paired original and corrected tables, executable rate relationships | Yes: the five rules total about 1.82M tokens, and the dependency is prose with no shared keywords | **Best proving ground found** |
 | Federal rules generally | Mostly local amendatory errors | Correction notices are small | Low | Weak |
-| Financial restatements (10-K and 10-K/A) | Yes (restated items ripple through statements and notes) | XBRL diffs could give cell-level truth (unverified) | One 10-K is usually under 400K tokens | Plausible; a rival (restatement-radar) exists |
+| Financial restatements (10-K and 10-K/A) | Yes (restated items ripple through statements and notes) | XBRL diffs could give cell-level truth (unverified) | One 10-K is usually under 400K tokens | Plausible; a similar public project exists |
 | Standards (HTML spec, 3GPP) | Yes | Follow-up fixes are sparse (HTML); 3GPP linked CRs unverified | HTML source is about 2M tokens | Thin ground truth |
 | Software, semantic merges | Yes | Scarce and local (STALE 1/834; SAM's 28 are local) | Mostly local | Weak |
 | Clinical guidelines and evidence | Yes | NICE surveillance decisions (unverified) | Moderate | Unexplored |

@@ -9,7 +9,7 @@
 SubQ Savant reads a whole document collection in one request. Surety turns its readings into an accountable investigation:<br>
 every quote check, estimate and decision to stop or refuse is deterministic, signed, and re-derivable offline with no model.
 
-[Live app](https://surety-seven.vercel.app) · [Two-minute live sample](https://surety-seven.vercel.app/new/?sample=1) · [A 2.89M-token investigation](https://surety-seven.vercel.app/investigations/nightshift-eu/) · [Verify a receipt](https://surety-seven.vercel.app/verify/) · [Docs](https://surety-seven.vercel.app/docs/) · [API reference](https://surety-seven.vercel.app/docs/api/)
+[Demo video](https://youtu.be/3aaYwFuV_V8) · [Live app](https://surety-seven.vercel.app) · [Two-minute live sample](https://surety-seven.vercel.app/new/?sample=1) · [A 2.89M-token investigation](https://surety-seven.vercel.app/investigations/nightshift-eu/) · [Verify a receipt](https://surety-seven.vercel.app/verify/) · [Docs](https://surety-seven.vercel.app/docs/) · [API reference](https://surety-seven.vercel.app/docs/api/)
 
 [![CI](https://github.com/Femtech-web/surety/actions/workflows/ci.yml/badge.svg)](https://github.com/Femtech-web/surety/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-3d5ccc)](LICENSE)
@@ -18,6 +18,10 @@ every quote check, estimate and decision to stop or refuse is deterministic, sig
 [![Receipts](https://img.shields.io/badge/receipts-re--derived%20in%20CI-18865a)](scripts/verify_recordings.py)
 [![Signing key](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsurety-api.fly.dev%2Fapi%2Fhealth&query=%24.signing_key_id&label=receipts%20signed%20by&color=18865a)](docs/release/receipt-signing-key.json)
 [![Live API build](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fsurety-api.fly.dev%2Fapi%2Fhealth&query=%24.build&label=live%20API%20build&color=4a4e55)](docs/release/checklist.md)
+
+<a href="https://youtu.be/3aaYwFuV_V8"><img src="docs/images/demo-thumbnail.png" width="760" alt="Every conflict Savant found across 2.89M tokens of EU law, at its real position. Watch the demo video." /></a>
+
+<sub>▶ Watch the demo (2 min): a walkthrough of the live product.</sub>
 
 </div>
 
@@ -92,7 +96,7 @@ Every figure comes from receipts and scorers in this repository. Full results, i
 - **Precision and stopping, not more recall.** Merging repeated reads at the same cost found 30 of 30, but included 2 reports matching no planted contradiction.
   - Merging with a "stop when nothing is new" rule stopped early in 61% (Nightshift) and 87% (Medicare) of orderings.
 - **It is not always the right tool.** Tracing a real Medicare correction through an 884-page rule, a search agent found 19 of 21 consequences, and whole-record reading found 4–13.
-  - Surety reads that kind of record in sections, and says when the evidence is not enough.
+  - Surety reads that kind of record in sections too, and says when the evidence is not enough. The final Medicare investigation found 19 of the 33 pages CMS corrected, then refused to sign off: its estimates said up to 83 more findings might remain.
 - **A better judge did not materialise.** A structured adversarial judge (six separate checks and a sceptical second reading) was measured no better than the default, at 5–8 times the cost, so the default stays. See [`docs/research/judges.md`](docs/research/judges.md).
 
 ## Architecture
@@ -144,7 +148,7 @@ Neither proves the model's outputs were genuine.
 
 ## Security and limitations
 
-[`SECURITY.md`](SECURITY.md) is an **internal** review in several rounds, not an external audit. The main limits:
+[`SECURITY.md`](SECURITY.md) is an **internal** review in three rounds, not an external audit. The main limits:
 
 - **Not a coverage guarantee.** Readings by one model can share a blind spot that no estimate sees.
 - **Semantic support is judged by a model,** and the judge does not separate change-impact findings well.

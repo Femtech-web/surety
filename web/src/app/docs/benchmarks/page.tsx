@@ -23,7 +23,7 @@ export default async function Benchmarks() {
       </List>
       <H2>Medicare IPPS FY 2027 (ipps-fy2027)</H2>
       <List>
-        <li><strong>What it is:</strong> the FY 2027 Medicare IPPS/LTCH final rule (FR Doc. 2026-15833), 884 pages, with 12 CMS web tables: 1.85M tokens as Savant counts them (the rule alone is about 1.55M).</li>
+        <li><strong>What it is:</strong> the FY 2027 Medicare IPPS/LTCH final rule (FR Doc. 2026-15833), 884 pages, with 12 CMS web tables: 1.85M tokens as Savant counts them with Surety&apos;s line numbers (1.55M without them, as the research experiments sent it).</li>
         <li><strong>Key:</strong> CMS&apos;s real post-publication correction notice (2026-19946): 24 groups of corrected locations over 33 pages, including one page we adjudicated as affected but not listed by CMS.</li>
         <li><strong>Credit:</strong> US federal government works, published in the Federal Register; public domain.</li>
         <li><strong>Caveat:</strong> &quot;wrong&quot; means &quot;not corrected by CMS&quot;. Some such pages plausibly depend on the corrected data.</li>

@@ -2,6 +2,10 @@
 
 Everything Surety claims rests on these experiments. They are kept in full, including the hypotheses that failed. Pre-registrations are in `prereg/` and machine-readable scores in `scores/`.
 
+The planning notes (`CONTEXT.md`, `RECOVERY.md`, `PIVOT.md`, `GAP-ANALYSIS.md`) commented on other competition projects by name. Those comments were removed before publication; the experiments, pre-registrations and scores are unchanged.
+
+Token counts in these documents are Savant's own counts of the record as the experiments sent it. Surety numbers every line so that quotes can be checked, which makes the same record larger: the Medicare record is 1.55M tokens here and 1.85M in Surety.
+
 ## The question
 
 What can an agent accomplish with SubQ Savant (a 4M-token context) that it otherwise could not accomplish reliably or economically?
@@ -18,7 +22,7 @@ What can an agent accomplish with SubQ Savant (a 4M-token context) that it other
 | D | **Open-ended** discovery of hidden downstream consequences, original and renamed (anti-memorisation) records, blinded | IPPS; 24 groups (21 keyword-free) | **Fail**: Codex agent 19/21 in all four runs; Savant whole-record 4–13/21 (run-to-run Jaccard 0.2); retrieval, Snap screening and the chunked dependency graph were all weaker | `RESULTS-D.md` |
 | D2–D4 | Savant loop; Savant completing the agent's list; Savant inside the Codex harness | Same | All fail their pre-registered bars | `RESULTS-D.md` |
 | — | A real finding along the way | CMS notice 2026-19946 | The official correction missed a restatement on p. 50393 (0.9916 → 0.9915 was corrected only on p. 50394). Confirmed by a blinded reviewer and a deterministic scan | `RESULTS-D.md` |
-| Gap analysis | What the field (about 190 entries) leaves undone | Competitor review | Nobody reports what an investigation **missed** or when it is safe to stop | `GAP-ANALYSIS.md` |
+| Gap analysis | What public Savant work (about 190 projects) leaves undone | Review of public projects | Nobody reports what an investigation **missed** or when it is safe to stop | `GAP-ANALYSIS.md` |
 | E | Can repeated investigations estimate what they missed, and does whole-record reading help? | IPPS (33 true pages); Nightshift holdout (30 planted, independently authored) | C1 calibration **fail**; C2 architecture **pass only where evidence is far apart** (holdout: whole reads 21–29/30 per read; windows 2/30; retrieval 0/30); C3 safety **pass** (no false certification). Policy v1 flaw recorded | `RESULTS-E.md` |
 
 ## What we can and cannot claim

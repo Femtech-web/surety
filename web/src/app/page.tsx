@@ -38,7 +38,7 @@ export default async function Home() {
             {featured ? <Link href={`/investigations/${featured.entry.slug}/`} className="btn h-11 px-5">Explore an investigation</Link> : null}
           </div>
           <p className="mt-5 text-[14px] text-fg-3">
-            New here? <Link href="/new/?sample=1" className="link">Run the two-minute sample</Link>, live on Savant, no key needed.
+            New here? <a href="https://youtu.be/3aaYwFuV_V8" className="link">Watch the demo</a> (2 min), or <Link href="/new/?sample=1" className="link">run the two-minute sample</Link>, live on Savant, no key needed.
           </p>
         </div>
 

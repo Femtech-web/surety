@@ -4,7 +4,7 @@ Date: 2026-12-16. Sources were read today unless marked otherwise.
 
 ## What Subquadratic says it is solving
 
-These are primary sources. The report in point 2 is co-authored by two of the judges.
+These are primary sources.
 
 1. **Savant launch post.**
    - Training uses "graph-based synthetic data generators that produce long documents with programmatically verifiable answers", where tasks "require the model to combine evidence spread across the whole context".
@@ -37,7 +37,6 @@ These are primary sources. The report in point 2 is co-authored by two of the ju
 | **Rollback-induced reflection** (arXiv 2609.18304, 2026) | When, where and what to keep on rollback. ALFWorld, ScienceWorld and GAIA gains over Reflexion and LATS | No dependency graph; invalidation is LLM-judged; environment checkpoints |
 | EditPropBench (2605.02083) | Whether edits propagate to dependent sentences | LLM editors fail on implicit dependencies |
 | Requirements change-impact analysis (ProReFiCIA, DRILS, TraceLLM) | LLM-assisted impact sets | Requirement lists, pairwise prompts |
-| Contest: Brian Seong, opencode-savant-memory | A shared append-only log for an agent team; Savant recall over the full log; hand-overs from full history; a write guard against stale overwrites. Reports the same score in 38% fewer steps on a seven-agent task | No dependency or invalidation model; a stale write is blocked by file timestamps, not meaning |
 
 **Conclusion.**
 - Invalidation, selective replay, compensation and provenance are not new.
@@ -55,7 +54,7 @@ If Savant's whole-record reading is more precise than a frontier search agent an
 
 **Proof.** Replay real changes whose consequences an independent authority published later. The CMS cascade (five rules, one data error) is the first such case.
 
-**Use beyond the contest.**
+**Use beyond this project.**
 - Teams maintaining interconnected rulebooks, policy sets and calculation packs.
 - Long-running agent teams that need to recover from a wrong early assumption without starting over. The second is the Subquadratic roadmap item.
 

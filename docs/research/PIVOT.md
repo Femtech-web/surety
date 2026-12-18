@@ -29,12 +29,7 @@ Date: 2026-12-17. Everything below was measured or read here, from the released 
 3. **Agent work reaches Savant scale only as multi-run fleets or memory haystacks.** Both fall in categories the brief excludes:
    - evaluation and observability (Raven-1, LangChain, Dec 16);
    - generic memory (LongMemEval-V2).
-4. **The space is already occupied in the competition:**
-   - BlastRadius: whole-repo blast radius, then repair until tests go RED → GREEN;
-   - agent-autopsy: forensic audit of multi-day, multi-agent campaigns in one request;
-   - sg-evidence: why a conclusion changed across revisions;
-   - recollect: auditing agent memory against its trace;
-   - context-fidelity: recall over compacted sessions.
+4. **Public Savant projects already cover agent histories:** whole-repository impact with repair, forensic review of multi-agent campaigns, why a conclusion changed across revisions, auditing agent memory against its trace, and recall over compacted sessions.
 5. **Our own B1, B2 and C results fit this pattern.**
    - In long natural records with explicit structure, a frontier search agent matches Savant's accuracy.
    - Savant adds nothing when it assists that agent (C, A3).
@@ -48,7 +43,7 @@ Date: 2026-12-17. Everything below was measured or read here, from the released 
   - Registry-linked trial publications carry IDs and acronyms that make the task trivial, unless they are masked, which makes it constructed.
   - Wire-copy corpora (METER) are small, and n-gram methods already solve verbatim reuse.
 - **The natural formulation, study linking, decomposes into per-document fingerprints** (N, sites, dates, arms) followed by matching. A short-context extract-then-match pipeline is a strong specialised baseline, so long context is unlikely to be binding.
-- **Adjacent entries already exist:** cross-examine (contradiction and duplicate graph), contra, and retraction-reader.
+- **Adjacent public projects already exist:** contradiction and duplicate graphs, and retraction reading.
 - **Assessment:** not a better bet than the direction we are leaving.
 
 ## 4. The one regime nothing has tested

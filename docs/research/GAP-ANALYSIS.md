@@ -1,34 +1,34 @@
-# Contextmaxxing gap analysis: what the field establishes, what it leaves open, and our alternative
+# Gap analysis: what public Savant work establishes, what it leaves open, and our alternative
 
-Date: 2026-12-17. Method: the Landfall reasoning. Ask what the host most needs, what the field already proves, and what still stands between the host's technology and organisations relying on it.
+Date: 2026-12-17. Method: ask what Subquadratic most needs, what public work with Savant already shows, and what still stands between Savant and organisations relying on it.
 
 ## 1. What the field collectively establishes
 
-About 190 public entries. I read about 40 closely, including SiliconSmith, TieOut, BlastRadius, NegSpace, Agent Autopsy, Deal Proof and Elide, plus the memory and orchestration projects.
+About 190 public projects. I read about 40 closely, across code, firmware, finance, data rooms, law, science, agent memory and orchestration.
 
-| Capability | Status | Examples |
-|---|---|---|
-| One cached request over a whole corpus, returning structured JSON | **Commodity.** Shown in every domain: code, firmware manuals, finance, data rooms, law, science, agent histories and incidents. | BlastRadius 834K, NegSpace 2.85M, SiliconSmith 1.36M, Elide 2.31M, Deal Proof 2.07M, agent-autopsy multi-million |
-| Deterministic gates on model output (quotes, line spans, numbers, certificates) | **Standard in the strong entries** | contextmax-evidence-gate, Warrant certificates, TieOut's golden-blind verifier, agent-autopsy, sg-evidence |
-| Executable closure | **Shown in code and firmware** | Tests going RED → GREEN (BlastRadius, NegSpace, patchcite); compile, held-out SVD and emulator boot (SiliconSmith); amounts that tie (TieOut) |
-| Prefix-cache economics for iterative loops | **Well understood:** 99%+ reuse and about $0.03 per pass at 2–3M tokens | NegSpace lenses, Blackbox branches, Elide follow-ups |
-| Snap as a cheap typed gate | **Emerging** | SiliconSmith invariants, NegSpace and Remand triage, Blackbox entailment |
-| Whole-history memory for agents | **Crowded** | context-fidelity recall MCP, opencode-savant-memory, CORTEX harness, Nightshift, uncompact |
+| Capability | Status |
+|---|---|
+| One cached request over a whole corpus, returning structured JSON | **Commodity.** Shown in every domain, at 0.8M to several million tokens. |
+| Deterministic gates on model output (quotes, line spans, numbers, certificates) | **Standard in the strongest projects** |
+| Executable closure | **Shown in code, firmware and ledgers**: tests going red to green, compilation and emulation, amounts that tie |
+| Prefix-cache economics for iterative loops | **Well understood:** 99%+ reuse and about $0.03 per pass at 2–3M tokens |
+| Snap as a cheap typed gate | **Emerging** |
+| Whole-history memory for agents | **Crowded** |
 
 ## 2. What the field leaves incomplete
 
-1. **The proof is self-constructed.**
-   - Nearly every headline result uses items the author planted (NegSpace 12, Deal Proof 24 chains, Nightshift 30, agent-autopsy 8, Blackbox and TieOut synthetic corpora).
-   - The comparisons are against weak baselines: BM25 top-k, or a 15-turn grep agent at 128K.
-   - Almost nobody tests against a strong frontier agent on natural ground truth.
-   - We did: on a real 1.55M-token federal rule, a Codex agent found 19 of 21 hidden consequences against Savant's 4–13.
+1. **The proof is mostly self-constructed.**
+   - Most headline results use items their authors planted or synthetic corpora. Nightshift, which we later used as our holdout, is one of them.
+   - The usual baselines are BM25 top-k or a short grep agent at 128K.
+   - Few test against a strong frontier agent on natural ground truth.
+   - We did: on a real federal rule with its tables (1.55M tokens), a Codex agent found 19 of 21 hidden consequences against Savant's 4–13.
    - **The field's evidence does not tell an organisation whether Savant will work on its own task.**
 2. **Nobody reports what was missed.**
    - Every entry reports what it found. None estimates what it did not find.
    - A single Savant read silently returns a different ~20% subset each time: Jaccard 0.19–0.23 between repeated reads, in our runs.
    - On planted benchmarks this is invisible, because recall is computed against the author's few items. In production there is no key at all, so a reviewer cannot tell 10 findings out of 12 from 10 out of 40.
-   - Deal Proof merges repeated reads, which is the right instinct, but it does not estimate what remains.
-3. **Snapshots rather than lifecycles.** Entries audit a frozen corpus once. The consequential loop is almost absent: a change arrives, find what it touches, fix it, prove the rest unchanged, re-certify. BlastRadius (code) and TieOut (human-approved ledger) are partial exceptions.
+   - Merging repeated reads is the right instinct, but merging alone does not estimate what remains.
+3. **Snapshots rather than lifecycles.** Entries audit a frozen corpus once. The consequential loop is almost absent: a change arrives, find what it touches, fix it, prove the rest unchanged, re-certify. A few code and ledger projects are partial exceptions.
 4. **Everyone rebuilds the same plumbing**, with no shared contract: corpus packers, cache keys, quote gates, cost receipts, token-rate lease limiters, stall retries.
 5. **Nobody routes by evidence.** No entry assigns each step to deterministic code, Snap, Savant or an agent based on measured performance. Subquadratic's own roadmap describes exactly this division of labour ("Savant can manage long-term context… allowing other models to focus on specialized reasoning and execution"; Savant–Snap integration).
 
@@ -50,7 +50,7 @@ About 190 public entries. I read about 40 closely, including SiliconSmith, TieOu
 - The barrier is not capability demos; there are about 190 of those. It is **assurance**: "did the read cover everything that matters, and how do I know when I'm done?"
 - The field answers with quote gates, which prove that what was found is real. Nobody answers the harder question of how much was not found.
 
-That points to a genuinely different opportunity. It is not a combination of competitor features.
+That points to a genuinely different opportunity. It is not a combination of existing projects' features.
 
 ### Recommended alternative: completeness assurance for whole-record review
 
@@ -75,18 +75,12 @@ That points to a genuinely different opportunity. It is not a combination of com
 
 **Snap's role.** Typed same-item decisions (deduplicating findings across reads with a choice question) and stop/continue/escalate routing. This is the work Snap is built for: cheap, fast, structured.
 
-**The Crux principles:**
+**Design principles:**
 - deterministic code for clustering, quote checks, estimators and receipts;
 - specialised models for reading (Savant), typed decisions (Snap) and targeted search (an agent, only when the estimate says coverage is short);
 - composable stages with JSON in and out;
 - strict structured outputs;
 - measured cost and latency per pass and per certificate.
-
-**Fit to the prizes:**
-- **Document Intelligence:** whole-record review with quantified completeness.
-- **Agent Workflow:** an autonomous read–estimate–escalate–certify loop.
-- **Grand Prize:** it addresses the main obstacle to enterprise adoption, and serves the host's own goal.
-- **Infrastructure:** it wraps any Savant application. Cascade, Deal Proof-style data rooms and code audits can all call it.
 
 **Preliminary evidence from data we already have**, with ground truth of 24 groups:
 
@@ -114,5 +108,5 @@ That points to a genuinely different opportunity. It is not a combination of com
   - Savant's part beyond the deterministic sweep is unproven.
   - **Not ready.**
 - **Division-of-labour release integrity:** an agent discovers, Savant re-verifies the full inventory cheaply, Snap routes. It is supported by B1, B2 and C, where Savant matched frontier agents at about 1–2% of the cost, but its value is mainly economic.
-- **Generic evaluation or qualification harnesses.** Adjacent to Raven-1, subq-bench and subq-savant-check. Rejected as unoriginal.
+- **Generic evaluation or qualification harnesses.** Adjacent to existing evaluation tools. Rejected as unoriginal.
 - **More memory or orchestration.** Crowded (section 1).
