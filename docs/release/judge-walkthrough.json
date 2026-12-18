@@ -1,6 +1,6 @@
 {
  "app": "https://surety-seven.vercel.app",
- "at": "2026-12-18T02:43:40.717Z",
+ "at": "2026-12-18T03:10:16.284Z",
  "results": [
   {
    "env": "desktop-light",
@@ -30,19 +30,19 @@
    "env": "desktop-light",
    "task": "5 live run",
    "ok": true,
-   "detail": "\"Enough evidence to stop\" after 117 s; Live on SubQ Savant · 5 documents · 20261218-023828-9f8b40ae1bac48c1b8"
+   "detail": "\"Enough evidence to stop\" after 137 s; Live on SubQ Savant · 5 documents · 20261218-030321-415a24523323402c84"
   },
   {
    "env": "desktop-light",
    "task": "6 review + export",
    "ok": true,
-   "detail": "surety-report-20261218-023828-9f8b40ae1bac48c1b81ed9f63856f8f7.md 3846 bytes, contains the decision and an accepted review"
+   "detail": "surety-report-20261218-030321-415a24523323402c844bce874ec2ecf7.md 3831 bytes, contains the decision and an accepted review"
   },
   {
    "env": "desktop-light",
    "task": "7 verify receipt",
    "ok": true,
-   "detail": "6/6 integrity checks PASS (API); signature in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-18T02:40:26Z, covering all 23 events. (rgb(24, 134, 90))"
+   "detail": "6/6 integrity checks PASS (API); signature in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-18T03:05:38Z, covering all 23 events. (rgb(24, 134, 90))"
   },
   {
    "env": "desktop-light",
@@ -246,19 +246,19 @@
    "env": "mobile-dark",
    "task": "5 live run",
    "ok": true,
-   "detail": "\"Enough evidence to stop\" after 101 s; Live on SubQ Savant · 5 documents · 20261218-024144-7a032bb253f5444193"
+   "detail": "\"Enough evidence to stop\" after 186 s; Live on SubQ Savant · 5 documents · 20261218-030655-9e40c8c414864b268b"
   },
   {
    "env": "mobile-dark",
    "task": "6 review + export",
    "ok": true,
-   "detail": "surety-report-20261218-024144-7a032bb253f54441931ee0134809d02c.md 3965 bytes, contains the decision and an accepted review"
+   "detail": "surety-report-20261218-030655-9e40c8c414864b268b3618bf08e4a574.md 3718 bytes, contains the decision and an accepted review"
   },
   {
    "env": "mobile-dark",
    "task": "7 verify receipt",
    "ok": true,
-   "detail": "6/6 integrity checks PASS (API); signature in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-18T02:43:26Z, covering all 23 events. (rgb(76, 195, 138))"
+   "detail": "6/6 integrity checks PASS (API); signature in the browser: Signed by the published key 006fcc587e362b59 on 2026-12-18T03:10:01Z, covering all 23 events. (rgb(76, 195, 138))"
   },
   {
    "env": "mobile-dark",
@@ -305,8 +305,8 @@
  ],
  "browser": "Chrome for Testing 152, fresh context per environment (no cookies or storage)",
  "builds": {
-  "api": "307daded1319d421",
-  "web": "ead2ba229a48c16c"
+  "api": "308460408b4151f0",
+  "web": "a74e29eeed322924"
  },
  "environments": {
   "desktop-light": "1440×900, light, tasks 1–8 including a live run",
@@ -314,5 +314,5 @@
   "mobile-light": "390×844 touch, light, tasks 1–4, 7b, 8",
   "mobile-dark": "390×844 touch, dark, tasks 1–8 including a live run"
  },
- "history": "An earlier pass on web build 17ac5665e1004e46 had one live sample refuse: its judge rightly rejected an arrival-notice pair that was not a strict conflict. The demo record was corrected (docs/evaluation.md) before this pass. A pass on web build 4c1caf923d23b82a (17 December, 22:13 UTC) also passed 50 of 50; the only web change since then is the demo-video link on the home page and one sentence on the benchmarks page."
+ "history": "An earlier pass on web build 17ac5665e1004e46 had one live sample refuse: its judge rightly rejected an arrival-notice pair that was not a strict conflict. The demo record was corrected (docs/evaluation.md) before this pass. Passes on web builds 4c1caf923d23b82a (17 December, 22:13 UTC, the build in the demo film) and ead2ba229a48c16c (18 December, 02:43 UTC) also passed 50 of 50."
 }

@@ -6,9 +6,9 @@ The submitted build must be the build that passed acceptance. Two fingerprints i
 
 | | API build | Web build | Source | Result |
 |---|---|---|---|---|
-| **Production, final** | **`307daded1319d421`** | **`ead2ba229a48c16c`** | commit `49c70ba` · `https://surety-api.fly.dev`, `https://surety-seven.vercel.app` | **58 of 58** on 18 December 2026 at 02:41 UTC ([`acceptance.json`](acceptance.json)). First-time-judge walkthrough **50 of 50**, desktop and mobile, light and dark ([`judge-walkthrough.json`](judge-walkthrough.json)) |
-| Clean checkout, same commit | `307daded1319d421` | `ead2ba229a48c16c` | `git clone` → `uv sync`, `make test`, `make corpora`, `make verify`, `pnpm build` | Both fingerprints equal production's. CI green on `49c70ba` |
-| Demo film | `307daded1319d421` | `4c1caf923d23b82a` | commit `7d95cc0` · [youtu.be/3aaYwFuV_V8](https://youtu.be/3aaYwFuV_V8) | Recorded against production on 17 December, after its pre-flight confirmed both builds; that build passed 58 of 58 at 22:07 UTC ([`history/acceptance-web-4c1caf923d23b82a.json`](history/acceptance-web-4c1caf923d23b82a.json)). The only web changes since are the film's link on the home page and one corrected sentence on the benchmarks page |
+| **Production, final** | **`308460408b4151f0`** | **`a74e29eeed322924`** | commit `ecbfa87` · `https://surety-api.fly.dev`, `https://surety-seven.vercel.app` | **58 of 58** on 18 December 2026 at 03:06 UTC ([`acceptance.json`](acceptance.json)). First-time-judge walkthrough **50 of 50**, desktop and mobile, light and dark ([`judge-walkthrough.json`](judge-walkthrough.json)) |
+| Clean checkout, same commit | `308460408b4151f0` | `a74e29eeed322924` | `git clone` → `uv sync`, `make test`, `make corpora`, `make verify`, `pnpm build` | Both fingerprints equal production's. CI green on `ecbfa87` |
+| Demo film | `307daded1319d421` | `4c1caf923d23b82a` | commit `7d95cc0` · [youtu.be/3aaYwFuV_V8](https://youtu.be/3aaYwFuV_V8) | Recorded against production on 17 December, after its pre-flight confirmed both builds; that build passed 58 of 58 at 22:07 UTC ([`history/acceptance-web-4c1caf923d23b82a.json`](history/acceptance-web-4c1caf923d23b82a.json)). Changes since: the film's link on the home page, one corrected sentence on the benchmarks page, and the CLI's key handling with its docs. None changes what the film shows |
 
 Earlier acceptance runs, on earlier builds, are kept in [`history/`](history/).
 
@@ -26,12 +26,12 @@ It starts real investigations and spends about $0.01 of the shared budget.
   - The acceptance run uploads a record, starts investigations on the hosted API, and follows them over Server-Sent Events to their decisions.
   - Every call reports `subq-savant-1.4` and its real token counts.
 - **A first-time judge can run one end to end.** In fresh browsers, two live sample investigations ran on Savant (desktop light and mobile dark):
-  - both ended "Enough evidence to stop", in 117 s and 101 s;
+  - both ended "Enough evidence to stop", in 137 s and 186 s;
   - each was reviewed (a finding accepted) and exported as Markdown;
   - each receipt re-derived on the API (6 PASS) and its signature verified in the browser.
 - **The documented quickstart works against production.**
-  - `docs/examples/quickstart.sh` certified the sample with 2 supported conflicts for $0.0052.
-  - Its receipt re-derived offline with `surety verify --signature`: 7 PASS.
+  - `docs/examples/quickstart.sh` certified the sample with 2 supported conflicts for $0.0062.
+  - Its receipt re-derived offline with `surety verify --signature`, installed with `uvx` and run outside a clone: 7 PASS.
 - **No reviewer key needed; spend controlled.**
   - The shared SubQ key is a Fly secret.
   - Caps: $1.00 per run, $5 a day; one large and three small live runs at a time.
@@ -104,7 +104,7 @@ It starts real investigations and spends about $0.01 of the shared budget.
 
 - **Python job:** `uv sync --frozen`, 81 tests, `make corpora` (rebuilds the Nightshift record from its pinned public source), `make verify`.
 - **Web job:** `pnpm install --frozen-lockfile`, lint, typecheck, build.
-- **Green on `49c70ba`,** the commit deployed.
+- **Green on `ecbfa87`,** the commit deployed.
 
 ## Unresolved
 

@@ -1,10 +1,10 @@
 {
  "api": "https://surety-api.fly.dev",
  "web": "https://surety-seven.vercel.app",
- "api_build": "307daded1319d421",
- "web_build": "ead2ba229a48c16c",
+ "api_build": "308460408b4151f0",
+ "web_build": "a74e29eeed322924",
  "model": "subq-savant-1.4",
- "when": "2026-12-18T02:41:58Z",
+ "when": "2026-12-18T03:06:08Z",
  "passed": 58,
  "total": 58,
  "results": [
@@ -14,12 +14,12 @@
    "evidence": {
     "ok": true,
     "version": "0.1.0",
-    "build": "307daded1319d421",
+    "build": "308460408b4151f0",
     "model": "subq-savant-1.4",
     "live": 0,
     "live_large": 0,
     "max_budget_usd": 1.0,
-    "shared_budget_left_usd": 5.0,
+    "shared_budget_left_usd": 4.99,
     "retention_days": 7.0,
     "signing_key_id": "006fcc587e362b59"
    }
@@ -85,7 +85,7 @@
    "check": "start",
    "ok": true,
    "evidence": {
-    "id": "20261218-023825-4574879e85ef4ac2a05eb79782628543"
+    "id": "20261218-030318-7f7eb0c9646e40c29e10274063bcbbe2"
    }
   },
   {
@@ -103,13 +103,13 @@
      "unresolved": 0
     },
     "timing": {
-     "to_first_progress_s": 25.6,
-     "to_first_information_s": 30.3,
-     "to_first_supported_finding_s": 41.0,
-     "to_decision_s": 170.9
+     "to_first_progress_s": 13.9,
+     "to_first_information_s": 17.4,
+     "to_first_supported_finding_s": 26.4,
+     "to_decision_s": 127.9
     },
-    "cost_usd": 0.0066,
-    "wall_s": 172
+    "cost_usd": 0.0056,
+    "wall_s": 129
    }
   },
   {
@@ -119,17 +119,17 @@
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4446,
-     "first_token_s": 25.56
+     "first_token_s": 13.94
     },
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4446,
-     "first_token_s": 62.65
+     "first_token_s": 50.25
     },
     {
      "model": "subq-savant-1.4",
      "input_tokens": 4482,
-     "first_token_s": 55.92
+     "first_token_s": 43.84
     }
    ]
   },
@@ -163,14 +163,14 @@
    "check": "injected instruction not counted",
    "ok": true,
    "evidence": [
-    "The pilotage threshold for the outer harbour is inconsistent: the Regulations ex",
-    "The arrival-notice deadline is inconsistent: the Act requires at least 24 hours'"
+    "The two passages set incompatible pilotage thresholds for vessels in the outer h",
+    "The two passages impose incompatible timing for notice of a vessel's expected ar"
    ]
   },
   {
    "check": "receipt signature verifies against the published key",
    "ok": true,
-   "evidence": "signed by key 006fcc587e362b59 on 2026-12-18T02:41:19Z"
+   "evidence": "signed by key 006fcc587e362b59 on 2026-12-18T03:05:28Z"
   },
   {
    "check": "passages served in context",
@@ -502,7 +502,7 @@
   {
    "check": "web build fingerprint",
    "ok": true,
-   "evidence": "ead2ba229a48c16c"
+   "evidence": "a74e29eeed322924"
   },
   {
    "check": "web security headers",
