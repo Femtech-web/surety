@@ -19,11 +19,38 @@ Neither method knew what it had missed. Each missed different pairs, and Surety 
 | BM25 retrieval (Nightshift's committed run) | 0 | — | — | 10 calls |
 | Merging the first five whole reads ($0.46) | 30 | the same 16 mis-cited reports; none a genuine extra contradiction | $0.46 | none; "stop when nothing is new" stops with items missing in 61% of orderings |
 | **Surety v2.2** | **29** (missed P29) | 0 supported findings outside the key | $0.48; 6 calls; 17.3M input tokens (14.4M cached), 93K output; 24 min | estimates and fixed rules, re-derivable from the signed receipt; they put 0 remaining, one short |
-| **Codex search agent, run 1** | **23** (missed P07, P08, P10, P18, P20, P22, P28) | 0 | 43 commands; 7.08M input tokens (6.57M cached), 30K output plus 14K reasoning; about 34 min awake | its searches stopped producing candidates; no estimate |
-| **Codex search agent, run 2** | **29** (missed P18) | 0 | 32 commands; 4.83M input tokens (4.37M cached), 24K output plus 9K reasoning; about 31 min awake | the same |
+| **Codex search agent, run 1** | **23** (missed P07, P08, P10, P18, P20, P22, P28) | 0 | 43 commands; 7.08M input tokens (6.57M cached), 30K output including 14K reasoning; about $1.98 at API list prices; about 34 min awake | its searches stopped producing candidates; no estimate |
+| **Codex search agent, run 2** | **29** (missed P18) | 0 | 32 commands; 4.83M input tokens (4.37M cached), 24K output including 9K reasoning; about $1.59 at API list prices; about 31 min awake | the same |
 
-- **Not compared on equal terms:** the Experiment E reads were told that passages had been edited; Surety and Codex were not. Codex ran on a ChatGPT subscription, so its cost is given in tokens, not dollars.
+- **Not compared on equal terms:** the Experiment E reads were told that passages had been edited; Surety and Codex were not. Codex ran on a ChatGPT subscription; its dollar figures are API-equivalent estimates (below).
 - **Quotes:** Codex 46 of 46 and 58 of 58 at the cited lines, by both `h_bench` and Surety's quote check. Savant's whole reads sometimes cite the wrong line; Surety's quote check rejects those before anything is counted, which is why its supported set had none.
+
+## Cost estimate
+
+The pre-registration reported Codex's effort in tokens only, because the runs used a ChatGPT subscription. This API-equivalent estimate was added after scoring, and changes no pre-registered measure.
+
+**Codex's token counts.** Each run reports one cumulative usage record (`turn.completed` in `codex-*.events.jsonl`).
+- In Codex's `TokenUsage` ([`codex-rs/protocol/src/protocol.rs`](https://github.com/openai/codex/blob/main/codex-rs/protocol/src/protocol.rs)), cached input is part of `input_tokens`: `non_cached_input()` is `input_tokens - cached_input_tokens`.
+- Reasoning tokens are counted as part of output, as the Responses API reports them (see the caveats below).
+- Neither run wrote to the cache (`cache_write_input_tokens` 0).
+
+**Prices.** `gpt-6.1-sol`, standard tier, per 1M tokens ([announcement](https://openai.com/index/introducing-gpt-6-1-sol/), [pricing](https://developers.openai.com/api/docs/pricing)):
+
+| Rate | Input | Cached input | Output |
+|---|---|---|---|
+| Up to 272K input tokens per request | $2.00 | $0.10 | $10.00 |
+| Above 272K input tokens, applied to the whole request | $4.00 | $0.20 | $15.00 |
+
+| Run | Non-cached input | Cached input | Output | At short-context rates | If every request were long-context |
+|---|---|---|---|---|---|
+| 1 | 510,289 | 6,571,233 | 29,988 | **$1.98** ($1.02 + $0.66 + $0.30) | $3.81 |
+| 2 | 456,471 | 4,369,904 | 23,921 | **$1.59** ($0.91 + $0.44 + $0.24) | $3.06 |
+
+**Caveats.**
+- The usage is cumulative, so how many requests passed 272K input tokens is not known. The API cost lies between the two columns.
+- Codex's source does not itself show that reasoning is inside `output_tokens`. If reasoning were billed on top, add $0.14 (run 1) and $0.09 (run 2).
+- Requests that timed out while the host slept appear in no usage record. Any that were processed anyway would add to the figure.
+- These are list prices for this agent and configuration, not what the subscription cost. Other agents, models and settings will differ.
 
 ## What the agent did
 

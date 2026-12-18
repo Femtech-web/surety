@@ -111,13 +111,15 @@ Every figure comes from receipts and scorers in this repository. Full results, i
 | Decision to stop | Fixed, published rules that can also refuse | When its searches stopped finding candidates | In principle, with rules written for it |
 | Re-checkable offline, without a model | Every quote check, estimate and decision | Its quotes | Partly: its reasoning is a transcript, not recomputable state |
 | Signed receipt | Hash-chained journal with an Ed25519 signature | None | If built |
-| Measured cost | $0.48 | Not priced (subscription); 4.8M and 7.1M input tokens, mostly cached | — |
+| Cost | $0.48, as billed | About $1.59 and $1.98 at API list prices, estimated from its token counts | — |
 | Duration | 24 min | About 31 and 34 min, excluding time the host slept | — |
+
+Codex ran on a ChatGPT subscription. Its cost here is an API-equivalent estimate at `gpt-6.1-sol` list prices; the method is in [Experiment F](docs/research/RESULTS-F.md#cost-estimate).
 
 **What the comparison establishes**
 - **Surety matched the strongest search-agent result.** Both found 29 of 30 with nothing outside the answer key.
 - **It adds what discovery alone does not provide:** a statistical estimate of what may remain, a deterministic stopping policy, and a signed receipt anyone can re-derive offline. The tested agent had none of these. An agent could be built to add them, as the last column notes.
-- **Savant's repeated whole-record reasoning is what makes this affordable.** The estimate comes from how several full readings overlap. Savant makes each reading of 2.89M tokens after the first about $0.04, so four readings and two support judgements cost $0.48. For the agent tested here, an extra pass was a new run of 4.8M–7.1M tokens and about half an hour; other agents and configurations will differ.
+- **Savant's repeated whole-record reasoning is what makes this affordable.** The estimate comes from how several full readings overlap. Savant makes each reading of 2.89M tokens after the first about $0.04, so four readings and two support judgements cost $0.48. For the agent tested here, an extra pass was a new run of about half an hour and $1.60–$2.00 at API list prices; other agents and configurations will differ.
 - **The approaches are complementary.** Surety's run did not find P29, and neither agent run found P18; together they found all 30. The agent's first run also set aside 7 pairs it read as compatible limits: acknowledging an alert within 4 hours also meets a 72-hour limit. An independent search agent is a natural second method for Surety's estimates.
 - **Scope.** One benchmark, two agent runs and one agent configuration, and a stop remains a reasoned decision rather than a guarantee (above). The method, isolation audit and deviations are in [Experiment F](docs/research/RESULTS-F.md).
 

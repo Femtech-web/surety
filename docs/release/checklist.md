@@ -12,7 +12,7 @@ The submitted build must be the build that passed acceptance. Two fingerprints i
 
 Earlier acceptance runs, on earlier builds, are kept in [`history/`](history/).
 
-**Release frozen on 18 December 2026 as tag `v1.0.0`.** It serves exactly the production builds above; commits after `d4b4930` changed documentation only.
+**Release frozen on 18 December 2026 as tag `v1.0.0`.** It serves exactly the production builds above; commits after `d4b4930` changed documentation only. Tag `v1.0.1` adds the API-equivalent cost of the Codex baseline to the documentation.
 
 **Freeze.** Any change to `surety/` changes the API build, and any change to `web/src`, `web/public` or the web configuration changes the web build. Documentation outside `web/` (this file, `README.md`, `docs/`) changes neither. After any redeploy, re-run:
 
