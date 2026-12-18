@@ -29,7 +29,8 @@ KEY = os.path.join(ROOT, "eval", "keys", "nightshift-eu", "placement.json")
 EXP_E = os.path.join(ROOT, "eval", "data", "exp-e", "nightshift")
 MERGED_READS = 5  # the five reads merged at matched cost in docs/evaluation.md
 CONTEXT = 5
-SYSTEM = ("/usr/", "/bin/", "/sbin/", "/opt/", "/dev/null", "/dev/stdin", "/dev/stdout", "/dev/stderr", "/System/", "/Library/")
+# Anything that reaches outside the workspace: home or temporary folders, parent directories, system configuration, network tools.
+OUTSIDE = re.compile(r"/Users|/private|(?<![\w.])/tmp|~/|\.\./|/etc/|/var/|https?://|\bcurl\b|\bwget\b|\bpip\b|\bssh\b|\bnc\b|find /|ls /|cd /|\bgit\b")
 
 
 def classify(finding, items):
@@ -74,12 +75,10 @@ def effort(events_path, workspace):
         if it.get("type") == "command_execution":
             cmd, out = it.get("command") or "", it.get("aggregated_output") or ""
             commands.append(cmd)
-            for p in re.findall(r"(?<![\w.])(/[\w.@~+-][^\s'\"`;|&<>()]*)", cmd):
-                if not (p.startswith(workspace) or p.startswith(SYSTEM) or p in ("/bin/zsh",)):
-                    outside.append(p)
+            outside += [cmd[max(0, m.start() - 40):m.end() + 40] for m in OUTSIDE.finditer(cmd)]
             denied += "Operation not permitted" in out
             network += bool(re.search(r"Could not resolve host|Network is unreachable|curl |wget |pip install", cmd + out))
-    return {"usage": usage, "items": kinds, "tool_calls": sum(v for k, v in kinds.items() if k not in ("agent_message", "reasoning")),
+    return {"usage": usage, "items": kinds, "tool_calls": sum(v for k, v in kinds.items() if k not in ("agent_message", "reasoning", "error")),
             "commands": len(commands), "paths_outside_workspace": sorted(set(outside)), "denied_operations": denied,
             "network_attempts": network, "stream_errors": errors}
 

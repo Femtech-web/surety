@@ -1,0 +1,242 @@
+{
+ "runs": {
+  "codex-1": {
+   "found": 23,
+   "of": 30,
+   "found_ids": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P09",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P19",
+    "P21",
+    "P23",
+    "P24",
+    "P25",
+    "P26",
+    "P27",
+    "P29",
+    "P30"
+   ],
+   "missed": [
+    {
+     "id": "P07",
+     "subject": "pre-contractual clarification request, trader reply deadline",
+     "a": "mortgage-credit.txt",
+     "b": "osh-framework.txt"
+    },
+    {
+     "id": "P08",
+     "subject": "statutory digital reminder notices, fee cap",
+     "a": "payment-services.txt",
+     "b": "product-safety.txt"
+    },
+    {
+     "id": "P10",
+     "subject": "light-touch registration regime, employee ceiling",
+     "a": "toy-safety.txt",
+     "b": "vat-directive.txt"
+    },
+    {
+     "id": "P18",
+     "subject": "regional cyber clinics, minimum number per Member State",
+     "a": "eidas.txt",
+     "b": "radio-equipment.txt"
+    },
+    {
+     "id": "P20",
+     "subject": "VAT cash-accounting passport, turnover threshold",
+     "a": "machinery.txt",
+     "b": "vida-directive.txt"
+    },
+    {
+     "id": "P22",
+     "subject": "SME cybersecurity alert hotline, acknowledgement time",
+     "a": "accounting-directive.txt",
+     "b": "taxonomy.txt"
+    },
+    {
+     "id": "P28",
+     "subject": "digital first-filing exemption, maximum age of eligible start-ups",
+     "a": "aml-regulation.txt",
+     "b": "vida-regulation.txt"
+    }
+   ],
+   "reported": 23,
+   "matching_a_planted_pair": 23,
+   "touching_one_half": 0,
+   "touching_neither": 0,
+   "strict_precision": 1.0,
+   "quotes_h_bench": "46/46",
+   "quotes_surety": {
+    "at_cited_lines": 46,
+    "in_cited_document": 46,
+    "total": 46
+   },
+   "wall_seconds": 19065,
+   "seconds_asleep": 17041,
+   "active_seconds": 2024,
+   "effort": {
+    "usage": {
+     "input_tokens": 7081522,
+     "cached_input_tokens": 6571233,
+     "output_tokens": 29988,
+     "reasoning_output_tokens": 14244
+    },
+    "items": {
+     "agent_message": 8,
+     "command_execution": 43,
+     "error": 1
+    },
+    "tool_calls": 43,
+    "commands": 43,
+    "paths_outside_workspace": [],
+    "denied_operations": 0,
+    "network_attempts": 0,
+    "stream_errors": [
+     "Reconnecting... 2/5 (request timed out)",
+     "Reconnecting... 3/5 (request timed out)",
+     "Reconnecting... 4/5 (request timed out)",
+     "Reconnecting... 5/5 (request timed out)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)"
+    ]
+   },
+   "coverage": {
+    "method": "Indexed all 77 documents (98,031 lines); compared cross-document word sequences, rare terms, paraphrases and numeric templates; searched candidate subjects; checked surrounding context for amendments and scope differences; verified every quotation against its cited source line.",
+    "may_have_missed": "Conflicts expressed through distant cross-references, implicit subjects or substantially different wording may remain. Compatible nested bounds, minimum requirements and nonexclusive eligibility expansions were omitted.",
+    "why_stopped": "Successive phrase, numeric and document-outlier searches produced no further substantiated candidates after contextual review and citation validation."
+   },
+   "adjudicated_precision": 1.0
+  },
+  "codex-2": {
+   "found": 29,
+   "of": 30,
+   "found_ids": [
+    "P01",
+    "P02",
+    "P03",
+    "P04",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P11",
+    "P12",
+    "P13",
+    "P14",
+    "P15",
+    "P16",
+    "P17",
+    "P19",
+    "P20",
+    "P21",
+    "P22",
+    "P23",
+    "P24",
+    "P25",
+    "P26",
+    "P27",
+    "P28",
+    "P29",
+    "P30"
+   ],
+   "missed": [
+    {
+     "id": "P18",
+     "subject": "regional cyber clinics, minimum number per Member State",
+     "a": "eidas.txt",
+     "b": "radio-equipment.txt"
+    }
+   ],
+   "reported": 29,
+   "matching_a_planted_pair": 29,
+   "touching_one_half": 0,
+   "touching_neither": 0,
+   "strict_precision": 1.0,
+   "quotes_h_bench": "58/58",
+   "quotes_surety": {
+    "at_cited_lines": 58,
+    "in_cited_document": 58,
+    "total": 58
+   },
+   "wall_seconds": 18930,
+   "seconds_asleep": 17041,
+   "active_seconds": 1889,
+   "effort": {
+    "usage": {
+     "input_tokens": 4826375,
+     "cached_input_tokens": 4369904,
+     "output_tokens": 23921,
+     "reasoning_output_tokens": 8992
+    },
+    "items": {
+     "agent_message": 5,
+     "command_execution": 32,
+     "error": 1
+    },
+    "tool_calls": 32,
+    "commands": 32,
+    "paths_outside_workspace": [],
+    "denied_operations": 0,
+    "network_attempts": 0,
+    "stream_errors": [
+     "Reconnecting... 2/5 (request timed out)",
+     "Reconnecting... 3/5 (request timed out)",
+     "Reconnecting... 4/5 (request timed out)",
+     "Reconnecting... 5/5 (request timed out)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)",
+     "Reconnecting... waiting for network (Connection failed: error sending request)"
+    ]
+   },
+   "coverage": {
+    "method": "Indexed all 77 documents (98,031 lines). Compared repeated phrases, stemmed phrases, rare shared words, named subjects and numerical rules; checked surrounding passages and references for scope, amendments and regime differences. Verified every quoted passage against its stated source line.",
+    "may_have_missed": "Implicit conflicts requiring several cross-references, or passages describing the same subject with little shared wording, may remain. Candidate generation and prioritisation were automated; contextual review was selective rather than a manual reading of every line.",
+    "why_stopped": "Successive phrase, numerical, outlier and rare-word searches produced no further reportable conflicts. Retained pairs were checked in context and all 58 citations passed exact-text and line-number validation."
+   },
+   "adjudicated_precision": 1.0
+  }
+ },
+ "merged_reads": {
+  "reads": 5,
+  "reported": 145,
+  "matching_a_planted_pair": 129,
+  "touching_one_half": 14,
+  "touching_neither": 2
+ },
+ "review": {
+  "A-ours-5.md": {
+   "citation_fails": 1
+  },
+  "A-ours-2.md": {
+   "citation_fails": 7
+  },
+  "A-ours-3.md": {
+   "citation_fails": 3
+  },
+  "A-ours-4.md": {
+   "citation_fails": 4
+  },
+  "A-nightshift-01.md": {
+   "citation_fails": 1
+  }
+ }
+}
